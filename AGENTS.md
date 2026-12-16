@@ -1,17 +1,17 @@
-# <Game title> (<platform>) English translation
+# Bakumatsu Roman: Gekka no Kenshi (PS1) English translation
 
-Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `$SKILL` = the directory holding its SKILL.md). Read it before ROM, text or QA work.
+Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`; `$SKILL` = the directory holding its SKILL.md, `python tools/skill.py` prints it). Read it before ROM, text or QA work. One-time after cloning: `git config core.hooksPath tools/hooks`.
 
 ## Commands (run from repo root)
-- Build:    `<python -X utf8 build.py>`        -> build/<game>_en.<ext> (checks the dump against `rom.sha1` first)
-- Check:    `<python -X utf8 tools/check.py>`  (tests + lint; the pre-commit hook runs this)
-- Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/<game>_en.<ext> --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 $SKILL/scripts/emu.py build/<game>_en.<ext> --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.<ext>`; never ask the user to play to a scene)
-- Release:  `<python -X utf8 tools/release.py>` (patch + verify; never publish without the user)
+- Build:    `python -X utf8 tools/build.py`        -> build/gekka_en.bin + .cue (checks the dump against `rom.sha1` first)
+- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/gekka_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title screen; on the original: `rom/Bakumatsu Roman - Gekka no Kenshi (Japan).cue`)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/gekka_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (xdelta patch against Track 1 .bin + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
-- Original ROM: `rom/<file>` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own copy in `tools/<emulator>/` (release `<version>`, `<download URL>`; gitignored; settings in `tools/emu-config/`). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
+- Original disc: `rom/Bakumatsu Roman - Gekka no Kenshi (Japan).cue` + Track 1 (data, MODE2/2352) + Track 2 (audio) (gitignored; SHA-1s in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: PCSX-Redux in `tools/pcsx/` (nightly build 1065, see `tools/pcsx/SOURCE.txt`; gitignored), BIOS `tools/bios/scph5500.bin` (`fetch_emu.py psx-bios`). Disc tools: `tools/mkpsxiso/` (v2.30), `tools/armips/` (v0.11.0), `tools/xdelta3/` (v3.1.0). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
 - Text: `script/` (<format>). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
@@ -19,7 +19,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester, graphics) shipped by the plugin as `translate-retro-game:<type>` (Claude Code), `.codex/agents/` (Codex) or `.opencode/agents/` (opencode), never general-purpose: their short tool list cuts each agent's start-up context from ~43k to ~9k tokens.
 - The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
-- <project-specific gotchas: buffer limits, duplicate text sites, cold-boot needs, emulator file locks>
+- Cold boot runs a memory-card check, "no save data" and the intro movie: the title takes Start from about frame 2400. Japanese games confirm with circle (`--mash-key circle`).
+- Don't pipe `emu.py` through tail/head: redirect to a file and read the exit code.
 
 ## Status
 `docs/status.md`: done, next, open bugs. `docs/status.json`: each phase's check and whether it passed (rules inside); flip `passes` only after its check exits 0. Update both at the end of every session.

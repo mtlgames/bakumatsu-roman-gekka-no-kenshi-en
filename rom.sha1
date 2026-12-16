@@ -1,2 +1,4 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+4593b5f86e0b85e6a57261d94384367bbe844066  rom/Bakumatsu Roman - Gekka no Kenshi (Japan) (Track 1).bin
+bd1fde88c2b79e3cf8821c969373460d51f3155a  rom/Bakumatsu Roman - Gekka no Kenshi (Japan) (Track 2).bin
+36489e94df9aa1d51b9746431ac531f85eada14c  rom/Bakumatsu Roman - Gekka no Kenshi (Japan).cue

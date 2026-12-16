@@ -1,0 +1,4 @@
+# Cold boot: memory-card check, "no save data", SNK logo, intro movie (~f2100); Start skips to the title.
+2400 -
+6 start
+900 -
