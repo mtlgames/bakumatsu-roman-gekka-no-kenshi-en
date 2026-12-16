@@ -1,0 +1,251 @@
+png	rect	jp	kind	action	note
+GAL_002_g01_01_000000	138,10,32,58	ぽら(ポワ)?	sfx	kept	painted puff / transformation burst scribble over the speed lines; art
+GAL_002_g01_01_000000	143,88,19,40	烈	words	redrawn	kanji emblem on Lee's costume chest; now a stacked "LEE" to match the English caption
+GAL_002_g01_01_0078C0	137,42,40,26	ぽ	sfx	kept	pop / startled burst drawn into the art
+GAL_002_g01_01_013C40	0,6,143,43	ボワワワ?	sfx	kept	big painted whoosh/blast sound over the action lines
+GAL_003_g01_02_000000	12,17,70,40	ダッ	sfx	kept	dash/lunge sound painted over the speed lines
+GAL_003_g01_02_0078C0	80,15,135,40	スババッ!!	sfx	kept	sword slashes, painted over the action
+GAL_003_g01_02_00F100	12,12,58,35	ド	sfx	kept	left half of the big painted "DON" thud
+GAL_003_g01_02_00F100	172,17,48,47	ン	sfx	kept	right half of the big painted "DON" thud
+GAL_003_g01_02_00F100	65,40,85,70	誠	words	kept	gag: the gag itself: the brush kanji is written wrong (成 replaced by 或) and the English balloons "Wrong kanji!" point at it; replacing it would kill the joke
+GAL_003_g01_02_013C40	65,17,40,30	ポ	sfx	kept	pop inside a small round bubble
+GAL_003_g01_02_013C40	110,49,20,20	ﾌﾟ?	sfx	kept	tiny puff / sweat mark, drawn art
+GAL_004_g01_03_000000	12,100,34,14	おまたせー!!	words	redrawn	handwritten aside, tiny and unreadable: best reading "sorry to keep you waiting", lettered as Ta-da~!!
+GAL_004_g01_03_000000	144,52,83,52	幕末浪漫 第二幕 月華の剣士 ～月に咲く華 散りゆく花～	words	redrawn	slanted announcement board (also a tiny corner tag), lettered horizontally
+GAL_004_g01_03_000000	150,102,77,18	ジャーン!	sfx	redrawn	"ta-da" flourish drawn as thin brush letters on the board paper
+GAL_004_g01_03_000000	176,121,51,13	制作発表	words	redrawn	"production announced" board footer
+GAL_004_g01_03_00F100	82,115,56,28	?	words	redrawn	handwritten aside by the arrow, unreadable (散る花 .. 俺 散ろう?): best-guess reading
+GAL_004_g01_03_013C40	139,12,46,24	?	words	redrawn	handwritten aside in the spiky bubble, unreadable: best-guess reading
+GAL_004_g01_03_013C40	20,37,15,12	?	words	redrawn	tiny handwritten aside on the hair, unreadable: best-guess reading
+GAL_005_g01_04_00F100	24,60,18,13	ハ?	sfx	kept	tiny shake/impact strokes in the art, probably not kana
+GAL_005_g01_04_013C40	132,53,16,20	よしよし	words	redrawn	soothing pats, tiny note
+GAL_006_g01_05_000000	110,13,52,33	?(…って言うんだけど…)	words	redrawn	handwritten aside above Kaede, partly illegible: best-guess reading
+GAL_006_g01_05_000000	12,15,30,133	イーヒヒヒ	sfx	kept	big brush laughter down the left edge, part of the art
+GAL_006_g01_05_0078C0	47,12,60,136	ぐしゃあ?	sfx	kept	big brush crash/shriek painted across the action
+GAL_006_g01_05_0078C0	150,12,77,136	ラハハハ	sfx	kept	big brush laughter painted across the action
+GAL_006_g01_05_00F100	13,12,60,22	てめえも	words	redrawn	big brush shout over screentone, "You too!"
+GAL_006_g01_05_00F100	12,36,38,78	同じ技をやってやる	words	redrawn	big brush shout over screentone, "I'll hit you with the same move!"
+GAL_006_g01_05_00F100	122,134,62,13	ぞきゃいーっ?	words	redrawn	small handwritten cry at the panel foot, best reading
+GAL_006_g01_05_013C40	214,109,10,8	こ?	sfx	kept	tiny stray mark/fragment in the art
+GAL_007_g01_06_000000	90,17,60,26	はぁん	sfx	kept	sigh painted over the heart-tone strip, drawn art
+GAL_007_g01_06_000000	14,98,35,38	あんなオッサンやんけ!!	words	redrawn	thought-bubble words, "Such an old guy!!"
+GAL_007_g01_06_000000	16,139,14,9	?	sfx	kept	tiny cut-off mark at the panel foot, unreadable
+GAL_007_g01_06_0078C0	91,21,14,55	だんご	words	redrawn	vertical shop banner, now "Dumplings"
+GAL_007_g01_06_00F100	129,54,32,34	ウチだけ仲間はずれ?	words	redrawn	small note, "Just me left out?"
+GAL_007_g01_06_013C40	59,12,32,19	どうした?	words	redrawn	small note, "What's wrong?"
+GAL_007_g01_06_013C40	204,30,18,43	雪お姉様	words	redrawn	vertical caption, "Big Sis Yuki"
+GAL_007_g01_06_013C40	57,88,19,22	ぞくっ	sfx	kept	shiver, brush lettering on the art
+GAL_007_g01_06_013C40	214,85,15,50	きゃらーん♡	sfx	kept	sparkle sound, vertical brush lettering in the art
+GAL_007_g01_06_013C40	101,31,10,10	ﾑ?	sfx	kept	tiny gasp mark in the art, unreadable
+GAL_008_g01_07_000000	171,124,24,9	ひみつ	words	redrawn	label on the book, "Secret"
+GAL_008_g01_07_0078C0	108,16,24,58	いくぞーっ	words	redrawn	vertical shout on screentone, now "Charge!" with the tone restored from the right
+GAL_008_g01_07_0078C0	68,114,75,32	びだーん	sfx	kept	big brush splat/thud lettering in the art
+GAL_008_g01_07_0078C0	208,84,13,45	ぎゃっ	sfx	kept	small vertical yelp painted over the tone
+GAL_008_g01_07_00F100	111,12,32,30	ひゃっ?	sfx	kept	shiver marks in the art, unreadable
+GAL_010_g01_09_0078C0	128,104,13,20	?	sfx	kept	tiny grey handwritten mark on the cheek, unreadable (perhaps a breath/blush sound); art
+GAL_011_g01_0A_000000	110,13,26,8	びっくりやー(top strokes)	words	redrawn	leftover stroke tops of the balloon's first column that pass 1 had not cleared; erased
+GAL_011_g01_0A_000000	15,85,18,62	ほかー…	sfx	kept	vertical handwritten dumbfounded sound beside Kaede, drawn in the art
+GAL_011_g01_0A_00F100	131,15,16,30	?	sfx	kept	small vertical handwritten sound with a pointer line, unreadable, drawn in the art
+GAL_011_g01_0A_00F100	211,60,14,26	ズズズ	sfx	kept	rumble/aura marks beside the head
+GAL_011_g01_0A_00F100	110,79,28,48	ドキドキ?	sfx	kept	diagonal handwritten heartbeat sound across the collar, partly illegible
+GAL_011_g01_0A_013C40	24,80,16,14	ヒッ	sfx	kept	tiny gasp beside the face
+GAL_011_g01_0A_013C40	164,122,16,14	ぷる	sfx	kept	trembling sound by the hand, small handwritten
+GAL_011_g01_0A_013C40	210,124,14,12	ぷる	sfx	kept	trembling sound by the hand, small handwritten
+GAL_012_g01_0B_000000	7,114,27,44	ぽ	sfx	kept	big outlined "pon" at the panel foot, overlaps the sleeve and spills past the frame; art
+GAL_012_g01_0B_000000	182,110,53,43	んっ	sfx	kept	big outlined "n!" of the same pon, overlaps the art
+GAL_012_g01_0B_0078C0	18,14,16,23	本物	words	redrawn	name tag on the sleeve, now "Real one"
+GAL_012_g01_0B_0078C0	95,3,75,44	ふん、	sfx	kept	big brush "hmph/huff" across the top, painted over the action
+GAL_012_g01_0B_013C40	105,12,55,40	?	sfx	kept	large outlined letters cut off by the panel top, unreadable (a sound); art
+GAL_013_g01_0C_013C40	44,66,12,14	て?	sfx	kept	tiny stray mark (sweat/annoyance), unreadable
+GAL_014_g01_0D_000000	19,12,92,40	どん	sfx	redrawn	big brush thud on a plain white area, now THUD!
+GAL_014_g01_0D_0078C0	65,18,120,45	ぼん!	sfx	kept	big brush bell "bong", painted across the bell edge and the art
+GAL_014_g01_0D_00F100	72,12,40,30	ぼこっ	sfx	redrawn	brush bonk on a plain white area, now BONK!
+GAL_014_g01_0D_00F100	9,112,115,36	おおーっ	sfx	redrawn	big outlined cheer on a plain area, now Ooooh!
+GAL_015_g01_0E_00F100	147,5,15,6	?	words	redrawn	stroke tops of the balloon text left above the panel top; erased
+GAL_015_g01_0E_00F100	23,14,52,35	しゅう	sfx	redrawn	bold brush rustle on a plain white area, now Swish
+GAL_015_g01_0E_0078C0	12,12,95,35	ガガ	sfx	kept	brush tension marks over the speed lines at the top
+GAL_015_g01_0E_013C40	70,14,60,25	ガッ	sfx	kept	brush "gaa/gatsu" over the speed lines at the top
+GAL_015_g01_0E_013C40	138,69,47,40	ぼっ	sfx	kept	bold "boh" (blush pop) hard against the head and balloon edge
+GAL_016_g01_0F_000000	20,63,64,50	ヒョッ	sfx	kept	outlined swish beside the hat, like the other painted brush sounds
+GAL_016_g01_0F_013C40	28,11,37,29	お煎餅?…なぜ?	words	redrawn	three vertical handwritten asides about the rice crackers, partly illegible: best reading
+GAL_016_g01_0F_013C40	54,41,10,7	パリッ	sfx	kept	small crunch of the rice cracker
+GAL_016_g01_0F_00F100	153,72,35,22	ぶん	sfx	kept	brush swing sound over the hatching
+GAL_016_g01_0F_00F100	163,124,35,20	ぶん	sfx	kept	brush swing sound over the hatching
+GAL_016_g01_0F_013C40	92,76,88,32	ドドドド	sfx	kept	big brush rumble over the action
+GAL_016_g01_0F_013C40	160,98,28,46	ガーン	sfx	kept	big brush crash over the art
+GAL_017_g01_10_000000	214,95,14,32	?(聞いて…)	words	redrawn	cut-off balloon at the panel edge, unreadable and only 13 px wide: best-guess "Hey, hear this"
+GAL_017_g01_10_000000	134,124,17,22	?	words	kept	illegible: title on the book cover held up in the panel, about 6 px high and unreadable; prop art
+GAL_017_g01_10_000000	154,141,22,7	?	words	kept	illegible: title on the open book, about 6 px high and unreadable; prop art
+GAL_017_g01_10_0078C0	150,10,75,19	気功砲	words	redrawn	brush kanji across the top (the straw-hat man's hand blast), now Ki Cannon!
+GAL_017_g01_10_00F100	126,14,32,9	ちょんまげ	words	redrawn	note with an arrow to the topknot
+GAL_017_g01_10_00F100	84,98,50,45	なんちゃって?	words	redrawn	handwritten note across the body on screentone, partly illegible: best reading
+GAL_017_g01_10_00F100	170,132,50,15	?	words	kept	illegible: small print on the book in the boy's hands, unreadable; prop art
+GAL_017_g01_10_013C40	82,16,60,62	ぺっ	sfx	kept	big outlined spit "pe!" lettering
+GAL_019_g01_12_000000	130,89,19,16	ほいっ	words	redrawn	tiny note, "Here!"
+GAL_019_g01_12_0078C0	104,78,86,70	御名	words	redrawn	brush kanji on the paper (start of 御名方守矢), now MINA
+GAL_019_g01_12_00F100	63,12,78,66	名方	words	redrawn	brush kanji on the paper, now KATA
+GAL_019_g01_12_00F100	12,88,74,60	守矢	words	redrawn	brush kanji on the paper (partly behind the balloon), now MORIYA
+GAL_019_g01_12_013C40	73,99,11,19	ぼそ?	sfx	kept	tiny vertical nervous marks beside the balloon, unreadable
+GAL_019_g01_12_013C40	59,120,11,26	?	sfx	kept	tiny vertical nervous marks, unreadable
+GAL_020_g01_13_000000	60,97,12,35	ごくり	sfx	kept	thin vertical gulp on the grey tone, handwritten in the art
+GAL_020_g01_13_0078C0	17,119,54,9	?への不満	words	redrawn	garden sign, first word unreadable: best reading Zoo Complaints
+GAL_020_g01_13_0078C0	88,130,48,9	?キリン	words	redrawn	garden sign, first word unreadable: The Giraffe
+GAL_020_g01_13_013C40	14,13,54,83	えー…!? ちょっとまってぇ …	words	redrawn	four vertical handwritten columns, the last two largely illegible: best reading
+GAL_020_g01_13_013C40	74,112,12,20	おい	words	redrawn	small "Hey" note under the balloon
+GAL_020_g01_13_013C40	67,92,7,9	ぽう?	sfx	kept	tiny mark near the hat, unreadable
+GAL_021_g01_14_0078C0	65,12,22,11	まてー	words	redrawn	small note, "Wait!"
+GAL_021_g01_14_0078C0	20,16,34,62	勝手にきめちゃった ウチに〜	words	redrawn	handwritten aside, "You just decided without asking me~"
+GAL_021_g01_14_0078C0	38,98,24,44	行かせるかー	words	redrawn	handwritten aside, partly illegible
+GAL_021_g01_14_0078C0	12,103,28,42	何やとー	words	redrawn	handwritten aside, "What did you say?!"
+GAL_021_g01_14_0078C0	172,14,52,90	なんか なんやー!! 男らしく将来 守らんかーい!!	words	redrawn	four vertical handwritten columns top right, partly illegible: best reading
+GAL_021_g01_14_0078C0	136,43,30,52	でえとしたってやー	words	redrawn	handwritten aside, "Go on a date with her!"
+GAL_021_g01_14_0078C0	130,88,40,28	ぱらん ぷち?	sfx	kept	small handwritten sounds beside the boy's shoulder, unreadable
+GAL_021_g01_14_0078C0	120,80,8,17	ほー	sfx	kept	narrow handwritten "hoh" at the left edge of the right-hand strip
+GAL_021_g01_14_0078C0	188,140,20,8	いがち?	words	kept	signature: tiny scrawl in the bottom corner, probably the artist's signature or mark, unreadable
+GAL_021_g01_14_013C40	188,32,9,32	しーん?	sfx	kept	narrow vertical handwritten sound (silence?) 9 px wide beside the balloon, unreadable
+GAL_022_g01_15_00F100	10,16,44,28	ゴ	sfx	kept	painted ゴ (menacing rumble) with its stroke, part of the panel art
+GAL_022_g01_15_013C40	116,19,10,5	お	words	redrawn	fragment of the old Sure! balloon text, cleared
+GAL_022_g01_15_013C40	16,103,27,31	たすかる	words	redrawn	handwritten aside "That helps / saved me"; now "Saved!"
+GAL_022_g01_15_013C40	124,94,10,17	も	sfx	kept	tiny handwritten mo by the cheek (munch/blush mark), art
+GAL_023_g01_16_000000	120,18,14,35	ウ…	sfx	kept	hesitation squiggle beside the flower, drawn as art
+GAL_023_g01_16_0078C0	185,22,40,26	ドド	sfx	kept	painted rumble/impact beside the head, art
+GAL_023_g01_16_013C40	95,17,30,68	ミミミ	sfx	kept	scribbled rustle marks around the stick figure, art
+GAL_024_g01_17_0078C0	22,16,46,34	ば	sfx	kept	big painted "ba!" burst, art
+GAL_024_g01_17_013C40	80,95,17,11	うん	words	redrawn	handwritten aside "Mm,"
+GAL_024_g01_17_013C40	70,104,22,40	すてきだ	words	redrawn	handwritten aside "How wonderful"; now "So nice!"
+GAL_024_g01_17_013C40	183,101,22,38	すてきだ!	words	redrawn	handwritten aside "How wonderful"; now "So nice!"
+GAL_025_g01_18_0078C0	145,50,18,86	めざせ100人斬り!!	words	redrawn	handwritten note "Aim for 100 kills!!"
+GAL_025_g01_18_013C40	30,17,26,46	いくらよ	words	redrawn	handwritten aside "How many?" (reading approximate)
+GAL_025_g01_18_013C40	13,47,20,60	一万人斬り	words	redrawn	handwritten aside "10,000 kills"
+GAL_025_g01_18_013C40	36,66,24,54	しゃーねな	words	redrawn	handwritten aside "Oh well / can't be helped"
+GAL_025_g01_18_013C40	66,64,28,32	強くなった	words	redrawn	handwritten aside "(you) got strong"
+GAL_025_g01_18_013C40	62,98,24,34	お前達	words	redrawn	handwritten aside "you guys"
+GAL_026_g01_19_013C40	14,28,14,26	キラ ピー	sfx	kept	small sparkle sounds by the blushing face, art
+GAL_027_g01_1A_00F100	100,60,12,10	フッ	sfx	kept	tiny smirk puff mark, art
+GAL_027_g01_1A_013C40	68,100,20,28	えぇっ	sfx	kept	painted groan/gasp reaction, art
+GAL_028_g01_1B_000000	34,65,14,28	オう (ゾクゾク?)	sfx	redrawn	scribbled thrill/shiver sound on plain white; now "Shiver"
+GAL_028_g01_1B_0078C0	13,12,26,13	やあ!	words	redrawn	handwritten greeting "Hi!"
+GAL_028_g01_1B_0078C0	164,25,50,22	ジィー…	sfx	redrawn	camera whirr on plain white; now "Whirr..."
+GAL_028_g01_1B_00F100	150,80,72,62	バチッ	sfx	kept	big brush "zap" of the spark across halftone, painted art (panel 4 one on white was replaced in pass 1)
+GAL_028_g01_1B_013C40	72,92,16,20	ぞくっ	sfx	kept	small shiver marks by the lightning, art
+GAL_029_g01_1C_00F100	20,95,10,8	ッ	sfx	kept	small hand-drawn blush/hmph mark, art
+GAL_029_g01_1C_013C40	182,32,22,18	ぷるぷる	sfx	kept	tiny trembling sound along the stick, art
+GAL_029_g01_1C_0078C0	22,14,82,5	ぁちゃ	words	redrawn	tops of the old balloon text columns, cleared
+GAL_030_g01_1D_000000	150,18,50,41	誠	words	redrawn	big kanji "makoto" (sincerity) in the sky as a gag; now "Sincerity"
+GAL_030_g01_1D_013C40	119,106,10,8	フッ	sfx	kept	tiny puff mark, art
+GAL_031_g01_1E_000000	132,95,18,45	ぴー	sfx	kept	small high-pitched squeak lines beside the chibi, art
+GAL_031_g01_1E_00F100	84,78,15,58	んもー	words	redrawn	vocal protest outside the balloons; now "Mmmm~!"
+GAL_032_g01_1F_013C40	120,107,15,18	くす	sfx	kept	tiny giggle sound beside the heart, art
+GAL_032_g01_1F_013C40	12,43,22,63	殺るか。	words	redrawn	white vertical line on the dark dithered shadow; now "Wanna die?"
+GAL_033_g01_20_000000	37,43,21,10	?	sfx	kept	tiny scribble on the drawn paper tag (probably a squishy sound), unreadable
+GAL_033_g01_20_000000	148,14,20,52	僕の…ぉーん…	words	redrawn	handwritten wail along the diagonal, reading unsure; now "Waaah..."
+GAL_033_g01_20_000000	107,57,38,50	ドド (ゴ)	sfx	kept	huge painted rumble (the brush sound), art
+GAL_033_g01_20_000000	132,95,14,18	ぐるる?	sfx	kept	small squiggly sob/whimper, unreadable, art
+GAL_033_g01_20_000000	148,119,10,19	ふぇぇ	sfx	kept	small crying sound, art
+GAL_033_g01_20_000000	218,95,12,33	ぎゃぁ	sfx	kept	small scream beside the chibi, art
+GAL_033_g01_20_00F100	70,18,90,14	ビシャーン	sfx	kept	thin lettering of a slap/crash drawn over the art
+GAL_033_g01_20_00F100	165,12,62,125	ズズズ…	sfx	kept	huge painted brush sound at the right edge (rumble)
+GAL_033_g01_20_013C40	192,17,5,31	?	words	kept	illegible: tiny handwritten aside in the top-right, unreadable at 4 px strokes (could not redraw)
+GAL_033_g01_20_013C40	213,18,9,32	?	words	kept	illegible: tiny handwritten aside in the top-right, unreadable at 4 px strokes (could not redraw)
+GAL_034_g01_21_0078C0	40,17,70,45	ザザ	sfx	kept	big painted splash/water sound, art
+GAL_034_g01_21_0078C0	132,115,22,32	ア	sfx	kept	tail of the painted splash sound, art
+GAL_034_g01_21_013C40	117,103,10,22	?	words	kept	illegible: tiny scribbled aside, unreadable (could not redraw)
+GAL_034_g01_21_013C40	129,127,17,20	ぞぞ?	sfx	kept	tiny scribble marks (shiver), unreadable, art
+GAL_036_g01_23_000000	39,102,16,22	うー	words	redrawn	groan in the small balloon; now "Hm"
+GAL_036_g01_23_000000	20,114,20,32	…うん	words	redrawn	reply in the small balloon; now "...Mm"
+GAL_036_g01_23_000000	78,22,14,22	よしよし	words	redrawn	patting words beside the hair; now "pat pat"
+GAL_036_g01_23_0078C0	173,15,9,10	ネ	words	redrawn	fragment of the old balloon text, cleared
+GAL_036_g01_23_013C40	166,80,31,48	知らない	words	redrawn	handwritten aside "(he) doesn't know"
+GAL_037_g01_24_013C40	28,64,25,50	三色団子で殺す	words	redrawn	handwritten aside, reading approximate; now "Killed over dango"
+GAL_038_g01_25_0078C0	28,17,29,5	うち	words	redrawn	tops of the old balloon text, cleared
+GAL_038_g01_25_0078C0	112,38,26,30	チリン	sfx	redrawn	bell chime on plain white; now "Ting"
+GAL_038_g01_25_0078C0	160,40,20,60	ニッちゃーい	sfx	redrawn	sly grin sound on plain white; now "Grin..."
+GAL_038_g01_25_013C40	107,22,58,24	きゃはは	sfx	kept	big painted laugh over the art
+GAL_039_g01_26_000000	192,12,32,5	そのみ	words	redrawn	tops of the old balloon text, cleared
+GAL_039_g01_26_00F100	25,17,60,48	ドッ	sfx	kept	big painted thud, art
+GAL_039_g01_26_013C40	13,13,16,17	ほ	words	redrawn	fragment of the old balloon text, cleared
+GAL_039_g01_26_013C40	219,22,8,30	満足	words	redrawn	old balloon strokes at the edge, cleared
+GAL_039_g01_26_013C40	15,87,15,20	ポン	sfx	kept	hand-lettered pat/pon sound along the sleeve, art
+GAL_040_g01_27_00F100	105,48,100,45	ヒョォォ	sfx	kept	hand-lettered wind whistle drawn into the art
+GAL_040_g01_27_013C40	122,87,14,33	ポッッ	sfx	kept	small popping/blush marks, art
+GAL_040_g01_27_0078C0	22,26,19,5	あら	words	redrawn	tops of the old balloon text, cleared
+GAL_040_g01_27_0078C0	178,12,46,5	おっ	words	redrawn	tops of the old balloon text, cleared
+GAL_041_g01_28_013C40	181,12,26,5	負ける	words	redrawn	tops of the old balloon text, cleared
+GAL_041_g01_28_013C40	55,15,30,80	ゴゴ	sfx	kept	big painted rumble, art
+GAL_041_g01_28_013C40	182,62,40,38	ゴ	sfx	kept	big painted rumble, art
+GAL_041_g01_28_013C40	215,8,22,40	ぽぽ	sfx	kept	painted burst sound at the top right, art
+GAL_042_g01_29_013C40	102,11,8,4	(stroke specks)	words	redrawn	stroke specks left at the top of the "Like Brother" balloon; cleared
+GAL_042_g01_29_013C40	128,17,6,5	(stroke speck)	words	redrawn	stroke speck in the same balloon; cleared
+GAL_042_g01_29_00F100	95,4,115,33	ばったり	sfx	kept	painted brush "bump / run into each other"; art lettering over screentone
+GAL_043_g01_2A_00F100	198,108,14,13	や	words	redrawn	last kana of the cleared shout (そんじゃ); cleared
+GAL_045_g01_2C_0078C0	29,98,10,6	感	words	redrawn	bottom strokes of 感 left under the "seasonal feel" balloon; cleared
+GAL_045_g01_2C_00F100	215,124,14,16	みか	words	kept	signature: author's signature drawn into the corner art on screentone (a few px wide), not lettering; kept
+GAL_045_g01_2C_013C40	158,14,20,20	じゃー	sfx	kept	frying / sizzle marks over the kitchen art
+GAL_046_g01_2D_000000	92,20,28,26	たらら りーん	sfx	kept	tiny pencil sweat / tinkle marks beside the hair
+GAL_046_g01_2D_00F100	173,98,17,18	どん	sfx	kept	"thump" of a bump, painted into the art
+GAL_046_g01_2D_013C40	58,66,14,22	ちゃ	sfx	kept	crowd chatter marks in the burst background
+GAL_046_g01_2D_013C40	97,58,13,32	キャー	sfx	kept	screams in the burst background
+GAL_046_g01_2D_013C40	125,56,13,32	うふー	sfx	kept	voices in the burst background
+GAL_046_g01_2D_013C40	188,74,12,24	ふぜー	sfx	kept	voices in the burst background
+GAL_047_g01_2E_000000	192,22,38,14	うぱ〜ル	sfx	kept	small pencil machine noise at the top edge (reading unsure)
+GAL_047_g01_2E_000000	200,75,22,13	ポロ	sfx	kept	"plop" of the prize falling, painted into the art
+GAL_047_g01_2E_0078C0	29,116,24,16	?	words	kept	illegible: faint pencil mutter next to the girl, about 10 px, unreadable at this resolution; left as drawn
+GAL_047_g01_2E_00F100	11,104,20,32	?	words	kept	illegible: faint pencil mutter at the lower left, unreadable at this resolution (possibly カチャン..); left as drawn
+GAL_047_g01_2E_013C40	103,14,32,20	ゾゾ ブブ	sfx	kept	pencil rumbling / mutter marks above the man's head
+GAL_047_g01_2E_013C40	228,92,12,36	ド	sfx	redrawn	last stroke of the replaced ドドド lettering left in the black margin; cleared
+GAL_048_g01_2F_000000	58,10,36,12	ぽわ〜ん	sfx	kept	dreamy "poof" mark on the wall, drawn into the art
+GAL_048_g01_2F_0078C0	72,98,22,38	楓くん ふふふ?	words	redrawn	handwritten aside beside the hair, lettered "Kaede -kun hehe" (second column reading unsure)
+GAL_048_g01_2F_013C40	149,125,62,14	ふところ あかり	words	redrawn	pencil label after the arrow: "Pocket Akari"
+GAL_049_g01_30_000000	214,129,15,14	製	words	redrawn	last kanji of 特製 left at the foot of the balloon; cleared
+GAL_049_g01_30_00F100	119,83,17,9	凶	words	redrawn	top stroke of 凶 left above the "Bad luck" box; cleared
+GAL_049_g01_30_00F100	99,98,6,6	凶	words	redrawn	left tip of 凶 at the slip edge; cleared
+GAL_049_g01_30_013C40	196,8,20,92	ううがー!!	words	redrawn	shouted word lettered on plain paper, redrawn as AARGH!! (rotated, reads top to bottom)
+GAL_050_g01_31_000000	224,52,12,12	野	words	redrawn	leftover 野 of 天野 beside the balloon; cleared
+GAL_050_g01_31_0078C0	14,52,12,47	そんなに…	words	redrawn	pencil aside left of the balloon, lettered "That much..." (reading unsure)
+GAL_050_g01_31_0078C0	69,12,26,52	うーん…	words	redrawn	groan lettered on plain paper, redrawn as "Hmm..."
+GAL_050_g01_31_0078C0	32,122,172,25	ぴ…ら	sfx	kept	hollow outline brush lettering around the figures (paper flick), part of the art
+GAL_051_g01_32_00F100	210,17,18,16	楓	words	redrawn	name left from 楓ーー!!; Kaede!! is already lettered, so cleared
+GAL_051_g01_32_00F100	46,20,22,24	な!!	words	redrawn	spoken exclamation in the burst balloon, lettered "Wha-!!"
+GAL_051_g01_32_00F100	124,22,28,54	キャー	sfx	kept	big painted scream, art lettering over the figures
+GAL_052_g01_33_013C40	73,69,18,7	!!	words	redrawn	dots of the old !!? left under the Whoa box; cleared
+GAL_052_g01_33_013C40	91,58,8,10	?	words	redrawn	hook of the old ? left beside the Whoa box; cleared
+GAL_052_g01_33_00F100	14,15,215,36	ぐぐぐぐぐ	sfx	kept	big black brush lettering, "creak creak" of the door, painted over the art
+GAL_053_g01_34_000000	155,30,38,20	ボロッ…	sfx	kept	small pencil "crumble" mark beside the head
+GAL_053_g01_34_00F100	122,13,26,4	(strokes of 己 / 知)	words	redrawn	top strokes of 己 and 知 left at the top of the balloon; cleared
+GAL_053_g01_34_00F100	156,33,30,24	もぐもぐ	sfx	kept	munching, painted into the art
+GAL_054_g01_35_013C40	97,114,10,31	む…	words	redrawn	handwritten grunt beside the man, lettered "Mm..." (rotated)
+GAL_055_g01_36_000000	53,19,5,38	……	words	redrawn	column of ellipsis dots left of the balloon; cleared
+GAL_055_g01_36_000000	65,14,160,48	ゴゴゴ	sfx	kept	big painted rumble lettering across the top, part of the art
+GAL_055_g01_36_0078C0	10,95,38,52	ゴゴ	sfx	kept	rumble lettering, painted into the art
+GAL_055_g01_36_013C40	92,12,9,37	…ゴメン	words	redrawn	first column of the sorry balloon left over (I'm sorry is lettered); cleared
+GAL_055_g01_36_013C40	192,90,20,16	ゴー	sfx	kept	painted rumble
+GAL_055_g01_36_013C40	13,15,9,23	ズキ	sfx	kept	throbbing-pain marks drawn on the sleeve
+GAL_055_g01_36_013C40	13,83,9,21	ズキ	sfx	kept	throbbing-pain marks drawn on the sleeve
+GAL_056_g01_37_000000	44,17,7,17	(stroke of おう)	words	redrawn	stroke left of the cleared おうっ; cleared
+GAL_056_g01_37_000000	45,44,3,7	(stroke of ワレッ)	words	redrawn	stroke left of the cleared ワレッ; cleared
+GAL_056_g01_37_0078C0	42,55,8,31	(strokes of コラァ)	words	redrawn	strokes of the cleared 勝負せいや / コラァ!!; cleared
+GAL_056_g01_37_0078C0	16,93,16,4	!!	words	redrawn	dots of the cleared !!; cleared
+GAL_056_g01_37_0078C0	43,35,4,14	勝	words	redrawn	dashes of 勝 at the left edge of the box; cleared
+GAL_056_g01_37_0078C0	26,116,48,32	ばぁ	sfx	kept	big painted "ta-da / boo" brush lettering over the art
+GAL_056_g01_37_00F100	120,14,45,17	スッ…	sfx	kept	slashing "swish" marks, part of the art
+GAL_056_g01_37_013C40	13,11,23,56	んー 紳? 兄ちゃん	words	redrawn	pencil aside left of the balloon, lettered "Hmm, Bro!" (middle word unreadable)
+GAL_056_g01_37_013C40	58,70,20,12	ガクッ	sfx	kept	slump mark, drawn into the art
+GAL_057_g01_38_000000	174,131,34,13	ゾクゾク?	sfx	kept	tiny pencil marks on the sword blade, reading unsure
+GAL_057_g01_38_0078C0	43,21,9,14	そ	words	redrawn	first kana of そういえば left beside the balloon; cleared
+GAL_057_g01_38_0078C0	12,14,30,35	ずっと いっしょに くらして いたのにね…?	words	redrawn	pencil aside in the corner of the balloon, lettered "We lived together so long...?"
+GAL_057_g01_38_0078C0	178,83,50,15	?醒たん	words	redrawn	rest of 覚醒たん left under the lettered balloon; cleared
+GAL_057_g01_38_013C40	166,27,12,52	俺達が…	words	redrawn	column of the balloon left over ("we" is already lettered); cleared
+GAL_057_g01_38_013C40	49,68,10,7	え	words	redrawn	small pencil mark beside the sweat symbol; cleared
+GAL_058_g01_39_000000	184,46,10,38	?	words	kept	illegible: tiny pencil aside (glyphs about 6 px), unreadable even at 10x zoom; left as drawn
+GAL_058_g01_39_00F100	55,34,42,32	ベリ!!	sfx	kept	big painted tearing / peeling sound over the art
+GAL_058_g01_39_013C40	55,19,16,50	?	words	kept	illegible: two columns of tiny pencil asides (glyphs about 5 px), unreadable even at 10x zoom; left as drawn
+GAL_059_g01_3A_00F100	146,19,22,30	おやつ? 少飼ぎ? しゃべ..?	words	kept	illegible: tiny pencil aside, three columns of ~5 px glyphs, unreadable even at 16x zoom; left as drawn
+GAL_059_g01_3A_00F100	105,37,20,20	ぎゅ	sfx	kept	painted squeeze sound in a speech-bubble shape over the art
+GAL_059_g01_3A_00F100	218,10,12,22	キラ!	sfx	kept	sparkle, painted at the top right
+GAL_059_g01_3A_00F100	78,16,15,36	ホイ!!	words	redrawn	left over from ホイ!!できたで (There! Done! is lettered); cleared
+GAL_059_g01_3A_00F100	22,102,32,11	いに	words	redrawn	last kana of じけない left under "Much obliged"; cleared
+GAL_060_g01_3B_000000	56,13,50,50	兄さん…… 姉さんが言ってた事は本当なのか…?	words	redrawn	whole balloon had been missed in pass 1; lettered "Brother... Is what Sister said true...?"
+GAL_060_g01_3B_0078C0	17,11,34,64	前に因縁キャラとの対決戦かい!?	words	redrawn	left columns of the boss-battle balloon (the English box beside it is already lettered); cleared
+GAL_060_g01_3B_013C40	12,54,14,46	?	words	kept	illegible: vertical pencil aside (glyphs about 6 px), unreadable at this resolution; left as drawn
+GAL_060_g01_3B_013C40	110,75,24,9	や	words	redrawn	last kana of いや… left in the balloon; cleared
+GAL_060_g01_3B_013C40	153,84,40,14	ふつふつ	sfx	kept	simmering "bubbling" pencil sound over the crowd

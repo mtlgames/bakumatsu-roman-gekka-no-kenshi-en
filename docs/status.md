@@ -2,14 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check - not started (phase 6 passed in session 7: `python -X utf8 tools/phase6_check.py`
-  exits 0, 21/21 graphics rows). Last build: `python -X utf8 tools/build.py`, Track 1 sha1
-  8397a480cfe274a53574884011f6dc248212f92d.
+- **Phase:** 7. Insert, fit, check - not started (phase 6 passed again in session 8 after the phase-6 review fixes:
+  `python -X utf8 tools/phase6_check.py` exits 0, 21/21 graphics rows + the D17 comic inventory). Last build:
+  `python -X utf8 tools/build.py`, Track 1 sha1 a14d7a3f272cd9f38150a29ce2c5d733da2fad95.
 - **Next (phase 7):** set phase 7's `check` in status.json (today `<one-command check>`): `tools/check.py` already
   runs tests + lint; add control-code checks and a `romdiff.py`-style "no writes outside allowed ranges" test over
-  the build (EXE, overlay archives, TIM sheets re-imported by gtile/cmdlist/menurec/mcmsg/gfx steps). Then phase 8
-  (QA tours; watch for the G3/G5 leftover glyph cells, graphics.md "Battle word records" session-7 note), and
-  `docs/polish.md` (~300 Minors) before release.
+  the build (EXE, overlay archives, TIM sheets re-imported by gtile/cmdlist/menurec/mcmsg/gfx/titlelogo steps). Then
+  phase 8 (QA tours; watch for the G3/G5 leftover glyph cells, graphics.md "Battle word records" session-7 note; look
+  at the gallery comics in game, never seen yet), and `docs/polish.md` (~300 Minors) before release. Before phase 9
+  (review items left open, all Minor): a reviewer pass over the English of the graphics text (profiles: the JP is
+  only in the images, transcribe it into pairs first; comics; credits; cmdlist), and the move names checked against
+  the official English move lists (D2; glossary "Move names", polish.md "Command list").
+- **Session 8 (2026-12-17) did** (phase-6 review fixes, `.harness/reviews/...-phase6.md`): G1 title logo redrawn in
+  English (D16 replaces D14, which had gone against D5): `tools/titlelogo.py`, graphics.md "Title logo", seen in game
+  `work/qa/shots/g1_title_en.png`, `g1_title_menu_en.png`. A2 comics pass 2 by 3 graphics agents: 250 leftovers
+  inventoried in `gfx/comics_left.tsv` (108 words + 10 sfx redrawn; 117 painted sfx and 15 words kept under D17:
+  gag / signature / illegible), phase6_check enforces it. Fixed clipped "Ryuzo Hattori-san" author strips and
+  GAL_054 p4's squashed balloons. Minors: G3/G5 partial keeps as rows in gfx/rows.tsv; polish.md review headings;
+  glossary move-name rule + katakana note; E0B.003 glyph 晃 checked and retranslated (fix5.tsv).
+  `tools/lua/loadwatch.lua` gained LW_FROM / LW_SKIP.
 - **Session 7 (2026-12-17) did:** settled G3 and G5 (`gfx/rows.tsv`; evidence and reasoning in graphics.md "Battle
   word records"): no reached screen draws the leftover glyph cells (training/story pause, training Button Setup,
   continue, 2P VS select -> VS: `work/qa/s7/`); the 0xA0D4 name pieces belong to a debug-style setup menu not loaded in
@@ -167,10 +178,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   ended on the "Now Loading" screen (`work/qa/warp_wq`): give it more frames or check the warp on the EN build.
   Check in game: E08.006 (○/× prompts written as O/X, aligned with spaces in a centred box), E0B.003 (JP その晃を
   read as a typo for 骸), E07.000 (Shikyoh's ☞♀♪ read as "a woman?!").
-- **Waiting on the user:** (not blocking) the gallery's fan 4-koma comics (A2, ~240 panels of hand-lettered
-  balloons) and fan illustration credits (A4) are by far the biggest graphics job; D5 says translate all, so the
-  default is to redraw them, but keeping them Japanese is an option the owner may prefer. (not blocking) the PCSX-Redux GUI keyboard check was not done by hand in this unattended
-  run; headless input works (selfcheck). Redump hash not cross-checked online. Title logo: D5 says keep the Japanese
-  logo only if there is no official English one; *The Last Blade* logo exists - decide in phase 6 (default: keep
-  the Japanese 幕末浪漫 月華の剣士 logo as the game's own title art and add nothing, since the English logo belongs
-  to a different release).
+- **Waiting on the user** (none blocking; defaults in place):
+  - Title logo (D16): now our own "THE LAST BLADE" lettering with a "BAKUMATSU ROMAN" plate, per D5. Say if you'd
+    rather keep the Japanese 月華の剣士 logo (that would replace D5's logo clause).
+  - 力 / 技 style emblems (D15) are kept as logo-like marks, labelled POWER / SPEED beside them: confirm, or ask for
+    them to be redrawn as letters.
+  - Comics (D17): painted sound effects stay Japanese inside the art (no English glosses); every one is listed in
+    `gfx/comics_left.tsv`. Ask if you want small glosses added.
+  - The PCSX-Redux GUI keyboard check was not done by hand in this unattended run; headless input works
+    (selfcheck). Redump hash not cross-checked online.

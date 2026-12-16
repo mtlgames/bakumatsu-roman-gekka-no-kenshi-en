@@ -4,7 +4,10 @@
 2. the story pass: `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts`;
 3. every graphics-text survey row (`docs/re/graphics.md`, ids G<n> and A<n>) is in `gfx/rows.tsv` as
    `id<TAB>status<TAB>evidence`: status `done` (evidence = the group's folder under gfx/out/, which must hold PNGs)
-   or `keep` (evidence = why it stays: already English, a decision number...).
+   or `keep` (evidence = why it stays: already English, a decision number...);
+4. `gfx/comics_left.tsv` (A2, D17: every Japanese mark left in the English comics after pass 2) has one row per
+   leftover, `png rect jp kind action note`: kind sfx or words, action redrawn or kept; words are kept only with a
+   D17 reason (note `gag: ..`, `illegible: ..` or `signature: ..`).
 
     python -X utf8 tools/phase6_check.py [--skip lint,story,gfx]
 """
@@ -40,6 +43,19 @@ def gfx_rows():
                     bad.append(f"{i}: done, but {f.strip()} holds no PNG")
         elif r[0] != "keep":
             bad.append(f"{i}: status {r[0]!r}")
+    left = ROOT / "gfx/comics_left.tsv"
+    if not left.exists():
+        bad.append("A2: gfx/comics_left.tsv (D17 leftover inventory) missing")
+    else:
+        for n, line in enumerate(left.read_text(encoding="utf-8").splitlines()[1:], 2):
+            c = line.split("\t")
+            if not line.strip() or line.startswith("#"):
+                continue
+            if len(c) < 6 or c[3] not in ("sfx", "words") or c[4] not in ("redrawn", "kept"):
+                bad.append(f"A2: comics_left.tsv line {n}: want png rect jp sfx|words redrawn|kept note")
+            elif c[3] == "words" and c[4] == "kept" and c[5].split(":")[0] not in ("gag", "illegible", "signature"):
+                bad.append(f"A2: comics_left.tsv line {n}: words kept Japanese ({c[0]} {c[2]}) without a D17 "
+                           "reason (note starting gag: / illegible: / signature:)")
     return ids, bad
 
 

@@ -1,7 +1,7 @@
 png	op	rect	clear	text	font	size	fill	stroke	align	xscale	note
 GAL_002_g01_01_000000	text	0,224,160,16	0	Copy It Exactly	sans-b		3	-	lm		title strip: 正確にコピーしましょう
 GAL_002_g01_01_000000	text	181,14,45,84	14	Time to\nbecome\nLee!!	comic-b		15	-	cm		烈火はんに変身や〜‼ (Akari, narration; 烈火 = Lee)
-GAL_002_g01_01_0078C0	text	0,224,96,16	0	Ryuzo Hattori-san	sans-b		4	-	lm		author strip: 服部隆蔵さん (隆 uncertain)
+GAL_002_g01_01_0078C0	text	0,224,96,16	0	Ryuzo Hattori-san	sans-b		4	-	lm	0.85	author strip: 服部隆蔵さん (隆 uncertain)
 GAL_002_g01_01_0078C0	text	92,44,26,50	14	Well?	comic-b		15	-	cm		どや?
 GAL_002_g01_01_0078C0	text	13,12,42,48	14	Whoa!!\nSpitting\nimage!	comic-b		15	-	cm		おおっ‼そっくりだ
 GAL_002_g01_01_00F100	text	77,30,36,68	14	Except\nthe\nhair.	comic-b		2	-	cm		髪以外。
@@ -9,7 +9,7 @@ GAL_002_g01_01_013C40	text	174,13,52,63	14	It's a\nqueue!!\nI'm not\nbald!!	comi
 GAL_002_g01_01_013C40	text	13,56,43,90	14	He says,\nbut he's\nclearly\nbothered\nby it —!!	comic-b		15	-	cm		とか言って気にしてるやんけ ——‼
 GAL_003_g01_02_000000	text	0,224,160,16	0	A Little Slip-Up	sans-b		3	-	lm		title strip: ちょっと不覚
 GAL_003_g01_02_000000	text	184,13,42,86	14	"Final\nWolf\nFang"!!	comic-b		15	-	cm		「最終・狼牙」‼
-GAL_003_g01_02_0078C0	text	0,224,96,16	0	Ryuzo Hattori-san	sans-b		4	-	lm		author strip: 服部隆蔵さん
+GAL_003_g01_02_0078C0	text	0,224,96,16	0	Ryuzo Hattori-san	sans-b		4	-	lm	0.85	author strip: 服部隆蔵さん
 GAL_003_g01_02_0078C0	clear	199,78,27,70	14		comic-b		15	-	cm		キマった… (clear the JP column)
 GAL_003_g01_02_0078C0	text	195,78,31,70	-	Nailed\nit...	comic-b		15	-	cm		キマった…
 GAL_003_g01_02_013C40	text	138,17,22,45	2	Oh,\nno~	comic-b		15	-	cm		やだ〜
@@ -325,4 +325,54 @@ GAL_021_g01_14_013C40	clear	207,17,12,38	1		comic-b		14	-	cm		小銭だ。 (clea
 GAL_021_g01_14_013C40	text	204,18,19,38	-	Coins	comic-b	8	14	-	cm	0.9	小銭だ。 (tiny balloon)
 GAL_021_g01_14_013C40	clear	107,52,18,53	1		comic-b		14	-	cm		あーあ。 (clear)
 GAL_021_g01_14_013C40	text	107,56,32,22	-	Aww.	comic-b		14	-	cm		あーあ。 (replaced by horizontal)
+GAL_002_g01_01_000000	text	143,88,19,40	14	L\nE\nE	comic-b		15	-	cm		烈 emblem on the costume chest (pass 2)
+GAL_004_g01_03_000000	text	12,100,34,14	1	Ta-da~!!	comic-b		15	-	cm		おまたせー!! handwritten aside, tiny and unreadable, best reading (pass 2)
+GAL_004_g01_03_000000	text	144,52,83,52	1	Bakumatsu Roman\nAct 2: The Last Blade\n~ Moon Blossoms,\nFalling Flowers ~	comic-b		15	-	cm		board: 幕末浪漫 第二幕 月華の剣士 ～月に咲く華 散りゆく花～ (pass 2)
+GAL_004_g01_03_000000	text	150,102,77,18	1	TA-DA!!	impact	11	15	-	cm		ジャーン! shouted flourish on the board paper (pass 2)
+GAL_004_g01_03_000000	text	176,121,51,13	1	Announced!	comic-b		15	-	cm		制作発表 board footer (pass 2)
+GAL_004_g01_03_00F100	text	82,115,56,28	1	Falling\nflower...\nthat's me?	comic-b		15	-	cm		handwritten aside by the arrow, unreadable, best reading (pass 2)
+GAL_004_g01_03_013C40	text	139,12,46,24	1	Hey, wait!\nWhat about\nme?	comic-b		15	-	cm		handwritten aside in the spiky bubble, unreadable, best reading (pass 2)
+GAL_004_g01_03_013C40	text	20,37,15,12	1	Hmph	comic-b		15	-	cm		tiny handwritten aside on the hair, unreadable (pass 2)
+GAL_005_g01_04_013C40	text	132,53,16,20	1	Pat\npat	comic-b		15	-	cm		よしよし soothing pats, tiny note (pass 2)
+GAL_006_g01_05_000000	text	110,13,52,33	1	I'm asking\nhim, but...	comic-b		15	-	cm		handwritten aside above Kaede, partly illegible, best reading (pass 2)
+GAL_006_g01_05_00F100	text	13,12,60,22	3	You too!	impact		12	-	cm		てめえも big brush words (pass 2)
+GAL_006_g01_05_00F100	text	12,36,38,78	3	I'll hit\nyou with\nthe same\nmove!	impact		12	-	cm		同じ技をやってやる big brush words (pass 2)
+GAL_006_g01_05_00F100	text	122,134,62,13	1	Yowch~!	comic-b		15	-	cm		small handwritten cry at the panel foot, best reading (pass 2)
+GAL_007_g01_06_000000	text	14,98,35,38	1	Such an\nold guy!!	comic-b		15	-	cm		あんなオッサンやんけ!! thought-bubble words (pass 2)
+GAL_007_g01_06_0078C0	textv	91,21,14,55	1	Dumplings	comic-b		15	-	cm		だんご shop banner (pass 2)
+GAL_007_g01_06_00F100	text	129,54,32,34	1	Just me\nleft out?	comic-b		15	-	cm		ウチだけ仲間ハズレ? small note (pass 2)
+GAL_007_g01_06_013C40	text	59,12,32,19	1	What's\nwrong?	comic-b		15	-	cm		どうした? small note (pass 2)
+GAL_007_g01_06_013C40	text	204,30,18,43	1	Big\nSis\nYuki	comic-b		15	-	cm		雪お姉様 vertical caption (pass 2)
+GAL_008_g01_07_000000	text	171,124,24,9	2	Secret	comic-b		15	-	cm		ひみつ label on the book (pass 2)
+GAL_008_g01_07_0078C0	copy	108,16,24,58	-	136,16							いくぞーっ cleared, tone restored from the right (pass 2)
+GAL_008_g01_07_0078C0	textv	108,16,24,58	-	Charge!	impact		15	1:1	cm		いくぞーっ shout (pass 2)
+GAL_011_g01_0A_000000	clear	110,13,26,8	4		comic-b		15	-	cm		leftover stroke tops of the first column in the balloon (pass 2)
+GAL_012_g01_0B_0078C0	text	18,14,16,23	5	Real\none	comic-b		15	-	cm		本物 name tag on the sleeve (pass 2)
+GAL_014_g01_0D_000000	text	19,12,92,40	3	THUD!	impact		15	-	cm		どん big brush sound on a plain area (pass 2)
+GAL_014_g01_0D_00F100	text	72,12,40,30	3	BONK!	impact		15	-	cm		ぼこっ sound on a plain area (pass 2)
+GAL_014_g01_0D_00F100	text	9,112,115,36	3	Ooooh!	impact		15	-	cm		おおーっ cheer lettered on a plain area (pass 2)
+GAL_015_g01_0E_00F100	clear	147,5,15,6	4		comic-b		15	-	cm		leftover stroke tops above the balloon text (pass 2)
+GAL_015_g01_0E_00F100	text	23,14,52,35	4	Swish	impact		15	-	cm		しゅう sound on a plain area (pass 2)
+GAL_016_g01_0F_013C40	text	28,11,37,29	1	Rice\ncrackers?\nWhy?!	comic-b		15	-	cm		handwritten vertical asides about the rice crackers, partly illegible, best reading (pass 2)
+GAL_017_g01_10_000000	text	214,95,14,32	1	Hey,\nhear\nthis	comic-b		15	-	cm		cut-off balloon at the panel edge, unreadable, best reading (pass 2)
+GAL_017_g01_10_0078C0	text	150,10,75,19	3	Ki Cannon!	impact		15	-	cm		気功砲 brush kanji across the top (pass 2)
+GAL_017_g01_10_00F100	text	126,14,32,9	8	Topknot	comic-b		15	-	cm		ちょんまげ note with an arrow to the topknot (pass 2)
+GAL_017_g01_10_00F100	text	84,98,40,38	8	Just\nkidding~	comic-b		15	-	cm		handwritten note on the body, best reading なんちゃって (pass 2)
+GAL_017_g01_10_00F100	clear	122,126,13,16	8		comic-b		15	-	cm		tail of the same note (pass 2)
+GAL_019_g01_12_000000	text	130,89,19,16	1	Here!	comic-b		15	-	cm		ほいっ tiny note (pass 2)
+GAL_019_g01_12_0078C0	text	104,78,86,70	1	MINA	impact		15	-	cm		御名 first kanji of the name 御名方守矢 written on the paper (pass 2)
+GAL_019_g01_12_00F100	text	63,12,78,66	1	KATA	impact		15	-	cm		名方 of 御名方守矢 on the paper (pass 2)
+GAL_019_g01_12_00F100	clear	62,88,24,24	1		comic-b		15	-	cm		守 stroke ends beside the balloon (pass 2)
+GAL_019_g01_12_00F100	text	12,111,74,37	1	MORIYA	impact		15	-	cm		守矢 of 御名方守矢 on the paper (pass 2)
+GAL_020_g01_13_0078C0	text	17,119,54,9	3	Zoo Complaints	comic-b		15	-	cm		sign: ...への不満, unreadable first word, best reading (pass 2)
+GAL_020_g01_13_0078C0	text	88,130,48,9	3	The Giraffe	comic-b		15	-	cm		sign: ...キリン, unreadable first word (pass 2)
+GAL_020_g01_13_013C40	text	14,13,54,83	3	Eh--!?\nHold on!\nI thought you\nwere my\npupil...	comic-b		15	-	cm		four handwritten columns えー…!? ちょっとまってぇ ... partly illegible, best reading (pass 2)
+GAL_020_g01_13_013C40	text	74,112,12,20	3	Hey	comic-b		15	-	cm		おい small note (pass 2)
+GAL_021_g01_14_0078C0	text	65,12,22,11	2	Wait!	comic-b		15	-	cm		まてー small note (pass 2)
+GAL_021_g01_14_0078C0	text	20,16,34,62	2	You just\ndecided\nwithout\nasking\nme~	comic-b		15	-	cm		勝手にきめちゃったウチに〜 handwritten aside (pass 2)
+GAL_021_g01_14_0078C0	text	38,98,24,44	2	No\nway!!	comic-b		15	-	cm		行かせるかー handwritten aside, partly illegible (pass 2)
+GAL_021_g01_14_0078C0	text	12,103,28,42	2	What\ndid you\nsay?!	comic-b		15	-	cm		何やとー handwritten aside (pass 2)
+GAL_021_g01_14_0078C0	text	177,14,47,44	2	What's\nthe deal?!!\nBe a man and\nprotect her!!	comic-b		15	-	cm		なんかなんやー!! 男らしく将来守らんかーい!! handwritten asides, partly illegible (pass 2)
+GAL_021_g01_14_0078C0	clear	172,58,38,46	2		comic-b		15	-	cm		lower strokes of the same columns (pass 2)
+GAL_021_g01_14_0078C0	text	136,43,30,52	2	Go on\na date\nwith her!	comic-b		15	-	cm		でえとしたってやー handwritten aside (pass 2)
 # END
