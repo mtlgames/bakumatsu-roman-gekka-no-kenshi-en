@@ -54,7 +54,7 @@ the JP's page break. Note where the JP's line breaks were re-broken (FF04) or ke
 
 4. Okina, win quote, TEMP.113 (じゃ/ぞ, あやつ = Gaisei)
    JP: ほれ︑どうした？ / あやつが / 黄泉で / 泣いとるぞ‼
-   EN: `Come on, what's\nwrong, my boy? He's\nweeping in the\nNetherworld!!`
+   EN: `Come on, what's\nwrong, my boy? Your\nmaster's weeping in\nthe Netherworld!!`
 
 5. Akari, win quote with colour codes, TEMP.147 (the mock-English gag; codes kept once each, in place)
    JP: キレイな髪やなぁ / [FF08]ゆあへあ︱︙[FF06] / え︱っと︙ / [FF08]びゅ︱りほ︱‼[FF06]や

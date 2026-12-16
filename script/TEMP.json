@@ -356,7 +356,7 @@
    "id": "TEMP.043",
    "ptr": "0x3BB7E",
    "jp": "[FF04][FF14]\n貴様のために\n俺達は︙︙‼",
-   "en": "Because of you,\nwe were......!!",
+   "en": "Because of you,\nwe......!!",
    "status": "done",
    "notes": ""
   },
@@ -388,7 +388,7 @@
    "id": "TEMP.047",
    "ptr": "0x3BC3E",
    "jp": "[FF04][FF14]\n確かに外見は\nそっくりだな",
-   "en": "Sure, on the\noutside you look\nexactly alike.",
+   "en": "Sure, on the\noutside you're a\nperfect copy.",
    "status": "done",
    "notes": ""
   },
@@ -564,7 +564,7 @@
    "id": "TEMP.069",
    "ptr": "0x3C036",
    "jp": "[FF04][FF14]\nその程度とは\n敵をナメるにも\n程があるぞ",
-   "en": "That is all? You\nunderestimate your\nenemy far too much.",
+   "en": "Is that all? You\nunderestimate your\nenemy far too much.",
    "status": "done",
    "notes": ""
   },
@@ -916,7 +916,7 @@
    "id": "TEMP.113",
    "ptr": "0x3C878",
    "jp": "[FF04][FF14]ほれ︑どうした？\nあやつが\n黄泉で\n泣いとるぞ‼",
-   "en": "Come on, what's\nwrong, my boy?\nHe's weeping in\nthe Netherworld!!",
+   "en": "Come on, what's\nwrong, my boy? Your\nmaster's weeping in\nthe Netherworld!!",
    "status": "done",
    "notes": ""
   },
@@ -964,7 +964,7 @@
    "id": "TEMP.119",
    "ptr": "0x3C9A8",
    "jp": "[FF04][FF14]これ以上深入り\nせんほうがええ\n俗世には\nカンケイ無い\n事じゃからな",
-   "en": "Best not dig any\ndeeper. This is none\nof the mortal\nworld's business.",
+   "en": "Best not dig any\ndeeper, eh? This is\nno business of the\nmortal world.",
    "status": "done",
    "notes": ""
   },
@@ -1092,7 +1092,7 @@
    "id": "TEMP.135",
    "ptr": "0x3CD0A",
    "jp": "[FF04][FF14]お主の様な奴は\n少しイタイ目に\n合うのが\nよいじゃろう",
-   "en": "A fellow like you\ncould stand to get\nhurt a little.",
+   "en": "A fellow like you\ncould stand to learn\na painful lesson.",
    "status": "done",
    "notes": ""
   },
@@ -1252,7 +1252,7 @@
    "id": "TEMP.155",
    "ptr": "0x3D14A",
    "jp": "[FF04][FF14]\nどうどう︙︙\nおっとろしい\nおっちゃんや‼",
-   "en": "Whoa there, whoa...\nMister, you're\nreal scary!!",
+   "en": "Whoa there, whoa...\nMister, you're\nso scary!!",
    "status": "done",
    "notes": ""
   },
@@ -1372,7 +1372,7 @@
    "id": "TEMP.170",
    "ptr": "0x3D44A",
    "jp": "[FF04][FF14]\nお酒は\nひかえめが\nええで‼",
-   "en": "Go easy on the\nsake, y'hear!!",
+   "en": "Go easy on the\nsake, ya hear!!",
    "status": "done",
    "notes": ""
   },
@@ -1468,7 +1468,7 @@
    "id": "TEMP.182",
    "ptr": "0x3D66C",
    "jp": "[FF04][FF14]シンキくさい\n奴っちゃ‼\nもっとムネはって\n生きんかい‼",
-   "en": "Such a mopey one!!\nPuff your chest out\nand live a little!!",
+   "en": "What a gloomy sort!!\nPuff your chest out\nand live a little!!",
    "status": "done",
    "notes": ""
   },
@@ -2188,7 +2188,7 @@
    "id": "TEMP.272",
    "ptr": "0x3E88C",
    "jp": "[FF04][FF14]\nへへッお前さん︑\nいい目\nしてるねぇ",
-   "en": "Heh heh, you've\ngot a good look in\nyour eye, pal.",
+   "en": "Heh heh, you've\ngot a good look in\nyour eye, friend.",
    "status": "done",
    "notes": ""
   },
@@ -2244,7 +2244,7 @@
    "id": "TEMP.279",
    "ptr": "0x3EA00",
    "jp": "[FF04][FF14]へッ\nいいねぇ\nお前さん\nやるじゃない",
-   "en": "Heh. Nice.\nYou're pretty\ngood, pal.",
+   "en": "Heh. Nice.\nYou're pretty\ngood, my friend.",
    "status": "done",
    "notes": ""
   },
@@ -2404,7 +2404,7 @@
    "id": "TEMP.299",
    "ptr": "0x3EE1C",
    "jp": "[FF04][FF14]\nアララ︴\nちょいとムキに\nなっちまったゼ",
-   "en": "Oh my...\nGot a bit worked\nup, didn't I.",
+   "en": "Whoa there...\nGot a bit worked\nup, didn't I.",
    "status": "done",
    "notes": ""
   },
@@ -2508,7 +2508,7 @@
    "id": "TEMP.312",
    "ptr": "0x3F0C2",
    "jp": "[FF04][FF14]\n執念の白き虎か︙\n憎しみとは\n恐ろしい物です",
-   "en": "Byakko, the White\nTiger, obsessed...\nHatred is a\nfearsome thing.",
+   "en": "Byakko, the White\nTiger, consumed by\nobsession... Hatred\nis a fearsome thing.",
    "status": "done",
    "notes": ""
   },
@@ -2572,7 +2572,7 @@
    "id": "TEMP.320",
    "ptr": "0x3F240",
    "jp": "[FF04][FF14]\nその力︙\nむやみに使うと\n危険です‼",
-   "en": "That power... it\nis dangerous to\nuse it rashly!!",
+   "en": "That power... using\nit rashly is\ndangerous!!",
    "status": "done",
    "notes": ""
   },
@@ -3196,7 +3196,7 @@
    "id": "TEMP.398",
    "ptr": "0x3FBCA",
    "jp": "[FF04][FF14]\n\n老いたものだ︙",
-   "en": "How old you\nhave grown...",
+   "en": "You've grown old\nand feeble...",
    "status": "done",
    "notes": ""
   },
@@ -3468,7 +3468,7 @@
    "id": "TEMP.432",
    "ptr": "0x4007E",
    "jp": "[FF04][FF14]その酒\n頂いていくちゃ‼",
-   "en": "I'll be taking\nthat sake!!",
+   "en": "That sake's mine\nnow, I tell ya!!",
    "status": "done",
    "notes": ""
   },

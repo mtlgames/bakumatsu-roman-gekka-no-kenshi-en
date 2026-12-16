@@ -83,7 +83,7 @@
    "id": "E00.009",
    "ptr": "0x7282E",
    "jp": "[FF03][FF12]　　　もう恐がったりなんかしない",
-   "en": "I won't fear anything anymore.",
+   "en": "I won't be scared anymore.",
    "status": "done",
    "notes": ""
   },
@@ -99,7 +99,7 @@
    "id": "E00.011",
    "ptr": "0x7289C",
    "jp": "[FF03][FF12]　　　　　すべて受け入れてやるぜ",
-   "en": "I'll accept it all.",
+   "en": "Bring it on. All of it.",
    "status": "done",
    "notes": ""
   },
