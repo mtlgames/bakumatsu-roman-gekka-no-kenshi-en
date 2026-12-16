@@ -365,6 +365,17 @@ def cells(layout, buf=None):
         g = grid_parse(buf, grid_off(layout)[0])
         return ([(16 * (k // g["rows"]), 16 * (k % g["rows"]), t, False) for k, t in enumerate(g["slots"])],
                 (16 * g["cols"], 16 * g["rows"]))
+    if kind == "strips":
+        # strips:<first>x<count>@<y>,.. : one 16-px column per item, `count` consecutive tiles from tile `first`,
+        # starting `y` px down (a multiple of 16); the image is as tall as the longest column, the rest blank
+        # (index 0). For quads cut from a texture page column by column (the VS screen's 対 emblem).
+        out, hgt = [], 0
+        for c, it in enumerate(lst.split(",")):
+            tc, y0 = it.split("@")
+            t0, n = (int(v) for v in tc.split("x"))
+            out += [(16 * c, int(y0) + 16 * r, t0 + r, False) for r in range(n)]
+            hgt = max(hgt, int(y0) + 16 * n)
+        return out, (16 * len(lst.split(",")), hgt)
     ts = [int(v) for v in lst.split(",")]
     out = []
     if kind.startswith("cols"):
@@ -435,7 +446,22 @@ def grid_alloc(sp, stem, base, buf, jobs):
         k = len(want)
         pool = sorted({t for t in g["slots"] if t and use[t] <= redrawn} - taken)
         runs = [pool[i:i + k] for i in range(len(pool) - k + 1) if pool[i + k - 1] - pool[i] == k - 1]
-        if runs or not k:
+        reuse = None
+        if g["mode"] == 2 and k:  # identical tiles already placed first (shared words: "Round" of Round 1..5)
+            miss = [i for i, w in enumerate(want) if w not in placed]
+            free = pool + [t for t in extras.get(off, []) if t not in taken and t not in use]
+            mruns = [free[i:i + len(miss)] for i in range(len(free) - len(miss) + 1)
+                     if free[i + len(miss) - 1] - free[i] == len(miss) - 1] if miss else [[]]
+            new = mruns[0] if mruns else (free[:len(miss)] if len(free) >= len(miss) else None)
+            if new is not None:
+                seq = [placed.get(w) for w in want]
+                for i, t in zip(miss, new):
+                    seq[i] = t
+                if sum(1 for i in range(1, k) if seq[i] != seq[i - 1] + 1) <= g["nlist"]:
+                    reuse = seq
+        if reuse is not None:
+            seq = reuse
+        elif runs or not k:
             seq = runs[0] if k else []
         elif g["mode"] == 2:
             best = []  # longest consecutive run in the pool
@@ -603,9 +629,9 @@ def apply(edit, src=None):
                     got[y:y + 16, x:x + 16] = r[::-1] if flip else r
             if not (got == want).all():
                 raise SystemExit(f"gtile: {name} does not decode back from {cp}")
-    for (stem, base) in new:
+    for (stem, base), tiles in new.items():  # only re-encoded tiles: the original sets do use mode 5 (213 tile 1021)
         for cp in COPIES.get(stem, [stem]):
-            for i in range(set_count(files[cp], base)):
+            for i in tiles:
                 m, c, _ = entry(files[cp], base, i)
                 if m in (4, 5) or (m == 2 and c > MODE2_MAX):
                     raise SystemExit(f"gtile: {cp} set {base:X} tile {i}: mode {m} count {c}, unused by the game")

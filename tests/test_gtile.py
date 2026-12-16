@@ -46,6 +46,14 @@ class TestGtile(unittest.TestCase):
             if any(t):
                 self.assertEqual(gtile.huff(gtile.huff_encode(t) + bytes(4), 0, 128), t, i)
 
+    def test_strips_layout(self):
+        cl, size = gtile.cells("strips:118x4@0,145x5@0,150x4@16")
+        self.assertEqual(size, (48, 80))
+        self.assertEqual(cl[0], (0, 0, 118, False))
+        self.assertEqual(cl[4], (16, 0, 145, False))
+        self.assertEqual(cl[9], (32, 16, 150, False))
+        self.assertEqual(len(cl), 13)
+
     def test_grid_records(self):
         # 楓 (mode 1 mask) and 紫鏡 (mode 2 codes with two jumps to shared tiles), traced in session 5
         g = gtile.grid_parse(self.buf, 0x67D57)

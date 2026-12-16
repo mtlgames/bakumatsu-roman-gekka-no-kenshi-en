@@ -1,0 +1,22 @@
+png	text	font	box	fill	layers	shear	fit	jp / note
+TS_213_g04_F6_1524_start1	Cross	LiberationSerif-Bold.ttf	28,10,90,38	14,13,12,11	3:2+1+1,5:1	0	stretch	真剣 (left half of 真剣勝負, round-start call; on screen the right half starts 82 px further, overlapping this one by 14 px: index 0 is transparent, so the words sit close)
+TS_213_g04_F6_1524_start2	Swords!	LiberationSerif-Bold.ttf	15,10,92,38	14,13,12,11	3:2+1+1,5:1	0	stretch	勝負 (right half)
+TS_213_g04_F6_1524_final1	Final	LiberationSerif-Bold.ttf	32,10,90,38	14,13,12,11	3:2+1+1,5:1	0	stretch	最終 (left half of 最終決戦, final-round call)
+TS_213_g04_F6_1524_final2	Battle	LiberationSerif-Bold.ttf	15,10,86,38	14,13,12,11	3:2+1+1,5:1	0	stretch	決戦 (right half)
+TS_213_g04_F6_1524_zan	Slash!	Anton-Regular.ttf	6,30,104,64	1,2,3,4,5	15:2,edge:6	0.18	stretch	斬 (big brush kanji; 28 tiles of 42)
+TS_213_g04_F6_1524_ketsu	Finish!	Anton-Regular.ttf	6,30,104,64	1,2,3,4,5	15:2,edge:6	0.18	stretch	決 (big brush kanji; 32 tiles of 42)
+TS_213_g04_F6_1524_issen	Flash!	Anton-Regular.ttf	8,6,120,44	1,2,3,4,5	15:2,edge:6	0.18	stretch	一閃 (big brush, red-screen flash; 25 tiles of 32)
+TS_213_g04_F6_1524_timeup	Time Up	LiberationSerif-Bold.ttf	3,5,107,27	14,13,12,11	3:2+1+1,5:1	0	keep	時間切れ
+TS_213_g04_F6_1524_draw	Draw	LiberationSerif-Bold.ttf	3,5,91,27	14,13,12,11	3:2+1+1,5:1	0	keep	引き分け
+TS_213_g04_F6_1524_sousai	Clash!	LiberationSerif-Bold.ttf	4,8,91,40	14,13,12,11	3:2+1+1,5:1	0	keep	相殺 (blades cancelling each other)
+TS_213_g04_F6_1524_r1	Round	LiberationSerif-Bold.ttf	2,5,60,27	14,13,12,11	3:2+1+1,5:1	0	keep	一本目 ("Round" in columns 0-3, shared by Round 1-5; digit alone in column 4)
+TS_213_g04_F6_1524_r1	1	LiberationSerif-Bold.ttf	66,5,77,27	14,13,12,11	3:2+1+1,5:1	0	keep	一
+TS_213_g04_F6_1524_r2	Round	LiberationSerif-Bold.ttf	2,5,60,27	14,13,12,11	3:2+1+1,5:1	0	keep	二本目
+TS_213_g04_F6_1524_r2	2	LiberationSerif-Bold.ttf	66,5,77,27	14,13,12,11	3:2+1+1,5:1	0	keep	二
+TS_213_g04_F6_1524_r3	Round	LiberationSerif-Bold.ttf	2,5,60,27	14,13,12,11	3:2+1+1,5:1	0	keep	三本目
+TS_213_g04_F6_1524_r3	3	LiberationSerif-Bold.ttf	66,5,77,27	14,13,12,11	3:2+1+1,5:1	0	keep	三
+TS_213_g04_F6_1524_r4	Round	LiberationSerif-Bold.ttf	2,5,60,27	14,13,12,11	3:2+1+1,5:1	0	keep	四本目
+TS_213_g04_F6_1524_r4	4	LiberationSerif-Bold.ttf	66,5,77,27	14,13,12,11	3:2+1+1,5:1	0	keep	四
+TS_213_g04_F6_1524_r5	Round	LiberationSerif-Bold.ttf	2,5,60,27	14,13,12,11	3:2+1+1,5:1	0	keep	五本目
+TS_213_g04_F6_1524_r5	5	LiberationSerif-Bold.ttf	66,5,77,27	14,13,12,11	3:2+1+1,5:1	0	keep	五
+TS_213_g04_F6_1524_perfect	Perfect!	LiberationSerif-Bold.ttf	4,5,123,27	14,13,12,11	3:2+1+1,5:1	0	keep	完全勝利

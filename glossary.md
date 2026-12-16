@@ -87,5 +87,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - 虎徹 Kotetsu (Shigen's adopted daughter); 暁武蔵 Musashi Akatsuki; 玄武の翁 Genbu no Okina; 大悟朗 Daigoro; ちび太 Chibita; 福助 Fukusuke.
 - Era names romanized with the year in parentheses: 弘化3年 = Koka 3 (1846). Units kept with metric: 5 shaku 8 sun (176 cm), 16 kan (60 kg).
 - Menus: 設定 = Setup; に戻る = Back to; 対戦 = VS; 弱斬り/強斬り = Weak/Strong (Slash where it fits); 弾き = Repel.
+- Battle calls (G13): 真剣勝負 = Cross Swords!; 最終決戦 = Final Battle; 斬 = Slash!; 決 = Finish!; 一閃 = Flash!;
+  時間切れ = Time Up; 引き分け = Draw; 相殺 = Clash!; 一本目..五本目 = Round 1..5; 完全勝利 = Perfect!; VS-screen 対 = VS.
 - Fan comics: エングリッシュ = Engrish; 守矢んジャー = Moriyanger; お師さん = Master.
 - 餓狼の剣士 = Fatal Fury Swordsman, 龍虎の剣士 = Art of Fighting Swordsman (comic parodies of the SNK titles); キャラクター列伝 = Character Biographies; 中間デモ = Mid Demo; 特典 = Bonus; 4コマ漫画鑑賞 = 4-Koma Comics; おみくじ = fortune slip.

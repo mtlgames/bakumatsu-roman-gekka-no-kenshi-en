@@ -170,6 +170,26 @@ tiles; `gtile.py page` rebuilds a texture page from that map; `tools/lua/tilecal
   tilewatch + loadwatch, `TW_FROM=1125`, `LW_RECT={640,0,1024,512}`). That set also holds a "Results" strip, big
   brush kanji (師..) and small kanji roundels on page 704,0: likely G13 / win-screen material, so look at it there.
 
+### VS emblem and battle lettering (session 6): G12 対, G13 done
+
+- **対 emblem**: set 020 0xC260 is uploaded to page 704,0 as 16-px columns, tile 75 + k at column k, row by row
+  (`work/qa/s5/map_vs.tsv`); the emblem is 5 quads (`vsprims.txt`: uv 32,176 / 64,96 / 64,176 / 80,0 / 16,192), i.e.
+  tiles 118-121, 145-149, 150-153, 155-159, 103-105. Layout `strips:118x4@0,..` in `gfx/gtiles.tsv` (gtile.cells).
+  Redrawn as a brush "VS" by `tools/gfx_lettering.py g12emblem` (gradient core, black outline, gold rim).
+- **Battle lettering** (G13): one tile set in the battle overlay `213_g04_F6.bin` 0x1524 (~2039 tiles: HUD, sparks,
+  lettering), RAM 0x8009F5EC; each call is a grid record (mode 1/2, like the PSEL names) before the set, read by
+  the layout walker and decoded on demand into the sprite-streaming area of pages 768/832,256 (CLUT 48,496-498,
+  cycled). `tools/gridscan.py FILE START END --set 1524 --png OUT` lists and draws them. Records: E73+E7F 真剣|勝負
+  (two 96x48 halves, drawn 82 px apart, so they overlap 14 px), E97+EA3 最終|決戦, EAF 斬 (round go-signal), EBD 決,
+  ECB 一閃 (the KO slash, red screen), EEF 時間切れ, EF9 引き分け, F03 相殺, F0F 一本目, F19-F47 二-五本目 (mode 2,
+  sharing 本目 tiles 877-880), F63 完全勝利. English (`gfx/g13battle.tsv`, `tools/gfx_lettering.py g13battle`): Cross |
+  Swords!, Final | Battle, Slash!, Finish!, Flash!, Time Up, Draw, Clash!, Round 1-5 ("Round" shared by every
+  record: gtile.grid_alloc now reuses identical placed tiles first for mode 2), Perfect!. Seen in game
+  (`work/qa/s6/fight2`, `ko2`: KO forced with `tools/lua/roundpoke.lua`): Cross Swords!, Round 1, Slash!, Flash!,
+  Perfect!. Not yet seen (story fights are one round): Round 2-5, Final Battle, Time Up, Draw, Clash!, Finish!
+  (phase 8: VS mode with roundpoke.lua's RP_TIME / RP_DKO).
+- Savestates taken before a rebuild keep the old overlay in RAM: proof shots of tile-set redraws need a cold-boot warp.
+
 Still to visit with the debug tool (phase 2) and list here: story-mode story/intro screens, continue, game over,
 ranking (`RANK` overlay), name entry if any, ending credits (`END`/`VSTF`), sudden-death and short-mode banners,
 the memory-card screens (MCRD), pause menu, and every `STR` movie (check for burned-in Japanese).
