@@ -190,6 +190,23 @@ tiles; `gtile.py page` rebuilds a texture page from that map; `tools/lua/tilecal
   (phase 8: VS mode with roundpoke.lua's RP_TIME / RP_DKO).
 - Savestates taken before a rebuild keep the old overlay in RAM: proof shots of tile-set redraws need a cold-boot warp.
 
+### Command list (G9 move names, G5 notes): format found (session 6)
+
+The pause menu's command list is drawn by EXE **0x8001D07C**(a0 = string, a1 = x, a2 = y, a3 = player 0/1): one
+16x16 sprite (GP0 0x7D) per byte until 0xFF; the first byte is a flag (`& 3`: 0x80 command line, 0x81-0x83 name
+lines). Glyph byte b: u = b & 0xF0, row = b & 0x0F:
+- rows 0-7: page 960,0 (battle sheets of GKK_096), v = 128 + 16*row, CLUT 64,504: row 0 arrows (0x25228), 1-3
+  空中接近以外.. / 時①-⑩1-5 / 6-9～一-十 (0x25A6C), 4-7 相手の近く.. / 入力・天.. / 炎夜 人形.. (0x272B0);
+- rows 8-9: the character's CLST sheet (GKK_068, one TIM per character, 256x32: 晨明東風..) at page 128,256
+  v 192/208 (P1, VRAM 128,448) or v 224/240 (P2, 128,480), CLUT 64,504;
+- rows A-F: CLUT 64,511, v = 16*row - 224 (A,B = v 192, 208: the button icons □✕○△..).
+Advance 15 px, but 11 after a row-0 glyph with u < 0x61, 10 after bytes B6 / C6 (and 78 / A8 when s4 == 8).
+The strings sit in each character's battle overlay (`000_g00_00.bin` 0x90344 for Kaede, copy `098_g01_00.bin`;
+a second list at 0x90A9C): `0E 0C`, then per move a name string (`81 53 A5 25 28 38 FF` = 一刀・東風) and a
+command string (`80 20 10 00 60 BB FF` = ↓↙← + □). The draw is per frame from these bytes (no VRAM upload).
+English plan: render the names into cells (the CLST sheet's 32 cells plus free generic cells), rewrite the byte
+strings to point at them; notes inside command strings (rows 1-7) the same way.
+
 Still to visit with the debug tool (phase 2) and list here: story-mode story/intro screens, continue, game over,
 ranking (`RANK` overlay), name entry if any, ending credits (`END`/`VSTF`), sudden-death and short-mode banners,
 the memory-card screens (MCRD), pause menu, and every `STR` movie (check for burned-in Japanese).

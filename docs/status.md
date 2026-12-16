@@ -4,8 +4,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 6. Translate - text done and reviewed (every batch + story pass); graphics redraws still to do.
   Check: `python -X utf8 tools/phase6_check.py` (lint + story manifest + every survey row in `gfx/rows.tsv`);
-  today it fails only on the graphics rows (16/21 settled; left: G3 G5 G9 G12 G13, all GKK). Last build: `python -X utf8 tools/build.py`,
+  today it fails only on the graphics rows (18/21 settled; left: G3 G5 G9, all GKK). Last build: `python -X utf8 tools/build.py`,
   Track 1 sha1 8397a480cfe274a53574884011f6dc248212f92d (VS screen checked under `--debugger`: no exception).
+- **Session 6 (2026-12-17) did** (`docs/re/graphics.md` "VS emblem and battle lettering", "Command list"): G12 done
+  (対 emblem -> brush "VS", seen `work/qa/s6/vs2/f005100.png`), G13 done (16 battle calls in `213_g04_F6` 0x1524
+  grid records: Cross Swords!, Round 1-5, Slash!, Flash!, Perfect!.. seen in `work/qa/s6/fight2`, `ko2`; Round 2-5,
+  Final Battle, Time Up, Draw, Clash!, Finish! not yet seen: phase 8, VS mode + `tools/lua/roundpoke.lua`). New tools:
+  `tools/gfx_lettering.py` (gradient display lettering, `gfx/g12emblem.tsv`, `gfx/g13battle.tsv`), `tools/gridscan.py`.
+  G9/G5 command list: format cracked (byte strings in each character's battle overlay, drawn by EXE 0x8001D07C);
+  redraw not started.
+- **Resume here (phase 6 graphics):** (1) G9/G5: parse every character's move lists (`000`-`01D` + g01 copies;
+  Kaede `000_g00_00.bin` 0x90344 and 0x90A9C), write a tool that renders English names into cells and rewrites the
+  strings (build step), check in the pause > Command List (`cmdlist_NN` warps); (2) G3 leftover code-built cells.
 - **Session 5 (2026-12-17) did** (`docs/re/graphics.md` "Tile-set redraws"): G8 and G14 done and seen in game
   (`work/qa/s5/psel1.png`: big names, "Choose Style", Hidden Arts / Frenzy Arts panels; 対戦 TIM -> "Versus", not
   yet seen: VS-mode player select). G12's 17 VS name banners redrawn (full names, rotated, `gfx/g12vs.tsv`), seen
