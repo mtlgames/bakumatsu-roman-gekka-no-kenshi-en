@@ -159,6 +159,26 @@ def identity():
     return ok
 
 
+def make_edit(edit, mode="en", qa=None):
+    """Every edit step into the directory `edit` (wiped first): the changed EXE and overlay entries.
+    work/ must be unpacked (unpack())."""
+    import insert
+    shutil.rmtree(edit, ignore_errors=True)  # no stale overlay from an earlier text or graphics run
+    insert.run(mode, qa or {}, out_dir=str(edit))
+    import gfx
+    gfx.apply(gfx.SRC, str(edit))  # redrawn graphics text (gfx/out/*/*.png) over the text build's files
+    import gtile
+    gtile.apply(str(edit))  # redrawn tile-set images (gfx/out/*/TS_*.png, gfx/gtiles.tsv): PSEL style panel..
+    import menurec
+    menurec.apply(str(edit))  # word-piece records re-pointed at the English pieces (gfx/menurec.tsv)
+    import mcmsg
+    mcmsg.apply(str(edit))  # memory-card messages re-pointed at the English fragments (gfx/mcmsgs.tsv)
+    import cmdlist
+    cmdlist.apply(str(edit))  # command-list strings re-pointed at the English cells (gfx/cmdlist.tsv)
+    import titlelogo
+    titlelogo.apply(str(edit))  # G1 title logo in English (gfx/out/titlelogo, gfx/titlelogo_quads.tsv)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true", help="unedited repack; exit 1 unless byte-identical")
@@ -172,20 +192,13 @@ def main():
     import insert
     unpack()
     qa = dict(q.split("=", 1) for q in a.qa)
-    shutil.rmtree(insert.EDIT, ignore_errors=True)  # no stale overlay from an earlier text or graphics run
-    insert.run("marker" if a.marker else "en", {k: v.replace("\\n", "\n") for k, v in qa.items()})
-    import gfx
-    gfx.apply(gfx.SRC, insert.EDIT)  # redrawn graphics text (gfx/png/*.png) over the text build's files
-    import gtile
-    gtile.apply(insert.EDIT)  # redrawn tile-set images (gfx/out/*/TS_*.png, gfx/gtiles.tsv): PSEL style panel..
-    import menurec
-    menurec.apply(insert.EDIT)  # word-piece records re-pointed at the English pieces (gfx/menurec.tsv)
-    import mcmsg
-    mcmsg.apply(insert.EDIT)  # memory-card messages re-pointed at the English fragments (gfx/mcmsgs.tsv)
-    import cmdlist
-    cmdlist.apply(insert.EDIT)  # command-list strings re-pointed at the English cells (gfx/cmdlist.tsv)
-    import titlelogo
-    titlelogo.apply(insert.EDIT)  # G1 title logo in English (gfx/out/titlelogo, gfx/titlelogo_quads.tsv)
+    make_edit(insert.EDIT, "marker" if a.marker else "en", {k: v.replace("\\n", "\n") for k, v in qa.items()})
+    import romcheck
+    bad, lines = romcheck.run(insert.EDIT)  # no step wrote outside the ranges it owns
+    print(lines[-1])
+    if bad:
+        print("\n".join(lines[:-1]))
+        return 1
     t1, t2 = build(ROOT / "build", "gekka_en", [insert.EDIT])
     print(f"{t1.relative_to(ROOT)} {sha1(t1)}")
     print(f"{t2.relative_to(ROOT)} {sha1(t2)}")

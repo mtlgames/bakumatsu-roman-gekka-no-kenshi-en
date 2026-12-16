@@ -2,17 +2,23 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check - not started (phase 6 passed again in session 8 after the phase-6 review fixes:
-  `python -X utf8 tools/phase6_check.py` exits 0, 21/21 graphics rows + the D17 comic inventory). Last build:
-  `python -X utf8 tools/build.py`, Track 1 sha1 a14d7a3f272cd9f38150a29ce2c5d733da2fad95.
-- **Next (phase 7):** set phase 7's `check` in status.json (today `<one-command check>`): `tools/check.py` already
-  runs tests + lint; add control-code checks and a `romdiff.py`-style "no writes outside allowed ranges" test over
-  the build (EXE, overlay archives, TIM sheets re-imported by gtile/cmdlist/menurec/mcmsg/gfx/titlelogo steps). Then
-  phase 8 (QA tours; watch for the G3/G5 leftover glyph cells, graphics.md "Battle word records" session-7 note; look
-  at the gallery comics in game, never seen yet), and `docs/polish.md` (~300 Minors) before release. Before phase 9
-  (review items left open, all Minor): a reviewer pass over the English of the graphics text (profiles: the JP is
-  only in the images, transcribe it into pairs first; comics; credits; cmdlist), and the move names checked against
-  the official English move lists (D2; glossary "Move names", polish.md "Command list").
+- **Phase:** 8. QA in the emulator - not started (phase 7 passed in session 9: `python -X utf8 tools/check.py`
+  exits 0: tests incl. `tests/test_romcheck.py`, `batches.py lint`, `boxes_check.py`). Last build:
+  `python -X utf8 tools/build.py`, Track 1 sha1 01baf7a646e209f50edf8087b06eec713b83ff0f, smoke ok.
+- **Next (phase 8):** first the two review Minors the phase-6 review wants before the tours, so fixes are redrawn
+  once: a reviewer pass over the English inside the graphics (profiles A5: the JP is only in the images, transcribe
+  it into pairs first; comics; credits; cmdlist), and the move names checked against the official English move
+  lists (D2; glossary "Move names", polish.md "Command list"). Keep each reviewer report under `work/review/` (and
+  its verdict summary in polish.md). Then the QA tours (watch for the G3/G5 leftover glyph cells, graphics.md
+  "Battle word records" session-7 note; the gallery comics in game, never seen yet; Round 2-5 / Final Battle / Time
+  Up / Draw / Clash! / Finish! via VS mode + `tools/lua/roundpoke.lua`), and `docs/polish.md` (~300 Minors) before
+  release.
+- **Session 9 (2026-12-17) did:** phase-6 review fixes (`.harness/reviews/...-phase6.md`): chapter 05 story pass
+  re-run on the regenerated chapter (ok), `tools/phase6_check.py` now fails on a stale chapter; 力 / 技 style
+  emblems redrawn as P / S in all three places (D18; graphics.md "Style emblems", `tools/gfx_styleemblem.py`,
+  shots `work/qa/shots/g8_emblem_*`). Phase 7: `tools/romcheck.py` (allowed ranges per file, derived from the
+  originals and repo sources, checked with `tools/romdiff.py`; build.py runs it and fails on a stray write),
+  `build.make_edit(dir)` for tests, check.py now runs `batches.py lint` + `boxes_check.py`.
 - **Session 8 (2026-12-17) did** (phase-6 review fixes, `.harness/reviews/...-phase6.md`): G1 title logo redrawn in
   English (D16 replaces D14, which had gone against D5): `tools/titlelogo.py`, graphics.md "Title logo", seen in game
   `work/qa/shots/g1_title_en.png`, `g1_title_menu_en.png`. A2 comics pass 2 by 3 graphics agents: 250 leftovers
