@@ -46,6 +46,21 @@ needs the space of the old ones, pad with a zero-width piece if the engine accep
 records (title menu, training, memory card) are in their own overlays: find them with the same search
 (bytes u, v, w of 4+ pieces seen by `gpuprims.py`), as done for 212.
 
+Record inventory (2026-12-17, `tools/menurec.py scan` over every GKK overlay; `show FILE OFFSET` lists them): the
+only run of records is `212_g04_F5.bin` 0xEC34-0xED8E, 41 records: 36 word-piece records (h 0x10, flag 0x3F,
+sheet GKK_096 0xA0D4) and 5 orange-title records (h 0x18, flag 0x3C, 4th byte 0x60, sheet 0x1B1A0: オプション
+0,0,120; ゲーム設定 0,120,124; ボタン設定 0,24,120; ゲームサウンド 72,48,96 + 72,24,48 (サウンド+設定); メモリー
+カード 0,96,168). Every other screen that draws pieces of 0xA0D4 (title menu ストーリーモード.., training,
+player-select names 楓守矢.., ハンディキャップ, ステージセレクト, ラウンド, P1/2) has no record run: its rects are
+built in code. So the 0xA0D4 sheet is shared by screens we can relayout (212's records) and screens we can't
+without code work. Plan: redraw **in place**, one English word per JP piece inside the JP piece's own rect (a
+condensed 16-px outline font, ~6 px per letter, white fill / black outline like the JP), so code-built rects stay
+valid; 212's records may reorder pieces for English word order (タイトル|に戻る -> [に戻る rect "Return to"]
+[タイトル rect "Title"]) and may point a record at a wider free rect. Exact piece rects: take them from 212's
+records and from `gpuprims.py` dumps of each screen that draws the sheet (`pieces.py --gap` merges adjacent words,
+so it only gives candidates). A piece too narrow for its word (設定 w 32 -> "Setup") gets the shortest full word
+that fits; flag any abbreviation in `docs/polish.md` (D4).
+
 Still to visit with the debug tool (phase 2) and list here: story-mode story/intro screens, continue, game over,
 ranking (`RANK` overlay), name entry if any, ending credits (`END`/`VSTF`), sudden-death and short-mode banners,
 the memory-card screens (MCRD), pause menu, and every `STR` movie (check for burned-in Japanese).

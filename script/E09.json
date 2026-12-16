@@ -11,7 +11,7 @@
    "id": "E09.000",
    "ptr": "0x68644",
    "jp": "[FF03][FF12]　　　　　大僧正……本当にこれで\n　　　　　　良かったのでしょうか\n　　　　　　　　私は正義を信じ…\n　　　　　　　　…悪と闘いました\n[FF11]\n\n[FF13]しかし、闘い以外にそれを解決する\n　　方法は無かったのでしょうか？",
-   "en": "High Priest... was this truly\nfor the best?\nI believed in justice...\n...and fought evil.\n[FF11]\n\n[FF13]Yet was there no way but fighting\nby which to resolve it?",
+   "en": "High Priest... was this truly\nfor the best?\nI believed in justice...\n...and fought evil.\n[FF11]\n\n[FF13]Yet was there no way to resolve it\nother than by fighting?",
    "status": "done",
    "notes": ""
   },
@@ -59,7 +59,7 @@
    "id": "E09.006",
    "ptr": "0x689AC",
    "jp": "[FF03][FF12]　　　貴様ごときに破れようとはな",
-   "en": "To be defeated by the likes of you.",
+   "en": "Yet to fall to the likes of you.",
    "status": "done",
    "notes": ""
   },
@@ -67,7 +67,7 @@
    "id": "E09.007",
    "ptr": "0x689D2",
    "jp": "[FF03][FF11]　　　　　　　　　　　……だが‼\n\n[FF12]　　　　　　　このまま敗北の中で\n　　　　　　生きハジをさらすは…\n　　　　　　　　　　あまりに愚か",
-   "en": "......But!!\n\n[FF12]To live on in defeat,\nbaring my shame...\nwould be too foolish.",
+   "en": "......But!!\n\n[FF12]To live on in defeat,\nbearing my shame...\nwould be too foolish.",
    "status": "done",
    "notes": ""
   },
@@ -75,7 +75,7 @@
    "id": "E09.008",
    "ptr": "0x68A62",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "Together with the great pit\n\nof my ambition, to rot away...",
+   "en": "To rot away together with\n\nthe great pit of my ambition...",
    "status": "done",
    "notes": ""
   },
@@ -83,7 +83,7 @@
    "id": "E09.009",
    "ptr": "0x68AAC",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "That, too, is...... aesthetics.",
+   "en": "...that, too...... is aesthetics.",
    "status": "done",
    "notes": ""
   }

@@ -115,7 +115,7 @@
    "id": "E00.013",
    "ptr": "0x728E8",
    "jp": "[FF03][FF11]　　　　　　………愚かな人間など\n\n\n\n[FF12]　　　　　　　　その歴史もろとも\n　　　　消し去ってくれるはずが…",
-   "en": "......Foolish humanity,\n\n\n\n[FF12]along with all its history,\nI was meant to erase...",
+   "en": "......Foolish humanity...\n\n\n\n[FF12]I was to wipe it out,\nhistory and all...",
    "status": "done",
    "notes": ""
   },
@@ -123,7 +123,7 @@
    "id": "E00.014",
    "ptr": "0x7295A",
    "jp": "[FF03][FF12]　　　貴様ごときに破れようとはな",
-   "en": "Yet I am beaten by the likes of you.",
+   "en": "Yet to fall to the likes of you.",
    "status": "done",
    "notes": ""
   },
@@ -131,7 +131,7 @@
    "id": "E00.015",
    "ptr": "0x72980",
    "jp": "[FF03][FF11]　　　　　　　　　　　……だが‼\n\n[FF12]　　　　　　　このまま敗北の中で\n　　　　　　生きハジをさらすは…\n　　　　　　　　　　あまりに愚か",
-   "en": "......But!!\n\n[FF12]To live on in defeat,\nbearing the shame of it...\nwould be too foolish.",
+   "en": "......But!!\n\n[FF12]To live on in defeat,\nbearing my shame...\nwould be too foolish.",
    "status": "done",
    "notes": ""
   },
@@ -139,7 +139,7 @@
    "id": "E00.016",
    "ptr": "0x72A10",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "With the great pit of my ambition\n\nto rot away and perish...",
+   "en": "To rot away together with\n\nthe great pit of my ambition...",
    "status": "done",
    "notes": ""
   },

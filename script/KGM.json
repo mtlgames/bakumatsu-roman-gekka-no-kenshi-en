@@ -147,7 +147,7 @@
    "id": "KGM.017",
    "ptr": "0x51BD8",
    "jp": "[FF03][FF12]　　　　　　　　　　…いいだろう\n\n　　　　　　　　貴様の師と同じく\n\n[FF13]　　我が魔剣のサビとなるがいい‼",
-   "en": "...Very well.\n\nLike your master,\n\n[FF13]become rust on my demon blade!!",
+   "en": "...Very well.\n\nLike your master,\n\n[FF13]you shall fall to my demon blade!!",
    "status": "done",
    "notes": ""
   },
@@ -275,7 +275,7 @@
    "id": "KGM.033",
    "ptr": "0x52358",
    "jp": "[FF03][FF12]　　　　　　　　　　…いい機会だ\n\n[FF13]　　　　　　　　　　　真の炎……\n　　　　　　　地獄の業火という物\n[FF12]　　　　　　存分に味わうがいい‼",
-   "en": "...A fine opportunity.\n\n[FF13]The true flame......\nthe karmic fires of Hell...\n[FF12]taste them to your heart's content!!",
+   "en": "...A fine opportunity.\n\n[FF13]The true flame......\nthe blazing fires of Hell...\n[FF12]taste them to your heart's content!!",
    "status": "done",
    "notes": ""
   },
@@ -283,7 +283,7 @@
    "id": "KGM.034",
    "ptr": "0x523EA",
    "jp": "[FF03][FF12]　　　　　最強という名の美学か…\n\n\n\n　　　　　　フッ、それも悪くない",
-   "en": "The aesthetics of \"the strongest\"...\n\n\n\nHmph. That too is not bad.",
+   "en": "The aesthetics of \"the strongest\"...\n\n\n\nHmph. That is not bad, either.",
    "status": "done",
    "notes": ""
   },

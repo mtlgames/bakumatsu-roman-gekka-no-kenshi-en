@@ -1,0 +1,72 @@
+"""Phase 6 done-when, one command (docs/status.json):
+
+1. `tools/batches.py lint`: every JP line has checked English (or a keep_jp.txt line);
+2. the story pass: `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts`;
+3. every graphics-text survey row (`docs/re/graphics.md`, ids G<n> and A<n>) is in `gfx/rows.tsv` as
+   `id<TAB>status<TAB>evidence`: status `done` (evidence = the group's folder under gfx/out/, which must hold PNGs)
+   or `keep` (evidence = why it stays: already English, a decision number...).
+
+    python -X utf8 tools/phase6_check.py [--skip lint,story,gfx]
+"""
+import argparse
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.append(str(ROOT / "tools"))
+from skill import SKILL  # noqa: E402
+
+
+def gfx_rows():
+    ids = re.findall(r"^\| ([GA]\d+) \|", (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8"), re.M)
+    rows = {}
+    f = ROOT / "gfx/rows.tsv"
+    if f.exists():
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line and not line.startswith("#"):
+                c = line.split("\t")
+                rows[c[0]] = c[1:]
+    bad = []
+    for i in ids:
+        r = rows.get(i)
+        if not r or len(r) < 2 or not r[1].strip():
+            bad.append(f"{i}: not in gfx/rows.tsv (or no evidence)")
+        elif r[0] == "done":
+            d = ROOT / r[1]
+            if not d.is_dir() or not any(d.rglob("*.png")):
+                bad.append(f"{i}: done, but {r[1]} holds no PNG")
+        elif r[0] != "keep":
+            bad.append(f"{i}: status {r[0]!r}")
+    return ids, bad
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--skip", default="")
+    a = ap.parse_args()
+    skip = set(filter(None, a.skip.split(",")))
+    fail = 0
+    if "lint" not in skip:
+        r = subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "lint"], cwd=ROOT,
+                           capture_output=True, text=True, encoding="utf-8")
+        print("lint:", "ok" if r.returncode == 0 else "FAILED\n" + (r.stdout + r.stderr)[-1500:])
+        fail |= r.returncode != 0
+    if "story" not in skip:
+        r = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/qa_gate.py"), "check",
+                            "work/qa/story/manifest.tsv", "work/qa/story/verdicts"], cwd=ROOT,
+                           capture_output=True, text=True, encoding="utf-8")
+        print("story:", "ok" if r.returncode == 0 else "FAILED\n" + (r.stdout + r.stderr)[-1500:])
+        fail |= r.returncode != 0
+    if "gfx" not in skip:
+        ids, bad = gfx_rows()
+        print(f"gfx: {len(ids) - len(bad)}/{len(ids)} survey rows done or kept")
+        for b in bad:
+            print("  " + b)
+        fail |= bool(bad)
+    return 1 if fail else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -2,26 +2,29 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate - all text translated and merged; story pass and graphics redraws still to do. Last
-  build: `python -X utf8 tools/build.py` (full English script), Track 1 sha1 100655be7c3feb6f6fededde56373005f43b7471,
-  smoke ok.
+- **Phase:** 6. Translate - text done and reviewed (every batch + story pass); graphics redraws still to do.
+  Check: `python -X utf8 tools/phase6_check.py` (lint + story manifest + every survey row in `gfx/rows.tsv`);
+  today it fails only on the graphics rows (5/21 settled, all `keep`). Last build: `python -X utf8 tools/build.py`,
+  Track 1 sha1 ecb10c5f143f62f3baa0db291fb5535203147eff, smoke ok.
 - **Next (phase 6, in order):**
-  1. Review b002 + b003 (`batches.py pairs b002 b003 --out work/review/b002.txt`, reviewer agent); fix
-     Critical/Important with `batches.py fix`, Minors into `docs/polish.md`. b001, b004-b007 are reviewed (no open
-     Critical/Important; TEMP.165's "missing [FF08]" is a false alarm: the build puts all leading FF codes, [FF08]
-     included, in front of the English).
-  2. Unify the Kagami defeat block (E00.013-017 = E01.007-011 = E02.000 = E04.007-011 and the same block in
-     E05-E0D): b001 and b003 were translated by different agents; make every copy the same English.
-  3. Story pass: `batches.py chapters` (12 chapters, map in `docs/synopsis.md`), `qa_gate.py init
-     work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, one reviewer per chapter (4 at a time),
-     `qa_gate.py verdict`.
-  4. Graphics redraws (`docs/re/graphics.md`): menu pieces first (format found, see "Menu word pieces"): a
-     generator that lays English words into the sheet (`tools/enfont.py` glyphs, fill index 2 top / 1 bottom,
-     outline 3) and rewrites the overlay records; pilot on the options menu (212_g04_F5.bin 0xEC7B), then
-     `docs/graphics-brief.md` (copied, still to fill) + graphics agents for the rest. Gallery fan comics
-     (A2, ~240 panels) are the bulk: D5 says translate all (noted below).
-  5. Then set phase 6's `check` in `docs/status.json` to one command covering lint + story manifest + graphics rows.
+  1. Graphics redraws (`docs/re/graphics.md`). Menu pieces: `tools/menurec.py scan` found the only record run
+     (212_g04_F5.bin 0xEC34, 41 records); every other screen that uses the 0xA0D4 word-piece sheet builds its rects
+     in code, so redraw that sheet **in place** (plan in graphics.md "Record inventory"). Pad a record whose
+     English needs fewer pieces with a 1-px piece on a transparent pixel (untested: prove it in the emulator).
+     Pilot = orange titles sheet GKK_096 0x1B1A0 (G4: palette 0 transparent, 2 dark outline, 3 bright fill,
+     1 dark fill; six 24-px rows at v 0/24/48/72/96/120 = オプション, ボタン設定, ゲームサウンド, デモ鑑賞,
+     メモリーカード, ゲーム設定; records at 212 0xED68): needs a 24-px title font (none yet: draw one into
+     `fonts/`, licence row in `docs/fonts.md`). Then fill `docs/graphics-brief.md` (still the template), write
+     `work/gfx/<group>.txt` per row and dispatch graphics agents. Each finished row -> `gfx/rows.tsv` `done`.
+     Gallery fan comics (A2, ~240 panels) are the bulk: D5 says translate all (noted below).
+  2. Polish pass (`docs/polish.md`, ~300 lines of Minors incl. the story pass's) can wait for phase 7/9.
 - **Done:**
+  - Phase 6 reviews (2026-12-17, session 2): b002/b003 reviewed (Important E07.003 fixed; minors in polish.md);
+    Kagami defeat block unified in all 12 endings (`tools/samejp.py` = identical JP with differing English: 0 now);
+    story pass on all 12 chapters (`tools/story_pass.py` runs `review_agent.py claude` per chapter, reports in
+    `work/qa/story/reports/`, verdicts in `work/qa/story/verdicts/`; KGM.017 and TEMP.000 fixed and chapters 03/07
+    re-reviewed). `override_none.tsv` corrects 4 `ok` reports the verdict parser misread (skill-gotchas).
+    Fix files: `work/review/fix2.tsv` (Kagami block), `fix3.tsv`, `fix4.tsv`.
   - Phase 6 text (2026-12-17): synopsis + chapter map `docs/synopsis.md` (TEMP speaker ranges), voices
     `docs/style-reference.md`, glossary grown from translator reports, rulings D12-D14. 7 batches translated by 4
     translator agents, all merged (`batches.py check`: 0 problems); reviews b001, b004-b007 done (Sonnet 5.5),

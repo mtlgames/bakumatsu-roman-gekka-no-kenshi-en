@@ -29,3 +29,305 @@ English). Tick each `[x]` when fixed or `waived: reason`.
 - [ ] TEMP.457 - 18 dots for six ︙: use "......" or "........"
 - [ ] TEMP.300 - 似てねぇよ: "You don't look a thing like him!!" if the context is a disguise
 - [ ] TEMP.425 / 430 / 434 / 436 / 438 - Aka-Tanuki's "I tell ya" repeated: vary ("darn", "sure is")
+
+## b002 review (Opus 5.5; Important E07.003 and minors E08.003/E08.015/E09.000 fixed in `work/review/fix3.tsv`)
+- [ ] E08.018 - 袖ふれあうも多少の縁: "Even a brush of sleeves is fate,\nthey say." if it fits
+- [ ] E08.007 - 腕 has no "sword": "You got a goood arm on ya."
+
+## b003 review (Opus 5.5; Kagami block unified everywhere, `work/review/fix2.tsv`; E0F/E10.001, KGM.033/.034 fixed in fix3)
+- [ ] E0A.000 - 最強の証は立てられぬ / 命果てるまで斬るがさだめ: "cannot prove I am strongest..." / "Till my life ends, to cut\nis my fate."
+- [ ] E0B.003 - その晃を: check the glyph label in tbl/glyphs.tsv (骸?) against "remains"
+- [ ] KGM.035 - "But the strongest is the one who is mightiest..." (36-cell box)
+- [ ] KGM.018 - 健気: "...How valiant..."
+- [ ] KGM.030 - "To think a mere human, alone,"
+- [ ] KGM.027 / .031 / .035 - "in your own flesh" repeated: "learn it firsthand!!"
+- [ ] KGM.025 - 知らぬ訳ではあるまい: "you cannot claim ignorance!!"
+- [ ] **B00_0.003 / B01_0.002** (same JP, keep both identical)
+- [ ] JP gist: 答えてくれ 何故、お師さんを… ("Answer me, why did you… Master…", trailing off). Kaede only says 殺した ("killed") outright later, in B00_0.005.
+- [ ] Problem: "do it to Master" fills in the missing verb with an awkward phrase, so the cut-off sentence doesn't build up to the blunt "Why did you kill Master?" that comes next.
+- [ ] Current EN: `Answer me! Why did\nyou do it to Master?`
+- [ ] Suggested EN: `Answer me! Why did\nyou... to Master...`
+- [ ] **B01_0.004** (Moriya, beaten)
+- [ ] JP gist: …ぐ…どうした？何故とどめをささん？ ("What's the matter? Why don't you finish me?", a goading challenge).
+- [ ] Problem: "What now?" sounds offhand and modern for Moriya. "Why not finish me?" is close to clipped slang.
+- [ ] Current EN: `...Ngh... What now?\nWhy not finish me?`
+- [ ] Suggested EN: `...Ngh... Well?\nWhy do you not\nfinish me?`
+- [ ] **B01_0.005** (Kaede)
+- [ ] JP gist: なにも言う事は無いのか？兄さん ("Have you got nothing to say, Brother?").
+- [ ] Problem: "Have you nothing to say" is old-fashioned and formal. Kaede's voice uses contractions and sounds earnest and young, so here it drifts toward Moriya's register.
+- [ ] Current EN: `Have you nothing to\nsay, Brother?`
+- [ ] Suggested EN: `Don't you have\nanything to say,\nBrother?`
+- [ ] **B01_1.005** (Yuki)
+- [ ] JP gist: 何故 何も話してくれないの ("Why won't you tell me anything?", a soft plea).
+- [ ] Problem: "Why tell me nothing?" is clipped and stilted. Yuki speaks in full sentences, and this plea sets up both Moriya's "Enough!!" and her "You've always been like this...". It reads flat.
+- [ ] Current EN: `Why?\nWhy tell me nothing?`
+- [ ] Suggested EN: `Why will you not\ntell me anything?`
+- [ ] **B02_0.007** vs **B00_1.005** (Yuki's reveal of the killer)
+- [ ] JP gist: both say 朱雀の嘉神という男 ("the man called Kagami of Suzaku").
+- [ ] Problem: B00_1 says "Kagami of Suzaku", but B02_0 says "a man of Suzaku named Kagami". That wording makes him sound like a follower of Suzaku rather than its guardian, and the same reveal reads differently in the two stories.
+- [ ] Current EN: `He did not do it.\n\nMaster's killer was\none of the Four Gods\n...a man of Suzaku\nnamed Kagami.`
+- [ ] Suggested EN: `He did not do it.\n\nMaster's killer was\none of the Four Gods\n...a man named\nKagami of Suzaku.`
+- [ ] **B00_1.005 / B02_0.007**, optional
+- [ ] JP gist: 犯人はあの人じゃない ("that person isn't the killer"). Yuki calls Moriya あの人 ("that person", a fond, distant way to refer to him).
+- [ ] Problem: in B02_0, nobody has named Moriya in that exchange before "He did not do it.", so "He" has no antecedent. Kaede's "Then Brother......" clears it up a line later, so it's acceptable. Keeping "He" also keeps her あの人 intimacy.
+- [ ] Suggestion: no change needed. If the polish pass wants it clearer: `It was not Moriya.`
+- [ ] Continuity is sound across all six exchanges:
+- [ ] The killer reveal goes Yuki → Kaede, then Kaede → Moriya.
+- [ ] Moriya's "do not go… not yet" shows his concealed care for Kaede.
+- [ ] Yuki's "hinder" echoes Moriya's own "Hinder me no more."
+- [ ] Nothing gives a later reveal away early.
+- [ ] Moriya stays contraction-free and terse throughout ("Begone.", "Enough!!", "There is nothing to say!!"). Yuki's "You carry it all alone, don't you." and her closing farewell keep their weight.
+- [ ] Read through to `## END - 59 entries`: **N = 59**.
+- [ ] **B07_1.001** - JP: "Kojiroh??? Why are *you* (オメェが) here?!" The shock comes from seeing a man Shikyoh believes he killed, and "the heck… ya" softens the "you". Keep "Why", because Kojiroh's reply "Why, you ask..." calls back to it.
+- [ ] Current: `???Kojiroh???\n\nWhy the heck are ya\nheeere?!`
+- [ ] Suggested: `???Kojiroh???\n\nWhy the heck are YOU\nheeere?!` (20 characters)
+- [ ] **B05.004** - JP: へぇ、おもろいやんか ("Ooh, this is getting fun"). "Ain't that fun!" can read as sarcasm ("isn't that just great"), but Akari actually means she's eager for the fight.
+- [ ] Current: `Heh, ain't that fun!\nBring it on, then!`
+- [ ] Suggested: `Heh, now that's fun!\nBring it on, then!`
+- [ ] **B04_0.001** - JP: そこになおり、おしおきしたる (a scolding: "sit right down there, you're getting punished"). "Time for punishment!" sounds stiff for bubbly Akari's teasing.
+- [ ] Current: `...Stay right there!\nTime for punishment!`
+- [ ] Suggested: `What're ya on about?\nWe just got started!\nAll ya think about\nis slacking off!\nSit right there! Ya\nneed a spanking!`
+- [ ] **B03.003 / B0B.002** - JP: 自分の正体を無くしておる (old-man おる). The fully uncontracted line is a little formal for Okina's folksy voice, although the grave moment justifies it. Change both copies the same way.
+- [ ] Current: `Poor soul...\n\n[FF11]He has lost all\nsense of who he is.`
+- [ ] Suggested: `Poor soul...\n\n[FF11]He's lost all sense\nof who he is.`
+- [ ] **B04_0.002 vs B05.003** - The same JP (力尽く(でも)帰ってもらうで‼) is rendered two ways: "I'll send ya home, even by force!!" and "I'll drag ya home by force!!". Both are acceptable. Unifying them on the punchier "drag" would make Juzoh's catchphrase recur.
+- [ ] Current B04_0.002: `From here on it's\nseriously dangerous!\nI'll send ya home,\neven by force!!`
+- [ ] Suggested B04_0.002: `From here on it's\nseriously dangerous!\nI'll drag ya home,\nby force if I gotta!!`
+- [ ] **KGM.020** - JP gist: 玄武の翁. Problem: the glossary form is "Genbu no Okina", but the line has "Okina of Genbu".
+- [ ] Current: `The man once called\na battle general, no less...\n...Okina of Genbu.\n\nSo at last you rise...`
+- [ ] Suggested: `The man once called\na battle general, no less...\n...Genbu no Okina.\n\nSo at last you rise...`
+- [ ] **KGM.028** - JP gist: 凶剣は、ふるう相手をえらばずか, "the cursed blade doesn't care whom it cuts". Problem: "picks no target" can read as "attacks no one", which is the opposite of the point. Kagami is noting that Shikyoh strikes at anyone, even him.
+- [ ] Current: `The cursed blade picks no target...\n\nPerhaps that very madness\nis the true nature of man.`
+- [ ] Suggested: `The cursed blade spares no one...\n\nPerhaps that very madness\nis the true nature of man.`
+- [ ] **KGM.035** - JP gist: 身をもって知るがいい finishes the sentence that "And as for who that is......" starts. Problem: the capital "L" breaks the sentence. In the same refrain at KGM.027 and KGM.031, "learn" is lowercase.
+- [ ] Current: `But strongest means the mightiest...\n\nAnd as for who that is......\n\n[FF13]Learn it in your own flesh!!`
+- [ ] Suggested: `But strongest means the mightiest...\n\nAnd as for who that is......\n\n[FF13]learn it in your own flesh!!`
+- [ ] **KGM.037** - JP gist: かつての同輩を持って我が新しき力を味わう, "to taste my new power on a former colleague". Problem: the word order ("On my former colleague, / to savor my new power") is awkward. The suggestion reorders the words and leaves [FF12] at the start of line 3.
+- [ ] Current: `...Very well.\nOn my former colleague,\n[FF12]to savor my new power...\n\nThat too could be amusing.`
+- [ ] Suggested: `...Very well.\nTo savor my new power\n[FF12]on my former colleague...\n\nThat, too, could be amusing.`
+- [ ] **KGM.027** - JP gist: 本当の天誅という物を身を持って知るがいい. Problem: "What true Heaven's judgment is," reads stiffly. (The JP's irony stands out because 天誅 is the rebel assassins' slogan, and Washizuka hunts those assassins.)
+- [ ] Current: `But this is as far as you go.\n\nWhat true Heaven's judgment is,\n\n[FF13]learn it in your own flesh!!`
+- [ ] Suggested: `But this is as far as you go.\n\nHeaven's true judgment...\n\n[FF13]learn it in your own flesh!!`
+- [ ] **KGM.030** - JP gist: たかが一人の人間ごときに. Problem: "a mere single human" is clumsy.
+- [ ] Current: `To think a mere single human\n\nwould dare to hinder\nmy aesthetics...\n...I let the diversion go too far...`
+- [ ] Suggested: `To think one mere human\n\nwould dare to hinder\nmy aesthetics...\n...I let the diversion go too far...`
+- [ ] **KGM.001** - JP gist: そこか‼, "so there you are!!". Problem: "...There!!" is flat next to Kaede's and Yuki's reactions. The suggestion has no contractions, so it still fits Moriya's voice.
+- [ ] Current: `Moriya: ...There!!`
+- [ ] Suggested: `Moriya: ...There you are!!`
+- [ ] **MSB.000** - JP gist: 果て無き暗黒をさまよいし事 二百と数十年…, "two hundred-odd years wandering in endless darkness". Problem: "Wandering an endless darkness" dangles without a subject. The line also misses the chance to echo MSR.002 "I... live again...", which uses the same verb in the JP (蘇ったり).
+- [ ] Current: `Wandering an endless darkness\nfor two hundred and some years...\nI have risen once more...\n\nTo stand against my sword,\nhighest and most supreme of all...`
+- [ ] Suggested: `Two hundred and some years\nI wandered in endless darkness...\nNow I live once more...\n\nTo stand against my sword,\nhighest and most supreme of all...`
+- [ ] Notes, no change needed:
+- [ ] The chapter's continuity is sound. Every taunt matches its challenger, and the callbacks hold: Seiryu's heir, revenge, love, battle general, Ichijo's own, dog of the shogunate, cherry blossoms, flame of justice, the strongest, former colleague.
+- [ ] Kagami's refrains stay consistent across the chapter: "...Very well." (いいだろう), "Hmph", "my aesthetics", "learn it in your own flesh".
+- [ ] KGM.040 "a mere body double" is faithful to 影武者. Its structure mirrors Akari's pair, KGM.022-023 (邪魔, 罪, 償う), which suggests the speaker is Aka-Tanuki. That is worth adding to the synopsis's UNSURE note. The English gives nothing away whoever the speaker turns out to be.
+- [ ] **E00.011**: JP 新しい時代…新しい運命… すべて受け入れてやるぜ ("A new era, a new fate... I'll accept it all", ending on the rough ぜ). The problem is that this is where Kaede's voice turns into his awakened voice: the frightened 僕 boy of E00.003-004 becomes cocky, which is the whole point of the ending. "I'll take it all on." reads neutral, so the switch to the "clipped, cocky" awakened voice the style reference sets for this line doesn't come through. Next to "With this power!!!!" it should sound like a challenge.
+- [ ] Current: `I'll take it all on.`
+- [ ] Suggested: `Bring it on... all of it.`
+- [ ] **E04.000**: JP 少々の不安はのこるが… 我らの力、あずけるにふさわしい者は晴明以来… ("Some unease remains, but... none so worthy of our power since Seimei"). The problem is that the が ("but") that links the gods' doubt to their praise is gone. As written, "Some unease still remains..." stands alone and sounds like the Netherworld is still a threat, not "we have doubts, *but* you're the worthiest since Seimei". Restoring "but" keeps both readings and the turn into the praise.
+- [ ] Current: `Well done, daughter of Ichijo.\n\n[FF10]\n\n[FF13]Without your aid, the Netherworld's\npower would have flooded forth.\n[FF10]\n\n[FF13]Some unease still remains...\n\n[FF10]\n\n[FF13]None so worthy to hold our power\nhas come since Seimei...`
+- [ ] Suggested: `Well done, daughter of Ichijo.\n\n[FF10]\n\n[FF13]Without your aid, the Netherworld's\npower would have flooded forth.\n[FF10]\n\n[FF13]Some unease still remains, but...\n\n[FF10]\n\n[FF13]None so worthy to hold our power\nhas come since Seimei...` (the changed line is 32 characters)
+- [ ] The rest holds up across the 6 endings:
+- [ ] **E00 (Kaede):** "do not fear" from Seiryu's voice comes back in "I'm scared!!" and "I won't fear anything anymore". Yuki, Okina ("my boy") and Moriya (no contractions) each match their voice rows.
+- [ ] **E01 (Moriya):** Gaisei's "never think of taking revenge" sets up Moriya's whole story. "Masterrrrrrrr!!" lands the grief.
+- [ ] **E02 (Yuki):** her love speech matches the style-reference example. Kagami's "lecture me on love" and "Farewell..." stay cold.
+- [ ] **E03 (Okina):** Kagami's "wiped away, history and all" echoes the shared defeat block. Okina's "You fool... too pure a heart" keeps the grief.
+- [ ] **E04 (Akari):** the narration's three-part "She herself is / not yet... / aware of it." keeps its dramatic beat.
+- [ ] **E05 (Juzoh):** the comic chase lands: "Fiiinally, it's ooover", "Ya got some nerve", "Gimme a breeeak!!!".
+- [ ] **Shared Kagami defeat block:** all 6 copies are identical, as the glossary ruling (b001) requires.
+- [ ] **Spoilers:** nothing hints at the late reveals (Kojiroh's identity, the tanuki impostor).
+- [ ] I read the whole chapter up to its last line, `## END - 68 entries` (N = 68).
+- [ ] **E08.003** - JP gist: oops, I nearly forgot (Amano spots the player, then offers them a cup in E08.004). Problem: "can't forget this!" makes it sound like he forgot an object. The player then looks for a "this" that never appears. Current: `......!!!\n\n[FF12]Whoops, can't forget this!\nAlmost slipped my mind.` Suggested: `......!!!\n\n[FF12]Whoops, where're my manners?\nAlmost forgot all about ya.`
+- [ ] **E0B.003** - JP gist: 貴様ら "you lot" (Kagami means all humans) are meant to perish. Problem: "You are" drops the plural, which is the point of the previous line ("no different from those worthless humans"). As written, Kagami seems to be condemning only Shigen. Current: `Kagami: You are meant to perish...\nAnd your remains...` Suggested: `Kagami: Your kind must perish...\nAnd your remains...`
+- [ ] **E07.003** - JP gist: in those lives, surely no one knew of the lone killer who saved the world. Problem: "was a thing known...... to no one, most likely" is stiff, and "most likely" at the end weakens the closing narration. Current: `And as their lives went on,\n\nthat a lone killer saved the world\n\nwas a thing known......\n\nto no one, most likely.` Suggested: `And as their lives went on,\n\nof the lone killer who saved the world\n\nthere was surely no one......\n\nwho knew.`
+- [ ] **E06.003** - JP gist: I'll begin the search with that man. Problem: "I shall search with that man" reads oddly; 探索を開始する means starting an investigation. Current: `Washizuka: Understood.\n\nI shall search with that man.\n\n...` Suggested: `Washizuka: Understood.\n\nI shall begin the search with him.\n\n...` The rest of the line stays as it is.
+- [ ] **E0A.000** (first line only) - JP gist: 魔人…噂ほどではない, the demon was not as strong as rumour said. Problem: "less than the rumors" is clumsy for Zantetsu's terse, aphoristic voice. Current: `The demon... less than the rumors.` Suggested: `The demon... not as rumored.` The rest of the line stays as it is.
+- [ ] Checked and fine:
+- [ ] **Kagami's defeat block:** it appears 5 times (E06 through E0A) and the English is identical each time, per the glossary.
+- [ ] **Lee (E09.001-002):** the "foolish human" callback to Kagami holds.
+- [ ] **Shigen (E0B.006):** "became... a demon" picks up Kagami's 鬼 = "demon".
+- [ ] **Amano (E08):** "pal", "goood" and "'bout" are steady across all three branches.
+- [ ] **Washizuka (E06):** stays formal with no contractions.
+- [ ] **Shikyoh (E07):** the ♀ becomes "a woman" and the ♪ is kept, as style-reference.md asks.
+- [ ] **Reveals:** none of the late reveals is given away.
+- [ ] Chapter read through to the end: `## END - 70 entries` (N = 70).
+- [ ] **E0D.000** - JP: デクが自我を持つとはな… ("to think a mere dummy would gain a self"). Problem: the とはな carries Kagami's scornful surprise, and the current line drops it. "A dummy that gains a self..." reads as a sentence fragment rather than a reaction. It is understandable, but flatter than his usual cold, elegant voice.
+- [ ] Current: `A dummy that gains a self...\n\n\n\nHmph... No matter.\n\nThe fools will perish regardless...`
+- [ ] Suggested: `So, a dummy has gained a self...\n\n\n\nHmph... No matter.\n\nThe fools will perish regardless...` (32 characters on line 1)
+- [ ] **E0F.000 / E10.000** (both are copies of Musashi's defeat line in MSD) - JP: 我が死後の時代… まだ、これ程の強者がいようとは ("in the age after my death... to think there are still fighters this strong"). Problem: the "and" makes it read like two separate facts, which loses Musashi's grave surprise. Apply the same English to E0F, E10 and the MSD original so the copies still match (samejp rule).
+- [ ] Current: `The age after my death...\nand such strong fighters still live.`
+- [ ] Suggested: `In the age after my death...\nthere are still fighters so strong.` (28 and 35 characters)
+- [ ] **E0C.000** - JP: 黄泉の門がとじた今、死せる我が身は果てるのみ ("now that the Netherworld's Gate has closed, this already-dead body can only fade"). Problem: "The Netherworld's Gate now closed," is a stiff dangling clause. "My dead body can only perish" is slightly odd, since the body is already dead; 果てる means fading out here.
+- [ ] Current: `...A pitiful man.\n\nA new era...\nis not so very far off.\nThe Netherworld's Gate now closed,\n\nmy dead body can only perish.`
+- [ ] Suggested: `...A pitiful man.\n\nA new era...\nis not so very far off.\nWith the Netherworld's Gate shut,\n\nthis dead body can only fade away.` (33 and 34 characters)
+- [ ] Everything else holds up:
+- [ ] **Musashi:** his grave voice has no contractions throughout.
+- [ ] **Kagami's defeat block:** identical in E0C and E0D, matching the glossary ruling. In E0D it follows Kagami's own victory, but that order is in the Japanese, so it isn't a translation issue.
+- [ ] **E14 (Aka-Tanuki):** the tanuki keeps the voice of a cowardly country bumpkin ("I tell ya", "darn"). The real Akari's furious "Mak-see-mum!!" gag lands. The irony of the tanuki saying "kids should stay home" while wearing Akari's shape is preserved.
+- [ ] **E16 (Kojiroh/Kaori):** "Kaori........." / "Forgive me........." keeps the reveal as ambiguous and quiet as the Japanese. Shikyoh's closing "Hee hee........." keeps the sinister sting.
+- [ ] **E1B (Puppet Shigen):** Kagami's "doll" and Shigen's "Not...... a doll" echo correctly, and Shigen keeps his broken, pause-heavy speech.
+- [ ] Chapter read to `## END - 32 entries` (N = 32).
+- [ ] **TEMP.058**
+- [ ] JP gist: ヤミに死すか︙それもいいだろう. The winner remarks that the ninja dies in darkness, which suits him.
+- [ ] Problem: "Fine by me" can read as if Kaede accepts dying himself.
+- [ ] Current: `Dying in darkness,\nhuh... Fine by me.`
+- [ ] Suggested: `Dying in darkness,\nhuh... A fitting\nend.` (18/16/4)
+- [ ] **TEMP.045**
+- [ ] JP gist: 素ぶりからやりなおしてこい. "Go back and start again from practice swings."
+- [ ] Problem: "Go back to practice swings" can be parsed as a noun phrase and reads awkwardly.
+- [ ] Current: `You're hopeless. Go\nback to practice\nswings!!`
+- [ ] Suggested: `You're hopeless. Go\nback to practicing\nyour swings!!` (19/18/13)
+- [ ] **TEMP.036**
+- [ ] JP gist: あんたの志は理解できるが. This echoes Kaede's TEMP.008 (あなたの志もわかるけど, "I understand your ideals").
+- [ ] Problem: the echo of "ideals" across the two forms is lost. This is optional.
+- [ ] Current: `I get where you're\ncoming from, but\nthat won't cut it.`
+- [ ] Suggested: `I get your ideals,\nbut that won't cut\nit.` (18/18/3)
+- [ ] **TEMP.068** – JP: 老師、邪魔をしないでください (polite request to his elder). Problem: the English drops the ください, so Moriya's one show of courtesy to Okina comes out as a bare order. TEMP.079 keeps the polite form (斬ります).
+- [ ] Current EN: `......Old master,\ndo not stand in\nmy way.`
+- [ ] Suggested EN: `......Old master,\nplease do not stand\nin my way.`
+- [ ] **TEMP.073** – JP: 次はないと思え ("know there is no next time"). Problem: "Do not expect a next time" is weaker and clumsier than Moriya's flat finality.
+- [ ] Current EN: `Do not expect a\nnext time...`
+- [ ] Suggested EN: `There will be no\nnext time...`
+- [ ] **TEMP.087** – JP: やめなさい、二人が闘う事なんてないのよ‼ (an urgent plea). Problem: ending on "you know!!" weakens the plea. Yuki already uses "you know" in 105 and 111.
+- [ ] Current EN: `Stop this now! You\ntwo have no reason\nto fight, you\nknow!!`
+- [ ] Suggested EN: `Stop this now, both\nof you! You have no\nreason to fight!!`
+- [ ] **TEMP.106** – JP: 当然の報いね‼ ("what you deserve"). Problem: "A fitting reward" reads as praise before the irony arrives, so the line loses its bite.
+- [ ] Current EN: `A fitting reward\nfor one who toys\nwith people's\nlives!!`
+- [ ] Suggested EN: `That is what you\nget for toying with\npeople's lives!!`
+- [ ] **TEMP.125** – JP: 悔しくないのか？ Problem: "Don't it sting" is nonstandard grammar, which goes past the style guide's limit of "ain't"/"'bout".
+- [ ] Current EN: `What's wrong? Don't\nit sting, losing to\nan old codger?`
+- [ ] Suggested EN: `Well? Doesn't it\nsting, losing to an\nold codger like me?`
+- [ ] **TEMP.140** – JP: なかなか見所がある奴じゃ (no ボウズ; a generic quote that can play against any opponent). Problem: the added "my boy" would misgender Yuki or Akari if the game shows this quote after beating them.
+- [ ] Current EN: `Making me use this\ntechnique... You've\ngot real promise,\nmy boy.`
+- [ ] Suggested EN: `Making me use this\ntechnique... You've\ngot real promise,\nyoungster.`
+- [ ] **TEMP.153** – JP: 遠いところおつかれさん, "thanks for the trouble of coming so far". The current line reads stiffly; "You came a long way, thanks!" sounds like two separate thoughts.
+- [ ] Current: `You came a long\nway, thanks! Leave\nthe rest to me!!`
+- [ ] Suggested: `Thanks for coming\nall this way! Leave\nthe rest to me!!`
+- [ ] **TEMP.155** – JP: おっとろしいおっちゃんや. "What a scary Mister" is awkward because "Mister" is a form of address, not a noun. The suggestion also echoes TEMP.151 ("You're a jolly one, Mister!!").
+- [ ] Current: `Whoa there, whoa...\nWhat a scary\nMister!!`
+- [ ] Suggested: `Whoa there, whoa...\nYou're a scary one,\nMister!!`
+- [ ] **TEMP.157 and TEMP.175** – Both use the same JP frame, これがウチの実力やで. TEMP.175 gives it as "...true power!!" and TEMP.157 drifts to "what I can really do". Making 157 match keeps the catchphrase consistent.
+- [ ] Current (157): `Had enough?! This\nis what I can\nreally do!!`
+- [ ] Suggested: `Had enough?! This\nis my true power!!`
+- [ ] **TEMP.195** – JP: メシ前の運動にしても動きたりんぞ, "not even enough exercise for a pre-dinner warm-up". The current English says he "barely moved", which loses the boast.
+- [ ] Current: `What was that? For\na warm-up before\ndinner, I barely\nmoved!!`
+- [ ] Suggested: `What was that? That\nwasn't even enough\nof a warm-up before\ndinner!!`
+- [ ] **TEMP.210** – JP: ドグサレそうじも これで終いや, "that's the end of cleaning out this rotten scum". In the current English, "damn rotten" describes the cleanup instead of the target.
+- [ ] Current: `That's the end of\nthis damn rotten\ncleanup!!`
+- [ ] Suggested: `That's the end of\ncleaning up this\ndamn rotten trash!!`
+- [ ] **TEMP.432 and TEMP.437** – "takin'" and "swoonin'" drop the g. The style reference sets "ya / ain't / 'bout" as the limit for dialect spelling.
+- [ ] Current (432): `I'll be takin'\nthat sake!!`
+- [ ] Suggested: `I'll be taking\nthat sake!!`
+- [ ] Current (437): `Moves like that,\nsure got ya\nswoonin', huh?`
+- [ ] Suggested: `Moves like that,\nsure got ya\nswooning, huh?`
+- [ ] **TEMP.440** – JP: うっ︙︙うまいこと化けちょるなぁ, a stuttered, grudging compliment. "darn it" makes it sound annoyed. "I tell ya" fits the voice better.
+- [ ] Current: `Wh-whoa...\nThat's a real good\ndisguise, darn it.`
+- [ ] Suggested: `Wh-whoa...\nThat's a real good\ndisguise, I tell ya.`
+- [ ] All suggested lines fit the 20-character box width.
+- [ ] **TEMP.251** - JP: Shikyoh's catchphrase, "mind the dark night roads" - Problem: this is the same phrase as TEMP.245 (くらぁ～い夜道に…気をつけなぁぁ), but the two lines word it differently ("Watch out on those daaark roads" / "Mind yourself on the daaark roads"). A running taunt should repeat word for word.
+- [ ] Current: `Hyahyahya!\nMind yourself on\nthe daaark roads at\nnight, heh heh♪`
+- [ ] Suggested: `Hyahyahya!\nWatch out on those\ndaaark roads at\nnight, heh heh♪`
+- [ ] **TEMP.236** - JP: Washizuka to Shikyoh, "my friend's grudge... atone in the next world" - Problem: this is the core revenge line against Kojiroh's killer, and "grievance" sounds legal and flat.
+- [ ] Current: `My friend's\ngrievance... Atone\nfor it in the next\nworld.`
+- [ ] Suggested: `My friend's\nvengeance... Atone\nfor his death in\nthe next world.`
+- [ ] **TEMP.460** - JP: Kojiroh, 尽忠報国、志のままに - Problem: 志 is "my ideals" in Washizuka's motto line TEMP.235. "As I resolved" drops it, so the two Shinsengumi no longer echo each other.
+- [ ] Current: `Loyalty to the\nend, service to\nthe nation...\nas I resolved...`
+- [ ] Suggested: `Loyalty to the\nend, service to\nthe nation...\ntrue to my\nideals...`
+- [ ] **TEMP.244** - JP: アアァ～ン (a menacing "Haaah?"), then "I'll do you in" - Problem: "Aaaah-huh?" reads as agreement ("uh-huh"), not menace. "o'" goes past the style limit ("ya", "ain't", "'bout").
+- [ ] Current: `Aaaah-huh? Don't\nlike that face o'\nyours... I'll do ya\nin, heh heh!!`
+- [ ] Suggested: `Haaah?! Don't like\nthat face of\nyours... I'll do ya\nin, heh heh!!`
+- [ ] **TEMP.256** - JP: すげぇ☞♨だ - Problem: the hot-spring symbol ♨ was turned into "steamy". The glossary rule (b006) says these symbols become a giggle or a word.
+- [ ] Current: `Uhyoooo!\nWhat a steamy\nrush! F-feels\nsooo goood♪`
+- [ ] Suggested: `Uhyoooo!\nWhat a rush, heh\nheh! F-feels\nsooo goood♪`
+- [ ] **TEMP.258** - JP: 超快感ンッ♪ - Problem: "so thrilling" is tame for Shikyoh's ecstasy beat.
+- [ ] Current: `Hyahyahya!!\nA-a woman! A woman,\na woman, a woman?!\nS-s-so thrilling♪`
+- [ ] Suggested: `Hyahyahya!!\nA-a woman! A woman,\na woman, a woman?!\nS-s-pure ecstasy♪`
+- [ ] **TEMP.249** - JP: みぃ～んな (stretched) - Problem: the stretched vowel, his main speech quirk, was dropped.
+- [ ] Current: `If everybody was\nas strong as you...\nI'd get all fired\nup, heh.`
+- [ ] Suggested: `If eeeverybody was\nas strong as you...\nI'd get all fired\nup, heh.`
+- [ ] **TEMP.247** - JP: やぁ～っぱり (stretched) - Problem: the stretch was dropped.
+- [ ] Current: `Just like I\nthought, heh heh...\nkids are suuuper\nweeeak♪`
+- [ ] Suggested: `Juuust like I\nthought, heh heh...\nkids are suuuper\nweeeak♪`
+- [ ] **TEMP.257** - JP: ぶ、ぶっ殺してやったぁぁぁ - Problem: the stutter sits on an added "W-well" instead of the verb.
+- [ ] Current: `Acting all smug,\nhuh? W-well, I\nkilled ya deaaad!!`
+- [ ] Suggested: `Actin' all smug,\nhuh? I k-k-killed\nya deaaad!!`
+- [ ] Notes:
+- [ ] **Voices:**
+- [ ] Washizuka (215-241) stays military-formal throughout: no contractions, the Shinsengumi Code, "You are purged.", "Begone".
+- [ ] Kojiroh (441-464) stays formal and melancholic, with trailing repetitions and long "..." silences. There are no feminine markers, so nothing gives the Kaori reveal away early.
+- [ ] Shikyoh keeps his giggles, stutters and ♪ throughout.
+- [ ] **Shared terms** are used the same way for both Shinsengumi: "foreign girl", "Sword Saint", "disturbance", "covert operation/mission", "spy" and the motto.
+- [ ] **TEMP.236:** dropping the JP [8447] code is correct (it is a blank filler cell, per `docs/re/text.md` and the translator brief).
+- [ ] **TEMP.321**
+- [ ] JP: 今宵の無影脚は一味ちがうぞ‼ ("tonight's Shadowless Kick is something else")
+- [ ] Problem: "has a special flavor" translates 一味ちがう word for word and reads oddly. Lee's move shouts should be hammy boasts.
+- [ ] Current EN: `Tonight's\nShadowless Kick has\na special flavor!!`
+- [ ] Suggested EN: `Tonight's\nShadowless Kick is\na cut above!!`
+- [ ] **TEMP.318** (Lee's mirror match)
+- [ ] JP: 私の名を語る(騙る)など許せん‼ ("passing yourself off under my name")
+- [ ] Problem: "Using my name?" is flat and misses the "impostor" sense. Zantetsu's matching line (TEMP.349) does say "falsely claim".
+- [ ] Current EN: `Using my name?\nI cannot allow it!!`
+- [ ] Suggested EN: `Impersonating me?\nI cannot allow it!!`
+- [ ] **TEMP.272**
+- [ ] JP: いい目してるねぇ (praise for the opponent's look and spirit)
+- [ ] Problem: "good eyes" reads as praise for eyesight.
+- [ ] Current EN: `Heh heh, you've\ngot good eyes\nthere, pal.`
+- [ ] Suggested EN: `Heh heh, you've\ngot a good look in\nyour eye, pal.`
+- [ ] **TEMP.280**
+- [ ] JP: 思うこと、かなわねばこそ浮き世なれ (a proverb: the world is fleeting and full of sorrow because wishes don't come true)
+- [ ] Problem: "life's a floating world" is the textbook gloss of 浮き世 and is unclear to a player. Amano's wry, worldly point is lost.
+- [ ] Current EN: `It's 'cause wishes\ndon't come true\nthat life's a\nfloating world...\nor so they say.`
+- [ ] Suggested EN: `It's 'cause wishes\ndon't come true\nthat this world's\nso fleeting...\nor so they say.`
+- [ ] Voice notes, no change needed:
+- [ ] **Amano (265-300)** sounds the same throughout. He keeps "pal", "ya", "ain't", "Kaaah!", "Heh heh" and the sake jokes. The stretched words land ("goood", "numbeeer", "Nooot"), and the run of "went all out" lines (286-289) varies well by opponent.
+- [ ] **Lee (301-332)** stays a courteous preacher throughout ("my friend", "Repent this instant!!", "flame of justice"). The parody line (328) matches the style reference, and the mirror line (332) has the right hammy "Behold!!".
+- [ ] **Zantetsu (333-355)** keeps to short aphorisms and avoids "I". The paired lines work: "The weak must leave." / "The loser must die." / "...Must die!!".
+- [ ] **Reveals:** no line gives away a reveal early. TEMP.282 ("I ain't into men") is already in the JP.
+- [ ] **TEMP.471** - ちかい︙︙︙︙ / 奴︙︙︙が︙︙‼ - The puppet set should be Shigen's words with longer pauses, but this line drops the pause before "!!". TEMP.362 has "close...!!".
+- [ ] Current: `Close......\nhe is...... close!!`
+- [ ] Suggested: `Close......\nhe is......\nclose......!!`
+- [ ] **TEMP.365 / TEMP.474** - むう︙ - The same grunt is written "Mmh..." here but "Hmm...?" in TEMP.368 / 477 (むう︙？).
+- [ ] Current: `Mmh...` / `Mmh......`
+- [ ] Suggested: `Hmm...` / `Hmm......`
+- [ ] **TEMP.367 / TEMP.476 / TEMP.395** - 「青龍」の力 - The quote marks close after the possessive ("Seiryu's"), which reads oddly. Better to quote only the name.
+- [ ] TEMP.367 current: `"Seiryu's"...\npower... is it?`. Suggested: `The power...\nof "Seiryu"...\nis it?`
+- [ ] TEMP.476 current: `"Seiryu's"......\npower...... is it?`. Suggested: `The power......\nof "Seiryu"......\nis it?`
+- [ ] TEMP.395 is optional. Current: `"Seiryu's" power?\n......\nHow it has\nwithered.`. Suggested: `"Seiryu"? Its\npower...\n......has so\nwithered.`
+- [ ] **TEMP.409** - くだらん時間だ - "pointless waste" says the same thing twice and is flat for Kagami's elegant contempt.
+- [ ] Current: `Such a pointless\nwaste of time.`
+- [ ] Suggested: `What a tedious\nwaste of time.`
+- [ ] **TEMP.400** - 救いがたきは けがれたその心 - Accurate but clunky for a one-line taunt.
+- [ ] Current: `What is beyond\nsaving is that\nfoul heart.`
+- [ ] Suggested: `Beyond saving...\nthat foul heart\nof yours.`
+- [ ] **KGM.037** – JP gist: "to try my new power on a former colleague... that too may be amusing" – Problem: the first two lines are clumsy ("On my former colleague, / to savor my new power") and blunt Kagami's polish.
+- [ ] Suggested: `...Very well.\nTo test my new power\n[FF12]on a former colleague...\n\nThat, too, could be amusing.`
+- [ ] **KGM.031** – JP gist: "learn in your own flesh that early cherries fall early" – Problem: after the page break the lowercase "learn its truth" reads like a broken sentence.
+- [ ] Current: `"Early-blooming cherries fall early"\n\n[FF11]\n\n[FF13]learn its truth in your own flesh!!`
+- [ ] Suggested: `"Early-blooming cherries fall early"\n\n[FF11]\n\n[FF13]Learn that truth in your own flesh!!` (36 chars per line)
+- [ ] **KGM.022** – JP gist: 小娘一人に…邪魔されようとは – Problem: the same 邪魔されようとは line is "hinder" in 030 and 040 but "obstruct" here, and "That a single little girl like this / should..." is stiff. Unifying the wording keeps the motif.
+- [ ] Current: `That a single little girl like this\nshould obstruct my aesthetics...\n[FF11]\n\n[FF12]...But playtime is over.`
+- [ ] Suggested: `To think one little girl like this\nwould hinder my aesthetics...\n[FF11]\n\n[FF12]...But playtime is over.`
+- [ ] **KGM.030** – JP gist: たかが一人の人間ごときに – Problem: "a mere single human" is clunky.
+- [ ] **KGM.028** – JP gist: 凶剣は、ふるう相手をえらばずか ("a cursed blade cares not whom it cuts, eh") – Problem: "picks no target" is unclear and loses the wry "eh".
+- [ ] Suggested: `So the cursed blade spares no one...\n\nPerhaps that very madness\nis the true nature of man.` (36 chars)
+- [ ] **KGM.038** – JP gist: その意志は屈せぬとは – Problem: "make your will bow" is awkward. If this is Musashi, whom Kagami raised with Suzaku's power, the defiance lands better as "bend".
+- [ ] Current: `Even the power of Suzaku\ncannot make your will bow...\n[FF11]\n\n[FF12]...Beautiful!!`
+- [ ] Suggested: `Even the power of Suzaku\ncannot bend your will...\n[FF11]\n\n[FF12]...Beautiful!!`
+- [ ] **TEMP.053** – バカヤロ…だから手をひけって言ったろ ("Idiot... that's why I told you to pull out") – The line calls back to TEMP.035 (…この件からは手をひくことだ, EN "stay out of this"), but uses a different verb, so the "I told you" echo is weaker.
+- [ ] Current: `Idiot... That's why\nI told you to back\noff.`
+- [ ] Suggested: `Idiot... That's why\nI told you to stay\nout of it.`
+- [ ] **TEMP.049** – あばよ むこうでお師さんが待っている ("Master waits for you on the other side") – "over there" is vague and loses the afterlife sense of むこう, which softens the threat.
+- [ ] Current: `...So long. Master\nis waiting for you\nover there!!`
+- [ ] Suggested: `...So long. Master's\nwaiting for you on\nthe other side!!`
+- [ ] **TEMP.063** – ふりかかる火の粉はふりはらう、たとえ相手が子供でもな ("I swat away any sparks that fall on me, even from a kid") – Translated literally, the idiom doesn't work in English and the cocky punch goes soft.
+- [ ] Current: `I brush off the\nsparks that fly at\nme, even if they\ncome from a kid!!`
+- [ ] Suggested: `Whoever comes at\nme gets swatted\ndown, even if it's\na kid!!`
+- [ ] **TEMP.045** – 素ぶりからやりなおしてこい ("go back and redo it from practice swings") – "Go back to practice swings" reads awkwardly.
+- [ ] Suggested: `You're hopeless. Go\nback and start over\nwith basic swings!!`
+- [ ] **TEMP.036** – あんたの志は理解できるが ("I understand your ideals, but…") – This pairs with TEMP.008 "I understand your ideals…", likely the same opponent. "Where you're coming from" loses the 志/"ideals" echo between the two Kaedes.
+- [ ] Suggested: `I get your ideals,\nbut they won't get\nyou anywhere.`
+- [ ] **TEMP.042** – なみの奴なら今ので死んでるよ ("an ordinary guy would be dead from that") – "Anyone ordinary" is stiff for the cocky voice.
+- [ ] Current: `Not bad. Anyone\nordinary would be\ndead from that.`
+- [ ] Suggested: `Not bad. Most guys\nwould be dead from\nthat one.`
+- [ ] All suggested lines are at most 20 characters per line, and each keeps the original's number of lines or fewer.
+- [ ] TEMP.064 (whose school "Kasshin Itto-ryu" is) is already tracked in `docs/polish.md`, so I haven't raised it again.
