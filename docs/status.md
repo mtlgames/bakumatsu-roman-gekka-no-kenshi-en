@@ -5,6 +5,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 6. Translate (phase 5 engine spike + marker build passed 2026-12-17: `tools/boxes_check.py`). Last
   build: `python -X utf8 tools/build.py --marker` (every string = its id + filler), smoke ok.
 - **Done:**
+  - Phase 6 (in progress, 2026-12-17): `tools/batches.py` fitted (box widths from each string's header code,
+    `BOXES`; header + centring blanks cut from the JP shown to translators, `jp_body`; g01 copies skipped;
+    `TEMP.json[a:b]` slices in synopsis `scripts:` lines). Glossary seeded with the official Last Blade names.
+    Briefs: `docs/translator-brief.md`, `reviewer-brief.md`, `story-reviewer-brief.md`. Batches b001-b007
+    (776 strings; 14 dots-only lines set by hand, `work/tl/dots.tsv`). `tools/fulltext.py` (one line per string).
+    Graphics: `tools/gfx.py` (TIM <-> indexed PNG; `apply` = build step, PNGs in `gfx/png/` named like
+    `work/tims`, `tests/test_gfx.py`), wired into `tools/build.py` (build/edit is now wiped first).
+    `tools/pieces.py` segments a word-piece sheet into pieces (rect search with --find is too noisy: trace the
+    draw calls instead).
   - Phase 5 (`docs/re/text.md` "Interpreter", "Boxes", "Insertion"): the EXE text interpreter (0x80037E84) fills
     8-px cells; codes with bit 0x8000 draw one 8x16 tile, so English = one tile per letter, 40 per screen line,
     no renderer change (D10). Font `fonts/en8x16.txt` (drawn here, MIT) + `tools/enfont.py` (outline).

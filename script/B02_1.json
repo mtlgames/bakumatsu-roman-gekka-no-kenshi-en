@@ -59,8 +59,8 @@
    "id": "B02_1.006",
    "ptr": "0x160AE",
    "jp": "[FF0D][FF10]……",
-   "en": "",
-   "status": "",
+   "en": "...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -75,8 +75,8 @@
    "id": "B02_1.008",
    "ptr": "0x1612A",
    "jp": "[FF0D][FF10]……",
-   "en": "",
-   "status": "",
+   "en": "...",
+   "status": "done",
    "notes": ""
   }
  ]

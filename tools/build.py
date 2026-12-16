@@ -172,7 +172,10 @@ def main():
     import insert
     unpack()
     qa = dict(q.split("=", 1) for q in a.qa)
+    shutil.rmtree(insert.EDIT, ignore_errors=True)  # no stale overlay from an earlier text or graphics run
     insert.run("marker" if a.marker else "en", {k: v.replace("\\n", "\n") for k, v in qa.items()})
+    import gfx
+    gfx.apply(gfx.SRC, insert.EDIT)  # redrawn graphics text (gfx/png/*.png) over the text build's files
     t1, t2 = build(ROOT / "build", "gekka_en", [insert.EDIT])
     print(f"{t1.relative_to(ROOT)} {sha1(t1)}")
     print(f"{t2.relative_to(ROOT)} {sha1(t2)}")
