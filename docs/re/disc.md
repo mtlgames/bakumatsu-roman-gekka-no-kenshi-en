@@ -2,7 +2,12 @@
 
 Dump: `rom/Bakumatsu Roman - Gekka no Kenshi (Japan).cue` (SLPM-86118), Track 1 MODE2/2352 data + Track 2 audio.
 Unpack: `tools/mkpsxiso/.../dumpsxiso.exe -x work/disc/tree -s work/disc/layout.xml <cue>` (relative `-x`, see
-platform notes). Rebuild with `mkpsxiso -y -o build/... -c build/... work/disc/layout.xml` (identity: phase 3).
+platform notes). `tools/build.py` does it once, repacks both archives (`ovl.py pack`, edit dirs in front of
+`work/ovl`), writes `build/<stem>/layout.xml` with the tree at `work/disc/tree` and the rebuilt files as `source=`
+overrides, runs mkpsxiso and splits its one image at Track 2's INDEX 00 into two track files like the dump.
+Identity (phase 3, `build.py --identity`, `tests/test_identity.py`): both tracks byte-identical; a poisoned
+entry in an edit dir shows up in Track 1. The archives are packed back to back with zero padding, as the
+original is (verified: no gaps, all pads zero, IDX in sector order, no trailing IDX bytes).
 
 ## Files (ISO9660)
 
