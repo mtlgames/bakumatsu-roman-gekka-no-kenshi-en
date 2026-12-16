@@ -1,0 +1,35 @@
+png	op	rect	clear	text	font	size	fill	stroke	align	xscale	jp / note
+TS_019_g00_13_67E48_nkaede	clear	0,0,48,96	0								楓: clear the JP name
+TS_019_g00_13_67E48_nkaede	text	0,30,48,26	-	Kaede	sans-b		14	12:1	cm	0.85	楓 (white, dark outline)
+TS_019_g00_13_67E48_nmoriya	clear	0,0,48,96	0								守矢: clear the JP name
+TS_019_g00_13_67E48_nmoriya	text	0,30,48,26	-	Moriya	sans-b		14	12:1	cm	0.85	守矢 (white, dark outline)
+TS_019_g00_13_67E48_nyuki	clear	0,0,48,96	0								雪: clear the JP name
+TS_019_g00_13_67E48_nyuki	text	0,30,48,26	-	Yuki	sans-b		14	12:1	cm	0.85	雪 (white, dark outline)
+TS_019_g00_13_67E48_nokina	clear	0,0,48,96	0								翁: clear the JP name
+TS_019_g00_13_67E48_nokina	text	0,30,48,26	-	Okina	sans-b		14	12:1	cm	0.85	翁 (white, dark outline)
+TS_019_g00_13_67E48_nakari	clear	0,0,48,96	0								あかり: clear the JP name
+TS_019_g00_13_67E48_nakari	text	0,30,48,26	-	Akari	sans-b		14	12:1	cm	0.85	あかり (white, dark outline)
+TS_019_g00_13_67E48_njuzoh	clear	0,0,48,96	0								十三: clear the JP name
+TS_019_g00_13_67E48_njuzoh	text	0,30,48,26	-	Juzoh	sans-b		14	12:1	cm	0.85	十三 (white, dark outline)
+TS_019_g00_13_67E48_nwashizuka	clear	0,0,48,96	0								鷲塚: clear the JP name
+TS_019_g00_13_67E48_nwashizuka	text	0,30,48,26	-	Washizuka	sans-b		14	12:1	cm	0.7	鷲塚 (white, dark outline)
+TS_019_g00_13_67E48_nshikyoh	clear	0,0,48,96	0								紫鏡: clear the JP name
+TS_019_g00_13_67E48_nshikyoh	text	0,30,48,26	-	Shikyoh	sans-b		14	12:1	cm	0.7	紫鏡 (white, dark outline)
+TS_019_g00_13_67E48_namano	clear	0,0,48,96	0								天野: clear the JP name
+TS_019_g00_13_67E48_namano	text	0,30,48,26	-	Amano	sans-b		14	12:1	cm	0.85	天野 (white, dark outline)
+TS_019_g00_13_67E48_nlee	clear	0,0,48,96	0								李: clear the JP name
+TS_019_g00_13_67E48_nlee	text	0,30,48,26	-	Lee	sans-b		14	12:1	cm	0.85	李 (white, dark outline)
+TS_019_g00_13_67E48_nzantetsu	clear	0,0,48,96	0								斬鉄: clear the JP name
+TS_019_g00_13_67E48_nzantetsu	text	0,30,48,26	-	Zantetsu	sans-b		14	12:1	cm	0.7	斬鉄 (white, dark outline)
+TS_019_g00_13_67E48_nshigen	clear	0,0,48,96	0								示源: clear the JP name
+TS_019_g00_13_67E48_nshigen	text	0,30,48,26	-	Shigen	sans-b		14	12:1	cm	0.85	示源 (white, dark outline)
+TS_019_g00_13_67E48_nmusashi	clear	0,0,48,96	0								武蔵: clear the JP name
+TS_019_g00_13_67E48_nmusashi	text	0,30,48,26	-	Musashi	sans-b		14	12:1	cm	0.7	武蔵 (white, dark outline)
+TS_019_g00_13_67E48_nkagami	clear	0,0,48,96	0								嘉神: clear the JP name
+TS_019_g00_13_67E48_nkagami	text	0,30,48,26	-	Kagami	sans-b		14	12:1	cm	0.85	嘉神 (white, dark outline)
+TS_019_g00_13_67E48_nakatanuki	clear	0,0,48,96	0								あか狸: clear the JP name
+TS_019_g00_13_67E48_nakatanuki	text	0,20,48,44	-	Aka-\nTanuki	sans-b		14	12:1	cm	0.85	あか狸 (white, dark outline)
+TS_019_g00_13_67E48_nkojiroh	clear	0,0,48,128	0								小次郎: clear the JP name
+TS_019_g00_13_67E48_nkojiroh	text	0,30,48,26	-	Kojiroh	sans-b		14	12:1	cm	0.7	小次郎 (white, dark outline)
+TS_019_g00_13_67E48_npuppet	clear	0,0,48,96	0								木偶: clear the JP name
+TS_019_g00_13_67E48_npuppet	text	0,30,48,26	-	Puppet	sans-b		14	12:1	cm	0.85	木偶 (white, dark outline)

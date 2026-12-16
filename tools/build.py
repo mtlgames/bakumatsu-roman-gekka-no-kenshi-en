@@ -176,6 +176,8 @@ def main():
     insert.run("marker" if a.marker else "en", {k: v.replace("\\n", "\n") for k, v in qa.items()})
     import gfx
     gfx.apply(gfx.SRC, insert.EDIT)  # redrawn graphics text (gfx/png/*.png) over the text build's files
+    import gtile
+    gtile.apply(insert.EDIT)  # redrawn tile-set images (gfx/out/*/TS_*.png, gfx/gtiles.tsv): PSEL style panel..
     import menurec
     menurec.apply(insert.EDIT)  # word-piece records re-pointed at the English pieces (gfx/menurec.tsv)
     import mcmsg

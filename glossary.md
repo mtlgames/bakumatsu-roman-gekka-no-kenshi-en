@@ -61,6 +61,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 新撰組 / 新選組 | Shinsengumi | | | |
 | 剣聖 | Sword Saint | | | |
 | 万年桜 | Eternal Cherry Tree | | | |
+| 剣質選択 | Choose Style | | player-select header; 力 / 技 styles = Power / Speed (emblems kept, D15) | |
+| 潜在奥義 | Hidden Arts | | Power style's super moves | |
+| 乱舞奥義 | Frenzy Arts | | Speed style's combo supers | |
 | 局中法度 | Shinsengumi Code | | | |
 | 壬生狼 | Wolves of Mibu | | the Shinsengumi's nickname | |
 | 修羅 | Shura | | "a fiend of Shura", "Shura's path" | |

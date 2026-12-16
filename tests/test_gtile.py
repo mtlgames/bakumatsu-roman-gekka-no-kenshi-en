@@ -36,6 +36,21 @@ class TestGtile(unittest.TestCase):
             if any(t):
                 self.assertEqual(gtile.huff(gtile.huff_encode(t) + bytes(4), 0, 128), t, i)
 
+    def test_grid_records(self):
+        # 楓 (mode 1 mask) and 紫鏡 (mode 2 codes with two jumps to shared tiles), traced in session 5
+        g = gtile.grid_parse(self.buf, 0x67D57)
+        self.assertEqual((g["mode"], g["cols"], g["rows"]), (1, 3, 6))
+        self.assertEqual(g["slots"], [0, 162, 163, 164, 0, 0, 0, 165, 166, 167, 168, 0, 0, 169, 170, 171, 0, 0])
+        s = gtile.grid_parse(self.buf, 0x67DAB)["slots"]
+        self.assertEqual((s[5], s[6], s[7], s[12], s[13]), (248, 265, 266, 183, 271))
+        for off in (0x67D57, 0x67DAB):  # rewrite: the filled slots take start+1.. in order
+            filled = [k % 3 == 1 for k in range(18)]
+            nb = gtile.grid_write(self.buf, off, filled)
+            g2 = gtile.grid_parse(nb, off)
+            st = g2["start"]
+            self.assertEqual(g2["slots"], [st + 1 + k // 3 if f else 0 for k, f in enumerate(filled)])
+            self.assertEqual(len(nb), len(self.buf))
+
 
 if __name__ == "__main__":
     unittest.main()

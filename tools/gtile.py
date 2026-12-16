@@ -301,9 +301,318 @@ def tile_rows(tile):
     return [[(tile[r * 8 + c // 2] >> (4 * (c & 1))) & 15 for c in range(16)] for r in range(16)]
 
 
+def vram_map(lines):
+    """From one run's log with tilewatch.lua + loadwatch.lua lines interleaved, map each uploaded 16x16 VRAM block to
+    the tile decoded into its source: {(x_halfwords, y): (set_ram, index)}. A strip upload `rect X,Y 4xH src=S`
+    holds H/16 tiles, tile k at S + 128k (the last decode into that address before the upload)."""
+    import re
+    last = {}
+    out = {}
+    for ln in lines:
+        m = re.search(r"a0=([0-9A-F]{8}) a1=([0-9A-F]{8}) a2=(\d+)", ln)
+        if m:
+            last[int(m.group(1), 16)] = (int(m.group(2), 16), int(m.group(3)))
+            continue
+        m = re.search(r"rect (\d+),(\d+) (\d+)x(\d+) src=([0-9A-F]{8})", ln)
+        if m:
+            x, y, w, h = (int(m.group(i)) for i in (1, 2, 3, 4))
+            s = int(m.group(5), 16)
+            if w != 4 or h % 16:
+                continue
+            for k in range(h // 16):
+                t = last.get(s + 128 * k)
+                if t:
+                    out[(x, y + 16 * k)] = t
+    return out
+
+
+SPECS = os.path.join(ROOT, "gfx", "gtiles.tsv")
+OVL = os.path.join(ROOT, "work", "ovl", "GKK")
+COPIES = {"019_g00_13": ["019_g00_13", "117_g01_13"]}  # PSEL overlay and its identical copy: patch both
+
+
+def specs():
+    """gfx/gtiles.tsv rows: {name: (layout, clut hex words, note)}. A name is TS_<file stem>_<set hex>_<label>; the
+    layout is `cols<N>:<t>,<t>..` (columns of N tiles top-down, tile t, t+1.. each), `row:<t>,<t>..` (one row of
+    tiles) or `rowv:<t>,..` (one row, each tile drawn flipped vertically by the game: the image shows it upright)."""
+    out = {}
+    if not os.path.exists(SPECS):
+        return out
+    for n, ln in enumerate(open(SPECS, encoding="utf-8")):
+        c = ln.rstrip("\r\n").split("\t")
+        if n == 0 or not ln.strip() or ln.startswith("#"):
+            continue
+        out[c[0]] = (c[1], c[2], c[3] if len(c) > 3 else "")
+    return out
+
+
+def where(name):
+    """(file stem, set offset) of a TS_ name."""
+    p = name.split("_")
+    return "_".join(p[1:4]), int(p[4], 16)
+
+
+def cells(layout, buf=None):
+    """[(x, y, tile index, flip)] in image pixels for a layout string; and the image size. `grid:<record hex>` is a
+    tile-grid record (grid_parse) in buf: its slots, blank ones with tile 0."""
+    kind, lst = layout.split(":")
+    if kind == "grid":
+        g = grid_parse(buf, int(lst, 16))
+        return ([(16 * (k // g["rows"]), 16 * (k % g["rows"]), t, False) for k, t in enumerate(g["slots"])],
+                (16 * g["cols"], 16 * g["rows"]))
+    ts = [int(v) for v in lst.split(",")]
+    out = []
+    if kind.startswith("cols"):
+        n = int(kind[4:])
+        for c, t in enumerate(ts):
+            out += [(16 * c, 16 * r, t + r, False) for r in range(n)]
+        return out, (16 * len(ts), 16 * n)
+    flip = kind == "rowv"
+    return [(16 * c, 0, t, flip) for c, t in enumerate(ts)], (16 * len(ts), 16)
+
+
+def clut_rgb(words):
+    """16 RGB555 hex words -> 16 (r, g, b)."""
+    out = []
+    for w in words.split():
+        v = int(w, 16)
+        out.append(((v & 31) * 255 // 31, ((v >> 5) & 31) * 255 // 31, ((v >> 10) & 31) * 255 // 31))
+    return out + [(0, 0, 0)] * (16 - len(out))
+
+
+def image(name):
+    """(indices HxW uint8 array, 16x3 palette array) of a TS_ image, from the original overlay."""
+    import numpy as np
+    layout, clut, _ = specs()[name]
+    stem, base = where(name)
+    buf = open(os.path.join(OVL, stem + ".bin"), "rb").read()
+    cl, (w, h) = cells(layout, buf)
+    idx = np.zeros((h, w), np.uint8)
+    for x, y, t, flip in cl:
+        if layout.startswith("grid:") and not t:
+            continue  # blank slot
+        rows = tile_rows(decode_tile(buf, base, t))
+        if flip:
+            rows = rows[::-1]
+        idx[y:y + 16, x:x + 16] = rows
+    return idx, np.array(clut_rgb(clut), np.uint8)
+
+
+def grid_alloc(sp, stem, base, buf, jobs):
+    """Tiles for redrawn grid records: jobs [(record offset, tiles needed)] -> {offset: [k consecutive indices]}.
+    A record may take a tile it references itself when every grid record of this tile set that references it
+    (all listed in gfx/gtiles.tsv) is being redrawn too, and no earlier job took it. Raises if a record finds no
+    run of k such tiles."""
+    use = {}
+    for nm, (lay, _, _) in sp.items():
+        if lay.startswith("grid:") and where(nm) == (stem, base):
+            o = int(lay.split(":")[1], 16)
+            for t in grid_parse(buf, o)["slots"]:
+                if t:
+                    use.setdefault(t, set()).add(o)
+    redrawn = {off for off, _ in jobs}
+    taken = set()
+    out = {}
+    for off, k in jobs:
+        pool = sorted({t for t in grid_parse(buf, off)["slots"] if t and use[t] <= redrawn} - taken)
+        runs = [pool[i:i + k] for i in range(len(pool) - k + 1) if pool[i + k - 1] - pool[i] == k - 1]
+        if k and not runs:
+            raise SystemExit(f"gtile: grid {off:#x} needs {k} tiles in a row; it may use {len(pool)}: {pool}")
+        out[off] = runs[0] if k else []
+        taken |= set(out[off])
+    return out
+
+
+def to_tile(rows):
+    """16 rows of 16 pixel values -> 128 bytes (low nibble first)."""
+    return bytes((rows[r][c] & 15) | (rows[r][c + 1] & 15) << 4 for r in range(16) for c in range(0, 16, 2))
+
+
+def apply(edit, src=None):
+    """Build step: every redrawn TS_ image (gfx/out/<group>/<name>.png) cut back into its tiles and its tile set
+    repacked in place, in the overlay and its copies under edit/GKK. Returns the number of images."""
+    import numpy as np
+    from PIL import Image
+    src = src or os.path.join(ROOT, "gfx", "out")
+    sp = specs()
+    pngs = sorted(os.path.join(dp, f) for dp, _, fs in os.walk(src) for f in fs if f.startswith("TS_") and
+                  f.endswith(".png"))
+    new = {}  # (stem, base) -> {tile: bytes}
+    recs = {}  # stem -> [(record offset, filled slots, first tile)]: grid records to rewrite
+    grids = {}  # (stem, base) -> [(record offset, image, cells)]
+    orig = {}
+    for p in pngs:
+        name = os.path.basename(p)[:-4]
+        if name not in sp:
+            raise SystemExit(f"gtile: {p} has no row in gfx/gtiles.tsv")
+        im = Image.open(p)
+        if im.mode != "P":
+            raise SystemExit(f"gtile: {p} is not an indexed PNG")
+        a = np.array(im)
+        stem, base = where(name)
+        ob = orig.setdefault(stem, open(os.path.join(OVL, stem + ".bin"), "rb").read())
+        cl, (w, h) = cells(sp[name][0], ob)
+        if a.shape != (h, w) or a.max() > 15:
+            raise SystemExit(f"gtile: {p} is {a.shape[1]}x{a.shape[0]} (max index {a.max()}), want {w}x{h}, 16 colours")
+        tiles = new.setdefault((stem, base), {})
+        if sp[name][0].startswith("grid:"):
+            off = int(sp[name][0].split(":")[1], 16)
+            grids.setdefault((stem, base), []).append((off, a, cl))
+            continue
+        for x, y, t, flip in cl:
+            rows = a[y:y + 16, x:x + 16].tolist()
+            if flip:
+                rows = rows[::-1]
+            if t in tiles and tiles[t] != to_tile(rows):
+                raise SystemExit(f"gtile: tile {t} of {name} also drawn by another image, differently")
+            tiles[t] = to_tile(rows)
+    for (stem, base), jobs in grids.items():
+        ob = orig[stem]
+        runs = grid_alloc(sp, stem, base, ob, [(off, sum(bool(a[y:y + 16, x:x + 16].any()) for x, y, _, _ in cl))
+                                               for off, a, cl in jobs])
+        tiles = new.setdefault((stem, base), {})
+        others = {t for nm, (lay, _, _) in sp.items() if lay.startswith("grid:") and where(nm) == (stem, base)
+                  and int(lay.split(":")[1], 16) not in runs for t in grid_parse(ob, int(lay.split(":")[1], 16))["slots"]}
+        for off, _, _ in jobs:  # tiles only redrawn records used: blank (mode 1, no payload) unless reused below
+            for t in grid_parse(ob, off)["slots"]:
+                if t and t not in others:
+                    tiles[t] = bytes(128)
+        for off, a, cl in jobs:
+            filled = [bool(a[y:y + 16, x:x + 16].any()) for x, y, _, _ in cl]
+            run = runs[off]
+            for k, (x, y, _, _) in enumerate(c for c, f in zip(cl, filled) if f):
+                tiles[run[k]] = to_tile(a[y:y + 16, x:x + 16].tolist())
+            recs.setdefault(stem, []).append((off, filled, run[0] if run else grid_parse(ob, off)["start"] + 1))
+    files = {}
+    for (stem, base), tiles in new.items():
+        for cp in COPIES.get(stem, [stem]):
+            path = os.path.join(edit, "GKK", cp + ".bin")
+            if cp not in files:
+                files[cp] = open(path if os.path.exists(path) else os.path.join(OVL, cp + ".bin"), "rb").read()
+            try:
+                files[cp] = repack(files[cp], base, tiles)
+            except ValueError as e:
+                raise SystemExit(f"gtile: {cp} set {base:X}: {e}")
+    for stem, rs in recs.items():
+        for cp in COPIES.get(stem, [stem]):
+            if cp not in files:
+                path = os.path.join(edit, "GKK", cp + ".bin")
+                files[cp] = open(path if os.path.exists(path) else os.path.join(OVL, cp + ".bin"), "rb").read()
+            for off, filled, first in rs:
+                d = grid_write(files[cp], off, filled)
+                d = bytearray(d)
+                struct.pack_into("<H", d, grid_parse(d, off)["data"], first - 1)
+                files[cp] = bytes(d)
+    for cp, d in files.items():
+        os.makedirs(os.path.join(edit, "GKK"), exist_ok=True)
+        with open(os.path.join(edit, "GKK", cp + ".bin"), "wb") as f:
+            f.write(d)
+    print(f"gtile: {len(pngs)} images into {len(files)} files")
+    return len(pngs)
+
+
+def grid_parse(buf, off):
+    """A tile-grid record (EXE 0x80020B.. layout walker): at off `mode cols rows 00 15`, then at the next even
+    offset `u16 start` and the slot codes, column-major (rows slots per column, one 16x16 tile each):
+      mode 1: a bit per slot, MSB first: 1 = the next tile (start+1, +2..), 0 = blank;
+      mode 2: 2 bits per slot from start+2 (list of u16 at start+2+2*((cols*rows+7)//8)): 01/11 = the next tile,
+              10 = jump to the next u16 of the list (and count on from it), 00 = blank.
+    Returns dict(mode, cols, rows, data (offset of start), start, slots [tile index or 0], nlist)."""
+    mode, cols, rows = buf[off], buf[off + 1], buf[off + 2]
+    if mode not in (1, 2) or buf[off + 3] != 0 or buf[off + 4] != 0x15:
+        raise ValueError(f"no grid record at {off:#x}")
+    p = off + 5 + ((off + 5) & 1)
+    n = cols * rows
+    s3 = struct.unpack_from("<H", buf, p)[0]
+    slots = []
+    if mode == 1:
+        bits = int.from_bytes(buf[p + 2:p + 2 + (n + 7) // 8], "big")
+        nb = 8 * ((n + 7) // 8)
+        for k in range(n):
+            if bits >> (nb - 1 - k) & 1:
+                s3 += 1
+                slots.append(s3)
+            else:
+                slots.append(0)
+        return dict(mode=1, cols=cols, rows=rows, data=p, start=struct.unpack_from("<H", buf, p)[0], slots=slots,
+                    nlist=0)
+    code_len = 2 * (n // 8) + (2 if n % 8 else 0)  # bytes of codes the walker skips (EXE 0x80020C18)
+    lst = p + 2 + code_len
+    li = 0
+    for k in range(n):
+        c = (buf[p + 2 + k // 4] >> (6 - 2 * (k % 4))) & 3
+        if c & 1:
+            s3 += 1
+            slots.append(s3)
+        elif c == 2:
+            s3 = struct.unpack_from("<H", buf, lst + 2 * li)[0]
+            li += 1
+            slots.append(s3)
+        else:
+            slots.append(0)
+    return dict(mode=2, cols=cols, rows=rows, data=p, start=struct.unpack_from("<H", buf, p)[0], slots=slots,
+                nlist=li)
+
+
+def grid_write(buf, off, filled):
+    """Rewrite a grid record so that the slots in `filled` (bool per slot, column-major) take tiles start+1,
+    start+2.. in order and the rest are blank. Mode 2 uses codes 01/00 only (its jump list stays, unread)."""
+    g = grid_parse(buf, off)
+    buf = bytearray(buf)
+    p, n = g["data"], g["cols"] * g["rows"]
+    if g["mode"] == 1:
+        nb = 8 * ((n + 7) // 8)
+        v = sum(1 << (nb - 1 - k) for k, f in enumerate(filled) if f)
+        buf[p + 2:p + 2 + nb // 8] = v.to_bytes(nb // 8, "big")
+    else:
+        for k in range(n):
+            b = p + 2 + k // 4
+            sh = 6 - 2 * (k % 4)
+            buf[b] = (buf[b] & ~(3 << sh) & 0xFF) | ((1 if filled[k] else 0) << sh)
+    return bytes(buf)
+
+
+def read_map(path):
+    """Rows of a `map` TSV: (x, y, set offset, index)."""
+    rows = []
+    for ln in open(path, encoding="utf-8"):
+        if ln.startswith("#") or not ln.strip():
+            continue
+        x, y, s, i = ln.rstrip("\n").split("\t")[:4]
+        rows.append((int(x), int(y), int(s, 16), int(i)))
+    return rows
+
+
 def main():
     a = sys.argv[1:]
-    if a and a[0] == "png":
+    if a and a[0] == "map":
+        # gtile.py map LOG [--base RAM] : TSV x y set index (x in VRAM halfwords; --base gives set offsets in a file)
+        base = int(a[a.index("--base") + 1], 16) if "--base" in a else 0
+        m = vram_map(open(a[1], encoding="utf-8", errors="replace").read().splitlines())
+        print("# x\ty\tset\tindex")
+        for (x, y), (s, i) in sorted(m.items(), key=lambda kv: (kv[0][1] // 256, kv[0][0], kv[0][1])):
+            print(f"{x}\t{y}\t{s - base:X}\t{i}")
+    elif a and a[0] == "clut":
+        # gtile.py clut VRAM.bin X,Y : the 16 RGB555 words of a CLUT in a 1024x512 VRAM dump (for gfx/gtiles.tsv)
+        v = open(a[1], "rb").read()
+        x, y = (int(t) for t in a[2].split(","))
+        print(" ".join(f"{struct.unpack_from('<H', v, 2 * (y * 1024 + x + i))[0]:04X}" for i in range(16)))
+    elif a and a[0] == "page":
+        # gtile.py page MAP.tsv FILE PX PY OUT.png : rebuild a 256x256 4bpp texture page (PX in halfwords) from the
+        # mapped tiles (set offsets in MAP are file offsets in FILE); grey, unmapped blocks dark.
+        from PIL import Image
+        buf = open(a[2], "rb").read()
+        px, py = int(a[3]), int(a[4])
+        im = Image.new("L", (256, 256), 20)
+        for x, y, s, i in read_map(a[1]):
+            if px <= x < px + 64 and py <= y < py + 256:
+                t = tile_rows(decode_tile(buf, s, i))
+                for r in range(16):
+                    for c in range(16):
+                        im.putpixel(((x - px) * 4 + c, y - py + r), t[r][c] * 17)
+        im.save(a[5])
+        print(a[5])
+    elif a and a[0] == "png":
         from PIL import Image
         buf = open(a[1], "rb").read()
         base, count = int(a[2], 16), int(a[3])

@@ -11,7 +11,9 @@ gfx/GROUP.tsv, tab-separated, a header line, then one row per operation, applied
 - png:  the TIM's work/tims name without .png (`GAL_193_g01_C0_010400`), optional `_p<N>` = CLUT row.
 - op:   `text` (clear the rect, then draw), `clear` (fill the rect with index `clear`), `copy` (copy the rect from
         the source position given in `text` as `sx,sy`: restore background pattern or art over a cleared area),
-        `pix` (like text, but with the game's 8x16 pixel font tools/enfont.py: crisp at small sizes; size ignored).
+        `pix` (like text, but with the game's 8x16 pixel font tools/enfont.py: crisp at small sizes; size ignored),
+        `checker` (fill the rect with a dither: text `a,b` = index a where x+y is even, b where odd).
+- png may also be a tile-set image `TS_<file>_<set>_<label>` (gfx/gtiles.tsv, tools/gtile.py; built by gtile.apply).
 - rect: x,y,w,h in TIM pixels.  clear: palette index to fill first, or `-` (draw over what is there).
 - text: `\\n` = line break.  font: a typeset.py style (sans, sans-b, serif, serif-b, comic, comic-b, impact) or a
         fonts/ file.  size: px, empty = largest that fits.  fill: palette index of the letters.
@@ -45,7 +47,12 @@ COLS = ["png", "op", "rect", "clear", "text", "font", "size", "fill", "stroke", 
 
 
 def load(name):
-    """(indexed array, RGB palette array, bpp) of a work/tims name, read from work/ovl (the original)."""
+    """(indexed array, RGB palette array, bpp) of a work/tims name, read from work/ovl (the original); a TS_ name is
+    a tile-set image (gfx/gtiles.tsv, tools/gtile.py)."""
+    if name.startswith("TS_"):
+        import gtile
+        idx, pal = gtile.image(name)
+        return idx, pal, 4
     arc, fn, off, pal = gfx.locate(name)
     t = tim.parse(gfx.read_file(arc, fn, ""), off)
     if not t:
@@ -165,6 +172,10 @@ def build(group, only=None):
             elif r["op"] == "copy":
                 sx, sy = (int(v) for v in r["text"].split(","))
                 idx[y:y + h, x:x + w] = jp[sy:sy + h, sx:sx + w]
+            elif r["op"] == "checker":  # text = "a,b": index a where (x + y) is even, b where odd (image coords)
+                a, b = (int(v) for v in r["text"].split(","))
+                yy, xx = np.mgrid[y:y + h, x:x + w]
+                idx[y:y + h, x:x + w] = np.where((xx + yy) % 2 == 0, a, b)
             elif r["op"] != "clear":
                 raise SystemExit(f"line {r['line']}: op {r['op']!r}")
         out = os.path.join(ROOT, "gfx", "out", group, name + ".png")
