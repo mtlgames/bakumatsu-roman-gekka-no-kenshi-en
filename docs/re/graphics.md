@@ -110,6 +110,40 @@ or composed by the GPU from parts. Next: dump every frame 430-460 and look for G
 (draw offset), or watch DMA2 (0x1F8010A0) with `--debugger` for the source buffer. `tools/primsat.py RAM X,Y` lists
 the primitives covering a screen point.
 
+### Compressed tile sets (session 4): G8 style panel, G14 big name, likely G12 VS banners
+
+Solved: the player-select art is **not** decoded through the scratchpad from an unknown format. It is a tile codec
+in the EXE: `0x80020FD4` decodes one 16x16 4bpp tile (128 bytes) from a tile set (a1 = set base, a2 = tile index,
+t2 = tables, EXE file 0x57D20 = RAM 0x80067528, copied to the scratchpad 0x1F8001C0) into a ring buffer
+0x8008A5F0..0x800925F0; LoadImage (DMA start at EXE `0x8005FF88`, s1 = RECT*, s2 = source) then uploads it as
+16-px-wide strips (4 units x 256 or x 112). Format and codec: `tools/gtile.py` (decode, encode, in-place `repack`;
+`tests/test_gtile.py`): u32 entry per tile = mode << 20 | count << 24 | offset; modes 0 delta-Huffman, 1 blank,
+2 mask + Huffman words, 3 copy tile + Huffman masked words, 4 raw, 5 mask + raw words, 6 copy tile + raw words.
+The Huffman lookup is a 6-bit window that is **not** a prefix code (each code fixes the next 6-len bits): the
+encoder's DP carries those pending bits; it matches the original sizes to ~0.3 byte a tile. Sets are packed
+back to back with layout data after them, so a redraw must fit in the set's own bytes (`repack` raises if not).
+
+Sets found (all in PSEL `019_g00_13.bin`, file 0 = RAM 0x800DAB18; `117_g01_13.bin` is an identical copy, patch
+both): **0x1314** (411 tiles: portraits and the big name, uploaded to page 768,256 when the cursor moves, ~f518 from
+`title_menu` + circle), **0x67E48** (416 tiles: also on page 768,256), **0x72558** (613 tiles: font A-Z/0-9,
+style panels: 力/技 emblems, the description lines (宿在奥義で 一撃必殺!! etc.) at page 832,0 u 80-128, 剣質選択 at
+832,0 v 239-255; uploaded at ~f428-439 after Story is picked). The description strips are drawn as 16x48 quads
+(`tools/primsat.py` on `work/qa/s4/style_dump/ram_18.bin`).
+
+Recon tools (session 4): `tools/lua/loadwatch.lua` (every VRAM upload: rect, source, caller; `LW_RECT` filter,
+`LW_DUMP` RAM dumps), `tools/lua/tilewatch.lua` (every tile decode: dest, set, index; `TW_DUMP` dumps RAM per
+set), `tools/lua/dmawatch.lua` (raw GPU DMA register writes), `tools/stripfind.py` (find a narrow VRAM strip as a
+contiguous block). All need `--debugger`; from `work/qa/s4/en/title_menu.sstate` with route
+`20 -;4 circle;520 -` they cover the whole PSEL load in ~4 minutes.
+
+Next (redraw path): (1) map VRAM -> tile index: for each upload rect (loadwatch) with source S, tile k of the strip is
+the last decode (tilewatch) into a0 = S + 128k before the upload; write that map as a tool (`gtile.py map LOG`).
+(2) draw the English image for each Japanese region (descriptions: two lines in ~128x30, 剣質選択 -> "Choose Style",
+big names -> romanized names per glossary), cut it into the mapped tiles with the region's palette indices (CLUT
+48,458 for descriptions), (3) build step `gtile.py apply` = `repack` for 019 and 117, (4) trace the VS screen's
+overlay the same way (banners at page 768,256 u 8-40 / 88-120, CLUT 48,482) and the battle overlays for G13.
+G8's other item, `215_g04_F8` 0x13D44 (対戦, 56x24 orange TIM at 768,0), is a plain TIM: redraw with `gfxtext.py`.
+
 Still to visit with the debug tool (phase 2) and list here: story-mode story/intro screens, continue, game over,
 ranking (`RANK` overlay), name entry if any, ending credits (`END`/`VSTF`), sudden-death and short-mode banners,
 the memory-card screens (MCRD), pause menu, and every `STR` movie (check for burned-in Japanese).

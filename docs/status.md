@@ -6,6 +6,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Check: `python -X utf8 tools/phase6_check.py` (lint + story manifest + every survey row in `gfx/rows.tsv`);
   today it fails only on the graphics rows (14/21 settled; left: G3 G5 G8 G9 G12 G13 G14, all GKK). Last build: `python -X utf8 tools/build.py`,
   Track 1 sha1 1deeca5e71c0835a5d1679e3df5c04c3f965d019, smoke ok.
+- **Session 4 (2026-12-17) did** (`docs/re/graphics.md` "Compressed tile sets"): cracked the player-select art
+  format. G8's style panel (剣質選択, description lines), G14's big name and very likely G12's VS banners are 16x16
+  tiles from compressed tile sets decoded by the EXE (0x80020FD4). `tools/gtile.py` decodes, encodes (the original
+  sizes to ~0.3 byte a tile) and repacks a set in place; `tests/test_gtile.py`. New debugger probes
+  `tools/lua/loadwatch.lua` (VRAM uploads), `tilewatch.lua` (tile decodes), `dmawatch.lua`; `tools/stripfind.py`.
+  Current EN shots of the remaining rows: `work/qa/s4/sheet.png` (cmdlist, VS, PSEL, fight), `work/qa/s4/style.png`
+  (style panel).
+- **Resume here (phase 6 graphics, in order):** (1) `gtile.py map` (VRAM rect -> tile index, from loadwatch +
+  tilewatch logs), (2) English art for the 019 sets + build step `gtile.py apply` on 019 and 117 (G8 panel, G14
+  names), (3) 対戦 TIM 0x13D44 via gfxtext (G8), (4) VS overlay sets (G12), (5) G13 round lettering and the 力/技
+  HUD emblems, (6) G9/G5 move names, (7) G3 leftover cells. Steps in graphics.md "Compressed tile sets" -> Next.
 - **Session 3 (2026-12-17) did** (`docs/re/graphics.md` "Battle word records", "Memory-card messages"): title menu
   verified English (G2 done: 212 records + g3pieces); pause menu, training menu, reset prompt, command-list title and
   Options > Button Setup in English (EXE records 0xB450.., `gfx/g3battle.tsv`, menurec.py patches the EXE); every
