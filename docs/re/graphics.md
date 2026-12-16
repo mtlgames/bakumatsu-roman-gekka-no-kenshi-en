@@ -77,6 +77,39 @@ here) and **0x12118** (256x256, VRAM 960,0, CLUT 128,448: memory-card message fr
 order: セーブ ロード エラー フォーマット / しています しますか? / ..). Both need each screen's sprite list
 (`gpuprims.py` on a RAM dump of the screen) to learn which fragments form which message before an English layout.
 
+### Battle word records in the EXE (2026-12-17, session 3)
+
+`SLPM_861.18` 0xB450-0xB654 holds 59 more records in the same `10 F (u v w X)* FF` format, 4th byte 0x20 (battle
+sheets) or 0x80 (button / digit glyphs: kept). Battle texture page 960,0 holds GKK_096 0x08090 at v 0-63, 0x231E4 at
+v 64-127, 0x25228 at v 128, 0x25A6C at v 144, 0x272B0 at v 192 (`tools/timfind.py` on a VRAM dump). Flag 0x3F =
+CLUT 64,511, 0x38 = 64,504. The records draw the pause menu, training menu (Opponent: Stand/Crouch/Jump/Guard/Low
+Guard/Attack/Low Attack; Gauge: Normal/Always Max), the reset prompt, Yes/No, the command-list title and the button
+names; **Options > Button Setup draws the same records** (same rects, pieces side by side). Done: `gfx/g3battle.tsv`
+(free rows of both sheets), records re-pointed in `gfx/menurec.tsv` (menurec.py now patches the EXE; `255,0,1` =
+1-px blank filler piece). Cells no record uses stay Japanese in place because something code-built may draw them:
+0x08090 プレイヤー ゲム (v 16, u 0-111), 弾き立屈同時 (v 16, u 160-255), 中段攻撃 (v 32, u 0-63), オショ (v 48, u 208-255);
+0x231E4 コンティニュ (v 80, u 112-207), リセット (v 96, u 0-63), セレクトボタンで (v 112, u 112-239). Find their screens
+(continue, training hint, command-list notes?) and redraw in place or re-point.
+
+### Memory-card messages (2026-12-17, session 3)
+
+MCRD (`210_g03_F3.bin`, RAM base 0x800BC174 = file 0) draws 34 messages from descriptors at 0x2C34-0x2DCC (12 bytes:
+u16 x, y, z, n, u32 pointer to n pointers into the fragment table 0x2A08-0x2A8C, 33 slots of `u v w 0` in sheet
+GKK_096 0x12118 on page 832,256, CLUT 64,509). Pieces are drawn side by side from x. PSEL (`215_g04_F8` 0xBD04) holds
+an identical copy of the sheet. Done: sheet redrawn (`gfx/mcmsg.tsv`, both copies), `tools/mcmsg.py` (build step)
+writes 27 English fragments and re-points every message from `gfx/mcmsgs.tsv`, re-centred; verified Save prompt ->
+Checking -> Creating file -> Saving -> Save complete (`work/qa/p6g/mcsave`).
+
+### Player-select name (G14) and VS banners (G12): what is known (session 3)
+
+Both are drawn from page 768,256 (4bpp): PSEL big name at u 88-136, v ~35-70 (CLUT 48,452), VS banners at u 8-40
+(P1) and 88-120 (P2) as 32x112 strips (CLUT 48,482), next to the character's portrait art. Not TIMs, not raw in any
+GKK file, and not in RAM at any 30-frame dump of the PSEL -> VS load (`work/qa/p6g/vsload`: uploaded between frames
+430 and 460 after Kaede is picked from `story_psel`): either decoded through the scratchpad / a short-lived buffer,
+or composed by the GPU from parts. Next: dump every frame 430-460 and look for GPU packets that draw into 768,256
+(draw offset), or watch DMA2 (0x1F8010A0) with `--debugger` for the source buffer. `tools/primsat.py RAM X,Y` lists
+the primitives covering a screen point.
+
 Still to visit with the debug tool (phase 2) and list here: story-mode story/intro screens, continue, game over,
 ranking (`RANK` overlay), name entry if any, ending credits (`END`/`VSTF`), sudden-death and short-mode banners,
 the memory-card screens (MCRD), pause menu, and every `STR` movie (check for burned-in Japanese).

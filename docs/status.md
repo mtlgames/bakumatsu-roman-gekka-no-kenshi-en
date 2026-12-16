@@ -4,8 +4,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 6. Translate - text done and reviewed (every batch + story pass); graphics redraws still to do.
   Check: `python -X utf8 tools/phase6_check.py` (lint + story manifest + every survey row in `gfx/rows.tsv`);
-  today it fails only on the graphics rows (13/21 settled; left: G2 G3 G5 G8 G9 G12 G13 G14, all GKK). Last build: `python -X utf8 tools/build.py`,
-  Track 1 sha1 ecb10c5f143f62f3baa0db291fb5535203147eff, smoke ok.
+  today it fails only on the graphics rows (14/21 settled; left: G3 G5 G8 G9 G12 G13 G14, all GKK). Last build: `python -X utf8 tools/build.py`,
+  Track 1 sha1 1deeca5e71c0835a5d1679e3df5c04c3f965d019, smoke ok.
+- **Session 3 (2026-12-17) did** (`docs/re/graphics.md` "Battle word records", "Memory-card messages"): title menu
+  verified English (G2 done: 212 records + g3pieces); pause menu, training menu, reset prompt, command-list title and
+  Options > Button Setup in English (EXE records 0xB450.., `gfx/g3battle.tsv`, menurec.py patches the EXE); every
+  memory-card message in English (`tools/mcmsg.py` build step, `gfx/mcmsg.tsv` + `gfx/mcmsgs.tsv`). New recon tools:
+  `tools/scrdump.py` (state -> RAM/VRAM dump + sprite list), `tools/timfind.py` (where a TIM sits in VRAM),
+  `tools/primsat.py` (primitives covering a screen point). EN scene states for this work: `work/qa/p6g/en*/`.
+- **Left for phase 6** (what each still shows in Japanese, from EN-build warps `work/qa/p6g/en.png`, `en2.png`):
+  - G3: 0xA0D4 character-name pieces (screen unknown: handicap / VS setup?); code-built cells left in place in
+    0x08090 / 0x231E4 (list in graphics.md "Battle word records": continue screen, training hint, command-list notes?).
+  - G14 player-select big name (楓) and G12 VS banners + 対 emblem: page 768,256, compressed or GPU-composed; trace
+    plan in graphics.md "Player-select name and VS banners". The 剣質選択 (power/speed) step after picking: G8.
+  - G9 + G5 command list: move names (一刀・東風...) are glyph cells from per-character CLST sheets (GKK_068), notes
+    from 0x25A6C / 0x272B0; the strings are not found yet (text.md "Coverage").
+  - G13 round-start / win lettering; the 力 / 技 style emblems in the battle HUD (not yet traced).
 - **Next (phase 6, in order):**
   1. Graphics redraws (`docs/re/graphics.md` "Redraw state"). Done: G4 (orange titles), G3 sheet 0xA0D4 except the
      name pieces; 212's records re-pointed (`gfx/menurec.tsv`, build step `menurec.py apply`). Pipeline:
