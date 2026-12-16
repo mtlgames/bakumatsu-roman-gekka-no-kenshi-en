@@ -51,8 +51,9 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   Japanese word in a comic balloon or caption is an `issue`.
 - Fight sheets: fighters, sparks and stage art change from frame to frame; judge only text, HUD lettering and boxes.
 - The title logo is our English "THE LAST BLADE" lettering (D16); the style emblems are P / S (D18).
-- A strip of garbled glyphs at the top left, on black, for a frame or two while a cutscene loads after the
-  two-line win screen: the original does the same (the old text box redrawn with the next scene's font).
+- A strip of garbled glyphs at the top left, on black or on the white flash before Kagami's cutscene, for a frame
+  or two while a cutscene loads after the two-line win screen: the original does the same (the old text box
+  redrawn with the next scene's font; checked on story_04_kgm in both runs).
 - PLEASE WAIT banners and "Press Start" style lettering in English are redrawn graphics, not bugs.
 - VS screen name plates slide in, flash white and then settle (dark plate, white name, dark outline). A plate that
   is blank, pale or white in one tile is mid-flash, and the EN and JP runs reach the flash a few frames apart: judge
@@ -68,7 +69,16 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - The story save prompt "STAGE 10 / KAGAMI / DATA SAVE OK? / YES / NO" is the original's own English lettering, in
   the original's place (it overlaps the fighter sprite there too).
 - Character Biographies: the name banner has a black plate behind the English name, as the original has behind 楓.
-- A red line in the original ("I... live again...") is red in English too; check colours on the zoomed crop.
+- A red line in the original ("I... live again...", "I... have risen...") is red in English too, and so is the red
+  word "death" in "...is nothing less than... death!!" (both checked on full-size frames): they look pale at
+  sheet scale. Only a zoomed crop that shows them white is an `issue`.
+- Win quotes: on some portraits (Kaede's sword, for one) lines 3-4 start over the weapon art at the panel's left
+  edge. The letters keep their dark outline and stay readable there: `ok` unless a letter is actually hidden.
+  A word in a colour (green "fans" in Amano's quote) copies the original's coloured word.
+- String-viewer sheets (view/...) that show only the Now Loading screen: the viewer missed the page, and the
+  string is shown on a story-run page instead (text coverage counts it there). `ok`.
+- Small dialogue text the zoom still can't resolve: the wording of every string is checked by the story pass and
+  the viewer pages. Judge layout (inside the box, no Japanese, no overflow); `ok` when the layout is right.
 - Known and logged (polish.md, D24): the combo counter's 連 in "2連!" on the fight HUD; the pause menu's "Pause"
   label about one character left of centre. `ok` for these alone.
 - Four Gods orbs keep their 玄 / 龍 / 虎 / 朱 crests, as in the original (D21).
