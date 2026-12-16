@@ -13,8 +13,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def parse_at(d, o, max_pieces=8):
-    """Record at o -> (end, h, flag, [(u, v, w, x)]) or None."""
+def parse_at(d, o, max_pieces=8, any_x=False):
+    """Record at o -> (end, h, flag, [(u, v, w, x)]) or None. any_x: accept a 4th byte on 16-px pieces (the EXE's
+    battle records carry 0x20 = the battle sheets, 0x80 = button/digit glyphs)."""
     if o + 7 > len(d) or d[o] not in (0x10, 0x18):
         return None
     h, f = d[o], d[o + 1]
@@ -25,7 +26,7 @@ def parse_at(d, o, max_pieces=8):
         u, v, w, x = d[p:p + 4]
         if w == 0 and pieces == []:
             return None
-        if u + w > 256 or (h == 0x10 and x != 0):
+        if u + w > 256 or (h == 0x10 and x != 0 and not any_x):
             return None
         pieces.append((u, v, w, x))
         p += 4
@@ -53,13 +54,23 @@ def runs(d, min_run=3):
 
 
 TSV = ROOT / "gfx" / "menurec.tsv"
+EXE = "SLPM_861.18"
+
+
+def edit_path(edit, fn):
+    return Path(edit) / fn if fn == EXE else Path(edit) / "GKK" / fn
+
+
+def orig_path(fn):
+    return ROOT / "work/disc/tree" / fn if fn == EXE else ROOT / "work/ovl/GKK" / fn
 
 
 def apply(edit, tsv=TSV):
     """Build step: rewrite word-piece records from gfx/menurec.tsv (`file<TAB>offset<TAB>u,v,w u,v,w..<TAB>note`).
 
     Each row keeps the original record's piece count (the record length is fixed) and its 4th byte per piece;
-    only u, v, w change. The file is read from edit/GKK when the text build wrote it, else from work/ovl/GKK."""
+    only u, v, w change. The file is read from edit/GKK when the text build wrote it, else from work/ovl/GKK;
+    file SLPM_861.18 is the EXE (edit/SLPM_861.18, else work/disc/tree)."""
     if not tsv.is_file():
         return 0
     files = {}
@@ -69,11 +80,11 @@ def apply(edit, tsv=TSV):
             continue
         fn, off, pieces = line.split("\t")[:3]
         if fn not in files:
-            p = Path(edit) / "GKK" / fn
-            files[fn] = bytearray((p if p.is_file() else ROOT / "work/ovl/GKK" / fn).read_bytes())
+            p = edit_path(edit, fn)
+            files[fn] = bytearray((p if p.is_file() else orig_path(fn)).read_bytes())
         d = files[fn]
         o = int(off, 0)
-        r = parse_at(bytes(d), o)
+        r = parse_at(bytes(d), o, any_x=True)
         new = [tuple(int(v) for v in pc.split(",")) for pc in pieces.split()]
         if not r or len(r[3]) != len(new):
             raise SystemExit(f"menurec.tsv line {ln}: {fn} {off}: no record or not {len(new)} pieces")
@@ -83,7 +94,7 @@ def apply(edit, tsv=TSV):
             d[o + 2 + 4 * i:o + 5 + 4 * i] = bytes((u, v, w))
         n += 1
     for fn, d in files.items():
-        p = Path(edit) / "GKK" / fn
+        p = edit_path(edit, fn)
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_bytes(d)
     print(f"menurec: {n} records rewritten in {len(files)} file(s)")
@@ -112,7 +123,7 @@ def main():
         d = (ROOT / a.file).read_bytes() if not Path(a.file).is_absolute() else Path(a.file).read_bytes()
         o = int(a.offset, 0)
         for _ in range(a.count):
-            r = parse_at(d, o)
+            r = parse_at(d, o, any_x=True)
             if not r:
                 break
             print(f"0x{o:X}\th={r[1]:#x} f={r[2]:#x}\t" + " ".join(f"{u},{v},{w}" + (f"/{x:#x}" if x else "")

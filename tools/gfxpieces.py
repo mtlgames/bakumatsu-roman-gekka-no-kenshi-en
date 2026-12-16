@@ -81,7 +81,10 @@ def build(group):
         rects = []
         for r in (r for r in rows if r["png"] == name):
             x, y, w, h = (int(v) for v in r["rect"].split(","))
-            rects.append(f"{x},{y},{w},{h}")
+            if r["clear"] not in ("", "-") or r["op"] == "copy":
+                # a text row with clear `-` draws over an area an earlier `clear` row emptied: checking its own
+                # rect would flag the old glyphs it cuts through; --new still fails if it inks outside them
+                rects.append(f"{x},{y},{w},{h}")
             if r["clear"] not in ("", "-"):
                 idx[y:y + h, x:x + w] = int(r["clear"])
             if r["op"] == "copy":

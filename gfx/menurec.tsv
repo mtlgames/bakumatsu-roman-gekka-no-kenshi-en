@@ -38,3 +38,38 @@ file	offset	pieces (u,v,w per piece; count fixed by the original record)	note
 212_g04_F5.bin	0xED76	0,24,112	Button Setup
 212_g04_F5.bin	0xED7D	0,48,55 58,24,54	Sound + Setup (piece 2 = "Setup" of the Button Setup row, 5 px word gap)
 212_g04_F5.bin	0xED88	0,96,112	Memory Card
+SLPM_861.18	0xB450	72,48,32 255,0,1 255,0,1	Pause (battle records: sheets GKK_096 0x08090 at page v 0, 0x231E4 at v 64; gfx/g3battle.tsv; 255,0,1 = 1-px blank filler)
+SLPM_861.18	0xB45F	0,0,71	Button Setup (pause menu; also Options > Button Setup)
+SLPM_861.18	0xB466	80,0,69	Command List (pause menu + command list title)
+SLPM_861.18	0xB46D	0,64,70	Back to Title
+SLPM_861.18	0xB474	216,64,26	Back
+SLPM_861.18	0xB47B	0,48,73 255,0,1 255,0,1 255,0,1	Really reset?
+SLPM_861.18	0xB48E	108,48,20 255,0,1	Yes
+SLPM_861.18	0xB499	132,48,14 255,0,1 255,0,1	No
+SLPM_861.18	0xB4A8	166,64,50	Opponent (training: dummy action)
+SLPM_861.18	0xB4AF	64,96,32	Stand
+SLPM_861.18	0xB4B6	96,96,38	Crouch
+SLPM_861.18	0xB4BD	136,96,26	Jump
+SLPM_861.18	0xB4C4	166,96,32	Guard
+SLPM_861.18	0xB4CB	202,96,53 255,0,1	Low Guard (下|防御)
+SLPM_861.18	0xB4D6	0,112,38	Attack
+SLPM_861.18	0xB4DD	40,112,59 255,0,1	Low Attack (下|攻撃)
+SLPM_861.18	0xB4E8	208,80,32 255,0,1 255,0,1	Gauge
+SLPM_861.18	0xB4F7	60,80,36	Normal
+SLPM_861.18	0xB4FE	0,80,57	Always Max
+SLPM_861.18	0xB505	70,64,95	Change Character
+SLPM_861.18	0xB50C	160,0,74	Are you sure?
+SLPM_861.18	0xB513	64,32,57 255,0,1	Weak Slash (Options > Button Setup and the pause Button Setup)
+SLPM_861.18	0xB51E	124,32,69	Strong Slash
+SLPM_861.18	0xB525	192,32,24 255,0,1	Kick
+SLPM_861.18	0xB530	220,32,30	Repel
+SLPM_861.18	0xB537	112,16,42 112,192,16	Special 1 (piece 2 = the digit glyph, unchanged)
+SLPM_861.18	0xB542	112,16,42 128,192,16	Special 2
+SLPM_861.18	0xB54D	112,16,42 144,192,16	Special 3
+SLPM_861.18	0xB558	112,16,42 160,192,16	Special 4
+SLPM_861.18	0xB563	112,16,42 176,192,16	Special 5
+SLPM_861.18	0xB56E	112,16,42 192,192,16	Special 6
+SLPM_861.18	0xB579	112,16,42 208,192,16	Special 7
+SLPM_861.18	0xB584	112,16,42 224,192,16	Special 8
+SLPM_861.18	0xB58F	112,16,42 240,192,16	Special 9
+SLPM_861.18	0xB59A	112,16,42 112,192,16 96,192,16	Special 10
