@@ -236,6 +236,21 @@ strings to point at them; notes inside command strings (rows 1-7) the same way.
   game: `work/qa/shots/g1_title_en.png`, `g1_title_menu_en.png`. Return to the title quickly: Options -> Return to
   Title (`opt` state, route `30 -;6 down;12 -;6 down;12 -;6 down;12 -;6 down;12 -;6 circle;400 -`).
 
+### Style emblems 力 / 技 (G8 + battle HUD, session 9): done, D18
+
+- **Player select, big**: grid records **67C99** (力 + POWER caption) and **67CA3** (技 + SPEED) of PSEL set 0x67E48,
+  3x3 tiles, CLUT 48,464 (orange) / 48,466 (blue), 465 / 467 dimmed for the style not under the cursor
+  (`gridscan.py 019_g00_13.bin 67C17 67D56 --set 67E48`). `gfx/gtiles.tsv` `_epower` / `_espeed`.
+- **Player select, small** (beside the description): the left 32-38 px of the `_power` / `_speed` panel strips
+  (set 0x72558), CLUT 48,458: fill 13, dark 14, outline 15. `gfx/g8style.tsv`.
+- **Battle HUD**, beside each power gauge: 32x32 from 8x8 sprites (0x75) of the INIT sheet GKK_096 0x4C on page
+  960,256, CLUT 0,452 (P1) / 0,454 (P2). 力 = cells (8,104) (16,104) on the top row, then (24..112, 104) row-major;
+  技 = the same two top cells, then (168..248, 112) and (0, 120). The two top cells hold only the badge rim (shared).
+  Found with `primsat.py` on a fight RAM dump (it now also reads gouraud textured quads 0x3C-0x3F).
+- Redrawn as **P / S** by `tools/gfx_styleemblem.py` (-> `gfx/out/g8emblem`), and the small ones by gfxtext. Seen in
+  game from a cold-boot warp: `work/qa/shots/g8_emblem_psel_power.png`, `g8_emblem_psel_speed.png`,
+  `g8_emblem_hud_power_speed.png`.
+
 Still to visit with the debug tool (phase 2) and list here: story-mode story/intro screens, continue, game over,
 ranking (`RANK` overlay), name entry if any, ending credits (`END`/`VSTF`), sudden-death and short-mode banners,
 the memory-card screens (MCRD), pause menu, and every `STR` movie (check for burned-in Japanese).

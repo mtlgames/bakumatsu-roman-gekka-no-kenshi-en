@@ -343,3 +343,20 @@ English). Tick each `[x]` when fixed or `waived: reason`.
 - [ ] Move names are Hepburn readings by a translator agent, not checked against SNK's English *The Last Blade* move lists (D2): check them when a source is at hand.
 - [ ] Prefixes dropped for space: Moriya's 活殺・ (Kassatsu) names -> "Izayoi Gekka", "Midare Setsugekka"; Akari's and Aka-Tanuki's 劾鬼・ / 天文・ names (Akari's overlay is the largest of its load group, so her list cannot grow).
 - [ ] Unsure readings: Kaede 疾風 Shippu (or Hayate), 嵐討 Ranto, 晨明 Shinmei; Okina 亀笠 Kamegasa vs 亀舞 Kibu (same kanji, two readings); Akari 劾鬼 Gaiki; Shikyoh 斬肉大鋏, 迷児死哀, 狂喜 / 凶飢 both "Kyoki"; final-boss Kagami 黄泉への罠 "Yomi e no Wana" (glossary avoids "Yomi" for 黄泉; kept as a romanized move name).
+- [ ] **E08.003** - JP: Amano stops short when he notices the player: "Oops, I nearly forgot." - Problem: "can't forget this!" sounds like he is reaching for an object. The next line (E08.004) is him inviting the player to drink, so what he nearly forgot is the player, or his manners.
+- [ ] Current: `......!!!\n\n[FF12]Whoops, can't forget this!\nAlmost slipped my mind.`
+- [ ] Suggested: `......!!!\n\n[FF12]Whoa, where're my manners!\nAlmost forgot about ya.`
+- [ ] **E0A.000** - JP: "Cutting down the weak can't prove you're the strongest." - Problem: "proves nothing of the strongest" is muddled and blunts Zantetsu's statement of his creed. The rest of the passage is good.
+- [ ] Current: `The demon... less than the rumors.\n\nIts Netherworld power: child's play.\n\nCutting down the weak\nproves nothing of the strongest...\n...It cannot be helped.\n\nMy school walks the path of Shura.\n\nTo fell the strong,\nuntil the strongest is mine...\nCut until death. Such is my fate.`
+- [ ] Suggested: `The demon... less than the rumors.\n\nIts Netherworld power: child's play.\n\nCutting down the weak\nis no proof of being strongest...\n...It cannot be helped.\n\nMy school walks the path of Shura.\n\nTo fell the strong,\nuntil the strongest is mine...\nCut until death. Such is my fate.`
+- [ ] **E0B.003** - JP: 貴様ら ("you lot", plural): "your kind are meant to perish." - Problem: a singular-sounding "You" loses Kagami grouping Shigen with "those worthless humans" from E0B.000, which is the reason he gives for being disappointed.
+- [ ] Current: `Kagami: You are meant to perish...\nAnd that light of yours...`
+- [ ] Suggested: `Kagami: Your kind must perish...\nAnd that light of yours...`
+- [ ] Washizuka is formal with no contractions ("I shall", "I will not let the shogunate fall!!").
+- [ ] The trooper is an eager junior ("Washizuka-saaan!", "sir").
+- [ ] Amano's three gender branches stay slangy and consistent: "pal", "Kaaaah!", "goood", "'bout", the "Here's to many more good times" callback, and "what a catch" for the 器量 pun.
+- [ ] Lee's letter is courteous, and its "one more foolish human" keeps the callback to Kagami's "foolish humanity".
+- [ ] Zantetsu is terse.
+- [ ] Shigen speaks in broken fragments, and Kagami stays cold.
+- [ ] **Repeated text:** every repeat of Kagami's defeat speech matches the unified glossary wording.
+- [ ] **Spoilers:** nothing reveals Kaori early.

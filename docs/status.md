@@ -181,8 +181,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Waiting on the user** (none blocking; defaults in place):
   - Title logo (D16): now our own "THE LAST BLADE" lettering with a "BAKUMATSU ROMAN" plate, per D5. Say if you'd
     rather keep the Japanese 月華の剣士 logo (that would replace D5's logo clause).
-  - 力 / 技 style emblems (D15) are kept as logo-like marks, labelled POWER / SPEED beside them: confirm, or ask for
-    them to be redrawn as letters.
+  - 力 / 技 style emblems are now the letters P / S (D18, per D5) on player select and in the battle HUD. Say if
+    you'd rather keep the kanji.
   - Comics (D17): painted sound effects stay Japanese inside the art (no English glosses); every one is listed in
     `gfx/comics_left.tsv`. Ask if you want small glosses added.
   - The PCSX-Redux GUI keyboard check was not done by hand in this unattended run; headless input works

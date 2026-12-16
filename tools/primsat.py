@@ -24,15 +24,19 @@ def main():
 
     for i in range(1, len(w) - 9):
         cmd = w[i] >> 24
-        if 0x2C <= cmd <= 0x2F:
-            xy = [(w[i + 1 + 2 * k] & 0xFFFF, w[i + 1 + 2 * k] >> 16) for k in range(4)]
+        if 0x2C <= cmd <= 0x2F or 0x3C <= cmd <= 0x3F:
+            # flat textured quad: cmd, (xy, uv) x4; gouraud textured quad (0x3C-0x3F): (colour, xy, uv) x4
+            st = 2 if cmd < 0x30 else 3
+            if i + 3 * st > len(w) - 1:
+                continue
+            xy = [(w[i + 1 + st * k] & 0xFFFF, w[i + 1 + st * k] >> 16) for k in range(4)]
             if any(x > 1023 or y > 511 for x, y in xy):
                 continue
-            uv = [(w[i + 2 + 2 * k] & 0xFF, (w[i + 2 + 2 * k] >> 8) & 0xFF) for k in range(4)]
+            uv = [(w[i + 2 + st * k] & 0xFF, (w[i + 2 + st * k] >> 8) & 0xFF) for k in range(4)]
             xs, ys = [p[0] for p in xy], [p[1] for p in xy]
             if max(xs) - min(xs) > 400 or max(ys) - min(ys) > 300 or not hit(min(xs), min(ys), max(xs), max(ys)):
                 continue
-            clut, tp = w[i + 2] >> 16, w[i + 4] >> 16
+            clut, tp = w[i + 2] >> 16, w[i + 2 + st] >> 16
             us, vs = [p[0] for p in uv], [p[1] for p in uv]
             key = (f"quad {cmd:#x}", f"scr {min(xs)},{min(ys)}-{max(xs)},{max(ys)}",
                    f"page {(tp & 15) * 64},{(tp >> 4 & 1) * 256} {['4bpp', '8bpp', '15bpp', '?'][tp >> 7 & 3]}",

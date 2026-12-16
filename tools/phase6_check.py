@@ -15,6 +15,7 @@ import argparse
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -71,6 +72,24 @@ def main():
         print("lint:", "ok" if r.returncode == 0 else "FAILED\n" + (r.stdout + r.stderr)[-1500:])
         fail |= r.returncode != 0
     if "story" not in skip:
+        # The gate hashes the chapter files on disk: regenerate them from script/ first, so a script edit
+        # after the story pass shows up as a changed chapter instead of a stale pass.
+        with tempfile.TemporaryDirectory() as tmp:
+            g = subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "chapters", "--out", tmp], cwd=ROOT,
+                               capture_output=True, text=True, encoding="utf-8")
+            stale = []
+            if g.returncode != 0:
+                stale.append("batches.py chapters failed: " + (g.stdout + g.stderr)[-500:])
+            else:
+                cur = ROOT / "work/qa/story/chapters"
+                for f in sorted(Path(tmp).glob("*.txt")):
+                    old = cur / f.name
+                    if not old.exists() or old.read_bytes() != f.read_bytes():
+                        stale.append(f"{f.name}: differs from script/ (regenerate with batches.py chapters, "
+                                     "re-run qa_gate.py init and the story pass)")
+        for s in stale:
+            print("story: STALE", s)
+        fail |= bool(stale)
         r = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/qa_gate.py"), "check",
                             "work/qa/story/manifest.tsv", "work/qa/story/verdicts"], cwd=ROOT,
                            capture_output=True, text=True, encoding="utf-8")

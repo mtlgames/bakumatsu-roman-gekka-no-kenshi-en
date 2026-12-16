@@ -1,5 +1,7 @@
 png	op	rect	clear	text	font	size	fill	stroke	align	xscale	jp / note
 TS_019_g00_13_72558_power	text	38,2,89,44	0	Hidden Arts for\none-hit kills!!	sans-b		3	1:1	cm	1.0	潜在奥義で / 一撃必殺!! (力 = Power style)
+TS_019_g00_13_72558_power	text	6,0,33,48	0	P	impact	28	13	15:2	cm	1.4	力 emblem -> P (D15, per D5; tools/gfx_styleemblem.py draws the big and HUD ones)
+TS_019_g00_13_72558_speed	text	0,0,32,48	0	S	impact	28	13	15:2	cm	1.4	技 emblem -> S (D15)
 TS_019_g00_13_72558_speed	text	32,2,95,44	0	Frenzy Arts for\nstylish combos!!	sans-b		3	1:1	cm	1.0	乱舞奥義で / 華麗に攻めろ!! (技 = Speed style)
 TS_019_g00_13_72558_header	clear	0,0,64,8	0				-	-			剣質選択: sky above the frame
 TS_019_g00_13_72558_header	clear	3,8,58,2	2				-	-			frame top line

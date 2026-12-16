@@ -14,7 +14,7 @@ G15	done	gfx/out/galmenus
 A2	done	gfx/out/comics1,gfx/out/comics2,gfx/out/comics3
 A2-sfx	keep	D17: 117 painted sound effects and 15 words (1 gag, 2 signatures, 12 illegible scribbles) stay in the comic art; every leftover with its rect and meaning in gfx/comics_left.tsv (250 rows, checked by tools/phase6_check.py)
 G2	done	gfx/out/g3pieces
-G8	done	gfx/out/g8style,gfx/out/g8vs
+G8	done	gfx/out/g8style,gfx/out/g8vs,gfx/out/g8emblem
 G14	done	gfx/out/g14names
 G12	done	gfx/out/g12vs,gfx/out/g12emblem
 G13	done	gfx/out/g13battle
