@@ -5,3 +5,5 @@ G7	keep	the shared text font, not a redraw row: the build regenerates glyph shee
 G10	keep	Now Loading / Bakumatsu Roman lettering is already English
 G11	keep	OPENING MOVIE / Digimation lettering is already English
 G4	done	gfx/out/g4titles
+A3	done	gfx/out/sketches
+A4	done	gfx/out/credits
