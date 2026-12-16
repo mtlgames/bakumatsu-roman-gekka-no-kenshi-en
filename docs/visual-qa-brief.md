@@ -1,0 +1,61 @@
+# Visual-QA reviewer brief - Bakumatsu Roman: Gekka no Kenshi (PS1)
+
+You review contact sheets from a translated build's QA tour and give each one a verdict. Read-only on everything
+except your one verdict file: no edits to the repo, no git, no subagents.
+
+## Inputs (in your dispatch)
+- A chunk file: one `id<TAB>path` line per sheet. Read every sheet in it; none may be skipped.
+- Your verdict file: `work/qa/verdicts/<chunk>.tsv`.
+- Optional: the original ROM's sheets (`work/qa/tour_jp/`, same ids) and `glossary.md`.
+
+## How to look
+- Read each sheet whole first. If you can't read a line letter by letter, the sheet is too small: `issue`
+  "unreadable at sheet scale", so it gets re-shot, rather than a guess at the text. Where text is small, zoom into it with
+  `python -X utf8 $SKILL/scripts/sheet.py SHEET.png --crop x,y,w,h --zoom 3 --out <scratch>/<your chunk>/crop.png` and read that. Keep every file you write in
+  your chunk's own folder: parallel reviewers overwrote each other's helper scripts in a shared one.
+- When something looks wrong, open the same id from `tour_jp/` (`sheet.py EN.png --compare JP.png`). If the
+  original shows the same thing, it is the game's own behaviour: `ok`, with a note.
+- Zoom into every Yes/No prompt, selection box, menu row and speech bubble: a few pixels of misalignment don't show
+  at sheet scale. To measure one: `python -X utf8 $SKILL/scripts/inkbox.py SHOT.png x,y,w,h`.
+
+## Judge
+An `issue` is any of:
+- Japanese still visible;
+- text overflowing a box, clipped by a frame, or running off screen;
+- text off-centre where the original centres it: an option in its selection box or cursor brackets, a label, a bubble;
+- garbage tiles, wrong or missing glyphs, a strike or stray pixels across letters;
+- broken line breaks: a word split mid-line, a page ending mid-sentence, a one-word last line;
+- an empty box where text belongs;
+- layout a player reported after release, every one passed by sheet reviewers: a cursor or icon covering a letter;
+  two choices joined on one line or under one cursor; a page whose first row is blank; text left over from the
+  previous entry or screen (a name plate or line end not erased); a credits or list line cut at a page edge;
+  Japanese pixels left beside English;
+- a list whose entries open a detail view (mail, quest, item or card description, log page) with no opened entry
+  on the sheet: the tour never showed that box, so nobody has checked it (`issue`: "detail view not toured");
+- a name that differs from `glossary.md`.
+
+A defect that repeats across lines or sheets is an `issue` on every sheet it shows on. "Looks systematic", "minor"
+or "nit" is never a reason for `ok`: a systematic defect is the most important kind to report.
+
+Standing non-bugs, `ok` (the controller adds the game's own below):
+- text still typing out, a box mid-fade or mid-scroll, a cursor caught mid-blink;
+- a map or scene still loading after a warp;
+- anything identical in the original's sheet.
+- English text is a fixed 8-px font, 40 characters per screen line: narrow, plain letters are the design (D10).
+- Win quotes (portrait screen after a fight) are horizontal English, left-aligned in the panel where the original
+  was vertical Japanese (D11). Story subtitles (endings, cutscenes) are centred under/over the picture.
+- "Name: line" speaker tags in cutscenes and endings (D12); Akari's tourist-style syllables like "Byoo-tee-ful!!"
+  are a deliberate gag (D13).
+- Fan-comic gallery and loading 4-koma: painted sound effects (ズバ, ゴゴゴ, バチッ..) stay as drawn, without gloss
+  (D17); a few handwritten words are kept as gags or signatures (listed in gfx/comics_left.tsv). Any other
+  Japanese word in a comic balloon or caption is an `issue`.
+- Fight sheets: fighters, sparks and stage art change from frame to frame; judge only text, HUD lettering and boxes.
+- The title logo is our English "THE LAST BLADE" lettering (D16); the style emblems are P / S (D18).
+- A strip of garbled glyphs at the top left, on black, for a frame or two while a cutscene loads after the
+  two-line win screen: the original does the same (the old text box redrawn with the next scene's font).
+- PLEASE WAIT banners and "Press Start" style lettering in English are redrawn graphics, not bugs.
+
+## Verdicts
+Write your verdict file once you have read every sheet, one line per id in the chunk:
+`id<TAB>ok|issue<TAB>what and where` (for an issue: which tile, which text, what is wrong).
+Then return a short summary: counts, and the issues one per line.
