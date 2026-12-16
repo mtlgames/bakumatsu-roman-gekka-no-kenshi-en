@@ -79,3 +79,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - b001: the Kagami defeat block (E00.013-017, copied in E01/E02 and later endings) ends "...that, too...... is aesthetics."; every copy uses the same English (unified 2026-12-17, `tools/samejp.py` lists identical JP with differing English: "......Foolish humanity... / I was to wipe it out, history and all...", "Yet to fall to the likes of you.", "...To live on in defeat, bearing my shame... would be too foolish.", "To rot away together with / the great pit of my ambition...").
 - b001: 気の流れ -> "the energy" (no "ki").
 - b006: Shikyoh's ☞☺♨ symbols -> giggles or words ("heh heh", "hee hee"); ° dropped.
+
+## Gallery graphics (phase 6 redraws)
+- 虎徹 Kotetsu (Shigen's adopted daughter); 暁武蔵 Musashi Akatsuki; 玄武の翁 Genbu no Okina; 大悟朗 Daigoro; ちび太 Chibita; 福助 Fukusuke.
+- Era names romanized with the year in parentheses: 弘化3年 = Koka 3 (1846). Units kept with metric: 5 shaku 8 sun (176 cm), 16 kan (60 kg).
+- Menus: 設定 = Setup; に戻る = Back to; 対戦 = VS; 弱斬り/強斬り = Weak/Strong (Slash where it fits); 弾き = Repel.
+- Fan comics: エングリッシュ = Engrish; 守矢んジャー = Moriyanger; お師さん = Master.

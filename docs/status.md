@@ -82,7 +82,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   fights and their win screens, STR movies, MSB/MSM/MSR cutscenes (no character path loaded them; find which mode
   does), B00-B0B story-battle strings (where they show is unknown), game-over after declining a continue.
 - **Open bugs:** none.
-- **QA notes for phase 8:** warping `story_00_winquote` on the English build with the scenes.tsv budget (11000)
+- **QA notes for phase 8:** the `title_menu` warp on the EN build ends on "Now Loading" even with 7000 frames
+  (`work/qa/g2`); check it on the original, then fix the warp, to see the G2 title menu (212 records 1-7).
+  Graphics agents may leave scratch groups in `gfx/out/` (a `zz` folder broke the build: two PNGs for one TIM):
+  delete any group folder that has no `gfx/<group>.tsv` before building. warping `story_00_winquote` on the English build with the scenes.tsv budget (11000)
   ended on the "Now Loading" screen (`work/qa/warp_wq`): give it more frames or check the warp on the EN build.
   Check in game: E08.006 (○/× prompts written as O/X, aligned with spaces in a centred box), E0B.003 (JP その晃を
   read as a typo for 骸), E07.000 (Shikyoh's ☞♀♪ read as "a woman?!").

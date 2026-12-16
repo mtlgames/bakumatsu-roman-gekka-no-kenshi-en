@@ -54,6 +54,8 @@ Keep `!!`, `?!`, `...` as the original has them. Speaker voices per `docs/style-
 - `gfx/<group>.tsv`, `gfx/out/<group>/` (the generator writes it), `work/gfx/<group>/` (scratch), and
   `tools/gfx_<group>.py` if the shared generator can't do something. Don't edit `tools/gfxtext.py`, `tools/gfx.py`,
   the build, `glossary.md`, another group's files; don't run the build or an emulator, and don't commit.
+- Scratch TSVs and test builds go under `work/gfx/<group>/` only: any other folder in `gfx/out/` is shipped by the
+  build, and two PNGs for one TIM stop it.
 - TSV edits: keep 12 columns on every row; end each row with a non-empty last column (the note), since the edit
   tool drops trailing tabs.
 

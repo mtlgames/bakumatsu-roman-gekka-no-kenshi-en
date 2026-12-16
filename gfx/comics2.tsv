@@ -1,0 +1,183 @@
+png	op	rect	clear	text	font	size	fill	stroke	align	xscale	note
+GAL_022_g01_15_000000	text	178,12,50,60	1	In the\nShinsengumi\nCode of\nConduct	comic-b		15	-	cm		新撰組の局中法度の中に
+GAL_022_g01_15_000000	clear	204,88,24,18	1				-	-			こ (upper part of the column)
+GAL_022_g01_15_000000	text	196,106,32,42	1	there's\nthis:	comic-b		15	-	cm		こんなものがある
+GAL_022_g01_15_000000	text	0,224,88,16	0	Pure Soul	sans-b		4	-	lm		ピュアソウル (title strip)
+GAL_022_g01_15_0078C0	clear	204,97,15,5	1				-	-			を (tail of the Japanese column)
+GAL_022_g01_15_0078C0	text	189,10,38,87	1	No fund-\nraising\non your\nown.	comic-b		15	-	cm		一、勝手に金策をいたすべからず
+GAL_022_g01_15_0078C0	text	151,90,45,54	1	...So\nno loans\nwithout\nasking.	comic-b		15	-	cm		…つまり勝手に金を借りるなということだ
+GAL_022_g01_15_0078C0	text	13,48,50,73	1	Whoever\nbreaks\nthis must\ncommit\nseppuku...	comic-b		15	-	cm		これに背いた者は切腹……
+GAL_022_g01_15_0078C0	text	0,224,94,16	0	Katori Matto-san	sans-b		4	-	lm		カトリマットさん (author strip)
+GAL_022_g01_15_00F100	text	193,13,32,52	1	By the\nway...	comic-b		15	-	cm		ちなみに……
+GAL_022_g01_15_00F100	text	16,56,42,90	1	I'm\ntotally\nbroke.	comic-b		15	-	cm		無一文なんです。
+GAL_022_g01_15_013C40	text	110,24,34,44	1	Sure!\nMy\ntreat!	comic-b		15	-	cm		イイよおごるよ
+GAL_022_g01_15_013C40	text	77,22,20,22	1	Eh?	comic-b		15	-	cm		えっ
+GAL_022_g01_15_013C40	clear	36,18,20,18	1				-	-			ホ (top of the shout)
+GAL_022_g01_15_013C40	text	13,36,43,68	1	Really?!\nI lost my\ntravel\nmoney!	comic-b		15	-	cm		ホント？！イヤー旅費おとしちゃって！ (hand-lettered たすかるわ on the art is left)
+GAL_023_g01_16_000000	clear	35,24,14,14	1				-	-			言 (top of the column)
+GAL_023_g01_16_000000	text	23,36,38,66	1	Don't be\nso stiff,\ndrink up\ntoo!	comic-b		15	-	cm		堅てー事言わずにお前も飲めよー
+GAL_023_g01_16_000000	text	195,32,28,52	1	Please,\nstop it!	comic-b		15	-	cm		やめてください
+GAL_023_g01_16_000000	text	0,224,186,16	0	Fight!! Our Moriyanger	sans-b		4	-	lm		戦え!!僕らの守矢んジャー (title strip)
+GAL_023_g01_16_0078C0	text	22,24,52,114	1	Ha ha ha!\nMasked\nMinakata,\nMoriyanger\nhas arrived!!	comic-b		15	-	cm		ハッハッハー 御名方仮面 守矢んジャー 参上!! (painted sfx in the art left)
+GAL_023_g01_16_0078C0	text	0,224,82,16	0	Fukusuke-san	sans-b		4	-	lm		ふくすけさん (author strip)
+GAL_023_g01_16_013C40	text	183,12,44,48	1	Moriya!\nCome\nback\nhere!!	comic-b		15	-	cm		守矢ー!まてやがれー! (hand-lettered shout on plain white)
+GAL_023_g01_16_013C40	text	124,67,88,70	1	Don't die,\nMoriyanger!!\nHang in there!!\n\nPart 1 -\nThe End	comic-b		15	-	cm		死ぬな!!守矢んジャー ガンバレ!!守矢んジャー 第1部・完
+GAL_024_g01_17_000000	clear	36,46,28,12	1				-	-			ウ/ブ (tops of the columns)
+GAL_024_g01_17_000000	text	27,58,38,60	1	Ehehehe!\nI'll kill\nyou!	comic-b		15	-	cm		ウヒャヒャー ブッ殺してやるー
+GAL_024_g01_17_000000	text	197,90,22,46	1	Help\nme!	comic-b		15	-	cm		助けてー
+GAL_024_g01_17_000000	text	0,224,200,16	0	On a Whim	sans-b		4	-	lm		出来心 (title strip)
+GAL_024_g01_17_0078C0	text	152,28,68,100	1	Ha ha ha!!\nMasked\nMinakata,\nMoriyanger\nhas arrived!!	comic-b		15	-	cm		ハハハ!! 御名方仮面 守矢んジャー 参上!! (painted ゴゴゴ left)
+GAL_024_g01_17_0078C0	text	0,224,82,16	0	Fukusuke-san	sans-b		4	-	lm		ふくすけさん (author strip)
+GAL_024_g01_17_013C40	text	150,23,67,73	1	At that\nmoment, he\nseemed to\nshine.	comic-b		15	-	cm		その時、彼が輝いて見えました。 (hand-lettered うん すてきだ on the art left)
+GAL_025_g01_18_000000	text	178,30,49,102	1	(Etc.)\nI'll take\nit all on!!	comic-b		15	-	cm		(略) すべて受け入れてやるぜ!!
+GAL_025_g01_18_000000	text	26,52,50,79	1	With this\npower,\nI tell ya!!	comic-b		15	-	cm		この力でなっ!!
+GAL_025_g01_18_000000	text	0,224,200,16	0	A Man's Dream	sans-b		4	-	lm		男のロマン (title strip)
+GAL_025_g01_18_0078C0	text	20,60,38,80	1	Don't,\nKaede!!	comic-b		15	-	cm		ダメよ、楓!!
+GAL_025_g01_18_0078C0	text	88,48,50,86	1	So, with\nthis power,\nI could even\nunify Japan...	comic-b		15	-	cm		というわけで、この力を使って日本統一でも…
+GAL_025_g01_18_0078C0	text	0,224,82,16	0	Fukusuke-san	sans-b		4	-	lm		ふくすけさん (author strip; hand-lettered めざせ日本一 斬り!! beside the oval left)
+GAL_025_g01_18_00F100	text	28,55,40,70	1	Half\nand half.	comic-b		15	-	cm		半分よ。
+GAL_025_g01_18_00F100	text	190,42,34,92	1	The\nsplit\nis...	comic-b	12	15	-	cm		わけ前は、
+GAL_025_g01_18_013C40	text	169,21,52,70	1	I couldn't\nstop it.	comic-b		15	-	cm		止める事ができませんでした。 (hand-lettered 強くなったお前達 / 一人斬り left on the art)
+GAL_026_g01_19_000000	text	191,38,28,50	1	It's\nhim!!	comic-b		15	-	cm		奴か!!
+GAL_026_g01_19_000000	text	0,224,200,16	0	My Hobby Is Gardening	sans-b		4	-	lm		趣味はガーデニング (title strip)
+GAL_026_g01_19_0078C0	text	0,224,150,16	0	Fukusuke-san	sans-b		4	-	lm		ふくすけさん (author strip)
+GAL_026_g01_19_013C40	text	22,66,36,72	1	It's\nabout\nstyle!	comic-b		15	-	cm		美学だよっ (small hand-lettered text top left left on the art)
+GAL_026_g01_19_013C40	text	193,90,31,48	1	Old\nman,\nbored?	comic-b		15	-	cm		おっさんヒマやな
+GAL_027_g01_1A_000000	text	54,12,38,72	1	Ahem!	impact		15	-	cm		えっへん (sfx on plain white)
+GAL_027_g01_1A_000000	text	26,32,20,34	1	Oh~	comic-b		15	-	cm		ほー
+GAL_027_g01_1A_000000	text	174,13,53,134	1	If it's\nEngrish,\nleave it\nto me!	comic-b		15	-	cm		エングリッシュのことならうちにまかしとき!
+GAL_027_g01_1A_000000	text	0,224,200,16	0	Akari-Style Engrish	sans-b		4	-	lm		あかり流エングリッシュ (title strip)
+GAL_027_g01_1A_0078C0	text	180,15,44,54	1	Then what\nabout\nhim?	comic-b		15	-	cm		じゃああいつは?
+GAL_027_g01_1A_0078C0	text	118,14,52,70	1	He's a\nmacho man!	comic-b		15	-	cm		マッチョマンやな!
+GAL_027_g01_1A_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; first two kanji read 貝柱, unsure)
+GAL_027_g01_1A_00F100	text	133,16,52,66	1	He's such\na narcissist~	comic-b		15	-	cm		ナルシストやな〜〜
+GAL_027_g01_1A_00F100	text	190,13,34,58	1	What\nabout\nhim?	comic-b		15	-	cm		あいつは?
+GAL_027_g01_1A_013C40	text	198,15,26,62	1	Then\nthat\none?	comic-b		15	-	cm		じゃあれ
+GAL_027_g01_1A_013C40	text	133,16,52,66	1	He's a\nwomanizer!!	comic-b		15	-	cm		スケコマシやな!! (hand-lettered えぇっ on the art left)
+GAL_028_g01_1B_000000	clear	76,13,56,15	1				-	-			星/シ (tops of the columns)
+GAL_028_g01_1B_000000	text	72,28,60,81	1	What is it\nthat's so\nthrilling\nabout the\nturning of\nthe stars...?	comic-b		15	-	cm		星のめぐりのシビレるのって何だろうか… (thought bubble)
+GAL_028_g01_1B_000000	text	20,13,26,53	1	Bzzt\nBzzt	impact		15	-	cm		ビリビリ (sfx on plain white; the オう scribble below is left)
+GAL_028_g01_1B_000000	text	0,224,200,16	0	The Truth	sans-b		4	-	lm		真実 (title strip)
+GAL_028_g01_1B_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; kanji unsure) (tiny hand-lettered ヤッ! and camera sfx left)
+GAL_028_g01_1B_013C40	text	18,12,84,37	1	Zap!	impact		15	-	cm		バチィッ (sfx on plain white; the バチッ on the halftone in panel 3 is left)
+GAL_029_g01_1C_000000	text	181,14,46,98	1	Hey,\nbig bro!\nPower?\nTechnique?	comic-b		15	-	cm		おっ兄ちゃん力かい?技かい?
+GAL_029_g01_1C_000000	text	0,224,200,16	0	Power and Technique	sans-b		4	-	lm		力と技と (title strip)
+GAL_029_g01_1C_0078C0	clear	172,15,26,8	1				-	-			今 (top of the column)
+GAL_029_g01_1C_0078C0	text	152,22,50,40	1	Right now,\nit's about\npower.	comic-b		15	-	cm		今は力です
+GAL_029_g01_1C_0078C0	text	24,18,96,60	1	Oh, crud~\nThat won't do~	comic-b	12	15	-	cm		あちゃ〜そりゃいけねえなー
+GAL_029_g01_1C_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; kanji unsure)
+GAL_029_g01_1C_00F100	text	179,14,48,134	1	Brute force\nwon't do.\nA real man\nneeds\ntechnique!	comic-b		15	-	cm		力ずくってのはいかんなやっぱ男はテクニックよ
+GAL_030_g01_1D_000000	text	14,14,28,54	1	For\nreal~	comic-b		15	-	cm		ほんまー
+GAL_030_g01_1D_000000	text	52,15,66,62	1	That move is\nso cool,\nhuh~	comic-b		15	-	cm		あの技かっこええよなー (the painted 高成 lettering on the gradient is left)
+GAL_030_g01_1D_000000	text	0,224,200,16	0	One Character	sans-b		4	-	lm		一文字 (title strip)
+GAL_030_g01_1D_0078C0	text	34,22,46,43	1	Slash	impact		15	-	cm		斬 (one-character gag, rendered as one word)
+GAL_030_g01_1D_0078C0	text	156,22,48,43	1	Turtle	impact		15	-	cm		亀
+GAL_030_g01_1D_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; kanji unsure)
+GAL_030_g01_1D_00F100	text	34,22,50,44	1	Rabbit	impact		15	-	cm		兎
+GAL_030_g01_1D_00F100	text	160,22,48,44	1	Guard	impact		15	-	cm		守
+GAL_030_g01_1D_00F100	text	108,92,40,41	1	Fidget\nfidget	impact		15	-	cm		もぞもぞ (sfx on plain white)
+GAL_030_g01_1D_013C40	text	165,22,44,36	1	Right	impact		15	-	cm		正
+GAL_031_g01_1E_000000	text	0,224,200,16	0	Boing (Dead Slang)	sans-b		4	-	lm		ボイン(死語) (title strip)
+GAL_031_g01_1E_0078C0	text	97,14,38,112	1	Where\nare you\nlooking!?	comic-b		15	-	cm		どこ見てんのよっ (shout)
+GAL_031_g01_1E_0078C0	text	153,13,74,57	1	I'm so jealous,\nyour boobs are\nso big...	comic-b		15	-	cm		いーなおっぱいでかくて…
+GAL_031_g01_1E_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; kanji unsure)
+GAL_031_g01_1E_00F100	text	158,14,68,48	1	I want\nboobs too!!	comic-b		15	-	cm		うちもおっぱいほしー
+GAL_031_g01_1E_00F100	text	106,16,40,44	1	Me too,\nI want\nsome!	comic-b		15	-	cm		おれもほしー
+GAL_031_g01_1E_013C40	text	56,16,96,66	1	Akari-chan,\nyou'll grow big\ntoo one day!!\nReally,\nreally!	comic-b		15	-	cm		あかりちゃんもそのうち大きくなるって!! ホントホント
+GAL_031_g01_1E_013C40	text	16,14,34,52	1	Hah\nhah...	comic-b		15	-	cm		はは…ま
+GAL_032_g01_1F_000000	text	47,13,58,77	1	Man, you're\nso slow~	comic-b		15	-	cm		ほんまとろいのー
+GAL_032_g01_1F_000000	text	0,224,200,16	0	Untitled	sans-b		4	-	lm		無題 (title strip)
+GAL_032_g01_1F_0078C0	clear	122,126,20,17	1				-	-			こ (last stroke of the sfx)
+GAL_032_g01_1F_0078C0	text	84,12,48,114	1	Crunch\ncrunch	impact		15	-	cm		しゃこしゃこ (sfx on plain white; read as eating sound)
+GAL_032_g01_1F_0078C0	clear	132,13,8,40	1				-	-			や (right strokes of the sfx)
+GAL_032_g01_1F_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; kanji unsure)
+GAL_032_g01_1F_00F100	text	160,12,46,52	1	Go on,\ntry it~	comic-b		15	-	cm		たべてみなぁ〜
+GAL_032_g01_1F_00F100	text	60,13,44,50	1	Nom...	impact		15	-	cm		はま… (reading unsure)
+GAL_032_g01_1F_013C40	text	153,12,65,50	1	Man, you're\nso slow~!	comic-b		15	-	cm		ほんまとろいもー… (white 殺るか。 on the dark halftone and くま♡ left on the art)
+GAL_033_g01_20_000000	text	182,14,44,59	1	That's\ncruel,\nBrother!	comic-b		15	-	cm		ひどいよ兄さんっ (tiny hand-lettered scribbles on the art left)
+GAL_033_g01_20_000000	text	0,224,200,16	0	Friendship Is Beautiful	sans-b		4	-	lm		仲良き事は美しき哉 (title strip)
+GAL_033_g01_20_0078C0	clear	67,19,16,8	1				-	-			悪 (top of the column)
+GAL_033_g01_20_0078C0	text	62,26,26,46	1	Sorry\nabout\nthat.	comic-b		15	-	cm		悪かった
+GAL_033_g01_20_0078C0	clear	34,43,15,12	1				-	-			な (top of the column)
+GAL_033_g01_20_0078C0	clear	34,104,12,10	1				-	-			… (bottom of the column)
+GAL_033_g01_20_0078C0	text	28,50,24,58	1	Huh?\nKae...	comic-b		15	-	cm		なっ?かえ… (guess: start of Kaede)
+GAL_033_g01_20_0078C0	text	200,22,24,48	1	Oops!	comic-b		15	-	cm		あちゃー!
+GAL_033_g01_20_0078C0	text	0,224,100,16	0	Kosou-san	sans-b		4	-	lm		紅霜さん (author strip; reading of 紅霜 unsure)
+GAL_033_g01_20_00F100	text	14,25,40,92	1	Awak-\nening	impact		15	-	cm		覚醒 (lettering on plain white; the huge painted brush sfx on the right is left)
+GAL_033_g01_20_013C40	clear	152,14,16,14	1				-	-			い/あ (tops of the columns)
+GAL_033_g01_20_013C40	clear	143,28,26,44	1				-	-			いろいろあったよな (columns)
+GAL_033_g01_20_013C40	clear	143,71,14,12	1				-	-			な (bottom of the column)
+GAL_033_g01_20_013C40	text	132,30,42,38	1	A lot has\nhappened,\nhuh.	comic-b		15	-	cm		いろいろあったよな
+GAL_033_g01_20_013C40	clear	143,20,26,8	1				-	-			あ (top of the second column)
+GAL_033_g01_20_013C40	clear	98,28,18,12	1				-	-			ああ (top of the column)
+GAL_033_g01_20_013C40	clear	97,40,19,108	1				-	-			ああ。いろいろな… (column)
+GAL_033_g01_20_013C40	text	92,62,42,50	1	Yeah.\nA lot of\nthings...	comic-b		15	-	cm		ああ。いろいろな…
+GAL_034_g01_21_000000	text	172,13,54,62	1	Wait, wait!\nYou just\ncaught...?	comic-b		15	-	cm		待て待て 今、釣っ…?
+GAL_034_g01_21_000000	text	30,84,22,44	1	Mmm	comic-b		15	-	cm		むうう
+GAL_034_g01_21_000000	text	0,224,200,16	0	Fateful Encounter, Universe	sans-b		4	-	lm		めぐり逢い、宇宙 (title strip)
+GAL_034_g01_21_0078C0	text	187,40,40,102	1	It's\na big\none!!	comic-b		15	-	cm		大物じゃあっっ
+GAL_034_g01_21_0078C0	text	0,224,100,16	0	Kosou-san	sans-b		4	-	lm		紅霜さん (author strip; reading of 紅霜 unsure)
+GAL_034_g01_21_00F100	text	152,100,18,36	1	Oh?!	comic-b		15	-	cm		おお?!
+GAL_034_g01_21_013C40	clear	122,68,22,29	1				-	-			(123) circled number
+GAL_034_g01_21_013C40	text	36,13,106,78	1	That was Genbu no\nOkina (123)'s first\nmeeting with Kaede.	comic-b		15	-	cm		玄武の翁(123)楓との出会いであった。
+GAL_035_g01_22_000000	clear	196,23,14,12	1				-	-			…ちぃ (top of the column)
+GAL_035_g01_22_000000	text	153,34,59,66	1	...Ah.\nThe cherry\nblossoms\nare starting\nto fall.	comic-b		15	-	cm		…ちぃ 桜が散りはじめたぜい
+GAL_035_g01_22_000000	text	0,224,200,16	0	Whose Fault?	sans-b		4	-	lm		誰の所為 (title strip)
+GAL_035_g01_22_0078C0	text	0,224,100,16	0	Miito-san	sans-b		4	-	lm		みいとさん (author strip)
+GAL_035_g01_22_00F100	text	178,32,42,76	1	There are\nno strong\nones left!	comic-b		15	-	cm		強者がおらーん
+GAL_035_g01_22_00F100	text	91,30,59,78	1	Why does\nmy stamina\ndrop?!	comic-b		15	-	cm		どーして体力が減る?!
+GAL_035_g01_22_00F100	text	20,56,44,66	1	And no\nshorties\neither!	comic-b		15	-	cm		チビなおらへーん
+GAL_035_g01_22_013C40	text	108,14,116,40	1	It's all your fault,\nisn't it?	comic-b		15	-	cm		全部、お前の所為だろ?
+GAL_035_g01_22_013C40	text	189,48,26,10	1	Right	comic-b	8	15	-	cm		やろ (tiny bubble)
+GAL_036_g01_23_000000	text	153,20,67,106	1	Young Kaede,\nbecause of a\nstrange power,\nwas shunned as a\nfreak by the\nneighborhood kids.	comic-b		15	-	cm		幼い楓は不思議な力により近所の子供に異端視されてしまった (narration box)
+GAL_036_g01_23_000000	text	100,26,48,62	1	Was he\nbullied\nbecause his\nhair color\nchanges?	comic-b		15	-	cm		髪の色が変わる事でイジめられたのかっ? (small うー / …うん bubbles left)
+GAL_036_g01_23_000000	text	0,224,200,16	0	Because It's a Maiden(?)'s Policy	sans-b		4	-	lm		だって、乙女(?)のポリシー (title strip)
+GAL_036_g01_23_0078C0	clear	180,12,44,13	1				-	-			よ/良 (tops of the columns)
+GAL_036_g01_23_0078C0	text	170,24,46,62	1	All right!\nI've got a\ngreat idea!	comic-b		15	-	cm		よし!私に良い考えがあるぞ!
+GAL_036_g01_23_0078C0	text	146,94,26,34	1	True?	comic-b		15	-	cm		本当?
+GAL_036_g01_23_0078C0	text	0,224,100,16	0	Miito-san	sans-b		4	-	lm		みいとさん (author strip)
+GAL_036_g01_23_00F100	text	182,13,45,76	1	Just shave\nit off like\nMaster\ndid!	comic-b		15	-	cm		師匠のように剃ってしまえば良いのだ!
+GAL_036_g01_23_013C40	text	181,14,46,72	1	Oh, Kaede!\nAgain?\nDon't you\nknow where\nMoriya is?	comic-b		15	-	cm		あら楓 また? どこで守矢しらない? (tiny hand-lettered 知らない left)
+GAL_037_g01_24_000000	text	186,17,38,129	1	Why\ndid you\ndo it to\nMaster...?	comic-b		15	-	cm		なぜお師さんを……
+GAL_037_g01_24_000000	text	0,224,200,16	0	That's Just How the World Is	sans-b		4	-	lm		世の中そういうものさっっ (title strip)
+GAL_037_g01_24_0078C0	text	190,28,36,80	1	Brother!!	comic-b		15	-	cm		兄さんっっ (dark kana at the top edge is art)
+GAL_037_g01_24_0078C0	text	0,224,100,16	0	Yu Yamizuki-san	sans-b		4	-	lm		闇月優さん (author strip; first kanji unclear, reading of 闇月優 unsure)
+GAL_037_g01_24_00F100	text	182,15,42,128	15	...My three-\ncolor dango\ngot eaten,\nand...	comic-b		0	-	cm		…私の三色団子くわれて…
+GAL_037_g01_24_00F100	text	18,16,40,126	15	...so I got\nticked off...	comic-b		0	-	cm		ムカついたから…
+GAL_037_g01_24_013C40	text	80,22,36,118	1	Straight!	comic-b		15	-	cm		ストレート (tiny script on the left panel left)
+GAL_038_g01_25_000000	text	170,20,54,112	1	My hobby\nis collecting\nbells!!	comic-b		15	-	cm		うちの趣味は鈴あつめや!!
+GAL_038_g01_25_000000	text	0,224,200,16	0	Culture Shock!!	sans-b		4	-	lm		かるちゃーしょっく!! (title strip)
+GAL_038_g01_25_0078C0	text	190,20,36,100	1	Look\nat these\n13!	comic-b		15	-	cm		みてみい十三
+GAL_038_g01_25_0078C0	text	16,20,50,120	1	This is\nmy\ncollection!!	comic-b		15	-	cm		うちのこれくしょんや!! (hand-lettered sfx チッン and tiny scribbles left)
+GAL_038_g01_25_0078C0	text	0,224,100,16	0	Yu Yamizuki-san	sans-b		4	-	lm		闇月優さん (author strip; first kanji unclear, reading unsure)
+GAL_038_g01_25_013C40	text	16,18,34,112	1	That's\nno bell!!	comic-b		15	-	cm		鈴なんかそれ!!
+GAL_038_g01_25_013C40	text	190,18,34,32	1	Bells...	comic-b		15	-	cm		鈴…
+GAL_039_g01_26_000000	text	92,18,32,36	1	What?!	comic-b		15	-	cm		何っ?!
+GAL_039_g01_26_000000	text	186,16,40,64	1	Can't we\ndo\nsomething\nabout that\nugly\nthing?	comic-b		15	-	cm		そのみにくいものどうにかならないか?
+GAL_039_g01_26_000000	text	0,224,200,16	0	Too Much Aesthetic Sense	sans-b		4	-	lm		美意識過剰 (title strip)
+GAL_039_g01_26_0078C0	text	13,24,22,30	1	Hmm.	comic-b	8	15	-	cm		うむ。
+GAL_039_g01_26_0078C0	text	170,18,50,64	1	This goes\nagainst my\nsense of\nbeauty. Put\nthis on.	comic-b		15	-	cm		私の美学に反する。これをつけろ
+GAL_039_g01_26_0078C0	text	0,224,150,16	0	Takahiro Kamata-san	sans-b		4	-	lm		鎌田貴博さん (author strip)
+GAL_039_g01_26_013C40	text	15,18,20,42	1	Oh...	comic-b		15	-	cm		ほう… (hand-lettered ポリ left)
+GAL_039_g01_26_013C40	clear	196,14,30,10	1				-	-			満 (top of the column)
+GAL_039_g01_26_013C40	text	180,22,42,40	1	Satisfied?	comic-b		15	-	cm		満足か?
+GAL_040_g01_27_000000	text	178,15,48,78	1	Tch! Me,\nof all\npeople!	comic-b		15	-	cm		ちぇ 俺としたことが
+GAL_040_g01_27_000000	text	13,14,33,84	1	Washing\nall the\nfundoshi\nat once...	comic-b		15	-	cm		ふんどし全部洗っちまうとは
+GAL_040_g01_27_000000	text	0,224,200,16	0	Who?	sans-b		4	-	lm		だれ? (title strip)
+GAL_040_g01_27_0078C0	text	18,30,26,32	1	Oh,\nhello...	comic-b		15	-	cm		あらこんに…
+GAL_040_g01_27_0078C0	text	178,16,46,76	1	Oh?!\nIsn't that\nYuki-chan?	comic-b		15	-	cm		おっ?! 雪ちゃんじゃないの?
+GAL_040_g01_27_0078C0	text	0,224,150,16	0	Takahiro Kamata-san	sans-b		4	-	lm		鎌田貴博さん (author strip)
+GAL_040_g01_27_00F100	text	17,14,30,84	0	Ah!?	impact		1	-	cm		あっ!? (white lettering on the black hair; hand-lettered ヒョォォ wind sfx left)
+GAL_040_g01_27_013C40	text	16,14,34,100	0	Who?	impact		1	-	cm		だれ? (white lettering on the black hair)
+GAL_040_g01_27_013C40	text	184,26,42,56	1	Yes...\nCatherine\ncan't\ncome.\nToo bad...	comic-b		15	-	cm		ソウ… キャサリンハ来レナイノ 残念… (hand-lettered ボッ left)
+GAL_041_g01_28_000000	text	184,14,44,78	1	Yuki-san's\nso pretty!!\nI really\nlook up\nto her~	comic-b		15	-	cm		雪さんてキレーやな!! あこがれやー
+GAL_041_g01_28_000000	text	18,70,20,30	1	Eh!?	comic-b		15	-	cm		え!?
+GAL_041_g01_28_000000	text	0,224,200,16	0	Yuki-chan's Feelings	sans-b		4	-	lm		雪ちゃんの気持ち (title strip)
+GAL_041_g01_28_0078C0	text	13,14,40,132	1	Neither\nBrother\nnor Kaede\nhas ever\nsaid that\nto me\nbefore,\nand yet...	comic-b		15	-	cm		今まで兄さんや楓にもいわれたことないのに
+GAL_041_g01_28_0078C0	text	205,38,23,80	1	Me,\npret-\nty?	comic-b		15	-	cm		私がキレイ? (narrow white strip beside the hair)
+GAL_041_g01_28_0078C0	text	0,224,100,16	0	Michi Shito-san	sans-b		4	-	lm		紫藤道さん (author strip; reading of 紫藤道 unsure)
+GAL_041_g01_28_00F100	text	13,14,40,132	1	I've never\neven been\ngiven\nflattery...	comic-b		15	-	cm		お世辞すら言われたことないのよね…
+GAL_041_g01_28_00F100	text	206,38,22,84	1	...\nTrue.	comic-b		15	-	cm		…そうよね
+GAL_041_g01_28_013C40	text	20,14,32,46	1	A\nwoman's\nheart is\ntricky.	comic-b		15	-	cm		女心はむずかしい
+GAL_041_g01_28_013C40	text	178,16,46,56	1	I won't\nlose!!	comic-b		15	-	cm		負けるもんですか!!
+GAL_041_g01_28_013C40	text	204,96,24,30	1	...\nTough	comic-b		15	-	cm		…強い (painted ゴゴゴ sfx left)
