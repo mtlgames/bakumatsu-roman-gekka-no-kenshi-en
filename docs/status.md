@@ -25,10 +25,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tools/lua/loadwatch.lua` (VRAM uploads), `tilewatch.lua` (tile decodes), `dmawatch.lua`; `tools/stripfind.py`.
   Current EN shots of the remaining rows: `work/qa/s4/sheet.png` (cmdlist, VS, PSEL, fight), `work/qa/s4/style.png`
   (style panel).
-- **Resume here (phase 6 graphics, in order):** (1) `gtile.py map` (VRAM rect -> tile index, from loadwatch +
-  tilewatch logs), (2) English art for the 019 sets + build step `gtile.py apply` on 019 and 117 (G8 panel, G14
-  names), (3) 対戦 TIM 0x13D44 via gfxtext (G8), (4) VS overlay sets (G12), (5) G13 round lettering and the 力/技
-  HUD emblems, (6) G9/G5 move names, (7) G3 leftover cells. Steps in graphics.md "Compressed tile sets" -> Next.
+  (Session 4's resume list: steps 1-4 done in session 5; the 力/技 emblems are kept, D15.)
 - **Session 3 (2026-12-17) did** (`docs/re/graphics.md` "Battle word records", "Memory-card messages"): title menu
   verified English (G2 done: 212 records + g3pieces); pause menu, training menu, reset prompt, command-list title and
   Options > Button Setup in English (EXE records 0xB450.., `gfx/g3battle.tsv`, menurec.py patches the EXE); every
