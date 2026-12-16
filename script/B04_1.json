@@ -11,32 +11,32 @@
    "id": "B04_1.000",
    "ptr": "0x12234",
    "jp": "[FF0D][FF11]げっ　おまん\n\nどうやって逃げ出し\nてきたんじゃ？",
-   "en": "",
-   "status": "",
+   "en": "Yeek! You there!\n\nHow in tarnation did\nya get loose?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B04_1.001",
    "ptr": "0x1226C",
    "jp": "[FF09][FF10]この\n\nボケだぬきぃぃっ　\nついに見つけたでぇ　",
-   "en": "",
-   "status": "",
+   "en": "Why you...\n\nYou dumb tanukiiii!\nFound ya at last!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B04_1.002",
    "ptr": "0x122A2",
    "jp": "[FF0D][FF11]うっ　なんか\n\nめちゃめちゃ\n怒っちょる………",
-   "en": "",
-   "status": "",
+   "en": "Urk... Seems like\n\nshe's real darn\nmad.........",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B04_1.003",
    "ptr": "0x122D6",
    "jp": "[FF09][FF10]やかましい　\n\nいつまでその格好\nしとんねん　\n借りはたっぷり\n返すでぇ　",
-   "en": "",
-   "status": "",
+   "en": "Shut it!!\n\nHow long ya planning\nto wear that getup?!\nI'll pay ya back\nwith interest!!",
+   "status": "done",
    "notes": ""
   }
  ]

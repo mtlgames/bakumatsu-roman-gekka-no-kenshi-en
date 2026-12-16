@@ -11,24 +11,24 @@
    "id": "B04_0.000",
    "ptr": "0x110A4",
    "jp": "[FF0D][FF11]なんや？気の流れが\nおかしいで………\n地獄門が近いんかも\nしれんな………\nおう、お嬢‼\n\nここまで調べたんや\nもうお開きにすっで",
-   "en": "",
-   "status": "",
+   "en": "Huh? The energy\nfeels off......\nHell's Gate might\nbe close......\nHey, Missy!!\n\nWe've poked around\nenough. Show's over.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B04_0.001",
    "ptr": "0x1112A",
    "jp": "[FF09][FF11]なにゆーとんねん　\n始まったとこやんか　\nサボる事ばっかり\n考えよんなぁ自分　\nそこになおり　\nおしおきしたる　",
-   "en": "",
-   "status": "",
+   "en": "What're ya on about?\nWe just got started!\nAll ya think about\nis slacking off!\nStay right there!\nTime for punishment!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B04_0.002",
    "ptr": "0x111A0",
    "jp": "[FF0D][FF11]こっから先はホンマに\nやばいんや\n力尽くでも\n帰ってもらうで‼",
-   "en": "",
-   "status": "",
+   "en": "From here on it's\nseriously dangerous!\nI'll send ya home,\neven by force!!",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,32 +11,32 @@
    "id": "B03.000",
    "ptr": "0x1581C",
    "jp": "[FF0D][FF10]…ぬう…",
-   "en": "",
-   "status": "",
+   "en": "...Nngh...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B03.001",
    "ptr": "0x1582A",
    "jp": "[FF09][FF11]示源ではないか　[8401]\nお主…",
-   "en": "",
-   "status": "",
+   "en": "Why, if it isn't\nShigen, eh? You...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B03.002",
    "ptr": "0x1584A",
    "jp": "[FF0D][FF11]…ワシの邪魔を…\nするな…　",
-   "en": "",
-   "status": "",
+   "en": "...Do not... get in\nmy way...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B03.003",
    "ptr": "0x1586C",
    "jp": "[FF09][FF10]哀れな…\n\n[FF11]自分の正体を無くして\nおる",
-   "en": "",
-   "status": "",
+   "en": "Poor soul...\n\n[FF11]He has lost all\nsense of who he is.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -5,7 +5,9 @@ GKK_096_g00_7F_01B1A0.png = TIM at 0x1B1A0 of work/ovl/GKK/096_g00_7F.bin. An op
 CLUT row the PNG was drawn against (default 0).
 
   python -X utf8 tools/gfx.py export GKK_096_g00_7F_01B1A0 [--pal N] --out x.png   # indexed PNG of the TIM
-  python -X utf8 tools/gfx.py apply [--src gfx/png] [--edit build/edit]            # every PNG -> build/edit/<ARC>/
+  python -X utf8 tools/gfx.py apply [--src gfx/out] [--edit build/edit]            # every PNG -> build/edit/<ARC>/
+
+PNGs are found in every subfolder of --src (one per redraw group); two PNGs for the same TIM fail.
 
 Import: an indexed (mode P) PNG gives the pixel indices directly; an RGB PNG must use only the colours of the
 chosen CLUT row (exact match after 15-bit rounding; ties take the lowest index), else it fails. Same size as the
@@ -24,7 +26,7 @@ sys.path.append(os.path.join(ROOT, "tools"))
 import tim  # noqa: E402
 
 OVL = os.path.join(ROOT, "work", "ovl")
-SRC = os.path.join(ROOT, "gfx", "png")
+SRC = os.path.join(ROOT, "gfx", "out")  # gfx/out/<group>/<name>.png (docs/graphics-brief.md)
 EDIT = os.path.join(ROOT, "build", "edit")
 NAME = re.compile(r"(GKK|GAL)_(\d{3}_g\d\d_[0-9A-F]{2})_([0-9A-F]{6})(?:_p(\d+))?$")
 
@@ -111,15 +113,19 @@ def to_indices(t, img, pal, name):
 
 def apply(src, edit):
     files = {}
-    pngs = sorted(p for p in os.listdir(src) if p.endswith(".png")) if os.path.isdir(src) else []
+    pngs = sorted(os.path.join(dp, f) for dp, _, fs in os.walk(src) for f in fs if f.endswith(".png"))
+    seen = {}
     for p in pngs:
-        name = p[:-4]
+        name = os.path.basename(p)[:-4]
         arc, fn, off, pal = locate(name)
+        if (arc, fn, off) in seen:
+            raise SystemExit(f"{p}: the same TIM as {seen[arc, fn, off]}")
+        seen[arc, fn, off] = p
         d = files.setdefault((arc, fn), read_file(arc, fn, edit))
         t = tim.parse(d, off)
         if not t:
             raise SystemExit(f"{name}: no TIM at {off:#x}")
-        idx = to_indices(t, Image.open(os.path.join(src, p)), pal, name)
+        idx = to_indices(t, Image.open(p), pal, name)
         d[t["pix_off"]:t["end"]] = pack(t, idx)
     for (arc, fn), d in files.items():
         os.makedirs(os.path.join(edit, arc), exist_ok=True)

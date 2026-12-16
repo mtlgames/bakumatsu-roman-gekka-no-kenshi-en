@@ -11,32 +11,32 @@
    "id": "E1B.000",
    "ptr": "0x31CA8",
    "jp": "[FF03][FF12]　　木偶の示源[8401]んぐ……\n　　　　　　　　　　　　　んぐ………",
-   "en": "",
-   "status": "",
+   "en": "Puppet Shigen: Nngh......\nNngh.........",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E1B.001",
    "ptr": "0x31CEC",
    "jp": "[FF03][FF12]　　嘉神[8401]人形が創造主に\n　　　　　　　刃向かうなど……",
-   "en": "",
-   "status": "",
+   "en": "Kagami: A doll, turning its blade\non its creator......",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E1B.002",
    "ptr": "0x31D2A",
    "jp": "[FF03][FF12]　　　　　　　消えろ………",
-   "en": "",
-   "status": "",
+   "en": "Vanish.........",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E1B.003",
    "ptr": "0x31D4A",
    "jp": "[FF03][FF12]　　木偶の示源[8401]人形では……ない。\n\n　　　　　　ワシは……　\n　　　　　人形ではない………",
-   "en": "",
-   "status": "",
+   "en": "Puppet Shigen: Not...... a doll.\n\nI am......\nnot a doll.........",
+   "status": "done",
    "notes": ""
   }
  ]

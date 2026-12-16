@@ -11,56 +11,56 @@
    "id": "E02.000",
    "ptr": "0x583AC",
    "jp": "[FF03][FF11]　　　　　　………愚かな人間など\n\n\n\n[FF12]　　　　　　　　その歴史もろとも\n　　　　消し去ってくれるはずが…",
-   "en": "",
-   "status": "",
+   "en": "......Foolish humanity,\n\n\n\n[FF12]along with all its history,\nI was meant to erase...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E02.001",
    "ptr": "0x5841E",
    "jp": "[FF03][FF12]　　　　　　　　　　　何故だ‼‼\n　　　　　　人の言う愛など無力‼\n　　　　　　　　　　　　　何故…\n　　　　そこまで強くなれるのだ…",
-   "en": "",
-   "status": "",
+   "en": "Why?!!\nWhat humans call love is powerless!!\nWhy...\ncan you grow so strong...?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E02.002",
    "ptr": "0x584AA",
    "jp": "[FF03][FF12]　　　雪[8401]あなたには解らないわ…　",
-   "en": "",
-   "status": "",
+   "en": "Yuki: You would not understand...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E02.003",
    "ptr": "0x584D2",
    "jp": "[FF03][FF12]　　　　　　雪[8401]人はいくらでも\n　　　　　　　　　強くなる事が出来る\n　　　　　　　　　　　　そう……\n\n　　　　　　　　　愛する人を\n　　　　　　　　　護るためなら…",
-   "en": "",
-   "status": "",
+   "en": "Yuki: People can grow strong,\nas strong as they must. Yes...\n\nWhen it is to protect\nthe one they love...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E02.004",
    "ptr": "0x58580",
    "jp": "[FF03][FF12]　　　　　　　　　フッ…フフフフ\n　　　　　　　　愛？…愛する者？\n[FF13]　　　　　　　愚かな人間ごときに\n　　　　　　愛を語られようとは…",
-   "en": "",
-   "status": "",
+   "en": "Hmph... Heh heh heh heh.\nLove? ...The one they love?\n[FF13]To have a foolish human\nlecture me on love...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E02.005",
    "ptr": "0x5860E",
    "jp": "[FF03][FF12]　　　　　　　　　　　いいだろう\n　　　　　　貴様の言う愛とやら…\n[FF13]　　　　　我が野望の大穴とともに\n　　　　　　　見とどけてくれよう",
-   "en": "",
-   "status": "",
+   "en": "Very well.\nThis love you speak of...\n[FF13]with the great pit of my ambition,\nI shall watch it to the end.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E02.006",
    "ptr": "0x5869C",
    "jp": "[FF03][FF12]　　　　　　　　　　　さらばだ…",
-   "en": "",
-   "status": "",
+   "en": "Farewell...",
+   "status": "done",
    "notes": ""
   }
  ]

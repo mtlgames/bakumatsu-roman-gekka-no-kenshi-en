@@ -11,192 +11,192 @@
    "id": "E08.000",
    "ptr": "0x5FD90",
    "jp": "[FF02][FF11]　　　　　　　　　　[8401][8402][8402][8402][8402][8403]数日後",
-   "en": "",
-   "status": "",
+   "en": "A few days later",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.001",
    "ptr": "0x5FDBC",
    "jp": "[FF03][FF12]　　　　　　　　　　　　ぃよう…\n\n　　　　　元気になったじゃねぇか",
-   "en": "",
-   "status": "",
+   "en": "Hey there...\n\nAll perked up again, ain't ya?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.002",
    "ptr": "0x5FE06",
    "jp": "[FF03][FF10]　　　　　　　　　カ[8401][8402][8402][8402][8402][8402][8402][8402][8402][8402][8402][8403]\n\n\n\n[FF12]　やっぱりお前さんの下で飲む酒は\n　　　　　　　キューっとくるねぇ\n　　　　い～い酒には、い～い桜が\n　　　　　　　　ハマるって事だな",
-   "en": "",
-   "status": "",
+   "en": "Kaaaaaaaaaaah!\n\n\n\n[FF12]Sake under your branches, pal,\nsure goes down smooth!\nGooood sake and gooood cherry\nblossoms, they just go together.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.003",
    "ptr": "0x5FEC8",
    "jp": "[FF03][FF11]　　　　　　　　　　　……‼‼‼\n\n[FF12]　　　　　　　　　オットいけねぇ\n　　　　　　忘れるところだったゼ",
-   "en": "",
-   "status": "",
+   "en": "......!!!\n\n[FF12]Whoops, can't have that!\nAlmost slipped my mind.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.004",
    "ptr": "0x5FF36",
    "jp": "[FF03][FF12]　　　　　　　　　　　どうだい？\n　　　　　そこのお前さんも一杯…",
-   "en": "",
-   "status": "",
+   "en": "How 'bout it?\nYou there, care for a cup too...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.005",
    "ptr": "0x5FF7E",
    "jp": "[FF03][FF12]　　　　　　　　　　　………？[8404]\n　　　　　なに面くらってんだぃ？\nこんなに美味い酒、一人で飲んだら\n　　　　　もったいねぇだろ…な？",
-   "en": "",
-   "status": "",
+   "en": "......?\nWhat's with the blank look?\nDrinking sake this fine by myself\nwould be a waste... right?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.006",
    "ptr": "0x6000A",
    "jp": "[FF03][FF12]　　　　　　　　　　　…ところで\n\n[FF14]お前さん男かぃ？　　　男…[FF07]○[FF06]ボタン\nそれとも女かぃ？　　　女…[FF08]×[FF06]ボタン",
-   "en": "",
-   "status": "",
+   "en": "...By the way\n\n[FF14]Say, are you a man?   Man: [FF07]O[FF06] button\nOr are you a woman?  Woman: [FF08]X[FF06] button",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.007",
    "ptr": "0x60084",
    "jp": "[FF03][FF12]　　　　　　…だろうと思ったよ‼\n　　　　　い～い腕してるもんねぇ",
-   "en": "",
-   "status": "",
+   "en": "...Figured as much!!\nThat's a goood sword arm you got.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.008",
    "ptr": "0x600CC",
    "jp": "[FF03][FF12]　　　　　にしても…この万年桜が\n　満開にもどって本当に良かったゼ",
-   "en": "",
-   "status": "",
+   "en": "Still... I'm real glad this Eternal\nCherry Tree's back in full bloom.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.009",
    "ptr": "0x60114",
    "jp": "[FF03][FF12]　　　これも、お前さんのおかげだ\n　　　　　　　　カンシャしてるゼ",
-   "en": "",
-   "status": "",
+   "en": "And that's all thanks to you, pal.\nMuch obliged.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.010",
    "ptr": "0x6015C",
    "jp": "[FF03][FF13]　　これ以上[8405]雪待[8405]のい～い女達を\n　泣かせるワケにはいかねぇからな",
-   "en": "",
-   "status": "",
+   "en": "Can't let the goood ladies of the\n\"Yukimachi\" cry any more, can I?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.011",
    "ptr": "0x601A6",
    "jp": "[FF03][FF12]　……じゃあ、さっそくやるかぃ？\n\n　　　　　　　それじゃあ今後とも\n　　　　　　　　ヨロシクたのむゼ",
-   "en": "",
-   "status": "",
+   "en": "......Well then, how 'bout a drink?\n\nHere's to many more\ngood times, pal!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.012",
    "ptr": "0x60212",
    "jp": "[FF03][FF10]　　　　　　　　　　　うわぁ♀♪",
-   "en": "",
-   "status": "",
+   "en": "Whoa, a lady! ♪",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.013",
    "ptr": "0x60238",
    "jp": "[FF03][FF12]　　　　　　　　　　へッへッへッ\n　　　その腕前…大した器量だねぇ",
-   "en": "",
-   "status": "",
+   "en": "Heh heh heh\nSkill like that... what a catch!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.014",
    "ptr": "0x60280",
    "jp": "[FF03][FF12]　本当にいいケンカっぷりだったゼ",
-   "en": "",
-   "status": "",
+   "en": "Ya sure put up one fine fight.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.015",
    "ptr": "0x602A6",
    "jp": "[FF03][FF12]　　　　お前さんとは、い～い仲に\n　　　　　なれそうな気がするねぇ\n　　　…それじゃぁ、この出会いに\n　　　　　　キュ～ッとやるかぃ？\n　　　　　　また、機会があったら\n　　　　　　　そん時ぁヨロシクな\n　　　　　　　　　　　カンパイ‼",
-   "en": "",
-   "status": "",
+   "en": "I've a feeling you and me could\nget on real goood, you know...\n...So, how 'bout we knock one back\nto drink to this meeting?\nAnd if we get another chance,\nI'm counting on you then.\nCheers!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.016",
    "ptr": "0x60398",
    "jp": "[FF03][FF12]　　　　　　　　　　　　あらぁ？\n　　　　　　　　　返事無しかぃ？",
-   "en": "",
-   "status": "",
+   "en": "Huh?\nNo answer?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.017",
    "ptr": "0x603E0",
    "jp": "[FF03][FF12]　　　ま、答えたくねぇってんなら\n　　　　　　ムリには聞かねぇがよ",
-   "en": "",
-   "status": "",
+   "en": "Well, if you'd rather not say,\nI won't push ya.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.018",
    "ptr": "0x60428",
    "jp": "[FF03][FF12]　　　　　　　　　　　　へへッ…\n　　袖ふれあうも、多少の縁ってな\n　　　　　　　それじゃあ今後とも\n　　　　　　　　ヨロシクたのむゼ",
-   "en": "",
-   "status": "",
+   "en": "Heh heh...\nA chance meeting is fate, they say.\nHere's to many more\ngood times, pal!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.019",
    "ptr": "0x604B4",
    "jp": "[FF03][FF11]　　　　　　………愚かな人間など\n\n\n\n[FF12]　　　　　　　　その歴史もろとも\n　　　　消し去ってくれるはずが…",
-   "en": "",
-   "status": "",
+   "en": "......Foolish humanity...\n\n\n\n[FF12]I was to wipe it out,\nhistory and all...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.020",
    "ptr": "0x60526",
    "jp": "[FF03][FF12]　　　貴様ごときに破れようとはな",
-   "en": "",
-   "status": "",
+   "en": "To be defeated by the likes of you.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.021",
    "ptr": "0x6054C",
    "jp": "[FF03][FF11]　　　　　　　　　　　……だが‼\n\n[FF12]　　　　　　　このまま敗北の中で\n　　　　　　生きハジをさらすは…\n　　　　　　　　　　あまりに愚か",
-   "en": "",
-   "status": "",
+   "en": "......But!!\n\n[FF12]To live on in defeat,\nbaring my shame...\nwould be too foolish.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.022",
    "ptr": "0x605DC",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "",
-   "status": "",
+   "en": "Together with the great pit\n\nof my ambition, to rot away...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E08.023",
    "ptr": "0x60626",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "",
-   "status": "",
+   "en": "That, too, is...... aesthetics.",
+   "status": "done",
    "notes": ""
   }
  ]

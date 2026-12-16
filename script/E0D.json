@@ -11,64 +11,64 @@
    "id": "E0D.000",
    "ptr": "0x54CF0",
    "jp": "[FF03][FF12]　　　　デクが自我を持つとはな…\n\n\n\n　　　　　　　　　フッ…まあいい\n\n　　愚者が滅ぶ事に変わりはない…",
-   "en": "",
-   "status": "",
+   "en": "A dummy that gains a self...\n\n\n\nHmph... No matter.\n\nThe fools will perish regardless...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0D.001",
    "ptr": "0x54D62",
    "jp": "[FF03][FF12]　　　　　　　　　　　　　今こそ",
-   "en": "",
-   "status": "",
+   "en": "Now,",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0D.002",
    "ptr": "0x54D88",
    "jp": "[FF03][FF12]　　　新たな時代の幕を上げよう…",
-   "en": "",
-   "status": "",
+   "en": "let the curtain rise on a new era...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0D.003",
    "ptr": "0x54DAE",
    "jp": "[FF03][FF11]　　　　　　………愚かな人間など\n\n\n\n[FF12]　　　　　　　　その歴史もろとも\n　　　　消し去ってくれるはずが…",
-   "en": "",
-   "status": "",
+   "en": "......Foolish humanity...\n\n\n\n[FF12]I was to wipe it out,\nhistory and all...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0D.004",
    "ptr": "0x54E20",
    "jp": "[FF03][FF12]　　　貴様ごときに破れようとはな",
-   "en": "",
-   "status": "",
+   "en": "To be defeated by the likes of you.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0D.005",
    "ptr": "0x54E46",
    "jp": "[FF03][FF11]　　　　　　　　　　　……だが‼\n\n[FF12]　　　　　　　このまま敗北の中で\n　　　　　　生きハジをさらすは…\n　　　　　　　　　　あまりに愚か",
-   "en": "",
-   "status": "",
+   "en": "......But!!\n\n[FF12]To live on in defeat,\nbaring my shame...\nwould be too foolish.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0D.006",
    "ptr": "0x54ED6",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "",
-   "status": "",
+   "en": "Together with the great pit\n\nof my ambition, to rot away...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0D.007",
    "ptr": "0x54F20",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "",
-   "status": "",
+   "en": "That, too, is...... aesthetics.",
+   "status": "done",
    "notes": ""
   }
  ]

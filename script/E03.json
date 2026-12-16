@@ -11,64 +11,64 @@
    "id": "E03.000",
    "ptr": "0x5BC24",
    "jp": "[FF03][FF12]　　　　　　　嘉神[8401]さすが我が師…\n　　　　　　　　　　　　見事なものだ…\n[FF13]　翁[8401]なぜじゃ…\n　　　　なぜ地獄門を開けようとした…\n　　嘉神[8401]フッ…年老いたものよ\n　　　　　　　その目までもかすんだか…",
-   "en": "",
-   "status": "",
+   "en": "Kagami: As expected of my master...\nA fine showing...\n[FF13]Okina: But why...\nwhy would you open Hell's Gate...?\nKagami: Heh... You have grown old.\nHave even your eyes grown dim?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E03.001",
    "ptr": "0x5BCF6",
    "jp": "[FF03][FF13]　　嘉神[8401]では聞くが…\n　　　　　　　我々四神の務めとは何だ？\n　　　あの利己的で残忍な人間ども\n　　　そんな輩を守り続けること？",
-   "en": "",
-   "status": "",
+   "en": "Kagami: Then let me ask you...\nWhat is our duty as the Four Gods?\nThose selfish, cruel humans...\nTo go on protecting such vermin?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E03.002",
    "ptr": "0x5BD7E",
    "jp": "[FF03][FF12]　　　　　　　　　　嘉神[8401]……否‼",
-   "en": "",
-   "status": "",
+   "en": "Kagami: ......No!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E03.003",
    "ptr": "0x5BDA6",
    "jp": "[FF03][FF13]　嘉神[8401]我々四神、本来の務めとは\n　　　　　　この現世の秩序を護ること‼\n　　　　…愚かな人間どもなど\n　　　　その歴史もろとも消し去り",
-   "en": "",
-   "status": "",
+   "en": "Kagami: The Four Gods' true duty\nis to guard this world's order!!\n...Foolish humanity, with all its\nhistory, must be wiped away...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E03.004",
    "ptr": "0x5BE34",
    "jp": "[FF03][FF14]　嘉神[8401]今こそ‼新たな時代…\n　　　　　　真の理想郷をきずくべき時",
-   "en": "",
-   "status": "",
+   "en": "Kagami: Now is the time!! Time for a\nnew era... to build a true utopia.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E03.005",
    "ptr": "0x5BE7C",
    "jp": "[FF03][FF12]　　　　　翁[8401]待て、嘉神‼\n　　　　　　　　そいつは間違っとる‼\n　　　　　　　　　　待つんじゃ‼",
-   "en": "",
-   "status": "",
+   "en": "Okina: Hold it, Kagami!!\nYou've got it all wrong, you have!!\nWait, I tell you!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E03.006",
    "ptr": "0x5BEE4",
    "jp": "[FF03][FF12]　　　　　　　　　　　翁[8401]…うわっ",
-   "en": "",
-   "status": "",
+   "en": "Okina: ...Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E03.007",
    "ptr": "0x5BF0C",
    "jp": "[FF03][FF13]　　　　翁[8401]バカ者…純粋すぎる心を\n　　　　　　　もったがタメに…\n[FF12]　　　　　　　　　　　…嘉神よ…\n　　　　　　　　　　　見ておれ…\n[FF13]　後のもん達がきっと\n　新しく良い時代をきずくはずじゃ",
-   "en": "",
-   "status": "",
+   "en": "Okina: You fool... All because you\nhad too pure a heart...\n[FF12]...Kagami...\nYou just watch, eh...\n[FF13]The young ones after us will\nsurely build a fine new era.",
+   "status": "done",
    "notes": ""
   }
  ]

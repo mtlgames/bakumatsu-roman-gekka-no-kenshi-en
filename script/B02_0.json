@@ -11,88 +11,88 @@
    "id": "B02_0.000",
    "ptr": "0x145D4",
    "jp": "[FF0D][FF10]…姉さん",
-   "en": "",
-   "status": "",
+   "en": "...Sister.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_0.001",
    "ptr": "0x145E2",
    "jp": "[FF09][FF11]楓……実は…",
-   "en": "",
-   "status": "",
+   "en": "Kaede... In truth...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_0.002",
    "ptr": "0x145F4",
    "jp": "[FF0D][FF11]そこを退いてくれ\n先を急いでいるんだ",
-   "en": "",
-   "status": "",
+   "en": "Please, out of my\nway. I'm in a hurry.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_0.003",
    "ptr": "0x1461E",
    "jp": "[FF09][FF10]待って…\n\n[FF11]あなたに聞いてほしい\n事があるの　",
-   "en": "",
-   "status": "",
+   "en": "Wait...\n\n[FF11]There is something I\nneed you to hear.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_0.004",
    "ptr": "0x14654",
    "jp": "[FF0D][FF11]済まない、姉さん\nじゃ、行くよ",
-   "en": "",
-   "status": "",
+   "en": "Sorry, Sister.\nI'll be going, then.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_0.005",
    "ptr": "0x14678",
    "jp": "[FF09][FF11]…待ちなさい、楓[8401]\n\n真相を知りたくないの",
-   "en": "",
-   "status": "",
+   "en": "...Wait, Kaede!\n\nDo you not want to\nknow the truth?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_0.006",
    "ptr": "0x146A8",
    "jp": "[FF0D][FF10]…姉さん？",
-   "en": "",
-   "status": "",
+   "en": "...Sister?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_0.007",
    "ptr": "0x146B8",
    "jp": "[FF09][FF11]犯人はあの人じゃない\n\n師匠を殺したのは\n四神の一角…\n[8402]朱雀[8402]の嘉神という\n男よ",
-   "en": "",
-   "status": "",
+   "en": "He did not do it.\n\nMaster's killer was\none of the Four Gods\n...a man of Suzaku\nnamed Kagami.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_0.008",
    "ptr": "0x14710",
    "jp": "[FF0D][FF11]…なんだって…\nじゃ、兄さんは……",
-   "en": "",
-   "status": "",
+   "en": "...What...?!\nThen Brother......",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_0.009",
    "ptr": "0x14738",
    "jp": "[FF09][FF11]……あの人は\nただ…ウッ……",
-   "en": "",
-   "status": "",
+   "en": "......He only...\n...Ngh......",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_0.010",
    "ptr": "0x1475A",
    "jp": "[FF0D][FF11]もういいよ、姉さん\n後は兄さんから聞く",
-   "en": "",
-   "status": "",
+   "en": "It's okay, Sister.\nI'll hear the rest\nfrom Brother.",
+   "status": "done",
    "notes": ""
   }
  ]

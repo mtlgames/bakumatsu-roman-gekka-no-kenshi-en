@@ -11,16 +11,16 @@
    "id": "E10.000",
    "ptr": "0xD724",
    "jp": "[FF03][FF12]　　　　　　　　我が死後の時代…\n　まだ、これ程の強者がいようとは",
-   "en": "",
-   "status": "",
+   "en": "The age after my death...\nand such strong fighters still live.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E10.001",
    "ptr": "0xD76C",
    "jp": "[FF03][FF12]　　　　　　　　良い闘いであった\n\n　　　　　　　　　　　　さらば‼",
-   "en": "",
-   "status": "",
+   "en": "A good fight it was.\n\nFarewell!!",
+   "status": "done",
    "notes": ""
   }
  ]

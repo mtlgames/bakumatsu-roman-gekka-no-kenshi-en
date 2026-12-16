@@ -11,24 +11,24 @@
    "id": "B07_1.000",
    "ptr": "0xDD30",
    "jp": "[FF0D][FF11]ようやく巡り合えたな\n紫鏡っ　",
-   "en": "",
-   "status": "",
+   "en": "We meet at last,\nShikyoh!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B07_1.001",
    "ptr": "0xDD54",
    "jp": "[FF09][FF10]？？？小次郎？？？\n\nなんでオメェが\nここにいるーっ　",
-   "en": "",
-   "status": "",
+   "en": "???Kojiroh???\n\nWhy the heck are ya\nheeere?!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B07_1.002",
    "ptr": "0xDD90",
    "jp": "[FF0D][FF11]訳か……\nふんっ\nそれは冥土で\n聞けいっ　",
-   "en": "",
-   "status": "",
+   "en": "Why, you ask......\nHmph.\nYou may ask that\nin the next world!",
+   "status": "done",
    "notes": ""
   }
  ]

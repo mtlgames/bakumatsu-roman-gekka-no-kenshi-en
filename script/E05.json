@@ -11,88 +11,88 @@
    "id": "E05.000",
    "ptr": "0x554F0",
    "jp": "[FF03][FF12]　　十三[8401]ふー\n　　　　　　　やぁっと終わったでぇぇ…",
-   "en": "",
-   "status": "",
+   "en": "Juzoh: Phew...\nFiiinally, it's ooover...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E05.001",
    "ptr": "0x5552C",
    "jp": "[FF03][FF12]　あかり[8401]じゅぅぅぞぉぉぅぅ[8402][8403][8403][8404]",
-   "en": "",
-   "status": "",
+   "en": "Akari: Juuuzoooohhhhh!!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E05.002",
    "ptr": "0x55556",
    "jp": "[FF03][FF12]　　　　十三[8401]げぇぇぇぇ[8402][8403][8403][8403][8403][8403][8403][8403][8403][8404]\n　　　　　　　　　お…お嬢ぅぅぅ？",
-   "en": "",
-   "status": "",
+   "en": "Juzoh: Gyaaaaaaaaaaack!!!\nM-M-Missyyyy?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E05.003",
    "ptr": "0x555AC",
    "jp": "[FF03][FF12]　あかり[8401]よぉぅくも\n　　　　　　　　ウチを置いていったな……",
-   "en": "",
-   "status": "",
+   "en": "Akari: Ya got some nerve,\nleaving me behind like that......",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E05.004",
    "ptr": "0x555F0",
    "jp": "[FF03][FF12]　　　　あかり[8401]まぁてぇ[8402][8403][8403][8403][8403][8403][8403][8403][8403][8404]",
-   "en": "",
-   "status": "",
+   "en": "Akari: Waaaait uuuup!!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E05.005",
    "ptr": "0x55622",
    "jp": "[FF03][FF12]　　　十三[8401]カンべンしてくれ[8402][8403][8403][8403][8403][8404]",
-   "en": "",
-   "status": "",
+   "en": "Juzoh: Gimme a breeeak!!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E05.006",
    "ptr": "0x55650",
    "jp": "[FF03][FF11]　　　　　　………愚かな人間など\n\n\n\n[FF12]　　　　　　　　その歴史もろとも\n　　　　消し去ってくれるはずが…",
-   "en": "",
-   "status": "",
+   "en": "......Foolish humanity...\n\n\n\n[FF12]I was to wipe it out,\nhistory and all...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E05.007",
    "ptr": "0x556C2",
    "jp": "[FF03][FF12]　　　貴様ごときに破れようとはな",
-   "en": "",
-   "status": "",
+   "en": "To be defeated by the likes of you.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E05.008",
    "ptr": "0x556E8",
    "jp": "[FF03][FF11]　　　　　　　　　　　……だが‼\n\n[FF12]　　　　　　　このまま敗北の中で\n　　　　　　生きハジをさらすは…\n　　　　　　　　　　あまりに愚か",
-   "en": "",
-   "status": "",
+   "en": "......But!!\n\n[FF12]To live on in defeat,\nbaring my shame...\nwould be too foolish.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E05.009",
    "ptr": "0x55778",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "",
-   "status": "",
+   "en": "Together with the great pit\n\nof my ambition, to rot away...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E05.010",
    "ptr": "0x557C2",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "",
-   "status": "",
+   "en": "That, too, is...... aesthetics.",
+   "status": "done",
    "notes": ""
   }
  ]

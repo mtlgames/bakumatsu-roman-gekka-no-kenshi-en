@@ -11,96 +11,96 @@
    "id": "E01.000",
    "ptr": "0x60644",
    "jp": "[FF03][FF12]　　　　　守矢[8401]……師匠‼\n　　　　　　　　　　しっかりして下さい",
-   "en": "",
-   "status": "",
+   "en": "Moriya: ......Master!!\nPlease, hold on!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E01.001",
    "ptr": "0x6068C",
    "jp": "[FF03][FF12]　　　　　　慨世[8401]う…守矢…\n　　　　　　　　　　　…良く聞くのだ…\n　　　　決して仇をとろうなどとは\n　　　　考えてはならぬ…",
-   "en": "",
-   "status": "",
+   "en": "Gaisei: Nn... Moriya...\n...Listen well...\nYou must never think of\ntaking revenge for me...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E01.002",
    "ptr": "0x60712",
    "jp": "[FF03][FF12]　　　　　　　　　守矢[8401]…………",
-   "en": "",
-   "status": "",
+   "en": "Moriya: ............",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E01.003",
    "ptr": "0x60738",
    "jp": "[FF03][FF13]　　慨世[8401]奴は強い…楓や、雪では…\n　　　　　　　いや…たとえお前でも…\n[FF12]　　　　　　　ゴホッ………ガッ‼",
-   "en": "",
-   "status": "",
+   "en": "Gaisei: He is strong... Not Kaede,\nnot Yuki... no... not even you...\n[FF12]Koff...... Gahh!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E01.004",
    "ptr": "0x607AA",
    "jp": "[FF03][FF12]　　　　　　　　守矢[8401]……師匠‼",
-   "en": "",
-   "status": "",
+   "en": "Moriya: ......Master!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E01.005",
    "ptr": "0x607D0",
    "jp": "[FF03][FF12]　　　　　　慨世[8401]…フッ\n　　　　　　　　　悲しむ事はない…\n[FF13]　　　これも運命だ\n　　　命ある者はいずれ死に至る…\n　　　　　　お前達三人のおかげで\n　　　　　　良い人生…だったぞ…",
-   "en": "",
-   "status": "",
+   "en": "Gaisei: ...Heh.\nDo not grieve...\n[FF13]This too is fate.\nAll that live must die one day...\nThanks to you three,\nI had a good life... truly...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E01.006",
    "ptr": "0x6088E",
    "jp": "[FF03][FF12]　　　　　　　　　守矢[8401]し、師匠？\n\n　　　　　　　師匠[8402][8403][8403][8403][8403][8403][8403][8403][8403][8404]‼‼",
-   "en": "",
-   "status": "",
+   "en": "Moriya: M-Master?\n\nMasterrrrrrrr!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E01.007",
    "ptr": "0x608E4",
    "jp": "[FF03][FF11]　　　　　　………愚かな人間など\n\n\n\n[FF12]　　　　　　　　その歴史もろとも\n　　　　消し去ってくれるはずが…",
-   "en": "",
-   "status": "",
+   "en": "......Foolish humanity,\n\n\n\n[FF12]along with all its history,\nI was meant to erase...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E01.008",
    "ptr": "0x60956",
    "jp": "[FF03][FF12]　　　貴様ごときに破れようとはな",
-   "en": "",
-   "status": "",
+   "en": "Yet I am beaten by the likes of you.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E01.009",
    "ptr": "0x6097C",
    "jp": "[FF03][FF11]　　　　　　　　　　　……だが‼\n\n[FF12]　　　　　　　このまま敗北の中で\n　　　　　　生きハジをさらすは…\n　　　　　　　　　　あまりに愚か",
-   "en": "",
-   "status": "",
+   "en": "......But!!\n\n[FF12]To live on in defeat,\nbearing the shame of it...\nwould be too foolish.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E01.010",
    "ptr": "0x60A0C",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "",
-   "status": "",
+   "en": "With the great pit of my ambition\n\nto rot away and perish...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E01.011",
    "ptr": "0x60A56",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "",
-   "status": "",
+   "en": "...that, too...... is aesthetics.",
+   "status": "done",
    "notes": ""
   }
  ]

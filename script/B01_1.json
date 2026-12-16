@@ -11,32 +11,32 @@
    "id": "B01_1.000",
    "ptr": "0x13DBC",
    "jp": "[FF0D][FF10]……あの",
-   "en": "",
-   "status": "",
+   "en": "......Um...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B01_1.001",
    "ptr": "0x13DCA",
    "jp": "[FF09][FF10]……失せろ",
-   "en": "",
-   "status": "",
+   "en": "......Begone.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B01_1.002",
    "ptr": "0x13DDA",
    "jp": "[FF0D][FF11]…ごめんなさい　\n\nけど行かせるわけには\nいかない　",
-   "en": "",
-   "status": "",
+   "en": "...I am sorry.\n\nBut I cannot let\nyou go.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B01_1.003",
    "ptr": "0x13E14",
    "jp": "[FF09][FF11]話す事など無い‼",
-   "en": "",
-   "status": "",
+   "en": "There is nothing\nto say!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -51,24 +51,24 @@
    "id": "B01_1.005",
    "ptr": "0x13E36",
    "jp": "[FF0D][FF11]何故\n何も話してくれないの",
-   "en": "",
-   "status": "",
+   "en": "Why?\nWhy tell me nothing?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B01_1.006",
    "ptr": "0x13E56",
    "jp": "[FF09][FF10]…くどい‼",
-   "en": "",
-   "status": "",
+   "en": "...Enough!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B01_1.007",
    "ptr": "0x13E66",
    "jp": "[FF0D][FF11]……\nあなたは昔からそう…\n何もかも一人で\n抱えこんでしまうのね",
-   "en": "",
-   "status": "",
+   "en": "......You've always\nbeen like this...\nYou carry it all\nalone, don't you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -83,8 +83,8 @@
    "id": "B01_1.009",
    "ptr": "0x13EB6",
    "jp": "[FF0D][FF11]…私先に行くね",
-   "en": "",
-   "status": "",
+   "en": "...I'll go on ahead.",
+   "status": "done",
    "notes": ""
   }
  ]

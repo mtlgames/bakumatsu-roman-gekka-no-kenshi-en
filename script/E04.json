@@ -11,96 +11,96 @@
    "id": "E04.000",
    "ptr": "0x54CDC",
    "jp": "[FF03][FF13]　　よくやってくれた、一条の娘よ\n\n[FF10]\n\n[FF13]　　　　あなたのたすけがなければ\n黄泉の力はあふれ出していただろう\n[FF10]\n\n[FF13]　　　　　少々の不安はのこるが…\n\n[FF10]\n\n[FF13]　　　　　　我らの力、あずけるに\n　　　　ふさわしい者は晴明以来…",
-   "en": "",
-   "status": "",
+   "en": "Well done, daughter of Ichijo.\n\n[FF10]\n\n[FF13]Without your aid, the Netherworld's\npower would have flooded forth.\n[FF10]\n\n[FF13]Some unease still remains...\n\n[FF10]\n\n[FF13]None so worthy to hold our power\nhas come since Seimei...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E04.001",
    "ptr": "0x54DC8",
    "jp": "[FF03][FF12]　　　　四神の力、受け取るがいい",
-   "en": "",
-   "status": "",
+   "en": "Take the power of the Four Gods.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E04.002",
    "ptr": "0x54DEE",
    "jp": "[FF03][FF12]　　　　　　　こうして今回の旅は\n　　　　　　　　　　終わったが…\n　　　あかりの活躍は明治に入り、\n\n　　　　　陰陽道が廃されてからも\n　　　　　　　　　続く事になる　",
-   "en": "",
-   "status": "",
+   "en": "And so this journey\ncame to an end...\nYet Akari's exploits would go on\n\ninto the Meiji era, even after\nOnmyodo was abolished.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E04.003",
    "ptr": "0x54E9E",
    "jp": "[FF03][FF13]　　　　幕末が生んだ異能の陰陽師\n　　　　　　　　　[8401]一条あかり[8401]…",
-   "en": "",
-   "status": "",
+   "en": "Born of the shogunate's last days,\na gifted onmyoji: Akari Ichijo...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E04.004",
    "ptr": "0x54EE8",
    "jp": "[FF03][FF11]　　　　　　　　彼女にその自覚は",
-   "en": "",
-   "status": "",
+   "en": "She herself is",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E04.005",
    "ptr": "0x54F0E",
    "jp": "[FF03][FF11]　　　　　　　　　　　　　まだ…",
-   "en": "",
-   "status": "",
+   "en": "not yet...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E04.006",
    "ptr": "0x54F34",
    "jp": "[FF03][FF11]　　　　　　　　　　　　　　ない",
-   "en": "",
-   "status": "",
+   "en": "aware of it.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E04.007",
    "ptr": "0x54F5A",
    "jp": "[FF03][FF11]　　　　　　………愚かな人間など\n\n\n\n[FF12]　　　　　　　　その歴史もろとも\n　　　　消し去ってくれるはずが…",
-   "en": "",
-   "status": "",
+   "en": "......Foolish humanity...\n\n\n\n[FF12]I was to wipe it out,\nhistory and all...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E04.008",
    "ptr": "0x54FCC",
    "jp": "[FF03][FF12]　　　貴様ごときに破れようとはな",
-   "en": "",
-   "status": "",
+   "en": "To be defeated by the likes of you.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E04.009",
    "ptr": "0x54FF2",
    "jp": "[FF03][FF11]　　　　　　　　　　　……だが‼\n\n[FF12]　　　　　　　このまま敗北の中で\n　　　　　　生きハジをさらすは…\n　　　　　　　　　　あまりに愚か",
-   "en": "",
-   "status": "",
+   "en": "......But!!\n\n[FF12]To live on in defeat,\nbaring my shame...\nwould be too foolish.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E04.010",
    "ptr": "0x55082",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "",
-   "status": "",
+   "en": "Together with the great pit\n\nof my ambition, to rot away...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E04.011",
    "ptr": "0x550CC",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "",
-   "status": "",
+   "en": "That, too, is...... aesthetics.",
+   "status": "done",
    "notes": ""
   }
  ]

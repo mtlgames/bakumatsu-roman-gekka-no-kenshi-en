@@ -11,32 +11,32 @@
    "id": "E16.000",
    "ptr": "0x2A504",
    "jp": "[FF03][FF12]　　　　　小次郎[8401]不意討ちによる\n　　　　　　　　　　　　汚名晴らしたり",
-   "en": "",
-   "status": "",
+   "en": "Kojiroh: The disgrace of the ambush\nhas been cleared.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E16.001",
    "ptr": "0x2A552",
    "jp": "[FF03][FF12]　　　　　　　　　香織………",
-   "en": "",
-   "status": "",
+   "en": "Kaori.........",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E16.002",
    "ptr": "0x2A574",
    "jp": "[FF03][FF12]　　　　　　　　　すまぬ………",
-   "en": "",
-   "status": "",
+   "en": "Forgive me.........",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E16.003",
    "ptr": "0x2A598",
    "jp": "[FF03][FF12]　　　　　　紫鏡[8401]ヒヒッ………",
-   "en": "",
-   "status": "",
+   "en": "Shikyoh: Hee hee.........",
+   "status": "done",
    "notes": ""
   }
  ]

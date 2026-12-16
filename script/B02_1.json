@@ -11,48 +11,48 @@
    "id": "B02_1.000",
    "ptr": "0x15FEC",
    "jp": "[FF0D][FF10]……失せろ",
-   "en": "",
-   "status": "",
+   "en": "......Begone.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_1.001",
    "ptr": "0x15FFC",
    "jp": "[FF09][FF10]……あの",
-   "en": "",
-   "status": "",
+   "en": "......Um...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_1.002",
    "ptr": "0x1600A",
    "jp": "[FF0D][FF11]話す事など無い‼",
-   "en": "",
-   "status": "",
+   "en": "There is nothing\nto say!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_1.003",
    "ptr": "0x16020",
    "jp": "[FF09][FF10]…ごめんなさい　\n\n[FF11]けど行かせるわけには\nいかない　",
-   "en": "",
-   "status": "",
+   "en": "...I am sorry.\n\n[FF11]But I cannot let\nyou go.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_1.004",
    "ptr": "0x1605C",
    "jp": "[FF0D][FF11]……失せろ\nこれ以上邪魔をするな",
-   "en": "",
-   "status": "",
+   "en": "......Begone.\nHinder me no more.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B02_1.005",
    "ptr": "0x16082",
    "jp": "[FF09][FF11]…止めてもムダね\nあなたは行ってしまう",
-   "en": "",
-   "status": "",
+   "en": "...I cannot stop\nyou, can I? You\nwill go anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -67,8 +67,8 @@
    "id": "B02_1.007",
    "ptr": "0x160B8",
    "jp": "[FF09][FF11]だから…もうあなたの\n邪魔はしない\n……でも\nこれだけは忘れないで\nあなたの帰りを待って\nいる人がいる事を…",
-   "en": "",
-   "status": "",
+   "en": "So... I will not\nhinder you anymore.\n......But please,\nnever forget that\nsomeone is waiting\nfor you to return...",
+   "status": "done",
    "notes": ""
   },
   {

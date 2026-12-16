@@ -17,7 +17,8 @@ output-trimming plugin returns a stub above ~4 KB).
 
 ## Input: `work/tl/<batch>.tsv`
 `id<TAB>speaker<TAB>form<TAB>limit<TAB>Japanese`. speaker and form are empty here: work out the speaker from the
-synopsis and the neighbouring lines. limit is the box: `36x2 FF03` = 36 characters per line, 2 lines per page.
+synopsis and the neighbouring lines. Win quotes (`TEMP.NNN`): the winner is given by the "TEMP index range ->
+speaker" table in `docs/synopsis.md`; the loser addressed is usually clear from the line. limit is the box: `36x2 FF03` = 36 characters per line, 2 lines per page.
 The JP holds `\n` (two characters, a line break) and raw codes `[XXXX]`:
 - The header codes (box, page time) are already cut from the JP shown; the build adds them back: start the English
   with text, never with a code.

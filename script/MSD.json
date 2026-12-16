@@ -11,16 +11,16 @@
    "id": "MSD.000",
    "ptr": "0x1520C",
    "jp": "[FF01][FF12]　　　　　　　　我が死後の時代…\n　まだ、これ程の強者がいようとは",
-   "en": "",
-   "status": "",
+   "en": "In the age after my death...\nthere are still fighters so strong.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "MSD.001",
    "ptr": "0x15254",
    "jp": "[FF01][FF12]　　　　　　　　良い闘いであった\n\n　　　　　　　　　　　　さらば‼",
-   "en": "",
-   "status": "",
+   "en": "It was a good fight.\n\nFarewell!!",
+   "status": "done",
    "notes": ""
   }
  ]

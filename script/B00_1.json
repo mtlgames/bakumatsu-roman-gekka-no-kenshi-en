@@ -11,64 +11,64 @@
    "id": "B00_1.000",
    "ptr": "0x10D00",
    "jp": "[FF0D][FF11]楓…実は…",
-   "en": "",
-   "status": "",
+   "en": "Kaede... In truth...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B00_1.001",
    "ptr": "0x10D10",
    "jp": "[FF09][FF11]…姉さん\nわかってくれ…",
-   "en": "",
-   "status": "",
+   "en": "...Sister,\nplease understand...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B00_1.002",
    "ptr": "0x10D2E",
    "jp": "[FF0D][FF10]待って…\n\n[FF11]あなたに聞いてほしい\n事があるの　",
-   "en": "",
-   "status": "",
+   "en": "Wait...\n\n[FF11]There is something I\nneed you to hear.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B00_1.003",
    "ptr": "0x10D64",
    "jp": "[FF09][FF11]そこを退いてくれ\n先を急いでいるんだ",
-   "en": "",
-   "status": "",
+   "en": "Please, out of my\nway. I'm in a hurry.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B00_1.004",
    "ptr": "0x10D8E",
    "jp": "[FF09][FF11]ぐっ……負けたよ\n姉さん",
-   "en": "",
-   "status": "",
+   "en": "Ngh...... I lost,\nSister.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B00_1.005",
    "ptr": "0x10DAC",
    "jp": "[FF0D][FF11]聞きなさい、楓\n犯人はあの人じゃない\n師匠を殺したのは\n四神の一角…\n[8401]朱雀[8401]の嘉神という\n男の仕業よ",
-   "en": "",
-   "status": "",
+   "en": "Listen to me, Kaede.\nHe did not do it.\nMaster's killer was\none of the Four Gods\n...Kagami of Suzaku.\nThat man did it.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B00_1.006",
    "ptr": "0x10E18",
    "jp": "[FF09][FF11]…ぐっ…じゃあ\n何故兄さんは何も…",
-   "en": "",
-   "status": "",
+   "en": "...Ngh... Then why\nhas Brother said\nnothing...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B00_1.007",
    "ptr": "0x10E40",
    "jp": "[FF0D][FF11]おそらく自分で…\nはっ…止めなくちゃ[8402]",
-   "en": "",
-   "status": "",
+   "en": "He must mean to do\nit alone... Oh!\nI must stop him!",
+   "status": "done",
    "notes": ""
   }
  ]

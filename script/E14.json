@@ -11,40 +11,40 @@
    "id": "E14.000",
    "ptr": "0x5690C",
    "jp": "[FF03][FF12]　　あか狸[8401]へっへっへっ\n\n　　　　ガキは家でおとなしく\n　　　　してればいいきに",
-   "en": "",
-   "status": "",
+   "en": "Aka-Tanuki: Heh heh heh\n\nKids should stay home and\nkeep quiet, I tell ya.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E14.001",
    "ptr": "0x56964",
    "jp": "[FF03][FF12]　　あか狸[8401]ん？\n\n　　　　なんか殺気がするぜな……\n　　　　この感じは……",
-   "en": "",
-   "status": "",
+   "en": "Aka-Tanuki: Hm?\n\nSure feels like killing intent......\nThis feeling......",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E14.002",
    "ptr": "0x569B6",
    "jp": "[FF03][FF12]　　あかり[8401]ええかげんに\n　　　　　　　　　せぇぇーっ‼\n　　　　怒り[FF07]まきしまむ[FF06]やーっ‼",
-   "en": "",
-   "status": "",
+   "en": "Akari: Cut it\nouuut already!!\nMy anger's [FF07]Mak-see-mum[FF06]!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E14.003",
    "ptr": "0x56A18",
    "jp": "[FF03][FF12]　　あかり[8401]許さん‼\n　　　　　　　　　お前だけはぜったい\n　　　　　　　　　許さんでぇ‼",
-   "en": "",
-   "status": "",
+   "en": "Akari: Unforgivable!!\nYou're the one I'll never,\never forgive, ya hear!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E14.004",
    "ptr": "0x56A78",
    "jp": "[FF03][FF12]　　あか狸[8401]ひーっ‼\n　　　　　　　　　ひつこいガキじゃき‼\n　　　　　　　　　おたすけーっ‼",
-   "en": "",
-   "status": "",
+   "en": "Aka-Tanuki: Eeek!!\nWhat a darn stubborn brat!!\nHeeelp!!",
+   "status": "done",
    "notes": ""
   }
  ]

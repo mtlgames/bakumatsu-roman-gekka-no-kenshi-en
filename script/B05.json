@@ -11,40 +11,40 @@
    "id": "B05.000",
    "ptr": "0xD95C",
    "jp": "[FF0D][FF11]十三、そこどき　\n邪魔やんか　",
-   "en": "",
-   "status": "",
+   "en": "Juzoh, move it!\nYou're in my way!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B05.001",
    "ptr": "0xD980",
    "jp": "[FF09][FF11]こんだけ調べたんや\n気ぃ済んだやろ？\nそろそろ帰るで‼",
-   "en": "",
-   "status": "",
+   "en": "We've poked around\nplenty. Happy now?\nTime to head home!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B05.002",
    "ptr": "0xD9BC",
    "jp": "[FF0D][FF11]アホなこと言わんとき\n\nやる言うたらとことん\nやるで　",
-   "en": "",
-   "status": "",
+   "en": "Don't be silly!\n\nIf I say I'll do it,\nI go all the way!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B05.003",
    "ptr": "0xD9F8",
    "jp": "[FF09][FF11]…っほんまに\nわがままなお嬢さんや\nこうなったら力尽くで\n帰ってもらうで‼",
-   "en": "",
-   "status": "",
+   "en": "Honestly... you're\none spoiled missy.\nThen I'll drag ya\nhome by force!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B05.004",
    "ptr": "0xDA48",
    "jp": "[FF0D][FF11]へぇ、おもろいやんか\nかかってきいや　",
-   "en": "",
-   "status": "",
+   "en": "Heh, ain't that fun!\nBring it on, then!",
+   "status": "done",
    "notes": ""
   }
  ]

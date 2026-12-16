@@ -11,24 +11,24 @@
    "id": "MSR.000",
    "ptr": "0x2E50C",
    "jp": "[FF03][FF12]　　　　　我が[8401]朱雀[8401]の名のもとに\n\n　　　　　いにしえの境界を開かん",
-   "en": "",
-   "status": "",
+   "en": "In the name of my Suzaku,\n\nI open the ancient boundary.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "MSR.001",
    "ptr": "0x2E558",
    "jp": "[FF03][FF11]　　　　　　　　　今……再び……\n\n[FF12]　　　　この[8401]現世[8401]に蘇るがいい…\n\n\n\n[FF14]　　　　　　　　…伝説の剣聖よ‼",
-   "en": "",
-   "status": "",
+   "en": "Now...... once more......\n\n[FF12]rise again in this mortal world...\n\n\n\n[FF14]...O legendary Sword Saint!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "MSR.002",
    "ptr": "0x2E5D0",
    "jp": "[FF03][FF12][FF07]　　　　　　　　　我…蘇ったり…[FF06]",
-   "en": "",
-   "status": "",
+   "en": "I... live again...[FF06]",
+   "status": "done",
    "notes": ""
   }
  ]

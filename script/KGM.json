@@ -11,336 +11,336 @@
    "id": "KGM.000",
    "ptr": "0x51830",
    "jp": "[FF03][FF12]　　　　　　　　　　　楓[8401]奴か‼",
-   "en": "",
-   "status": "",
+   "en": "Kaede: It's him!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.001",
    "ptr": "0x51856",
    "jp": "[FF03][FF12]　　　　　　　　守矢[8401]…そこか‼",
-   "en": "",
-   "status": "",
+   "en": "Moriya: ...There!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.002",
    "ptr": "0x5187C",
    "jp": "[FF03][FF12]　　　　　　　　雪[8401]…あれね……",
-   "en": "",
-   "status": "",
+   "en": "Yuki: ...There he is......",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.003",
    "ptr": "0x518A2",
    "jp": "[FF03][FF12]　　　　　　　　　　　翁[8401]…ほう",
-   "en": "",
-   "status": "",
+   "en": "Okina: ...Well, well.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.004",
    "ptr": "0x518C8",
    "jp": "[FF03][FF12]　　　　あかり[8401]ありゃ？なんや？",
-   "en": "",
-   "status": "",
+   "en": "Akari: Huh? What's that?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.005",
    "ptr": "0x518EE",
    "jp": "[FF03][FF12]　　　　十三[8401]なんや？、アレは？",
-   "en": "",
-   "status": "",
+   "en": "Juzoh: What the--? What's that?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.006",
    "ptr": "0x51914",
    "jp": "[FF03][FF12]　　　　　　　　鷲塚[8401]…何者‼？",
-   "en": "",
-   "status": "",
+   "en": "Washizuka: ...Who are you?!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.007",
    "ptr": "0x5193A",
    "jp": "[FF03][FF12]　　　　　紫鏡[8401]ア、アレ…？？？",
-   "en": "",
-   "status": "",
+   "en": "Shikyoh: Wh-what's... that???",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.008",
    "ptr": "0x51960",
    "jp": "[FF03][FF12]　　　　　　　天野[8401]…あぁ～ん？",
-   "en": "",
-   "status": "",
+   "en": "Amano: ...Huuuh?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.009",
    "ptr": "0x51986",
    "jp": "[FF03][FF12]　　　　李烈火[8401]悪の気を感じます",
-   "en": "",
-   "status": "",
+   "en": "Lee: I sense an evil aura.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.010",
    "ptr": "0x519AC",
    "jp": "[FF03][FF12]　　　　　　　　　斬鉄[8401]…何奴…",
-   "en": "",
-   "status": "",
+   "en": "Zantetsu: ...Who goes there...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.011",
    "ptr": "0x519D2",
    "jp": "[FF03][FF12]　　　　　　　　　示源[8401]…ぬう…",
-   "en": "",
-   "status": "",
+   "en": "Shigen: ...Nngh...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.012",
    "ptr": "0x519F8",
    "jp": "[FF03][FF12]　　　　　　　　　　　武蔵[8401]……",
-   "en": "",
-   "status": "",
+   "en": "Musashi: ......",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.013",
    "ptr": "0x51A1E",
    "jp": "[FF03][FF12]　　　　　　　　　　嘉神[8401]フッ…",
-   "en": "",
-   "status": "",
+   "en": "Kagami: Hmph...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.014",
    "ptr": "0x51A44",
    "jp": "[FF03][FF13]　　　　　　　　　　　…なるほど\n　　　　　[8402]青龍[8402]の意志をつぐ者か\n　　　　　　　　貴様も師と同じく\n　　　　　我が前に立ちはだかるか",
-   "en": "",
-   "status": "",
+   "en": "...I see.\nOne who carries on Seiryu's will.\nLike your master, you too\nwould stand in my way?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.015",
    "ptr": "0x51AD2",
    "jp": "[FF03][FF12]　　　　　　　　　…いいだろう…\n\n　　　　　　　　　　　今ここで‼\n\n[FF13]　　　　　　　　師の待つ黄泉へと\n　　　　　　　　送ってくれよう‼",
-   "en": "",
-   "status": "",
+   "en": "...Very well...\n\nHere and now!!\n\n[FF13]I shall send you to your master,\nwaiting in the Netherworld!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.016",
    "ptr": "0x51B64",
    "jp": "[FF03][FF12]　　　　…フッ、師の仇を取りに？\n\n[FF11]\n\n[FF13]　　　　　それ程の腕がありながら\n　　　　　　　くだらぬ理由だな‼",
-   "en": "",
-   "status": "",
+   "en": "...Hmph. To avenge your master?\n\n[FF11]\n\n[FF13]With skill such as yours,\nwhat a trivial reason!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.017",
    "ptr": "0x51BD8",
    "jp": "[FF03][FF12]　　　　　　　　　　…いいだろう\n\n　　　　　　　　貴様の師と同じく\n\n[FF13]　　我が魔剣のサビとなるがいい‼",
-   "en": "",
-   "status": "",
+   "en": "...Very well.\n\nLike your master,\n\n[FF13]become rust on my demon blade!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.018",
    "ptr": "0x51C48",
    "jp": "[FF03][FF12]　　　　　　愛する者を護るため？\n\n　　　　　　　　　　それだけか？\n　　　　　　　　　　　…健気だ…",
-   "en": "",
-   "status": "",
+   "en": "To protect the one you love?\n\nIs that all?\n...How touching...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.019",
    "ptr": "0x51CB4",
    "jp": "[FF03][FF13]　　　人の言う愛など…所詮は虚ろ\n　　　　　真の救いなどありえぬ…\n\n[FF12]　　　　　　　　　　　…今ここで\n\n　　　　　　それを証明してやろう",
-   "en": "",
-   "status": "",
+   "en": "What people call love... is hollow.\nThere is no true salvation...\n\n[FF12]...Here and now,\n\nI shall prove it to you.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.020",
    "ptr": "0x51D46",
    "jp": "[FF03][FF12]　　　　　　　　かつて闘将とまで\n　　　　　　　　　　　呼ばれた男\n　　　　　　　　　…[8402]玄武[8402]の翁\n\n　　　　　　ついに立ち上がるか…",
-   "en": "",
-   "status": "",
+   "en": "The man once called\na battle general, no less...\n...Okina of Genbu.\n\nSo at last you rise...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.021",
    "ptr": "0x51DD4",
    "jp": "[FF03][FF12]　　　　　　　　　　…いいだろう\n\n　　　　　　　　　貴様を倒し……\n\n[FF13]　　　　　私自身の手でこの美学を\n　　　　　　　完成させてやろう‼",
-   "en": "",
-   "status": "",
+   "en": "...Very well.\n\nI shall defeat you......\n\n[FF13]and with my own hands bring\nmy aesthetics to completion!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.022",
    "ptr": "0x51E66",
    "jp": "[FF03][FF13]　　　　　　　この様な小娘一人に\n　　　我が美学を邪魔されようとは\n[FF11]\n\n[FF12]　　　　　　…だが遊びは終わりだ",
-   "en": "",
-   "status": "",
+   "en": "That a single little girl like this\nshould obstruct my aesthetics...\n[FF11]\n\n[FF12]...But playtime is over.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.023",
    "ptr": "0x51ED8",
    "jp": "[FF03][FF12]　　　子供といえども一条の手の者\n\n　　　　我が美学にドロをぬった罪\n\n[FF13]　　　　　存分に償ってもらおう‼",
-   "en": "",
-   "status": "",
+   "en": "Child or not, you are Ichijo's own.\n\nFor sullying my aesthetics,\n\n[FF13]you shall pay in full!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.024",
    "ptr": "0x51F48",
    "jp": "[FF03][FF12]　　　　　　　　　…貴様ごときが\n\n　　ここまで、たどり着けようとは\n\n　　　　　　だが、それも終わりだ",
-   "en": "",
-   "status": "",
+   "en": "...That the likes of you\n\ncould make it this far...\n\nBut that, too, ends here.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.025",
    "ptr": "0x51FB6",
    "jp": "[FF03][FF12]　　　　　　貴様も一条の手の者…\n\n　　　　　　　　　我が[8402]朱雀[8402]の力\n\n[FF13]　　　　　知らぬ訳ではあるまい‼",
-   "en": "",
-   "status": "",
+   "en": "You, too, are one of Ichijo's own...\n\nThe power of my Suzaku...\n\n[FF13]surely you know it well!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.026",
    "ptr": "0x52028",
    "jp": "[FF03][FF12]　　　　　　　　　　　　…貴様か\n\n　　　　　　　　公儀の犬にしては\n　　　　　　　　　　　腕が立つ…\n　　　　　　　　　とほめてやろう",
-   "en": "",
-   "status": "",
+   "en": "...You.\n\nFor a dog of the shogunate,\nyou are skilled...\nthat much I shall grant you.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.027",
    "ptr": "0x520B6",
    "jp": "[FF03][FF12]　　　　　だが、それもここまでだ\n\n　　　　　　本当の天誅という物を\n\n[FF13]　　　　　身を持って知るがいい‼",
-   "en": "",
-   "status": "",
+   "en": "But this is as far as you go.\n\nWhat true Heaven's judgment is,\n\n[FF13]learn it in your own flesh!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.028",
    "ptr": "0x52126",
    "jp": "[FF03][FF13]凶剣は、ふるう相手をえらばずか…\n\n　　　　　　　　　その狂気こそが\n　　　　　人の本質なのかも知れぬ",
-   "en": "",
-   "status": "",
+   "en": "The cursed blade picks no target...\n\nPerhaps that very madness\nis the true nature of man.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.029",
    "ptr": "0x52192",
    "jp": "[FF03][FF12]　　　　　　　　　　…いいだろう\n\n　　　　　　　　　　　　私自らが\n\n[FF13]　　　　貴様の死を演出してやろう",
-   "en": "",
-   "status": "",
+   "en": "...Very well.\n\nI myself\n\n[FF13]shall stage your death.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.030",
    "ptr": "0x52202",
    "jp": "[FF03][FF12]　　　　たかが一人の人間ごときに\n\n　　　　　　　　　　　私の美学を\n　　　　　　　邪魔されようとはな\n　　　　　…少し余興が過ぎたか…",
-   "en": "",
-   "status": "",
+   "en": "To think a mere single human\n\nwould dare to hinder\nmy aesthetics...\n...I let the diversion go too far...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.031",
    "ptr": "0x52290",
    "jp": "[FF03][FF13]　[8402]早咲きの桜は早く散る[8402]という事\n\n[FF11]\n\n[FF13]　　　その身を持って知るがいい‼",
-   "en": "",
-   "status": "",
+   "en": "\"Early-blooming cherries fall early\"\n\n[FF11]\n\n[FF13]learn its truth in your own flesh!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.032",
    "ptr": "0x522E4",
    "jp": "[FF03][FF12]　　　　　　　　　　正義の炎か…\n\n[FF11]\n\n[FF13]　　　　　フッ、その炎もいつまで\n　　　　　　　もえ続けることやら",
-   "en": "",
-   "status": "",
+   "en": "The flame of justice, is it...\n\n[FF11]\n\n[FF13]Hmph. I wonder how long that flame\nwill keep burning.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.033",
    "ptr": "0x52358",
    "jp": "[FF03][FF12]　　　　　　　　　　…いい機会だ\n\n[FF13]　　　　　　　　　　　真の炎……\n　　　　　　　地獄の業火という物\n[FF12]　　　　　　存分に味わうがいい‼",
-   "en": "",
-   "status": "",
+   "en": "...A fine opportunity.\n\n[FF13]The true flame......\nthe karmic fires of Hell...\n[FF12]taste them to your heart's content!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.034",
    "ptr": "0x523EA",
    "jp": "[FF03][FF12]　　　　　最強という名の美学か…\n\n\n\n　　　　　　フッ、それも悪くない",
-   "en": "",
-   "status": "",
+   "en": "The aesthetics of \"the strongest\"...\n\n\n\nHmph. That too is not bad.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.035",
    "ptr": "0x52438",
    "jp": "[FF03][FF12]　　　だが、最強とは最も強い者…\n\n　　　　　　　　　それが誰か……\n\n[FF13]　　　　　身をもって知るがいい‼",
-   "en": "",
-   "status": "",
+   "en": "But strongest means the mightiest...\n\nAnd as for who that is......\n\n[FF13]Learn it in your own flesh!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.036",
    "ptr": "0x524A8",
    "jp": "[FF03][FF12]　　　　　　我が封印を破ったか…\n\n\n\n　　　　　フッ、相変わらずの気力",
-   "en": "",
-   "status": "",
+   "en": "So you broke my seal...\n\n\n\nHmph. As spirited as ever.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.037",
    "ptr": "0x524F6",
    "jp": "[FF03][FF13]　　　　　　　　　　…いいだろう\n　　　　　　かつての同輩を持って\n[FF12]　　　　我が新しき力を味わうも…\n\n　　　　　　　　　　また、一興か",
-   "en": "",
-   "status": "",
+   "en": "...Very well.\nOn my former colleague,\n[FF12]to savor my new power...\n\nThat too could be amusing.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.038",
    "ptr": "0x52586",
    "jp": "[FF03][FF13]　　この[8402]朱雀[8402]の力を持ってしても\n　　　　　　その意志は屈せぬとは\n[FF11]\n\n[FF12]　　　　　　　　　　　…美しい‼",
-   "en": "",
-   "status": "",
+   "en": "Even the power of Suzaku\ncannot make your will bow...\n[FF11]\n\n[FF12]...Beautiful!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.039",
    "ptr": "0x525FA",
    "jp": "[FF03][FF13]　　　　　　　　　　…いいだろう\n\n[FF11]\n\n[FF13]　　その意志、我が新しき力の下に\n　　　　　　ねじふせてくれよう‼",
-   "en": "",
-   "status": "",
+   "en": "...Very well.\n\n[FF11]\n\n[FF13]That will of yours, I shall crush\nbeneath my new power!!",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.040",
    "ptr": "0x5266E",
    "jp": "[FF03][FF13]　　　　　　たかが影武者ごときに\n我が美学がジャマされようとはな‼\n[FF11]\n\n[FF12]　　　　　　　　　　　　　………",
-   "en": "",
-   "status": "",
+   "en": "To think a mere body double\nwould hinder my aesthetics!!\n[FF11]\n\n[FF12]......",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "KGM.041",
    "ptr": "0x526E0",
    "jp": "[FF03][FF13]　　　　…フッ、貴様の死をもって\n\n[FF11]\n\n[FF13]　　　　この罪、償ってもらうぞ‼",
-   "en": "",
-   "status": "",
+   "en": "...Hmph. With your death\n\n[FF11]\n\n[FF13]you shall atone for this crime!!",
+   "status": "done",
    "notes": ""
   }
  ]

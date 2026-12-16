@@ -11,32 +11,32 @@
    "id": "B06.000",
    "ptr": "0x11558",
    "jp": "[FF0D][FF11]……？？\nオメェ…追っ手か？",
-   "en": "",
-   "status": "",
+   "en": "......??\nHey... you after me?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B06.001",
    "ptr": "0x1157A",
    "jp": "[FF09][FF11]…貴様‼\n何故こんな所に？　",
-   "en": "",
-   "status": "",
+   "en": "...You!!\nWhy are you here?",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B06.002",
    "ptr": "0x1159C",
    "jp": "[FF0D][FF11]ウヒヒッ\nイ、イイねそのツラ♪",
-   "en": "",
-   "status": "",
+   "en": "Uhihih!\nI-I like that face♪",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "B06.003",
    "ptr": "0x115C0",
    "jp": "[FF09][FF11]ここで会ったが…\n百年目‼\n今すぐ粛正してくれる",
-   "en": "",
-   "status": "",
+   "en": "Now that we meet...\nyour time is up!!\nI shall purge you\nhere and now.",
+   "status": "done",
    "notes": ""
   }
  ]

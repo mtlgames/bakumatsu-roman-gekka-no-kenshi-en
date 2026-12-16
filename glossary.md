@@ -12,7 +12,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', … / ・・・ / ︙ (vertical) -> ... (or the … glyph), ‼ -> !!, ！？ -> !?, ︑ / 、 -> comma, ～ / ︴ (long vowel, vertical) -> lengthen the word ("Aaah"), ♪ stays ♪.
 - Only ASCII plus … — ♪ can be drawn (fonts/en8x16.txt). No ☞ ☺ ♨ ♀ °: render their effect in words ("Heh heh!").
-- Kansai dialect (Akari, Juzoh in places): casual, warm English ("ya", "ain't"), never phonetic spellings. Tosa dialect (Amano): breezy, slangy.
+- Kansai dialect (Akari, Juzoh in places): casual, warm English ("ya", "ain't"), never phonetic spellings. Amano: Edo-style rough gambler (ねぇ, ゼ): slangy, swaggering. Tosa dialect (Aka-Tanuki: きに, じゃき, ぜよ): folksy, boastful.
+- Exception: Akari's mock-English gag (TEMP.147, TEMP.165, "まきしまむ" in E14) may use tourist-style syllables ("Byoo-tee-ful!!"): it is the joke.
+- Speaker tags: where a JP line starts with a name and a [84xx] separator (`楓[8401]奴か‼` in KGM and the endings), write "Kaede: It's him!!" (name, colon, line).
 - 兄さん / 姉さん between the siblings: "Brother" / "Sister" (capitalised as a form of address). お師さん / 師匠: "Master".
 
 ## Characters
@@ -35,6 +37,10 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 紫鏡 | Shikyoh | | killer of Kojiroh | Shikyo |
 | 小次郎 / 真田小次郎 | Kojiroh / Kojiroh Sanada | | Shinsengumi; "Kojiroh" is really Kaori, the twin sister in disguise (late reveal) | Kojiro |
 | 香織 | Kaori | | Kojiroh's real name (Kaori Sanada) | |
+| 武蔵 | Musashi | | Musashi Akatsuki | |
+| あか狸 | Aka-Tanuki | | a tanuki disguised as Akari, Tosa dialect | Red Tanuki |
+| 晴明 | Seimei | | Abe no Seimei, Akari's famous ancestor | |
+| 大僧正 | High Priest | | | Archbishop |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -54,6 +60,22 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 四神 | the Four Gods | | | |
 | 新撰組 / 新選組 | Shinsengumi | | | |
 | 剣聖 | Sword Saint | | | |
+| 万年桜 | Eternal Cherry Tree | | | |
+| 局中法度 | Shinsengumi Code | | | |
+| 壬生狼 | Wolves of Mibu | | the Shinsengumi's nickname | |
+| 修羅 | Shura | | "a fiend of Shura", "Shura's path" | |
+| 陰陽道 | Onmyodo | | | |
+| 活心一刀流 | Kasshin Itto-ryu | | a sword school (TEMP.064: whose is unchecked, see docs/polish.md) | |
+| 木偶 / デク | dummy / Puppet | | Kagami's word for Shigen ("dummy"); 木偶の示源 as a speaker tag: "Puppet Shigen" | |
+| 天誅 | judgment | | "Heaven's judgment" | |
+| 陰陽師 | onmyoji | | | |
+| 雪待 | Yukimachi | | E08.010, probably a teahouse or quarter (unconfirmed) | |
+| 攘夷派 | anti-foreign faction | | | |
+| 影武者 | body double | | | |
+| 正義の炎 | flame of justice | | Lee | |
+| 尽忠報国 | Loyalty to the end, service to the nation | | Shinsengumi motto | |
 
 ## Decisions from earlier batches
-- (none yet)
+- b001: the Kagami defeat block (E00.013-017, copied in E01/E02 and later endings) ends "...that, too...... is aesthetics."; every copy uses the same English.
+- b001: 気の流れ -> "the energy" (no "ki").
+- b006: Shikyoh's ☞☺♨ symbols -> giggles or words ("heh heh", "hee hee"); ° dropped.

@@ -11,56 +11,56 @@
    "id": "E0C.000",
    "ptr": "0x4F154",
    "jp": "[FF03][FF12]　　　　　　　　　…あわれな男よ\n\n　　　　　　　　　　新たな時代…\n　　　　　そう遠い事ではあるまい\n　　　　　　黄泉の門がとじた今、\n\n　　　　死せる我が身は果てるのみ",
-   "en": "",
-   "status": "",
+   "en": "...A pitiful man.\n\nA new era...\nis not so very far off.\nThe Netherworld's Gate now closed,\n\nmy dead body can only perish.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0C.001",
    "ptr": "0x4F206",
    "jp": "[FF03][FF12]　　　　　　　…良い闘いであった",
-   "en": "",
-   "status": "",
+   "en": "...It was a good fight.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0C.002",
    "ptr": "0x4F22C",
    "jp": "[FF03][FF11]　　　　　　………愚かな人間など\n\n\n\n[FF12]　　　　　　　　その歴史もろとも\n　　　　消し去ってくれるはずが…",
-   "en": "",
-   "status": "",
+   "en": "......Foolish humanity...\n\n\n\n[FF12]I was to wipe it out,\nhistory and all...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0C.003",
    "ptr": "0x4F29E",
    "jp": "[FF03][FF12]　　　貴様ごときに破れようとはな",
-   "en": "",
-   "status": "",
+   "en": "To be defeated by the likes of you.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0C.004",
    "ptr": "0x4F2C4",
    "jp": "[FF03][FF11]　　　　　　　　　　　……だが‼\n\n[FF12]　　　　　　　このまま敗北の中で\n　　　　　　生きハジをさらすは…\n　　　　　　　　　　あまりに愚か",
-   "en": "",
-   "status": "",
+   "en": "......But!!\n\n[FF12]To live on in defeat,\nbaring my shame...\nwould be too foolish.",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0C.005",
    "ptr": "0x4F354",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "",
-   "status": "",
+   "en": "Together with the great pit\n\nof my ambition, to rot away...",
+   "status": "done",
    "notes": ""
   },
   {
    "id": "E0C.006",
    "ptr": "0x4F39E",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "",
-   "status": "",
+   "en": "That, too, is...... aesthetics.",
+   "status": "done",
    "notes": ""
   }
  ]
