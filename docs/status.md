@@ -4,19 +4,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 6. Translate - text done and reviewed (every batch + story pass); graphics redraws still to do.
   Check: `python -X utf8 tools/phase6_check.py` (lint + story manifest + every survey row in `gfx/rows.tsv`);
-  today it fails only on the graphics rows (5/21 settled, all `keep`). Last build: `python -X utf8 tools/build.py`,
+  today it fails only on the graphics rows (6/21 settled: G4 done, 5 keep). Last build: `python -X utf8 tools/build.py`,
   Track 1 sha1 ecb10c5f143f62f3baa0db291fb5535203147eff, smoke ok.
 - **Next (phase 6, in order):**
-  1. Graphics redraws (`docs/re/graphics.md`). Menu pieces: `tools/menurec.py scan` found the only record run
-     (212_g04_F5.bin 0xEC34, 41 records); every other screen that uses the 0xA0D4 word-piece sheet builds its rects
-     in code, so redraw that sheet **in place** (plan in graphics.md "Record inventory"). Pad a record whose
-     English needs fewer pieces with a 1-px piece on a transparent pixel (untested: prove it in the emulator).
-     Pilot = orange titles sheet GKK_096 0x1B1A0 (G4: palette 0 transparent, 2 dark outline, 3 bright fill,
-     1 dark fill; six 24-px rows at v 0/24/48/72/96/120 = オプション, ボタン設定, ゲームサウンド, デモ鑑賞,
-     メモリーカード, ゲーム設定; records at 212 0xED68): needs a 24-px title font (none yet: draw one into
-     `fonts/`, licence row in `docs/fonts.md`). Then fill `docs/graphics-brief.md` (still the template), write
-     `work/gfx/<group>.txt` per row and dispatch graphics agents. Each finished row -> `gfx/rows.tsv` `done`.
-     Gallery fan comics (A2, ~240 panels) are the bulk: D5 says translate all (noted below).
+  1. Graphics redraws (`docs/re/graphics.md` "Redraw state"). Done: G4 (orange titles), G3 sheet 0xA0D4 except the
+     name pieces; 212's records re-pointed (`gfx/menurec.tsv`, build step `menurec.py apply`). Pipeline:
+     `tools/gfxtext.py` (TSV -> TrueType lettering, OFL fonts in `fonts/`), `tools/gfxpieces.py` (pixel words),
+     `docs/graphics-brief.md` (filled), groups `work/gfx/<group>.txt`. Graphics agents were dispatched for
+     comics1-3 (A2) and credits + sketches (A4, A3): merge their `gfx/<group>.tsv` + `gfx/out/<group>/` if present
+     (re-run `gfxtext.py build <group>`, look at the compare sheets), then mark A2 (`gfx/out/comics1,gfx/out/comics2,
+     gfx/out/comics3`), A3, A4 done in `gfx/rows.tsv`. Still to redraw: G3 rest (0x08090 button/pause words,
+     0x12118 memory-card messages, 0xA0D4 names: code-built, trace each screen with `gpuprims.py`), G2 title menu
+     (records 1-7 of 212 are the title-menu items: check the title menu in game; the `title_menu` warp ended on Now
+     Loading with 4900 frames), G5 training, G8/G14 player select, G9 move names, G12 VS banners, G13 round
+     lettering, G15/A6 extras menu, A1, A5 profiles (typeset). Dispatch A5 and A1/A6 to graphics agents.
   2. Polish pass (`docs/polish.md`, ~300 lines of Minors incl. the story pass's) can wait for phase 7/9.
 - **Done:**
   - Phase 6 reviews (2026-12-17, session 2): b002/b003 reviewed (Important E07.003 fixed; minors in polish.md);

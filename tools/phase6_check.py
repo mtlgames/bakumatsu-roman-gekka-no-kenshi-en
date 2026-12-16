@@ -33,10 +33,11 @@ def gfx_rows():
         r = rows.get(i)
         if not r or len(r) < 2 or not r[1].strip():
             bad.append(f"{i}: not in gfx/rows.tsv (or no evidence)")
-        elif r[0] == "done":
-            d = ROOT / r[1]
-            if not d.is_dir() or not any(d.rglob("*.png")):
-                bad.append(f"{i}: done, but {r[1]} holds no PNG")
+        elif r[0] == "done":  # evidence: one folder, or several separated by commas
+            for f in r[1].split(","):
+                d = ROOT / f.strip()
+                if not d.is_dir() or not any(d.rglob("*.png")):
+                    bad.append(f"{i}: done, but {f.strip()} holds no PNG")
         elif r[0] != "keep":
             bad.append(f"{i}: status {r[0]!r}")
     return ids, bad
