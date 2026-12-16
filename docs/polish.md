@@ -336,3 +336,8 @@ English). Tick each `[x]` when fixed or `waived: reason`.
 - [ ] G3 0xA0D4 弱斬り/強斬り drawn as "Weak"/"Strong" (official: Weak Slash / Strong Slash): the JP pieces are 42 px and no 212 record uses them (the button-setup screen draws its labels from sheet 0x08090), so whatever draws them builds the rect in code. Widen once that screen is found (D4).
 - [ ] G3 に戻る = "Back to" (Back to Title / Back to Options): "Return to" is 52 px, the rect 48.
 - [ ] G3/G4 設定 = "Setup" everywhere (Game/Button/Sound Setup): "Settings" does not fit the 32-px piece.
+
+## Command list (G9/G5, 2026-12-17, gfx/cmdlist.tsv)
+- [ ] Move names are Hepburn readings by a translator agent, not checked against SNK's English *The Last Blade* move lists (D2): check them when a source is at hand.
+- [ ] Prefixes dropped for space: Moriya's 活殺・ (Kassatsu) names -> "Izayoi Gekka", "Midare Setsugekka"; Akari's and Aka-Tanuki's 劾鬼・ / 天文・ names (Akari's overlay is the largest of its load group, so her list cannot grow).
+- [ ] Unsure readings: Kaede 疾風 Shippu (or Hayate), 嵐討 Ranto, 晨明 Shinmei; Okina 亀笠 Kamegasa vs 亀舞 Kibu (same kanji, two readings); Akari 劾鬼 Gaiki; Shikyoh 斬肉大鋏, 迷児死哀, 狂喜 / 凶飢 both "Kyoki"; final-boss Kagami 黄泉への罠 "Yomi e no Wana" (glossary avoids "Yomi" for 黄泉; kept as a romanized move name).

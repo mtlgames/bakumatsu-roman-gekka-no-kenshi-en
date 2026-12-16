@@ -17,6 +17,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OVL = os.path.join(ROOT, "work", "ovl", "GKK")
 BASES = {"g00": 0x800DAB18, "g01": 0x8016BD54}
+LIMIT = 0x9123C  # largest entry of load groups g00 / g01 (004 / 102): an overlay may grow up to it (insert.py)
 
 # glyph labels of the shared rows (page 960,0, v 128..255), 16 cells a row; '?' = unknown, '' = blank
 ROWS = {
@@ -129,13 +130,16 @@ def render(stem, off, out):
 TSV = os.path.join(ROOT, "gfx", "cmdlist.tsv")
 GROUP = "g9cmdlist"
 NARROW = {0x78, 0xA8, 0xB6, 0xC6}  # the draw advances 10 px after these: never give them to a text cell
-SHARED = [(c << 4) | r for r in range(1, 7) for c in range(16)]  # rows 1-6 of the battle sheets on page 960,0
+# cells of the battle sheets on page 960,0 open to English: rows 1-6, and row 0 past the arrows / + / OR
+# (cols 8-15: 溜 連 轟 弾 and blanks; the 11-px advance only applies to row-0 cols 0-6)
+SHARED = [(c << 4) | r for r in range(1, 7) for c in range(16)] + [c << 4 for c in range(8, 16)]
 
 
 def keep_byte(b):
-    """Bytes a command line keeps when its note is replaced: arrows / + / OR (row 0), icons (A-F), digits."""
+    """Bytes a command line keeps when its note is replaced: arrows / + / OR (row 0 cols 0-7), icons (A-F),
+    digits. 溜 / 連 (row 0 cols 8, 9) are note glyphs."""
     r, c = b & 15, b >> 4
-    return r == 0 or r >= 10 or (r == 2 and c >= 11) or (r == 3 and c <= 3)
+    return (r == 0 and c <= 7) or r >= 10 or (r == 2 and c >= 11) or (r == 3 and c <= 3)
 
 
 def load_tl(path=TSV):
@@ -202,12 +206,18 @@ def plan(tl=None):
                 idx = [k for k, b in enumerate(g) if not keep_byte(b)]
                 if not idx:
                     raise SystemExit(f"cmdlist: {stem} {off:X} #{i}: a translated command line with no note")
+                if idx[-1] - idx[0] + 1 != len(idx):
+                    raise SystemExit(f"cmdlist: {stem} {off:X} #{i}: the note is split by kept glyphs "
+                                     f"({' '.join(f'{b:02X}' for b in g)}): one note run per line")
                 want[(stem, off, i)] = (g[:idx[0]], strip(en), g[idx[-1] + 1:])
     # cells per CLST sheet; a cell used by 2+ sheets goes to the shared rows
     users = {}
-    for (stem, off, i), (_, cs, _) in want.items():
-        for c in cs:
+    notlast = set()  # cells that something is drawn after: they may not take a narrow-advance code
+    for (stem, off, i), (_, cs, suf) in want.items():
+        for k, c in enumerate(cs):
             users.setdefault(c.tobytes(), set()).add(sheet_of(stem))
+            if k < len(cs) - 1 or suf:
+                notlast.add(c.tobytes())
     # bytes still drawn after the rewrite (untranslated strings, kept command bytes) keep their cells
     reserved = {"shared": set()}
     for (stem, off), lst in lists.items():
@@ -217,19 +227,32 @@ def plan(tl=None):
             for b in keep:
                 reserved.setdefault(sheet_of(stem) if b & 15 in (8, 9) else "shared", set()).add(b)
     free_shared = [b for b in SHARED if b not in NARROW and b not in reserved["shared"]]
-    pools = {sh: [b for b in ([(c << 4) | 8 for c in range(16)] + [(c << 4) | 9 for c in range(16)])
-                  if b not in NARROW and b not in rs] for sh, rs in reserved.items() if sh != "shared"}
+    from PIL import Image
+
+    def sheet_codes(sh):  # a 256x16 sheet has row 8 only
+        h = Image.open(os.path.join(ROOT, "work", "tims", sh + ".png")).height
+        return [(c << 4) | r for r in range(8, 8 + h // 16) for c in range(16)]
+    for (stem, off) in lists:
+        reserved.setdefault(sheet_of(stem), set())
+    pools = {sh: [b for b in sheet_codes(sh) if b not in NARROW and b not in rs]
+             for sh, rs in reserved.items() if sh != "shared"}
     code = {}  # (sheet or 'shared', cell bytes) -> byte
     cells = {"shared": {}}
+    # narrow-advance codes (free ones) for cells only ever drawn last in a string: the advance after them is unused
+    narrow = {sh: [b for b in (sheet_codes(sh) if sh != "shared" else SHARED) if b in NARROW and b not in rs]
+              for sh, rs in reserved.items()}
 
     def put(where, key, arr):
-        if where == "shared":
+        if key not in notlast and narrow.get(where):
+            b = narrow[where].pop(0)
+        elif where == "shared":
             if not free_shared:
-                raise SystemExit("cmdlist: the shared rows (1-6 of page 960,0) are full")
+                if key not in notlast and narrow.get("shared"):
+                    return put("shared", key, arr)
+                raise SystemExit("cmdlist: the shared cells of page 960,0 are full")
             b = free_shared.pop(0)
         else:
-            pool = pools.setdefault(where, [b for b in ([(c << 4) | 8 for c in range(16)] +
-                                                         [(c << 4) | 9 for c in range(16)]) if b not in NARROW])
+            pool = pools[where]
             if not pool:
                 return put("shared", key, arr)
             b = pool.pop(0)
@@ -251,11 +274,18 @@ def plan(tl=None):
                     code[("shared", key)] = b
             bs.append(b)
         out[(stem, off)][i] = (out[(stem, off)][i][0], pre + bs + suf)
+    errs = []
+    grow = {}
     for (stem, off), lst in out.items():
         old = sum(len(g) + 2 for _, g in lists[(stem, off)])
         new = sum(len(g) + 2 for _, g in lst)
-        if new > old:
-            raise SystemExit(f"cmdlist: {stem} list {off:X} needs {new} bytes, has {old}: shorten its strings")
+        if new > old:  # appended to the overlay instead: it may grow up to its load group's largest entry
+            grow[stem] = grow.get(stem, 0) + (new + 3) // 4 * 4
+            if os.path.getsize(os.path.join(OVL, stem + ".bin")) + grow[stem] > LIMIT:
+                errs.append(f"cmdlist: {stem} list {off:X} needs {new} bytes, has {old}, and the overlay cannot "
+                            f"grow: shorten its strings")
+    if errs:
+        raise SystemExit("\n".join(errs))
     return out, cells
 
 
@@ -314,7 +344,8 @@ def apply(edit):
                 raise SystemExit(f"cmdlist: gfx/out/{GROUP}/{n} is stale: run tools/cmdlist.py draw")
             del a
     strings, _ = plan()
-    n = 0
+    ptrs = {(stem, off): ptr for stem, off, ptr, _, _, _ in scan() if stem.split("_")[1] == "g00"}
+    n = moved = 0
     for (stem, off), lst in strings.items():
         k = int(stem[:3])
         for cp in (stem, f"{k + 98:03d}_g01_{stem.split('_')[2]}"):
@@ -324,11 +355,25 @@ def apply(edit):
             old = parse(bytes(buf), off)
             end = off + 2 + sum(len(g) + 2 for _, g in old)
             body = b"".join(bytes([fl] + g + [0xFF]) for fl, g in lst)
-            buf[off + 2:end] = body + bytes(end - off - 2 - len(body))
+            if len(body) <= end - off - 2:
+                buf[off + 2:end] = body + bytes(end - off - 2 - len(body))
+            else:  # append the whole list (header + strings), 4-aligned, and repoint the overlay's pointer to it
+                base = BASES[cp.split("_")[1]]
+                p = ptrs[(stem, off)]
+                if struct.unpack_from("<I", buf, p)[0] != base + off:
+                    raise SystemExit(f"cmdlist: {cp} {p:X} does not point at the list {off:X}")
+                buf += bytes(-len(buf) % 4)
+                new_off = len(buf)
+                buf += bytes(buf[off:off + 2]) + body
+                buf += bytes(-len(buf) % 4)
+                if len(buf) > LIMIT:
+                    raise SystemExit(f"cmdlist: {cp} grows past {LIMIT:X}")
+                struct.pack_into("<I", buf, p, base + new_off)
+                moved += 1
             os.makedirs(os.path.dirname(path), exist_ok=True)
             open(path, "wb").write(bytes(buf))
             n += 1
-    print(f"cmdlist: {len(strings)} lists rewritten ({n} files)")
+    print(f"cmdlist: {len(strings)} lists rewritten ({n} files, {moved} lists appended)")
     return n
 
 

@@ -1,0 +1,178 @@
+list	index	jp	en	note
+000_g00_00_90344	00	一刀・東風	Itto: Kochi	Kaede (normal)
+000_g00_00_90344	02	一刀・疾風	Itto: Shippu	-
+000_g00_00_90344	04	一刀・空牙	Itto: Kuga	-
+000_g00_00_90344	06	一刀・連刃斬	Itto: Renjinzan	-
+000_g00_00_90344	08	一刀・嵐討	Itto: Ranto	-
+000_g00_00_90344	09	（接近）	(close)	note （接近） = only when standing next to the opponent
+000_g00_00_90344	10	活心・伏龍	Kasshin: Fukuryu	-
+000_g00_00_90344	12	活心・亢龍	Kasshin: Koryu	-
+000_g00_00_90A9C	00	一刀・東風	Itto: Kochi	Kaede (awakened)
+000_g00_00_90A9C	02	晨明・疾風	Shinmei: Shippu	-
+000_g00_00_90A9C	04	晨明・空牙	Shinmei: Kuga	-
+000_g00_00_90A9C	06	晨明・連刃斬	Shinmei: Renjinzan	-
+000_g00_00_90A9C	08	晨明・嵐討	Shinmei: Ranto	-
+000_g00_00_90A9C	09	（接近）	(close)	-
+000_g00_00_90A9C	10	活心・伏龍	Kasshin: Fukuryu	-
+000_g00_00_90A9C	12	活心・醒龍	Kasshin: Seiryu	醒龍 puns on 青龍 Seiryu (glossary); same romanization on purpose
+000_g00_00_90A9C	14	活心・亢龍	Kasshin: Koryu	-
+000_g00_00_90A9C	16	活心・蒼龍	Kasshin: Soryu	-
+001_g00_01_9119C	00	逸刀・朧	Itto: Oboro	Moriya; 逸刀 reads いっとう like 一刀, so also "Itto"
+001_g00_01_9119C	02	逸刀・新月	Itto: Shingetsu	-
+001_g00_01_9119C	04	逸刀・新月・裏	Itto: Shingetsu: Ura	-
+001_g00_01_9119C	06	逸刀・月影	Itto: Tsukikage	-
+001_g00_01_9119C	08	帯刀・歩月	Taito: Hogetsu	-
+001_g00_01_9119C	10	活殺・十六夜月華	Izayoi Gekka	prefix Kassatsu dropped: Moriya's list cannot grow (polish.md)
+001_g00_01_9119C	12	活殺・乱れ雪月花	Midare Setsugekka	prefix Kassatsu dropped: the full name is 11 cells, the bar holds 9 (polish.md)
+002_g00_02_902AC	00	氷刃	Hyojin	Yuki
+002_g00_02_902AC	02	霜華	Soka	-
+002_g00_02_902AC	04	瞬雪斬	Shunsetsuzan	-
+002_g00_02_902AC	06	氷鏡	Hyokyo	-
+002_g00_02_902AC	08	垂斬	Suizan	-
+002_g00_02_902AC	09	（接近）	(close)	-
+002_g00_02_902AC	10	雪風巻	Yukishimaki	-
+002_g00_02_902AC	12	真・雪風巻	Shin: Yukishimaki	-
+003_g00_03_876A0	00	亀笠	Kamegasa	Okina
+003_g00_03_876A0	02	亀舞・地	Kibu: Chi	-
+003_g00_03_876A0	04	亀舞・天	Kibu: Ten	-
+003_g00_03_876A0	06	無功用	Mukuyu	-
+003_g00_03_876A0	08	釣果大良	Choka Dairyo	-
+003_g00_03_876A0	10	玄武の咆吼	Genbu no Hoko	-
+003_g00_03_876A0	12	玄武の怒り	Genbu no Ikari	-
+004_g00_04_911AC	00	劾鬼・泥田坊	Dorotabo	Akari; prefixes Gaiki / Tenmon dropped: Akari's overlay is the largest of its load group, so her list cannot grow (polish.md)
+004_g00_04_911AC	02	式神・天空	Shikigami: Tenku	-
+004_g00_04_911AC	04	天文・星の巡り	Hoshi no Meguri	prefix dropped (see 00)
+004_g00_04_911AC	06	劾鬼・清姫	Kiyohime	prefix dropped (see 00)
+004_g00_04_911AC	08	護り人形	Mamori Ningyo	-
+004_g00_04_911AC	10	変化人形	Henge Ningyo	-
+004_g00_04_911AC	12	式神・六合	Shikigami: Rikugo	-
+004_g00_04_911AC	14	劾鬼・百鬼夜行	Hyakki Yako	prefix dropped (see 00)
+005_g00_05_89610	00	激震	Gekishin	Juzoh
+005_g00_05_89610	02	富嶽	Fugaku	-
+005_g00_05_89610	04	金剛重墜	Kongo Jutsui	-
+005_g00_05_89610	06	刮目・大激慟	Katsumoku: Daigekido	-
+005_g00_05_89610	08	刮目・超激慟	Katsumoku: Chogekido	-
+005_g00_05_89610	09	×2	x2	note ×2 = do the motion twice (full-width symbol, not Japanese; listed so the font has it)
+006_g00_06_83D58	00	疾空殺	Shikkusatsu	Washizuka
+006_g00_06_83D58	01	溜め	hold	note 溜め between arrows = hold (charge) the first direction
+006_g00_06_83D58	02	虚空殺	Kokusatsu	-
+006_g00_06_83D58	03	溜め	hold	-
+006_g00_06_83D58	04	狼牙	Roga	-
+006_g00_06_83D58	05	溜め	hold	-
+006_g00_06_83D58	06	俊殺	Shunsatsu	-
+006_g00_06_83D58	08	真・狼牙	Shin: Roga	-
+006_g00_06_83D58	10	最終・狼牙	Saishu: Roga	-
+006_g00_06_83D58	11	（溜め可）	(hold OK)	note （溜め可） = the button can be held to charge
+007_g00_07_87944	00	地舐め滑り	Jiname Suberi	Shikyoh
+007_g00_07_87944	02	禿鷲	Hagewashi	-
+007_g00_07_87944	04	廻転肝えぐり	Kaiten Kimo-eguri	-
+007_g00_07_87944	06	斬肉鎌鼬	Zanniku Kamaitachi	-
+007_g00_07_87944	08	斬肉大鋏	Zanniku Obasami	last kanji read as 鋏 (shears); glyph unclear
+007_g00_07_87944	09	（空中）	(air)	note （空中） = done in the air
+007_g00_07_87944	10	無慈悲刺し	Mujihi Sashi	-
+007_g00_07_87944	11	（接近）	(close)	-
+007_g00_07_87944	12	迷児死哀・狂喜	Meiji Shiai: Kyoki	狂喜 and 凶飢 (row 14) are a pun, both read kyoki
+007_g00_07_87944	14	迷児死哀・凶飢	Meiji Shiai: Kyoki	same reading as row 12; the two differ only by button count
+008_g00_08_857DC	00	雀刺し	Suzume Sashi	Amano (shogi-themed names)
+008_g00_08_857DC	02	九手詰め	Kyute Zume	-
+008_g00_08_857DC	03	連打	mash	note □連打 = press the button repeatedly; the button box stays before it
+008_g00_08_857DC	04	必至～詰み	Hisshi... Tsumi	first glyph read as 必
+008_g00_08_857DC	05	（溜め可）	(hold OK)	-
+008_g00_08_857DC	06	高飛車	Takabisha	-
+008_g00_08_857DC	08	将棋倒し	Shogi Daoshi	-
+008_g00_08_857DC	09	（接近）	(close)	-
+008_g00_08_857DC	10	桂馬の高上がり	Keima no Takaagari	-
+008_g00_08_857DC	12	盤上此の一手“と金”	Banjo Kono Itte "Tokin"	OVER: 23 characters
+008_g00_08_857DC	13	×2	x2	-
+008_g00_08_857DC	14	盤上此の一手“飛車”	Banjo Kono Itte "Hisha"	OVER: 23 characters
+008_g00_08_857DC	15	×2	x2	-
+008_g00_08_857DC	16	盤上此の一手“角行”	Banjo Kono Itte "Kakugyo"	OVER: 25 characters
+008_g00_08_857DC	17	×2	x2	-
+009_g00_09_905D8	00	霞	Kasumi	Lee
+009_g00_09_905D8	02	無影脚	Mueikyaku	-
+009_g00_09_905D8	03	（空中）	(air)	-
+009_g00_09_905D8	04	龍槌旋	Ryutsuisen	-
+009_g00_09_905D8	06	炎扇翔	Ensensho	-
+009_g00_09_905D8	08	炎龍擺尾	Enryu Haibi	-
+009_g00_09_905D8	10	奥義・炎龍纏身	Ogi: Enryu Tenshin	-
+009_g00_09_905D8	12	秘奥義・蒼天無影脚	Hiogi: Soten Mueikyaku	22 characters (at the limit)
+010_g00_0A_83F18	00	水面隠れ	Minamo Gakure	Zantetsu
+010_g00_0A_83F18	02	流影陣	Ryueijin	-
+010_g00_0A_83F18	04	鋼断ち・改	Hagane-dachi: Kai	-
+010_g00_0A_83F18	06	朧斬り	Oboro Giri	-
+010_g00_0A_83F18	08	天魔脚	Tenmakyaku	-
+010_g00_0A_83F18	09	（空中）	(air)	-
+010_g00_0A_83F18	10	天魔落とし	Tenma Otoshi	-
+010_g00_0A_83F18	11	（接近）	(close)	-
+010_g00_0A_83F18	12	気孔砲	Kikoho	-
+010_g00_0A_83F18	14	蟷螂双刃	Toro Sojin	-
+010_g00_0A_83F18	16	闇狩り	Yami Gari	-
+010_g00_0A_83F18	17	×2	x2	-
+011_g00_0B_90D60	00	白虎爪	Byakkoso	Shigen
+011_g00_0B_90D60	02	烈咆吼	Retsuhoko	-
+011_g00_0B_90D60	04	絶咆吼	Zetsuhoko	-
+011_g00_0B_90D60	06	翡翠砕	Hisui Kudaki	-
+011_g00_0B_90D60	08	金剛砕	Kongo Kudaki	-
+011_g00_0B_90D60	09	（接近）	(close)	-
+011_g00_0B_90D60	10	因果応報	Inga Oho	-
+011_g00_0B_90D60	11	×2	x2	-
+011_g00_0B_90D60	12	不倶戴天	Fugu Taiten	-
+011_g00_0B_90D60	13	×2	x2	-
+012_g00_0C_89FE0	00	脅かし	Odokashi	Musashi by the names (二天, 五輪), not Kojiroh
+012_g00_0C_89FE0	02	枕二連	Makura Niren	-
+012_g00_0C_89FE0	03	（接近）	(close)	-
+012_g00_0C_89FE0	04	十字構え	Juji Gamae	-
+012_g00_0C_89FE0	05	（溜め可）	(hold OK)	-
+012_g00_0C_89FE0	06	間欠泉	Kanketsusen	-
+012_g00_0C_89FE0	08	五輪連ね	Gorin Tsurane	-
+012_g00_0C_89FE0	10	二天無双剣	Niten Musoken	-
+012_g00_0C_89FE0	11	×2	x2	-
+013_g00_0D_85A2C	00	焦脚・焚如	Shokyaku: Funjo	Kagami by the names (fire, 朱雀), not Musashi
+013_g00_0D_85A2C	01	（空中）	(air)	-
+013_g00_0D_85A2C	02	不知火	Shiranui	-
+013_g00_0D_85A2C	04	焦咆吼	Shohoko	-
+013_g00_0D_85A2C	06	焔咆吼	Enhoko	-
+013_g00_0D_85A2C	07	（接近）	(close)	-
+013_g00_0D_85A2C	08	紅蓮朱雀	Guren Suzaku	-
+013_g00_0D_85A2C	09	（空中）	(air)	-
+013_g00_0D_85A2C	10	焚書坑儒	Funsho Koju	-
+014_g00_0E_90824	00	劾鬼・泥田坊	Dorotabo	Aka-Tanuki (Akari copy); prefixes dropped like Akari's
+014_g00_0E_90824	02	式神・天空	Shikigami: Tenku	-
+014_g00_0E_90824	04	天文・星の巡り	Hoshi no Meguri	prefix dropped like Akari's
+014_g00_0E_90824	06	劾鬼・清姫	Kiyohime	prefix dropped like Akari's
+014_g00_0E_90824	08	護り人形	Mamori Ningyo	-
+014_g00_0E_90824	10	変化人形	Henge Ningyo	-
+014_g00_0E_90824	12	式神・六合	Shikigami: Rikugo	-
+014_g00_0E_90824	14	劾鬼・百狸夜行	Hyakuri Yako	prefix dropped like Akari's;百狸 (hundred tanuki) puns on Akari's 百鬼
+015_g00_0F_83B14	00	疾空殺	Shikkusatsu	copy of Washizuka (006)
+015_g00_0F_83B14	01	溜め	hold	-
+015_g00_0F_83B14	02	虚空殺	Kokusatsu	-
+015_g00_0F_83B14	03	溜め	hold	-
+015_g00_0F_83B14	04	狼牙	Roga	-
+015_g00_0F_83B14	05	溜め	hold	-
+015_g00_0F_83B14	06	俊殺	Shunsatsu	-
+015_g00_0F_83B14	08	真・狼牙	Shin: Roga	-
+015_g00_0F_83B14	10	最終・狼牙	Saishu: Roga	-
+015_g00_0F_83B14	11	（溜め可）	(hold OK)	-
+016_g00_10_82A10	00	白虎爪	Byakkoso	Puppet Shigen (copy of 011)
+016_g00_10_82A10	02	烈咆吼	Retsuhoko	-
+016_g00_10_82A10	04	絶咆吼	Zetsuhoko	-
+016_g00_10_82A10	06	翡翠砕	Hisui Kudaki	-
+016_g00_10_82A10	08	金剛砕	Kongo Kudaki	-
+016_g00_10_82A10	09	（接近）	(close)	-
+016_g00_10_82A10	10	因果応報	Inga Oho	-
+016_g00_10_82A10	11	×2	x2	-
+016_g00_10_82A10	12	不倶戴天	Fugu Taiten	-
+016_g00_10_82A10	13	×2	x2	-
+017_g00_11_90C40	00	焦脚・降炎	Shokyaku: Koen	final boss Kagami (焦脚 as in 013, darker names)
+017_g00_11_90C40	01	（空中）	(air)	-
+017_g00_11_90C40	02	地獄の劫火	Jigoku no Goka	-
+017_g00_11_90C40	04	黄泉への罠	Yomi e no Wana	romanized per the move-name rule; glossary lists Yomi under Avoid for 黄泉 in dialogue
+017_g00_11_90C40	06	愚者の嘆き	Gusha no Nageki	-
+017_g00_11_90C40	07	（接近）	(close)	-
+017_g00_11_90C40	08	冥府への導き	Meifu e no Michibiki	-
+017_g00_11_90C40	10	欺瞞の鏡	Giman no Kagami	-
+017_g00_11_90C40	12	負の裁き	Fu no Sabaki	-
+017_g00_11_90C40	13	（空中）	(air)	-
+017_g00_11_90C40	14	負の洗礼	Fu no Senrei	-
+017_g00_11_90C40	16	紺碧の猛禽	Konpeki no Mokin	-
