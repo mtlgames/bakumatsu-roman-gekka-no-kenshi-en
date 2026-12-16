@@ -61,6 +61,22 @@ records and from `gpuprims.py` dumps of each screen that draws the sheet (`piece
 so it only gives candidates). A piece too narrow for its word (設定 w 32 -> "Setup") gets the shortest full word
 that fits; flag any abbreviation in `docs/polish.md` (D4).
 
+Redraw state (2026-12-17, phase 6): **G4 done** (`gfx/g4titles.tsv`, Liberation Sans Bold 17 via `tools/gfxtext.py`;
+the 5 orange records re-pointed in `gfx/menurec.tsv`, applied by `tools/menurec.py apply` in the build; titles are
+centred by the game, verified in `work/qa/g4`). **G3 0xA0D4 mostly done** (`gfx/g3pieces.tsv`,
+`tools/gfxpieces.py`: the en8x16 strokes packed proportionally with the sheet's outline, ~5-6 px a letter): every
+word redrawn in its JP rect, except 難易度 / 標準 / 対戦 (VS) moved to the free row v 240; all 36 white records
+re-pointed with tight widths and English order (Back to | Title). Options, Game/Button/Sound Setup, Memory Card menus
+verified English in `work/qa/g3`. Left in 0xA0D4: the character-name pieces (v 160-207: 楓守矢 翁あかり十三鷲塚紫鏡
+天野李斬鉄 示源武蔵嘉神雪), 16-32 px each, too narrow for the English names: find the screen that draws them
+(handicap / VS setup, with ハンディキャップ, ステージセレクト, P1/2, スタート), dump its sprites with `gpuprims.py`
+and patch the code's rects. Two more code-built sheets in GKK_096 carry G3 text: **0x08090** (256x64, VRAM 0,0:
+confirm/pause/button words: セットしてよろしいですか? はい いいえ, プレイヤー ゲーム 必殺技 弾き 立ち 屈 同時, 中段攻撃 弱 強
+斬り 蹴 弾き ボタン 設定, ポーズ に戻る コマンドリスト オショ..; the Button Setup screen's 弱斬り/必殺技 labels come from
+here) and **0x12118** (256x256, VRAM 960,0, CLUT 128,448: memory-card message fragments joined into sentences in JP
+order: セーブ ロード エラー フォーマット / しています しますか? / ..). Both need each screen's sprite list
+(`gpuprims.py` on a RAM dump of the screen) to learn which fragments form which message before an English layout.
+
 Still to visit with the debug tool (phase 2) and list here: story-mode story/intro screens, continue, game over,
 ranking (`RANK` overlay), name entry if any, ending credits (`END`/`VSTF`), sudden-death and short-mode banners,
 the memory-card screens (MCRD), pause menu, and every `STR` movie (check for burned-in Japanese).

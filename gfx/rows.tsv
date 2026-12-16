@@ -4,3 +4,4 @@ G6	keep	button glyphs are already Latin (A-F, 0-9, L1/R1, shapes)
 G7	keep	the shared text font, not a redraw row: the build regenerates glyph sheets (text.md)
 G10	keep	Now Loading / Bakumatsu Roman lettering is already English
 G11	keep	OPENING MOVIE / Digimation lettering is already English
+G4	done	gfx/out/g4titles

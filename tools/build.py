@@ -176,6 +176,8 @@ def main():
     insert.run("marker" if a.marker else "en", {k: v.replace("\\n", "\n") for k, v in qa.items()})
     import gfx
     gfx.apply(gfx.SRC, insert.EDIT)  # redrawn graphics text (gfx/png/*.png) over the text build's files
+    import menurec
+    menurec.apply(insert.EDIT)  # word-piece records re-pointed at the English pieces (gfx/menurec.tsv)
     t1, t2 = build(ROOT / "build", "gekka_en", [insert.EDIT])
     print(f"{t1.relative_to(ROOT)} {sha1(t1)}")
     print(f"{t2.relative_to(ROOT)} {sha1(t2)}")

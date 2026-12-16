@@ -1,0 +1,40 @@
+file	offset	pieces (u,v,w per piece; count fixed by the original record)	note
+212_g04_F5.bin	0xEC34	0,0,33 0,48,27	Story Mode (widths = ink from tools/gfxpieces.py + 2 px gap)
+212_g04_F5.bin	0xEC3F	0,16,33 0,48,27	Short Mode
+212_g04_F5.bin	0xEC4A	0,240,15 0,48,27	VS Mode (対戦 moved to the free row v 240)
+212_g04_F5.bin	0xEC55	64,16,72 0,48,27	Sudden Death Mode
+212_g04_F5.bin	0xEC60	144,16,47 0,48,27	Training Mode
+212_g04_F5.bin	0xEC6B	0,32,43	Options
+212_g04_F5.bin	0xEC72	192,0,39	Extras
+212_g04_F5.bin	0xEC79	0,96,27 0,160,32	Game Setup
+212_g04_F5.bin	0xEC84	128,144,39 0,160,32	Button Setup
+212_g04_F5.bin	0xEC8F	176,144,33 0,160,32	Sound Setup
+212_g04_F5.bin	0xEC9A	144,48,66	Memory Card
+212_g04_F5.bin	0xECA1	0,144,42 112,192,29	Back to Title (JP order タイトル|に戻る swapped)
+212_g04_F5.bin	0xECAC	40,240,57	Difficulty (moved to v 240)
+212_g04_F5.bin	0xECB3	80,0,31	Level
+212_g04_F5.bin	0xECBA	0,128,58	Match Time
+212_g04_F5.bin	0xECC1	168,192,39 240,0,1	Rounds (数 piece now a 1-px blank)
+212_g04_F5.bin	0xECCC	168,192,39	Rounds (unit after the number)
+212_g04_F5.bin	0xECD3	224,32,25 176,32,33	Skip Demos (デモ|カット)
+212_g04_F5.bin	0xECDE	0,208,27 0,48,27	Mask Mode
+212_g04_F5.bin	0xECE9	208,96,37 0,48,27	4-Koma Mode
+212_g04_F5.bin	0xECF4	0,144,42 0,32,43	Back to Options (swapped)
+212_g04_F5.bin	0xECFF	96,128,27	Fast
+212_g04_F5.bin	0xED06	128,128,25	Slow
+212_g04_F5.bin	0xED0D	112,240,37	Normal (moved to v 240)
+212_g04_F5.bin	0xED14	160,128,44	No Limit
+212_g04_F5.bin	0xED29	0,80,48	BGM Test
+212_g04_F5.bin	0xED30	136,64,48	SFX Test
+212_g04_F5.bin	0xED37	96,80,58	BGM Volume
+212_g04_F5.bin	0xED3E	0,64,58	SFX Volume
+212_g04_F5.bin	0xED45	128,0,31	Audio (音質)
+212_g04_F5.bin	0xED4C	48,208,39	Stereo
+212_g04_F5.bin	0xED53	104,208,27	Mono
+212_g04_F5.bin	0xED5A	80,32,27	Save
+212_g04_F5.bin	0xED61	128,32,27	Load
+212_g04_F5.bin	0xED68	0,0,70	Options (orange title; ink 3-66, tools/inkspan.py)
+212_g04_F5.bin	0xED6F	0,120,104	Game Setup
+212_g04_F5.bin	0xED76	0,24,112	Button Setup
+212_g04_F5.bin	0xED7D	0,48,55 58,24,54	Sound + Setup (piece 2 = "Setup" of the Button Setup row, 5 px word gap)
+212_g04_F5.bin	0xED88	0,96,112	Memory Card

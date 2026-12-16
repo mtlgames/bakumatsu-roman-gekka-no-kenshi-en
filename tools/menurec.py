@@ -52,6 +52,44 @@ def runs(d, min_run=3):
     return out
 
 
+TSV = ROOT / "gfx" / "menurec.tsv"
+
+
+def apply(edit, tsv=TSV):
+    """Build step: rewrite word-piece records from gfx/menurec.tsv (`file<TAB>offset<TAB>u,v,w u,v,w..<TAB>note`).
+
+    Each row keeps the original record's piece count (the record length is fixed) and its 4th byte per piece;
+    only u, v, w change. The file is read from edit/GKK when the text build wrote it, else from work/ovl/GKK."""
+    if not tsv.is_file():
+        return 0
+    files = {}
+    n = 0
+    for ln, line in enumerate(tsv.read_text(encoding="utf-8").splitlines(), 1):
+        if ln == 1 or not line.strip() or line.startswith("#"):
+            continue
+        fn, off, pieces = line.split("\t")[:3]
+        if fn not in files:
+            p = Path(edit) / "GKK" / fn
+            files[fn] = bytearray((p if p.is_file() else ROOT / "work/ovl/GKK" / fn).read_bytes())
+        d = files[fn]
+        o = int(off, 0)
+        r = parse_at(bytes(d), o)
+        new = [tuple(int(v) for v in pc.split(",")) for pc in pieces.split()]
+        if not r or len(r[3]) != len(new):
+            raise SystemExit(f"menurec.tsv line {ln}: {fn} {off}: no record or not {len(new)} pieces")
+        for i, ((u, v, w), old) in enumerate(zip(new, r[3])):
+            if u + w > 256 or not 0 < w < 256:
+                raise SystemExit(f"menurec.tsv line {ln}: piece {u},{v},{w} past the sheet")
+            d[o + 2 + 4 * i:o + 5 + 4 * i] = bytes((u, v, w))
+        n += 1
+    for fn, d in files.items():
+        p = Path(edit) / "GKK" / fn
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_bytes(d)
+    print(f"menurec: {n} records rewritten in {len(files)} file(s)")
+    return n
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)

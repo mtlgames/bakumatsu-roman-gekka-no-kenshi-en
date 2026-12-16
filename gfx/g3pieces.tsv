@@ -1,0 +1,53 @@
+png	op	rect	clear	text	fill	outline	align	note
+GKK_096_g00_7F_00A0D4	text	0,0,66,16	0	Story	2	3	l	ストーリー (rec 0xEC34, title menu)
+GKK_096_g00_7F_00A0D4	text	80,0,47,16	0	Level	2	3	l	レベル (rec 0xECB3)
+GKK_096_g00_7F_00A0D4	text	128,0,62,16	0	Audio	2	3	l	音質 (rec 0xED45 128,0,32) + 鑑賞 (unused by 212) cleared
+GKK_096_g00_7F_00A0D4	text	192,0,48,16	0	Extras	2	3	l	おまけ (rec 0xEC72)
+GKK_096_g00_7F_00A0D4	clear	240,0,16,16	0	-	2	3	l	数: piece 2 of ラウンド数 (rec 0xECC1): blank, "Rounds" says it
+GKK_096_g00_7F_00A0D4	text	0,16,52,16	0	Short	2	3	l	ショート
+GKK_096_g00_7F_00A0D4	text	64,16,70,16	0	Sudden Death	2	3	l	サドンデス
+GKK_096_g00_7F_00A0D4	text	144,16,86,16	0	Training	2	3	l	トレーニング
+GKK_096_g00_7F_00A0D4	text	0,32,66,16	0	Options	2	3	l	オプション
+GKK_096_g00_7F_00A0D4	text	80,32,48,16	0	Save	2	3	l	セーブ
+GKK_096_g00_7F_00A0D4	text	128,32,48,16	0	Load	2	3	l	ロード
+GKK_096_g00_7F_00A0D4	text	176,32,48,16	0	Demos	2	3	l	カット (rec 0xECD3 piece 2: デモ|カット = Skip|Demos)
+GKK_096_g00_7F_00A0D4	text	224,32,32,16	0	Skip	2	3	l	デモ (rec 0xECD3 piece 1)
+GKK_096_g00_7F_00A0D4	text	0,48,48,16	0	Mode	2	3	l	モード
+GKK_096_g00_7F_00A0D4	clear	48,48,48,16	0	-	2	3	l	難易度: moved to 40,240 (55 px), rec 0xECAC re-pointed
+GKK_096_g00_7F_00A0D4	text	96,48,46,16	0	Special	2	3	l	必殺技 (button setup: L1 必殺技1 = Special 1; code-built)
+GKK_096_g00_7F_00A0D4	text	144,48,96,16	0	Memory Card	2	3	l	メモリーカード
+GKK_096_g00_7F_00A0D4	text	0,64,128,16	0	SFX Volume	2	3	l	SEボリューム (rec 0xED3E 10,64,112)
+GKK_096_g00_7F_00A0D4	text	136,64,80,16	0	SFX Test	2	3	l	SEテスト (rec 0xED30 138,64,80)
+GKK_096_g00_7F_00A0D4	text	0,80,80,16	0	BGM Test	2	3	l	BGMテスト
+GKK_096_g00_7F_00A0D4	text	96,80,112,16	0	BGM Volume	2	3	l	BGMボリューム
+GKK_096_g00_7F_00A0D4	text	0,96,46,16	0	Game	2	3	l	ゲーム (digits 0-9 at 48-206 kept)
+GKK_096_g00_7F_00A0D4	text	208,96,44,16	0	4-Koma	2	3	l	4コマ (rec 0xECE9)
+GKK_096_g00_7F_00A0D4	text	0,112,46,16	0	Weak	2	3	l	弱斬り Weak Slash, shortened to fit the code-built rect (polish.md)
+GKK_096_g00_7F_00A0D4	text	48,112,46,16	0	Strong	2	3	l	強斬り Strong Slash, shortened
+GKK_096_g00_7F_00A0D4	text	96,112,30,16	0	Kick	2	3	l	蹴り
+GKK_096_g00_7F_00A0D4	text	128,112,32,16	0	Repel	2	3	l	弾き (ON 160-192, OFF 192-240 kept)
+GKK_096_g00_7F_00A0D4	text	0,128,64,16	0	Match Time	2	3	l	対戦時間 (rec 0xECBA 0,128,62); 対戦 alone (VS Mode) moved to 0,240
+GKK_096_g00_7F_00A0D4	clear	64,128,32,16	0	-	2	3	l	標準: moved to 112,240 (35 px), rec 0xED0D re-pointed
+GKK_096_g00_7F_00A0D4	text	96,128,32,16	0	Fast	2	3	l	速い
+GKK_096_g00_7F_00A0D4	text	128,128,32,16	0	Slow	2	3	l	遅い
+GKK_096_g00_7F_00A0D4	text	160,128,48,16	0	No Limit	2	3	l	無制限
+GKK_096_g00_7F_00A0D4	text	212,128,44,16	0	Test	2	3	l	テスト
+GKK_096_g00_7F_00A0D4	text	0,144,48,16	0	Back to	2	3	l	に戻る (records put it first: Back to | Title)
+GKK_096_g00_7F_00A0D4	text	48,144,32,16	0	Next	2	3	l	進む
+GKK_096_g00_7F_00A0D4	text	80,144,48,16	0	Page	2	3	l	ページ
+GKK_096_g00_7F_00A0D4	text	128,144,46,16	0	Button	2	3	l	ボタン
+GKK_096_g00_7F_00A0D4	text	176,144,54,16	0	Sound	2	3	l	サウンド
+GKK_096_g00_7F_00A0D4	text	0,160,32,16	0	Setup	2	3	l	設定
+GKK_096_g00_7F_00A0D4	text	32,160,64,16	0	Controls	2	3	l	操作説明
+GKK_096_g00_7F_00A0D4	text	98,160,80,16	0	Location	2	3	l	ロケーション
+GKK_096_g00_7F_00A0D4	text	112,192,56,16	0	Title	2	3	l	タイトル
+GKK_096_g00_7F_00A0D4	text	168,192,56,16	0	Rounds	2	3	l	ラウンド
+GKK_096_g00_7F_00A0D4	text	0,208,46,16	0	Mask	2	3	l	マスク
+GKK_096_g00_7F_00A0D4	text	48,208,56,16	0	Stereo	2	3	l	ステレオ
+GKK_096_g00_7F_00A0D4	text	104,208,54,16	0	Mono	2	3	l	モノラル
+GKK_096_g00_7F_00A0D4	text	160,208,56,16	0	Start	2	3	l	スタート (P1 at 216-244 kept)
+GKK_096_g00_7F_00A0D4	text	0,224,112,16	0	Handicap	2	3	l	ハンディキャップ
+GKK_096_g00_7F_00A0D4	text	112,224,114,16	0	Stage Select	2	3	l	ステージセレクト ("2" at 234 kept)
+GKK_096_g00_7F_00A0D4	text	0,240,32,16	0	VS	2	3	l	new: 対戦 for VS Mode (rec 0xEC4A)
+GKK_096_g00_7F_00A0D4	text	40,240,64,16	0	Difficulty	2	3	l	new: 難易度 (rec 0xECAC)
+GKK_096_g00_7F_00A0D4	text	112,240,40,16	0	Normal	2	3	l	new: 標準 (rec 0xED0D)

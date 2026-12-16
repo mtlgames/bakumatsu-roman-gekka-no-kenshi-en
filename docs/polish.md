@@ -331,3 +331,8 @@ English). Tick each `[x]` when fixed or `waived: reason`.
 - [ ] Suggested: `Not bad. Most guys\nwould be dead from\nthat one.`
 - [ ] All suggested lines are at most 20 characters per line, and each keeps the original's number of lines or fewer.
 - [ ] TEMP.064 (whose school "Kasshin Itto-ryu" is) is already tracked in `docs/polish.md`, so I haven't raised it again.
+
+## Graphics (menu word pieces, 2026-12-17)
+- [ ] G3 0xA0D4 弱斬り/強斬り drawn as "Weak"/"Strong" (official: Weak Slash / Strong Slash): the JP pieces are 42 px and no 212 record uses them (the button-setup screen draws its labels from sheet 0x08090), so whatever draws them builds the rect in code. Widen once that screen is found (D4).
+- [ ] G3 に戻る = "Back to" (Back to Title / Back to Options): "Return to" is 52 px, the rect 48.
+- [ ] G3/G4 設定 = "Setup" everywhere (Game/Button/Sound Setup): "Settings" does not fit the 32-px piece.
