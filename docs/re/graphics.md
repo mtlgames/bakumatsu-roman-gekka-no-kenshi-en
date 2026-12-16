@@ -90,6 +90,14 @@ names; **Options > Button Setup draws the same records** (same rects, pieces sid
 0x08090 プレイヤー ゲム (v 16, u 0-111), 弾き立屈同時 (v 16, u 160-255), 中段攻撃 (v 32, u 0-63), オショ (v 48, u 208-255);
 0x231E4 コンティニュ (v 80, u 112-207), リセット (v 96, u 0-63), セレクトボタンで (v 112, u 112-239). Find their screens
 (continue, training hint, command-list notes?) and redraw in place or re-point.
+**Session 7 (2026-12-17) settled G3/G5 without them:** these leftovers are single 16-px glyph cells (ゲーム = ゲ+ー+ム,
+オプション = オ+プ+ショ+ン), and no screen reached on the English build draws them: training pause menu, training
+Button Setup, story pause, continue (`work/qa/s7/`), 2-player VS select -> VS screen (`work/qa/s7/vs2`, P2 via
+`tools/lua/p2press.lua`, which now plugs pad 2 in). The 0xA0D4 character-name pieces (楓守矢..), with ロケーション,
+設定操作説明, P1/2, ハンディキャップ, ステージセレクト, look like an operator/debug setup menu: the sheet is not even in
+VRAM during VS mode (`work/qa/s7/vsdump/v768.png`), so no normal screen shows them. The names stay in place;
+Handicap / Stage Select / Start are redrawn anyway. Phase 8: if a tour or `jp_left.py --log` shows any of these
+cells, that screen is a missed row: redraw it then.
 
 ### Memory-card messages (2026-12-17, session 3)
 

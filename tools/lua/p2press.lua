@@ -4,6 +4,7 @@
 local B = PCSX.CONSTS.PAD.BUTTON
 local KEYS = { cross = B.CROSS, circle = B.CIRCLE, square = B.SQUARE, triangle = B.TRIANGLE, start = B.START,
                select = B.SELECT, up = B.UP, down = B.DOWN, left = B.LEFT, right = B.RIGHT, l1 = B.L1, r1 = B.R1 }
+PCSX.settings.pads[2].Connected = true  -- PCSX-Redux ships pad 2 unplugged (settings.pads[2].Connected = false)
 local pad = PCSX.SIO0.slots[2].pads[1]
 local events = {}
 for f, keys in (P2 or ""):gmatch("(%d+)%s+([%w+]+)") do events[#events + 1] = { tonumber(f), keys } end

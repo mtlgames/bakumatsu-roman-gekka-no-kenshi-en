@@ -2,10 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate - text done and reviewed (every batch + story pass); graphics redraws still to do.
-  Check: `python -X utf8 tools/phase6_check.py` (lint + story manifest + every survey row in `gfx/rows.tsv`);
-  today it fails only on the graphics rows (18/21 settled; left: G3 G5 G9, all GKK). Last build: `python -X utf8 tools/build.py`,
-  Track 1 sha1 8397a480cfe274a53574884011f6dc248212f92d (VS screen checked under `--debugger`: no exception).
+- **Phase:** 7. Insert, fit, check - not started (phase 6 passed in session 7: `python -X utf8 tools/phase6_check.py`
+  exits 0, 21/21 graphics rows). Last build: `python -X utf8 tools/build.py`, Track 1 sha1
+  8397a480cfe274a53574884011f6dc248212f92d.
+- **Next (phase 7):** set phase 7's `check` in status.json (today `<one-command check>`): `tools/check.py` already
+  runs tests + lint; add control-code checks and a `romdiff.py`-style "no writes outside allowed ranges" test over
+  the build (EXE, overlay archives, TIM sheets re-imported by gtile/cmdlist/menurec/mcmsg/gfx steps). Then phase 8
+  (QA tours; watch for the G3/G5 leftover glyph cells, graphics.md "Battle word records" session-7 note), and
+  `docs/polish.md` (~300 Minors) before release.
+- **Session 7 (2026-12-17) did:** settled G3 and G5 (`gfx/rows.tsv`; evidence and reasoning in graphics.md "Battle
+  word records"): no reached screen draws the leftover glyph cells (training/story pause, training Button Setup,
+  continue, 2P VS select -> VS: `work/qa/s7/`); the 0xA0D4 name pieces belong to a debug-style setup menu not loaded in
+  VS mode, kept in place. `tools/lua/p2press.lua` now plugs pad 2 in (`PCSX.settings.pads[2].Connected = true`): VS
+  mode with two players works headless.
+- History below (sessions 1-6) is kept for reference; its "resume here" items are all done.
 - **Session 6 (2026-12-17) did** (`docs/re/graphics.md` "VS emblem and battle lettering", "Command list"): G12 done
   (対 emblem -> brush "VS", seen `work/qa/s6/vs2/f005100.png`), G13 done (16 battle calls in `213_g04_F6` 0x1524
   grid records: Cross Swords!, Round 1-5, Slash!, Flash!, Perfect!.. seen in `work/qa/s6/fight2`, `ko2`; Round 2-5,
