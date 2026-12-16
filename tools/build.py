@@ -184,6 +184,8 @@ def main():
     mcmsg.apply(insert.EDIT)  # memory-card messages re-pointed at the English fragments (gfx/mcmsgs.tsv)
     import cmdlist
     cmdlist.apply(insert.EDIT)  # command-list strings re-pointed at the English cells (gfx/cmdlist.tsv)
+    import titlelogo
+    titlelogo.apply(insert.EDIT)  # G1 title logo in English (gfx/out/titlelogo, gfx/titlelogo_quads.tsv)
     t1, t2 = build(ROOT / "build", "gekka_en", [insert.EDIT])
     print(f"{t1.relative_to(ROOT)} {sha1(t1)}")
     print(f"{t2.relative_to(ROOT)} {sha1(t2)}")

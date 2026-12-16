@@ -16,6 +16,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Exception: Akari's mock-English gag (TEMP.147, TEMP.165, "まきしまむ" in E14) may use tourist-style syllables ("Byoo-tee-ful!!"): it is the joke.
 - Speaker tags: where a JP line starts with a name and a [84xx] separator (`楓[8401]奴か‼` in KGM and the endings), write "Kaede: It's him!!" (name, colon, line).
 - 兄さん / 姉さん between the siblings: "Brother" / "Sister" (capitalised as a form of address). お師さん / 師匠: "Master".
+- Katakana used for emphasis on common words (ケンカ, ホンマ, ボウズ, ウワサ..) has no fixed English: translate by context like the kanji/kana spelling.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
@@ -91,3 +92,16 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
   時間切れ = Time Up; 引き分け = Draw; 相殺 = Clash!; 一本目..五本目 = Round 1..5; 完全勝利 = Perfect!; VS-screen 対 = VS.
 - Fan comics: エングリッシュ = Engrish; 守矢んジャー = Moriyanger; お師さん = Master.
 - 餓狼の剣士 = Fatal Fury Swordsman, 龍虎の剣士 = Art of Fighting Swordsman (comic parodies of the SNK titles); キャラクター列伝 = Character Biographies; 中間デモ = Mid Demo; 特典 = Bonus; 4コマ漫画鑑賞 = 4-Koma Comics; おみくじ = fortune slip.
+
+## Move names (command lists G9, `gfx/cmdlist.tsv`)
+- Romanized, not translated (D2: the official *Last Blade* move lists romanize them too): Hepburn, no macrons, long
+  vowels dropped (東風 Kochi, 嵐討 Ranto), particles kept as words (黄泉への罠 = Yomi e no Wana).
+- Exception to the Places table: inside a move name 黄泉 = Yomi (the romanization of the name); in dialogue it stays
+  "the Netherworld" (Avoid: Yomi).
+- Shared prefix, then ": " (one cell budget: names are at most 9 cells): 一刀 / 逸刀 = Itto, 活心 = Kasshin,
+  晨明 = Shinmei, 亀舞 = Kibu, 式神 = Shikigami, 真 = Shin, 刮目 = Katsumoku, 焦脚 = Shokyaku, 最終 = Saishu,
+  迷児死哀 = Meiji Shiai, 劾鬼 = Gaiki, 天文 = Tenmon, 奥義 = Ogi, 秘奥義 = Hiogi (Akari's and Aka-Tanuki's lists
+  drop the Gaiki / Tenmon prefixes: her overlay cannot grow, see cmdlist.tsv notes). Second-level suffixes the same way (逸刀・新月・裏 = Itto: Shingetsu: Ura).
+- A prefix dropped for space is a D4 last resort: flag it in `docs/polish.md` "Command list".
+- Open before release (polish.md "Command list"): check against the official English move lists (D2); unsure
+  readings 疾風 Shippu/Hayate, 亀笠 Kamegasa vs 亀舞 Kibu, 狂喜 / 凶飢 (both "Kyoki" now: tell them apart).

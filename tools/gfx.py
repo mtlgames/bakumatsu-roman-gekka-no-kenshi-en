@@ -114,7 +114,7 @@ def to_indices(t, img, pal, name):
 def apply(src, edit):
     files = {}
     pngs = sorted(os.path.join(dp, f) for dp, _, fs in os.walk(src) for f in fs
-                  if f.endswith(".png") and not f.startswith("TS_"))  # TS_ = tile-set images: gtile.apply
+                  if f.endswith(".png") and not f.startswith(("TS_", "LOGO_")))  # TS_: gtile.apply, LOGO_: titlelogo
     seen = {}
     for p in pngs:
         name = os.path.basename(p)[:-4]

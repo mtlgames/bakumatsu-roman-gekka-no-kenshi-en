@@ -35,7 +35,7 @@
    "id": "E0B.003",
    "ptr": "0x53F08",
    "jp": "[FF03][FF13]　　　嘉神[8401]貴様らは滅ぶべき存在…\n　　　　　　　　その晃を…",
-   "en": "Kagami: You are meant to perish...\nAnd your remains...",
+   "en": "Kagami: You are meant to perish...\nAnd that light of yours...",
    "status": "done",
    "notes": ""
   },
@@ -43,7 +43,7 @@
    "id": "E0B.004",
    "ptr": "0x53F4C",
    "jp": "[FF03][FF12]　嘉神[8401]新たな時代の礎としてくれる",
-   "en": "Kagami: I shall make them the\ncornerstone of a new era.",
+   "en": "Kagami: I shall make it the\ncornerstone of a new era.",
    "status": "done",
    "notes": ""
   },

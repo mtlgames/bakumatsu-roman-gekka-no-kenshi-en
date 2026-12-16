@@ -3,7 +3,7 @@
 Minor review findings, deferred to one polish pass (fix through `tools/batches.py fix`, starting from the current
 English). Tick each `[x]` when fixed or `waived: reason`.
 
-## b001 review (Sonnet 5.5)
+## b001 review (Sonnet 5.5; Critical/Important fixes recorded: E00.006, in `work/review/fix1.tsv`; the report itself was not kept)
 - [ ] B04_0.000 - 気の流れ: "The energy feels off" loses the flow; try "The air feels off" or "The ki flow feels off"
 - [ ] B00_0.003 - trailing 何故、お師さんを…: "Answer me! Why did\nyou... Master..."
 - [ ] E00.011 - すべて受け入れてやる = accept, not confront: "I'll accept it all."
@@ -14,7 +14,7 @@ English). Tick each `[x]` when fixed or `waived: reason`.
 - [ ] B05.004 - Akari's おもろいやんか flat: "Ooh, now that's fun!\nBring it on, then!"
 - [ ] B01_1.007 - Yuki uses few contractions: "You have always\nbeen like this..."
 
-## b004 + b005 review (Sonnet 5.5)
+## b004 + b005 review (Sonnet 5.5; no Critical/Important fix recorded: `work/review/fix1.tsv` has no row from these batches; the report itself was not kept)
 - [ ] TEMP.081 - 死ねる貴様は幸せだ: "You are fortunate to\nbe able to die..."
 - [ ] TEMP.069 - その程度とは敵をナメるにも程がある: "That is all? There\nis a limit to\nunderestimating me."
 - [ ] TEMP.125 - "Don't it sting" ungrammatical: "Doesn't it sting,\nlosing to an old\ncodger?"
@@ -22,7 +22,7 @@ English). Tick each `[x]` when fixed or `waived: reason`.
 - [ ] KGM.037 - かつての同輩を持って = using my former colleague: "...by using my former colleague\nto savor my new power..."
 - [ ] TEMP.064 - Kasshin Itto-ryu in awakened Kaede's range (31-64): check whose school it is and the speaker range
 
-## b006 + b007 review (Sonnet 5.5)
+## b006 + b007 review (Sonnet 5.5; Critical/Important fixes recorded: TEMP.426 (b007), in `work/review/fix1.tsv`; the report itself was not kept)
 - [ ] TEMP.253 - giggle placement: "Huh? Never met a guy\nwho didn't drop, heh\nheh, after this many hits..."
 - [ ] TEMP.301 / 304 / 316 - Lee's "my friend" three times in a short run: drop it from one or two
 - [ ] TEMP.447 - inverted order stilted: "I grant you spirit,\nbut force alone\ncannot achieve\neverything."
@@ -36,7 +36,9 @@ English). Tick each `[x]` when fixed or `waived: reason`.
 
 ## b003 review (Opus 5.5; Kagami block unified everywhere, `work/review/fix2.tsv`; E0F/E10.001, KGM.033/.034 fixed in fix3)
 - [ ] E0A.000 - 最強の証は立てられぬ / 命果てるまで斬るがさだめ: "cannot prove I am strongest..." / "Till my life ends, to cut\nis my fate."
-- [ ] E0B.003 - その晃を: check the glyph label in tbl/glyphs.tsv (骸?) against "remains"
+- [x] E0B.003 - その晃を: check the glyph label in tbl/glyphs.tsv (骸?) against "remains". Checked (session 8): the
+  glyph bitmap is 晃 (日 over 光), label right, used only here; E0B.003/.004 now "And that light of yours... / I
+  shall make it the cornerstone of a new era." (`work/review/fix5.tsv`)
 - [ ] KGM.035 - "But the strongest is the one who is mightiest..." (36-cell box)
 - [ ] KGM.018 - 健気: "...How valiant..."
 - [ ] KGM.030 - "To think a mere human, alone,"

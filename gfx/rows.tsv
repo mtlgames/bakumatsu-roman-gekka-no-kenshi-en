@@ -1,5 +1,5 @@
 # id	status	evidence: done -> gfx/out/<group> folder with the PNGs; keep -> why (read by tools/phase6_check.py)
-G1	keep	D14: the Japanese title logo stays, the English logo belongs to another release
+G1	done	gfx/out/titlelogo
 G6	keep	button glyphs are already Latin (A-F, 0-9, L1/R1, shapes)
 G7	keep	the shared text font, not a redraw row: the build regenerates glyph sheets (text.md)
 G10	keep	Now Loading / Bakumatsu Roman lettering is already English
@@ -19,4 +19,6 @@ G12	done	gfx/out/g12vs,gfx/out/g12emblem
 G13	done	gfx/out/g13battle
 G9	done	gfx/out/g9cmdlist
 G3	done	gfx/out/g3pieces,gfx/out/g3battle,gfx/out/mcmsg
+G3-kept	keep	partial keep, graphics.md "Battle word records": glyph cells of GKK_096 0x08090 (プレイヤー ゲム 弾き立屈同時 中段攻撃 オショ) and the 0xA0D4 name pieces (楓守矢.. ロケーション 設定操作説明) stay in place: no reached screen draws them (session 7, work/qa/s7/); phase 8 re-checks with jp_left.py --log
 G5	done	gfx/out/g3battle,gfx/out/g9cmdlist
+G5-kept	keep	partial keep, graphics.md "Battle word records": glyph cells of GKK_096 0x231E4 (コンティニュ リセット セレクトボタンで) stay in place: no reached screen draws them (continue, training, VS select seen in session 7); phase 8 re-checks with jp_left.py --log
