@@ -1,6 +1,6 @@
 # Bakumatsu Roman: Gekka no Kenshi (PS1) English translation
 
-Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`; `$SKILL` = the directory holding its SKILL.md, `python tools/skill.py` prints it). Read it before ROM, text or QA work. One-time after cloning: `git config core.hooksPath tools/hooks`.
+Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`; the skill directory is what `python tools/skill.py` prints). Read it before ROM, text or QA work. One-time after cloning: `git config core.hooksPath tools/hooks`.
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/gekka_en.bin + .cue (checks the dump against `rom.sha1` first)
