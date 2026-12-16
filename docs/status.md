@@ -13,9 +13,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tools/gfx_lettering.py` (gradient display lettering, `gfx/g12emblem.tsv`, `gfx/g13battle.tsv`), `tools/gridscan.py`.
   G9/G5 command list: format cracked (byte strings in each character's battle overlay, drawn by EXE 0x8001D07C);
   redraw not started.
-- **Resume here (phase 6 graphics):** (1) G9/G5: parse every character's move lists (`000`-`01D` + g01 copies;
-  Kaede `000_g00_00.bin` 0x90344 and 0x90A9C), write a tool that renders English names into cells and rewrites the
-  strings (build step), check in the pause > Command List (`cmdlist_NN` warps); (2) G3 leftover code-built cells.
+- **Resume here (phase 6 graphics):** (1) G9/G5: `tools/cmdlist.py scan` lists all 19 move lists (overlays
+  000-017, g01 copies 098-115 at the same offsets: patch both). CLST sheet k (`work/tims/GKK_068_*`, sorted) belongs
+  to overlay k (0 Kaede .. 13; 014/015/016 reuse 4/6/11's lists; 017 uses sheet 14); render: `work/qa/s6/clst_a.png`,
+  `clst_b.png`. Capacity problem: names may use only the character's 32 CLST cells (+ shared rows 1-7 of page
+  960,0, which the training screen also draws) at 15 px a cell; Akari/Shikyoh/Amano already use ~30 cells, so long
+  romanized names will not fit as-is. Next: render each JP name to an image (sheets + 096 battle sheets), get the
+  official English move names (D2) or translations from a translator agent, measure with a 6-px font, then choose:
+  shared word cells (prefixes like "Itto:"), free icon rows (A-F: only □✕○△ and arrows used?), or an EXE patch to
+  0x8001D07C. (2) G3 leftover code-built cells.
 - **Session 5 (2026-12-17) did** (`docs/re/graphics.md` "Tile-set redraws"): G8 and G14 done and seen in game
   (`work/qa/s5/psel1.png`: big names, "Choose Style", Hidden Arts / Frenzy Arts panels; 対戦 TIM -> "Versus", not
   yet seen: VS-mode player select). G12's 17 VS name banners redrawn (full names, rotated, `gfx/g12vs.tsv`), seen
