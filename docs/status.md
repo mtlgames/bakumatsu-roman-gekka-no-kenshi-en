@@ -13,6 +13,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tools/gfx_lettering.py` (gradient display lettering, `gfx/g12emblem.tsv`, `gfx/g13battle.tsv`), `tools/gridscan.py`.
   G9/G5 command list: format cracked (byte strings in each character's battle overlay, drawn by EXE 0x8001D07C);
   redraw not started.
+- **G9/G5 pipeline built (session 6, not yet run on real data):** `tools/cmdlist.py render DIR` (JP lists as
+  images: `work/cmdlist/jp/`), `plan`/`draw` (English cells packed per CLST sheet + shared rows 1-6 of page 960,0,
+  deduped, narrow-advance codes avoided, kept bytes reserved) -> `gfx/out/g9cmdlist/`, build step `cmdlist.apply`
+  (rewrites each list in place in 000-017 and 098-115; fails if a list grows or a name > 9 cells). Input
+  `gfx/cmdlist.tsv` (list, index, jp, en, note) from a translator agent's `work/cmdlist/names.tsv`.
 - **Resume here (phase 6 graphics):** (1) G9/G5: `tools/cmdlist.py scan` lists all 19 move lists (overlays
   000-017, g01 copies 098-115 at the same offsets: patch both). CLST sheet k (`work/tims/GKK_068_*`, sorted) belongs
   to overlay k (0 Kaede .. 13; 014/015/016 reuse 4/6/11's lists; 017 uses sheet 14); render: `work/qa/s6/clst_a.png`,

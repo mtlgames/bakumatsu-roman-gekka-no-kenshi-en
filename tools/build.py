@@ -182,6 +182,8 @@ def main():
     menurec.apply(insert.EDIT)  # word-piece records re-pointed at the English pieces (gfx/menurec.tsv)
     import mcmsg
     mcmsg.apply(insert.EDIT)  # memory-card messages re-pointed at the English fragments (gfx/mcmsgs.tsv)
+    import cmdlist
+    cmdlist.apply(insert.EDIT)  # command-list strings re-pointed at the English cells (gfx/cmdlist.tsv)
     t1, t2 = build(ROOT / "build", "gekka_en", [insert.EDIT])
     print(f"{t1.relative_to(ROOT)} {sha1(t1)}")
     print(f"{t2.relative_to(ROOT)} {sha1(t2)}")

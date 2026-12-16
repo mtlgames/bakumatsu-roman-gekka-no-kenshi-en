@@ -79,8 +79,273 @@ def label(b):
     return f"i{b:02X}"
 
 
+SHEETS = {0: ("GKK_096_g00_7F_025228", 0), 1: ("GKK_096_g00_7F_025A6C", 0), 2: ("GKK_096_g00_7F_025A6C", 16),
+          3: ("GKK_096_g00_7F_025A6C", 32), 4: ("GKK_096_g00_7F_0272B0", 0), 5: ("GKK_096_g00_7F_0272B0", 16),
+          6: ("GKK_096_g00_7F_0272B0", 32)}
+
+
+def clst_sheet(stem):
+    """work/tims name of the CLST sheet (GKK_068) of a character overlay: sheet k for overlay k, 014/015/016 reuse
+    4/6/11's glyphs (their lists are copies), 017 uses sheet 14."""
+    import glob as g
+    names = sorted(os.path.basename(p)[:-4] for p in g.glob(os.path.join(ROOT, "work", "tims", "GKK_068_*.png")))
+    k = int(stem[:3]) % 98
+    k = {14: 4, 15: 6, 16: 11, 17: 14}.get(k, k)
+    return names[k]
+
+
+def render(stem, off, out):
+    """PNG of one list as the game draws it: each string a row of 16x16 cells at 15 px (icons as grey boxes)."""
+    from PIL import Image, ImageDraw
+    buf = open(os.path.join(OVL, stem + ".bin"), "rb").read()
+    lst = parse(buf, off)
+    tims = {}
+
+    def tim(n):
+        if n not in tims:
+            tims[n] = Image.open(os.path.join(ROOT, "work", "tims", n + ".png")).convert("RGB")
+        return tims[n]
+    w = 24 + 15 * max(len(g) for _, g in lst) + 2
+    im = Image.new("RGB", (w, 18 * len(lst)), (0, 0, 64))
+    d = ImageDraw.Draw(im)
+    for i, (fl, g) in enumerate(lst):
+        y = 18 * i + 1
+        d.text((1, y + 3), f"{i:02d}", fill=(255, 255, 0) if fl != 0x80 else (120, 120, 120))
+        x = 24
+        for b in g:
+            row, u = b & 15, b & 0xF0
+            if row in SHEETS:
+                n, v = SHEETS[row]
+                im.paste(tim(n).crop((u, v, u + 16, v + 16)), (x, y))
+            elif row in (8, 9):
+                im.paste(tim(clst_sheet(stem)).crop((u, 16 * (row - 8), u + 16, 16 * (row - 7))), (x, y))
+            else:
+                d.rectangle((x + 2, y + 2, x + 13, y + 13), outline=(160, 160, 160))
+            x += 15
+    im = im.resize((im.width * 2, im.height * 2), Image.NEAREST)
+    im.save(out)
+
+
+TSV = os.path.join(ROOT, "gfx", "cmdlist.tsv")
+GROUP = "g9cmdlist"
+NARROW = {0x78, 0xA8, 0xB6, 0xC6}  # the draw advances 10 px after these: never give them to a text cell
+SHARED = [(c << 4) | r for r in range(1, 7) for c in range(16)]  # rows 1-6 of the battle sheets on page 960,0
+
+
+def keep_byte(b):
+    """Bytes a command line keeps when its note is replaced: arrows / + / OR (row 0), icons (A-F), digits."""
+    r, c = b & 15, b >> 4
+    return r == 0 or r >= 10 or (r == 2 and c >= 11) or (r == 3 and c <= 3)
+
+
+def load_tl(path=TSV):
+    """{(list name, string index): English} from gfx/cmdlist.tsv (list = <stem>_<offset hex>)."""
+    out = {}
+    if not os.path.exists(path):
+        return out
+    for ln, line in enumerate(open(path, encoding="utf-8").read().splitlines(), 1):
+        if ln == 1 or not line.strip() or line.startswith("#"):
+            continue
+        p = line.split("\t")
+        out[(p[0], int(p[1]))] = p[3]
+    return out
+
+
+def strip(text):
+    """English text as 16-px cells for the 15-px advance: [(16, 16) uint8], fill 3, outline 1, column 15 clear."""
+    import numpy as np
+    sys.path.append(os.path.join(ROOT, "tools"))
+    import gfxpieces
+    m, o = gfxpieces.word(text, strip.font) if text else (np.zeros((16, 1), bool),) * 2
+    img = np.zeros((16, max(15, -(-m.shape[1] // 15) * 15)), np.uint8)
+    img[:, :m.shape[1]][o] = 1
+    img[:, :m.shape[1]][m] = 3
+    cells = []
+    for k in range(img.shape[1] // 15):
+        c = np.zeros((16, 16), np.uint8)
+        c[:, :15] = img[:, 15 * k:15 * k + 15]
+        cells.append(c)
+    return cells
+
+
+def sheet_of(stem):
+    return clst_sheet(stem)
+
+
+def plan(tl=None):
+    """Lay every translated string into cells. Returns (strings {(stem, off): [(flag, bytes)]},
+    cells {sheet name or 'shared': {code: (16,16) array}}). Raises SystemExit when a pool or a list overflows."""
+    import numpy as np
+    sys.path.append(os.path.join(ROOT, "tools"))
+    import gfxpieces
+    strip.font = gfxpieces.strokes()
+    tl = load_tl() if tl is None else tl
+    lists = {}
+    seen = set()
+    for stem, off, _, _, _, lst in scan():
+        if stem.split("_")[1] == "g00" and (stem, off) not in seen:
+            seen.add((stem, off))
+            lists[(stem, off)] = lst
+    # each translated string -> its English cells (bytes decided below)
+    want = {}  # (stem, off, i) -> (prefix bytes, [cells], suffix bytes)
+    for (stem, off), lst in lists.items():
+        for i, (fl, g) in enumerate(lst):
+            en = tl.get((f"{stem}_{off:05X}", i))
+            if en is None:
+                continue
+            if fl != 0x80:
+                cs = strip(en)
+                if len(cs) > 9:  # the name bar is 144 px from x 8: 9 cells of 15 px
+                    raise SystemExit(f"cmdlist: {stem} {off:X} #{i} {en!r} is {len(cs)} cells, the bar holds 9")
+                want[(stem, off, i)] = ([], cs, [])
+            else:
+                idx = [k for k, b in enumerate(g) if not keep_byte(b)]
+                if not idx:
+                    raise SystemExit(f"cmdlist: {stem} {off:X} #{i}: a translated command line with no note")
+                want[(stem, off, i)] = (g[:idx[0]], strip(en), g[idx[-1] + 1:])
+    # cells per CLST sheet; a cell used by 2+ sheets goes to the shared rows
+    users = {}
+    for (stem, off, i), (_, cs, _) in want.items():
+        for c in cs:
+            users.setdefault(c.tobytes(), set()).add(sheet_of(stem))
+    # bytes still drawn after the rewrite (untranslated strings, kept command bytes) keep their cells
+    reserved = {"shared": set()}
+    for (stem, off), lst in lists.items():
+        for i, (fl, g) in enumerate(lst):
+            w = want.get((stem, off, i))
+            keep = g if w is None else w[0] + w[2]
+            for b in keep:
+                reserved.setdefault(sheet_of(stem) if b & 15 in (8, 9) else "shared", set()).add(b)
+    free_shared = [b for b in SHARED if b not in NARROW and b not in reserved["shared"]]
+    pools = {sh: [b for b in ([(c << 4) | 8 for c in range(16)] + [(c << 4) | 9 for c in range(16)])
+                  if b not in NARROW and b not in rs] for sh, rs in reserved.items() if sh != "shared"}
+    code = {}  # (sheet or 'shared', cell bytes) -> byte
+    cells = {"shared": {}}
+
+    def put(where, key, arr):
+        if where == "shared":
+            if not free_shared:
+                raise SystemExit("cmdlist: the shared rows (1-6 of page 960,0) are full")
+            b = free_shared.pop(0)
+        else:
+            pool = pools.setdefault(where, [b for b in ([(c << 4) | 8 for c in range(16)] +
+                                                         [(c << 4) | 9 for c in range(16)]) if b not in NARROW])
+            if not pool:
+                return put("shared", key, arr)
+            b = pool.pop(0)
+        cells.setdefault(where if b & 15 >= 8 else "shared", {})[b] = arr
+        return b
+    for key, us in sorted(users.items(), key=lambda kv: (-len(kv[1]), sorted(kv[1]))):
+        if len(us) > 1:
+            code[("shared", key)] = put("shared", key, np.frombuffer(key, np.uint8).reshape(16, 16))
+    out = {k: [(fl, list(g)) for fl, g in lst] for k, lst in lists.items()}
+    for (stem, off, i), (pre, cs, suf) in sorted(want.items()):
+        sh = sheet_of(stem)
+        bs = []
+        for c in cs:
+            key = c.tobytes()
+            b = code.get(("shared", key)) or code.get((sh, key))
+            if b is None:
+                b = code[(sh, key)] = put(sh, key, c)
+                if b & 15 < 8:
+                    code[("shared", key)] = b
+            bs.append(b)
+        out[(stem, off)][i] = (out[(stem, off)][i][0], pre + bs + suf)
+    for (stem, off), lst in out.items():
+        old = sum(len(g) + 2 for _, g in lists[(stem, off)])
+        new = sum(len(g) + 2 for _, g in lst)
+        if new > old:
+            raise SystemExit(f"cmdlist: {stem} list {off:X} needs {new} bytes, has {old}: shorten its strings")
+    return out, cells
+
+
+def draw(out_dir=None):
+    """Write the redrawn sheets (CLST TIMs, g00 + g01 names, and the battle sheets 0x25A6C / 0x272B0) as indexed
+    PNGs for gfx.apply: gfx/out/g9cmdlist/<TIM>.png."""
+    import numpy as np
+    from PIL import Image
+    sys.path.append(os.path.join(ROOT, "tools"))
+    import gfxtext  # noqa: F401  (export helper below)
+    out_dir = out_dir or os.path.join(ROOT, "gfx", "out", GROUP)
+    os.makedirs(out_dir, exist_ok=True)
+    _, cells = plan()
+    imgs = {}
+
+    def base(name):
+        if name not in imgs:
+            p = os.path.join(ROOT, "work", "gfx", "jp", name + ".png")
+            if not os.path.exists(p):
+                import subprocess
+                subprocess.run([sys.executable, "-X", "utf8", os.path.join(ROOT, "tools", "gfxtext.py"), "export",
+                                name], check=True, capture_output=True)
+            im = Image.open(p)
+            imgs[name] = (np.array(im), im.getpalette())
+        return imgs[name][0]
+    for where, cs in cells.items():
+        for b, arr in cs.items():
+            r, u = b & 15, b & 0xF0
+            if r < 8:
+                n, v = SHEETS[r]
+                base(n)[v:v + 16, u:u + 16] = arr
+            else:
+                for n in (where, where.replace("GKK_068_g00_44", "GKK_166_g01_44")):
+                    base(n)[16 * (r - 8):16 * (r - 7), u:u + 16] = arr
+    for n, (a, pal) in imgs.items():
+        im = Image.fromarray(a, "P")
+        im.putpalette(pal)
+        im.save(os.path.join(out_dir, n + ".png"))
+    print(f"cmdlist: {len(imgs)} sheets, {sum(len(c) for c in cells.values())} cells")
+
+
+def apply(edit):
+    """Build step: rewrite every translated command list in place (overlay and its g01 copy, from edit/GKK if the
+    build wrote it), after checking the committed sheets in gfx/out/g9cmdlist match plan()."""
+    import tempfile
+    if not os.path.exists(TSV):
+        return 0
+    with tempfile.TemporaryDirectory() as tmp:
+        draw(tmp)
+        for n in os.listdir(tmp):
+            a = open(os.path.join(tmp, n), "rb").read()
+            p = os.path.join(ROOT, "gfx", "out", GROUP, n)
+            from PIL import Image
+            import numpy as np
+            if not os.path.exists(p) or not (np.array(Image.open(p)) == np.array(Image.open(os.path.join(tmp, n)))).all():
+                raise SystemExit(f"cmdlist: gfx/out/{GROUP}/{n} is stale: run tools/cmdlist.py draw")
+            del a
+    strings, _ = plan()
+    n = 0
+    for (stem, off), lst in strings.items():
+        k = int(stem[:3])
+        for cp in (stem, f"{k + 98:03d}_g01_{stem.split('_')[2]}"):
+            path = os.path.join(edit, "GKK", cp + ".bin")
+            src = path if os.path.exists(path) else os.path.join(OVL, cp + ".bin")
+            buf = bytearray(open(src, "rb").read())
+            old = parse(bytes(buf), off)
+            end = off + 2 + sum(len(g) + 2 for _, g in old)
+            body = b"".join(bytes([fl] + g + [0xFF]) for fl, g in lst)
+            buf[off + 2:end] = body + bytes(end - off - 2 - len(body))
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            open(path, "wb").write(bytes(buf))
+            n += 1
+    print(f"cmdlist: {len(strings)} lists rewritten ({n} files)")
+    return n
+
+
 def main():
     a = sys.argv[1:]
+    if a and a[0] == "draw":
+        draw()
+        return
+    if a and a[0] == "render":
+        # cmdlist.py render OUTDIR : one PNG per g00 list (<stem>_<offset>.png), zoom 2
+        os.makedirs(a[1], exist_ok=True)
+        seen = set()
+        for stem, off, _, _, _, _ in scan():
+            if stem.split("_")[1] == "g00" and (stem, off) not in seen:
+                seen.add((stem, off))
+                render(stem, off, os.path.join(a[1], f"{stem}_{off:05X}.png"))
+        return
     if a and a[0] == "scan":
         seen = set()
         for stem, off, ptr, n, m, lst in scan():
