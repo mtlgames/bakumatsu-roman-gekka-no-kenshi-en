@@ -30,6 +30,16 @@ class TestGtile(unittest.TestCase):
         for i in range(self.n):
             self.assertEqual(gtile.decode_tile(nb, SET, i), new.get(i, self.tiles[i]), i)
 
+    def test_encoder_modes(self):
+        # only the modes the game's sets use; mode 2 at most 16 words (its scratchpad buffer, gtile.encode_tile)
+        dense = bytes((i * 37 + 11) & 0xFF or 1 for i in range(128))
+        half = bytes(dense[:80]) + bytes(48)
+        for t in (dense, half, bytes(128), bytes([0x30]) * 8 + bytes(120)):
+            mode, cnt, data = gtile.encode_tile(t)
+            self.assertIn(mode, (0, 1, 2))
+            if mode == 2:
+                self.assertLessEqual(cnt, gtile.MODE2_MAX)
+
     def test_huffman_roundtrip(self):
         for i in range(0, self.n, 9):
             t = self.tiles[i]

@@ -4,8 +4,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 6. Translate - text done and reviewed (every batch + story pass); graphics redraws still to do.
   Check: `python -X utf8 tools/phase6_check.py` (lint + story manifest + every survey row in `gfx/rows.tsv`);
-  today it fails only on the graphics rows (14/21 settled; left: G3 G5 G8 G9 G12 G13 G14, all GKK). Last build: `python -X utf8 tools/build.py`,
-  Track 1 sha1 1deeca5e71c0835a5d1679e3df5c04c3f965d019, smoke ok.
+  today it fails only on the graphics rows (16/21 settled; left: G3 G5 G9 G12 G13, all GKK). Last build: `python -X utf8 tools/build.py`,
+  Track 1 sha1 8397a480cfe274a53574884011f6dc248212f92d (VS screen checked under `--debugger`: no exception).
+- **Session 5 (2026-12-17) did** (`docs/re/graphics.md` "Tile-set redraws"): G8 and G14 done and seen in game
+  (`work/qa/s5/psel1.png`: big names, "Choose Style", Hidden Arts / Frenzy Arts panels; 対戦 TIM -> "Versus", not
+  yet seen: VS-mode player select). G12's 17 VS name banners redrawn (full names, rotated, `gfx/g12vs.tsv`), seen
+  for Kaede / Hyo Amano (`work/qa/s5/vs4.png`). Fixed a crash my first redraw caused (mode-2 tiles > 16 words).
+  D15: 力/技 emblems kept. Tools: `gtile.py map/page/clut`, grid records, `gtile.apply` build step, TS_ images in
+  `gfx/gtiles.tsv`, `tools/lua/tilecall.lua`, gfxtext ops checker/textv/smear/copyimg.
+- **Resume here (phase 6 graphics, in order):** (1) G12's 対 emblem on the VS screen (set 020 0xC260, page 704,0:
+  steps in graphics.md "Tile-set redraws"; add a strip layout to gtile.cells for its 5 strips), then G12 -> done in
+  `gfx/rows.tsv`; (2) G13 round-start / win lettering (likely the same 0xC260 set: "Results" strip, brush kanji);
+  (3) G9/G5 command-list move names (CLST 068 sheets, draw not traced: start from `work/qa/s4/en/cmdlist_00.sstate`
+  with `tools/scrdump.py` + `primsat.py`); (4) G3 leftover code-built cells (graphics.md "Battle word records").
+  Then flip phase 6 in status.json once `tools/phase6_check.py` exits 0.
 - **Session 4 (2026-12-17) did** (`docs/re/graphics.md` "Compressed tile sets"): cracked the player-select art
   format. G8's style panel (剣質選択, description lines), G14's big name and very likely G12's VS banners are 16x16
   tiles from compressed tile sets decoded by the EXE (0x80020FD4). `tools/gtile.py` decodes, encodes (the original

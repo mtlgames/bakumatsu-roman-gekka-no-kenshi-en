@@ -215,17 +215,22 @@ def huff_encode(data):
 
 
 def encode_tile(tile):
-    """Smallest payload for a 128-byte tile: (mode, count, data). Modes 1 (blank), 2 (mask + Huffman words),
-    0 (Huffman, all 32 words), 5 (mask + raw words)."""
+    """Smallest payload for a 128-byte tile: (mode, count, data). Modes 1 (blank), 2 (mask + Huffman words) and
+    0 (Huffman, all 32 words) only, as the game's own sets: mode 2 decodes its words into a scratchpad buffer at
+    0x1F8003A8 (t2 + 0x1E8) with 88 bytes left before the scratchpad ends, and the originals never pass 16 words
+    (MODE2_MAX); 28 words there stopped the game (a bus error under the debugger, session 5)."""
     words = [tile[4 * i:4 * i + 4] for i in range(32)]
     mask = sum(0x80000000 >> i for i, w in enumerate(words) if any(w))
     if not mask:
         return 1, 0, b""
     nz = b"".join(w for w in words if any(w))
-    cands = [(2, len(nz) // 4, struct.pack("<I", mask) + huff_encode(nz)),
-             (0, 0, huff_encode(bytes(tile))),
-             (5, 0, struct.pack("<I", mask) + nz)]
+    cands = [(0, 0, huff_encode(bytes(tile)))]
+    if len(nz) // 4 <= MODE2_MAX:
+        cands.append((2, len(nz) // 4, struct.pack("<I", mask) + huff_encode(nz)))
     return min(cands, key=lambda c: len(c[2]))
+
+
+MODE2_MAX = 16
 
 
 def payload_spans(buf, base, count):
@@ -357,7 +362,7 @@ def cells(layout, buf=None):
     tile-grid record (grid_parse) in buf: its slots, blank ones with tile 0."""
     kind, lst = layout.split(":")
     if kind == "grid":
-        g = grid_parse(buf, int(lst, 16))
+        g = grid_parse(buf, grid_off(layout)[0])
         return ([(16 * (k // g["rows"]), 16 * (k % g["rows"]), t, False) for k, t in enumerate(g["slots"])],
                 (16 * g["cols"], 16 * g["rows"]))
     ts = [int(v) for v in lst.split(",")]
@@ -398,29 +403,111 @@ def image(name):
     return idx, np.array(clut_rgb(clut), np.uint8)
 
 
+def grid_off(layout):
+    """`grid:<record hex>[+<spare tile>,..]` -> (record offset, [spare tiles]). Spare tiles are ones no record
+    uses (e.g. a set's striped filler tile) that this record's jumps (mode 2) may take."""
+    rec, _, extra = layout.split(":")[1].partition("+")
+    return int(rec, 16), [int(v) for v in extra.split(",") if v]
+
+
 def grid_alloc(sp, stem, base, buf, jobs):
-    """Tiles for redrawn grid records: jobs [(record offset, tiles needed)] -> {offset: [k consecutive indices]}.
+    """Tiles for redrawn grid records: jobs [(record offset, [128-byte tile per filled slot])] ->
+    {offset: [tile index per filled slot]}, and the tiles to write {index: bytes}.
     A record may take a tile it references itself when every grid record of this tile set that references it
-    (all listed in gfx/gtiles.tsv) is being redrawn too, and no earlier job took it. Raises if a record finds no
-    run of k such tiles."""
+    (all listed in gfx/gtiles.tsv) is being redrawn too, and no earlier job took it. Mode 1 needs one consecutive
+    run. Mode 2 takes its longest run first, then its spare tiles, then reuses an identical tile already placed;
+    each break in the sequence costs one entry of its jump list (as long as the original). Raises if it can't fit."""
     use = {}
     for nm, (lay, _, _) in sp.items():
         if lay.startswith("grid:") and where(nm) == (stem, base):
-            o = int(lay.split(":")[1], 16)
+            o = grid_off(lay)[0]
             for t in grid_parse(buf, o)["slots"]:
                 if t:
                     use.setdefault(t, set()).add(o)
     redrawn = {off for off, _ in jobs}
+    extras = {grid_off(lay)[0]: grid_off(lay)[1] for nm, (lay, _, _) in sp.items()
+              if lay.startswith("grid:") and where(nm) == (stem, base)}
     taken = set()
+    placed = {}  # tile bytes -> index, for reuse
     out = {}
-    for off, k in jobs:
-        pool = sorted({t for t in grid_parse(buf, off)["slots"] if t and use[t] <= redrawn} - taken)
+    for off, want in jobs:
+        g = grid_parse(buf, off)
+        k = len(want)
+        pool = sorted({t for t in g["slots"] if t and use[t] <= redrawn} - taken)
         runs = [pool[i:i + k] for i in range(len(pool) - k + 1) if pool[i + k - 1] - pool[i] == k - 1]
-        if k and not runs:
+        if runs or not k:
+            seq = runs[0] if k else []
+        elif g["mode"] == 2:
+            best = []  # longest consecutive run in the pool
+            for i in range(len(pool)):
+                j = i
+                while j + 1 < len(pool) and pool[j + 1] == pool[j] + 1:
+                    j += 1
+                if j - i + 1 > len(best):
+                    best = pool[i:j + 1]
+            best = best[:k]
+            seq = list(best)
+            spare = [t for t in extras.get(off, []) if t not in taken and t not in use]
+            while len(seq) < k and spare:
+                seq.append(spare.pop(0))
+            while len(seq) < k:
+                t = placed.get(want[len(seq)])
+                if t is None:
+                    raise SystemExit(f"gtile: grid {off:#x} needs {k} tiles; it may use {pool} + spares "
+                                     f"{extras.get(off, [])}, and slot {len(seq)} matches no placed tile")
+                seq.append(t)
+            jumps = sum(1 for i in range(1, k) if seq[i] != seq[i - 1] + 1)
+            if jumps > g["nlist"]:
+                raise SystemExit(f"gtile: grid {off:#x} needs {jumps} jumps, its list holds {g['nlist']}")
+        else:
             raise SystemExit(f"gtile: grid {off:#x} needs {k} tiles in a row; it may use {len(pool)}: {pool}")
-        out[off] = runs[0] if k else []
-        taken |= set(out[off])
+        out[off] = seq
+        for t, data in zip(seq, want):
+            if t in taken and placed.get(data) != t:
+                raise SystemExit(f"gtile: grid {off:#x}: tile {t} taken twice")
+            taken.add(t)
+            placed.setdefault(data, t)
     return out
+
+
+def grid_write_seq(buf, off, filled, seq):
+    """Rewrite a grid record: filled slots (bool per slot, column-major) take tiles seq (one per filled slot),
+    the rest blank. Mode 1: seq must be one run (start = seq[0] - 1). Mode 2: 01 codes along a run, 10 + a jump
+    list entry where it breaks (the list keeps its length; unused entries stay)."""
+    g = grid_parse(buf, off)
+    buf = bytearray(buf)
+    p, n = g["data"], g["cols"] * g["rows"]
+    start = (seq[0] - 1) if seq else g["start"]
+    struct.pack_into("<H", buf, p, start)
+    if g["mode"] == 1:
+        if any(seq[i] != seq[i - 1] + 1 for i in range(1, len(seq))):
+            raise ValueError(f"grid {off:#x}: mode 1 needs one run of tiles")
+        nb = 8 * ((n + 7) // 8)
+        v = sum(1 << (nb - 1 - k) for k, f in enumerate(filled) if f)
+        buf[p + 2:p + 2 + nb // 8] = v.to_bytes(nb // 8, "big")
+        return bytes(buf)
+    code_len = 2 * (n // 8) + (2 if n % 8 else 0)
+    lst = p + 2 + code_len
+    li, prev, j = 0, start, 0
+    for k in range(n):
+        b = p + 2 + k // 4
+        sh = 6 - 2 * (k % 4)
+        if not filled[k]:
+            c = 0
+        else:
+            t = seq[j]
+            j += 1
+            if t == prev + 1:
+                c = 1
+            else:
+                if li >= g["nlist"]:
+                    raise ValueError(f"grid {off:#x}: more jumps than its list holds ({g['nlist']})")
+                struct.pack_into("<H", buf, lst + 2 * li, t)
+                li += 1
+                c = 2
+            prev = t
+        buf[b] = (buf[b] & ~(3 << sh) & 0xFF) | (c << sh)
+    return bytes(buf)
 
 
 def to_tile(rows):
@@ -456,8 +543,7 @@ def apply(edit, src=None):
             raise SystemExit(f"gtile: {p} is {a.shape[1]}x{a.shape[0]} (max index {a.max()}), want {w}x{h}, 16 colours")
         tiles = new.setdefault((stem, base), {})
         if sp[name][0].startswith("grid:"):
-            off = int(sp[name][0].split(":")[1], 16)
-            grids.setdefault((stem, base), []).append((off, a, cl))
+            grids.setdefault((stem, base), []).append((grid_off(sp[name][0])[0], a, cl))
             continue
         for x, y, t, flip in cl:
             rows = a[y:y + 16, x:x + 16].tolist()
@@ -468,21 +554,23 @@ def apply(edit, src=None):
             tiles[t] = to_tile(rows)
     for (stem, base), jobs in grids.items():
         ob = orig[stem]
-        runs = grid_alloc(sp, stem, base, ob, [(off, sum(bool(a[y:y + 16, x:x + 16].any()) for x, y, _, _ in cl))
-                                               for off, a, cl in jobs])
+        want = {}
+        filled = {}
+        for off, a, cl in jobs:
+            filled[off] = [bool(a[y:y + 16, x:x + 16].any()) for x, y, _, _ in cl]
+            want[off] = [to_tile(a[y:y + 16, x:x + 16].tolist()) for (x, y, _, _), f in zip(cl, filled[off]) if f]
+        seqs = grid_alloc(sp, stem, base, ob, [(off, want[off]) for off, _, _ in jobs])
         tiles = new.setdefault((stem, base), {})
         others = {t for nm, (lay, _, _) in sp.items() if lay.startswith("grid:") and where(nm) == (stem, base)
-                  and int(lay.split(":")[1], 16) not in runs for t in grid_parse(ob, int(lay.split(":")[1], 16))["slots"]}
+                  and grid_off(lay)[0] not in seqs for t in grid_parse(ob, grid_off(lay)[0])["slots"]}
         for off, _, _ in jobs:  # tiles only redrawn records used: blank (mode 1, no payload) unless reused below
             for t in grid_parse(ob, off)["slots"]:
                 if t and t not in others:
                     tiles[t] = bytes(128)
-        for off, a, cl in jobs:
-            filled = [bool(a[y:y + 16, x:x + 16].any()) for x, y, _, _ in cl]
-            run = runs[off]
-            for k, (x, y, _, _) in enumerate(c for c, f in zip(cl, filled) if f):
-                tiles[run[k]] = to_tile(a[y:y + 16, x:x + 16].tolist())
-            recs.setdefault(stem, []).append((off, filled, run[0] if run else grid_parse(ob, off)["start"] + 1))
+        for off, _, _ in jobs:
+            for t, data in zip(seqs[off], want[off]):
+                tiles[t] = data
+            recs.setdefault(stem, []).append((off, filled[off], seqs[off]))
     files = {}
     for (stem, base), tiles in new.items():
         for cp in COPIES.get(stem, [stem]):
@@ -498,28 +586,47 @@ def apply(edit, src=None):
             if cp not in files:
                 path = os.path.join(edit, "GKK", cp + ".bin")
                 files[cp] = open(path if os.path.exists(path) else os.path.join(OVL, cp + ".bin"), "rb").read()
-            for off, filled, first in rs:
-                d = grid_write(files[cp], off, filled)
-                d = bytearray(d)
-                struct.pack_into("<H", d, grid_parse(d, off)["data"], first - 1)
-                files[cp] = bytes(d)
+            for off, filled, seq in rs:
+                files[cp] = grid_write_seq(files[cp], off, filled, seq)
+    for p in pngs:  # self-check: every image decodes back from every copy, in modes the game uses
+        name = os.path.basename(p)[:-4]
+        lay = sp[name][0]
+        stem, base = where(name)
+        want = np.array(Image.open(p))
+        for cp in COPIES.get(stem, [stem]):
+            d = files[cp]
+            cl, (w, h) = cells(lay, d)
+            got = np.zeros((h, w), np.uint8)
+            for x, y, t, flip in cl:
+                if t or not lay.startswith("grid:"):
+                    r = tile_rows(decode_tile(d, base, t))
+                    got[y:y + 16, x:x + 16] = r[::-1] if flip else r
+            if not (got == want).all():
+                raise SystemExit(f"gtile: {name} does not decode back from {cp}")
+    for (stem, base) in new:
+        for cp in COPIES.get(stem, [stem]):
+            for i in range(set_count(files[cp], base)):
+                m, c, _ = entry(files[cp], base, i)
+                if m in (4, 5) or (m == 2 and c > MODE2_MAX):
+                    raise SystemExit(f"gtile: {cp} set {base:X} tile {i}: mode {m} count {c}, unused by the game")
     for cp, d in files.items():
         os.makedirs(os.path.join(edit, "GKK"), exist_ok=True)
         with open(os.path.join(edit, "GKK", cp + ".bin"), "wb") as f:
             f.write(d)
-    print(f"gtile: {len(pngs)} images into {len(files)} files")
+    print(f"gtile: {len(pngs)} images into {len(files)} files, all decode back")
     return len(pngs)
 
 
 def grid_parse(buf, off):
-    """A tile-grid record (EXE 0x80020B.. layout walker): at off `mode cols rows 00 15`, then at the next even
-    offset `u16 start` and the slot codes, column-major (rows slots per column, one 16x16 tile each):
+    """A tile-grid record (EXE 0x80020B.. layout walker): at off `mode cols rows` + 2 bytes (PSEL names `00 15`,
+    VS banners `bd 0b`..), then at the next even offset `u16 start` and the slot codes, column-major (rows slots
+    per column, one 16x16 tile each):
       mode 1: a bit per slot, MSB first: 1 = the next tile (start+1, +2..), 0 = blank;
       mode 2: 2 bits per slot from start+2 (list of u16 at start+2+2*((cols*rows+7)//8)): 01/11 = the next tile,
               10 = jump to the next u16 of the list (and count on from it), 00 = blank.
     Returns dict(mode, cols, rows, data (offset of start), start, slots [tile index or 0], nlist)."""
     mode, cols, rows = buf[off], buf[off + 1], buf[off + 2]
-    if mode not in (1, 2) or buf[off + 3] != 0 or buf[off + 4] != 0x15:
+    if mode not in (1, 2) or not (1 <= cols <= 16 and 1 <= rows <= 16):
         raise ValueError(f"no grid record at {off:#x}")
     p = off + 5 + ((off + 5) & 1)
     n = cols * rows
@@ -556,20 +663,9 @@ def grid_parse(buf, off):
 
 def grid_write(buf, off, filled):
     """Rewrite a grid record so that the slots in `filled` (bool per slot, column-major) take tiles start+1,
-    start+2.. in order and the rest are blank. Mode 2 uses codes 01/00 only (its jump list stays, unread)."""
-    g = grid_parse(buf, off)
-    buf = bytearray(buf)
-    p, n = g["data"], g["cols"] * g["rows"]
-    if g["mode"] == 1:
-        nb = 8 * ((n + 7) // 8)
-        v = sum(1 << (nb - 1 - k) for k, f in enumerate(filled) if f)
-        buf[p + 2:p + 2 + nb // 8] = v.to_bytes(nb // 8, "big")
-    else:
-        for k in range(n):
-            b = p + 2 + k // 4
-            sh = 6 - 2 * (k % 4)
-            buf[b] = (buf[b] & ~(3 << sh) & 0xFF) | ((1 if filled[k] else 0) << sh)
-    return bytes(buf)
+    start+2.. in order and the rest are blank (grid_write_seq with one run)."""
+    st = grid_parse(buf, off)["start"]
+    return grid_write_seq(buf, off, filled, [st + 1 + i for i in range(sum(map(bool, filled)))])
 
 
 def read_map(path):

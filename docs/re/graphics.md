@@ -144,6 +144,32 @@ big names -> romanized names per glossary), cut it into the mapped tiles with th
 overlay the same way (banners at page 768,256 u 8-40 / 88-120, CLUT 48,482) and the battle overlays for G13.
 G8's other item, `215_g04_F8` 0x13D44 (対戦, 56x24 orange TIM at 768,0), is a plain TIM: redraw with `gfxtext.py`.
 
+### Tile-set redraws (session 5): done for G8, G14, G12 banners
+
+Pipeline: `gfx/gtiles.tsv` names **TS_ images** (`TS_<file>_<set hex>_<label>`) cut from a tile set by a layout
+(`cols3:` strips, `rowv:` flipped row, `grid:<record>` = the game's own grid record); `gfxtext.py` letters them like
+TIMs (`gfx/g8style.tsv`, `g14names.tsv`, `g12vs.tsv`; new ops `checker`, `textv` rotated, `smear`, `copyimg`); the
+build step `gtile.apply` re-encodes, repacks the set in place (019 + its copy 117), rewrites grid records, and checks
+every image decodes back. `gtile.py map LOG` (tilewatch + loadwatch in one `--debugger` run) maps VRAM blocks to
+tiles; `gtile.py page` rebuilds a texture page from that map; `tools/lua/tilecall.lua` logs the one-tile wrapper
+0x80020F4C (index 0 = blank tile) with the caller's s5 = layout pointer.
+
+- **Grid records** (EXE walker 0x80020B..0x80020F0C): `mode cols rows xx xx`, then at the next even offset `u16
+  start` + slot codes, column-major. Mode 1: bit per slot (1 = next tile). Mode 2: 2 bits (01 next, 10 jump to the
+  next u16 of a list after the codes, 00 blank). PSEL big names: 17 records 019 0x67D57..0x67E3D, set 0x67E48
+  (3x6, Kojiroh 3x8). VS banners: 17 records 020 0xC07..0xCAD, set 0xCB8 (2x7); 2x2 records 0xB57..0xBFD use
+  tiles 1-31 (other art, untouched). The VS set has 1 spare tile (269, striped filler) and is exactly 1 tile short
+  for 17 English banners: Aka-Tanuki's (mode 2) last slot reuses Akari's bottom-right tile (same banner design).
+- **Style panel** (set 0x72558): two 128x48 panels as 16x48 strips (tiles 419.. / 446..), header 剣質選択 = 4 tiles
+  drawn flipped vertically (346, 378, 394, 410).
+- **Codec limit**: mode 2 decodes into the scratchpad at 0x1F8003A8 (88 bytes to its end); originals use <= 16 words.
+  28 words ran in a plain run but raised a CPU exception under `--debugger` (a crash on hardware): the encoder now
+  emits only modes 0, 1 and 2 (<= 16 words), and `gtile.apply` refuses anything else.
+- **Still Japanese on the VS screen**: the 対 emblem (5 strips of page 704,0, CLUT 48,475, screen ~120-200 x
+  140-220), set 020 0xC260 (decoded at ~f1136 from `title_menu` + Story, Kaede; map in a `--debugger` run with
+  tilewatch + loadwatch, `TW_FROM=1125`, `LW_RECT={640,0,1024,512}`). That set also holds a "Results" strip, big
+  brush kanji (師..) and small kanji roundels on page 704,0: likely G13 / win-screen material, so look at it there.
+
 Still to visit with the debug tool (phase 2) and list here: story-mode story/intro screens, continue, game over,
 ranking (`RANK` overlay), name entry if any, ending credits (`END`/`VSTF`), sudden-death and short-mode banners,
 the memory-card screens (MCRD), pause menu, and every `STR` movie (check for burned-in Japanese).

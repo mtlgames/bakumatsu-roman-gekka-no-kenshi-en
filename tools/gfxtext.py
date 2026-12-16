@@ -12,7 +12,11 @@ gfx/GROUP.tsv, tab-separated, a header line, then one row per operation, applied
 - op:   `text` (clear the rect, then draw), `clear` (fill the rect with index `clear`), `copy` (copy the rect from
         the source position given in `text` as `sx,sy`: restore background pattern or art over a cleared area),
         `pix` (like text, but with the game's 8x16 pixel font tools/enfont.py: crisp at small sizes; size ignored),
-        `checker` (fill the rect with a dither: text `a,b` = index a where x+y is even, b where odd).
+        `checker` (fill the rect with a dither: text `a,b` = index a where x+y is even, b where odd),
+        `textv` (like text, turned 90 degrees clockwise: reads top to bottom; rect is the upright box),
+        `smear` (text = sx[:i,j]: each row of the rect takes its own pixel at column sx, to rebuild a gradient;
+        a pixel of index i or j takes the row above's instead),
+        `copyimg` (text = OTHER:sx,sy: the rect from image OTHER of the same group, built by an earlier row).
 - png may also be a tile-set image `TS_<file>_<set>_<label>` (gfx/gtiles.tsv, tools/gtile.py; built by gtile.apply).
 - rect: x,y,w,h in TIM pixels.  clear: palette index to fill first, or `-` (draw over what is there).
 - text: `\\n` = line break.  font: a typeset.py style (sans, sans-b, serif, serif-b, comic, comic-b, impact) or a
@@ -91,6 +95,17 @@ def rect(r):
     return x, y, w, h
 
 
+def draw_textv(idx, r):
+    """`textv`: text turned 90 degrees clockwise (reads top to bottom), for vertical banners."""
+    x, y, w, h = rect(r)
+    tmp = np.zeros((w, h), np.uint8)
+    rr = dict(r, rect=f"0,0,{h},{w}")
+    draw_text(tmp, rr)
+    rot = np.rot90(tmp, k=-1)
+    sub = idx[y:y + h, x:x + w]
+    sub[rot != 0] = rot[rot != 0]
+
+
 def draw_text(idx, r):
     x, y, w, h = rect(r)
     text = r["text"].replace("\\n", "\n")
@@ -152,6 +167,7 @@ def build(group, only=None):
     for r in rs:
         by.setdefault(r["png"], []).append(r)
     bad = 0
+    done = set()
     for name, ops in by.items():
         if only and name != only:
             continue
@@ -172,6 +188,25 @@ def build(group, only=None):
             elif r["op"] == "copy":
                 sx, sy = (int(v) for v in r["text"].split(","))
                 idx[y:y + h, x:x + w] = jp[sy:sy + h, sx:sx + w]
+            elif r["op"] == "copyimg":  # text = OTHER:sx,sy: the rect from OTHER as built earlier in this group
+                other, _, pos = r["text"].partition(":")
+                sx, sy = (int(v) for v in pos.split(","))
+                op = os.path.join(ROOT, "gfx", "out", group, other + ".png")
+                if other not in done:
+                    raise SystemExit(f"line {r['line']}: copyimg from {other}, not built before this row")
+                idx[y:y + h, x:x + w] = np.array(Image.open(op))[sy:sy + h, sx:sx + w]
+            elif r["op"] == "textv":
+                draw_textv(idx, r)
+            elif r["op"] == "smear":  # text = sx[:i,j..]: each row takes its pixel at column sx (skip i, j: row above)
+                sx, _, skip = r["text"].partition(":")
+                skip = {int(v) for v in skip.split(",") if v}
+                last = None
+                for yy in range(y, y + h):
+                    v = int(idx[yy, int(sx)])
+                    if v in skip and last is not None:
+                        v = last
+                    idx[yy, x:x + w] = v
+                    last = v
             elif r["op"] == "checker":  # text = "a,b": index a where (x + y) is even, b where odd (image coords)
                 a, b = (int(v) for v in r["text"].split(","))
                 yy, xx = np.mgrid[y:y + h, x:x + w]
@@ -180,6 +215,7 @@ def build(group, only=None):
                 raise SystemExit(f"line {r['line']}: op {r['op']!r}")
         out = os.path.join(ROOT, "gfx", "out", group, name + ".png")
         save(idx, pal, out)
+        done.add(name)
         wk = os.path.join(ROOT, "work", "gfx", group)
         save(jp, pal, os.path.join(wk, name + ".jp.png"))
         subprocess.run([sys.executable, "-X", "utf8", os.path.join(SKILL, "scripts", "sheet.py"), out, "--compare",
