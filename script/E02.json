@@ -35,7 +35,7 @@
    "id": "E02.003",
    "ptr": "0x584D2",
    "jp": "[FF03][FF12]　　　　　　雪[8401]人はいくらでも\n　　　　　　　　　強くなる事が出来る\n　　　　　　　　　　　　そう……\n\n　　　　　　　　　愛する人を\n　　　　　　　　　護るためなら…",
-   "en": "Yuki: People can grow strong,\nas strong as they must. Yes...\n\nWhen it is to protect\nthe one they love...",
+   "en": "Yuki: There is no limit to how\nstrong people can grow. Yes...\n\nWhen it is to protect\nthe one they love...",
    "status": "done",
    "notes": ""
   },
@@ -51,7 +51,7 @@
    "id": "E02.005",
    "ptr": "0x5860E",
    "jp": "[FF03][FF12]　　　　　　　　　　　いいだろう\n　　　　　　貴様の言う愛とやら…\n[FF13]　　　　　我が野望の大穴とともに\n　　　　　　　見とどけてくれよう",
-   "en": "Very well.\nThis love you speak of...\n[FF13]with the great pit of my ambition,\nI shall watch it to the end.",
+   "en": "Very well.\nThis love you speak of...\n[FF13]I shall see it to the end, along\nwith the great pit of my ambition.",
    "status": "done",
    "notes": ""
   },

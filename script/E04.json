@@ -11,7 +11,7 @@
    "id": "E04.000",
    "ptr": "0x54CDC",
    "jp": "[FF03][FF13]　　よくやってくれた、一条の娘よ\n\n[FF10]\n\n[FF13]　　　　あなたのたすけがなければ\n黄泉の力はあふれ出していただろう\n[FF10]\n\n[FF13]　　　　　少々の不安はのこるが…\n\n[FF10]\n\n[FF13]　　　　　　我らの力、あずけるに\n　　　　ふさわしい者は晴明以来…",
-   "en": "Well done, daughter of Ichijo.\n\n[FF10]\n\n[FF13]Without your aid, the Netherworld's\npower would have flooded forth.\n[FF10]\n\n[FF13]Some unease still remains...\n\n[FF10]\n\n[FF13]None so worthy to hold our power\nhas come since Seimei...",
+   "en": "Well done, daughter of Ichijo.\n\n[FF10]\n\n[FF13]Without your aid, the Netherworld's\npower would have flooded forth.\n[FF10]\n\n[FF13]Some unease still remains, but...\n\n[FF10]\n\n[FF13]None so worthy to hold our power\nhas come since Seimei...",
    "status": "done",
    "notes": ""
   },
@@ -27,7 +27,7 @@
    "id": "E04.002",
    "ptr": "0x54DEE",
    "jp": "[FF03][FF12]　　　　　　　こうして今回の旅は\n　　　　　　　　　　終わったが…\n　　　あかりの活躍は明治に入り、\n\n　　　　　陰陽道が廃されてからも\n　　　　　　　　　続く事になる　",
-   "en": "And so this journey\ncame to an end...\nYet Akari's exploits did not stop.\n\nThey went on into the Meiji era,\neven after Onmyodo was abolished.",
+   "en": "And so this journey\ncame to an end...\nbut Akari's exploits would go on\n\ninto the Meiji era, continuing\neven after Onmyodo was abolished.",
    "status": "done",
    "notes": ""
   },
@@ -99,7 +99,7 @@
    "id": "E04.011",
    "ptr": "0x550CC",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "...that, too...... is aesthetics.",
+   "en": "...that, too... is aesthetics, then.",
    "status": "done",
    "notes": ""
   }

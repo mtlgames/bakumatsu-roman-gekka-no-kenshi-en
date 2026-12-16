@@ -35,7 +35,7 @@
    "id": "E08.003",
    "ptr": "0x5FEC8",
    "jp": "[FF03][FF11]　　　　　　　　　　　……‼‼‼\n\n[FF12]　　　　　　　　　オットいけねぇ\n　　　　　　忘れるところだったゼ",
-   "en": "......!!!\n\n[FF12]Whoops, can't forget this!\nAlmost slipped my mind.",
+   "en": "......!!!\n\n[FF12]Whoops, where're my manners?\nAlmost forgot all about ya.",
    "status": "done",
    "notes": ""
   },
@@ -67,7 +67,7 @@
    "id": "E08.007",
    "ptr": "0x60084",
    "jp": "[FF03][FF12]　　　　　　…だろうと思ったよ‼\n　　　　　い～い腕してるもんねぇ",
-   "en": "...Figured as much!!\nThat's a goood sword arm you got.",
+   "en": "...Figured as much!!\nYou got a goood arm on ya.",
    "status": "done",
    "notes": ""
   },
@@ -195,7 +195,7 @@
    "id": "E08.023",
    "ptr": "0x60626",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "...that, too...... is aesthetics.",
+   "en": "...that, too... is aesthetics, then.",
    "status": "done",
    "notes": ""
   }

@@ -13,13 +13,15 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Story dialogue, Kagami cutscenes, endings, win quotes | Translated |
+| Menus, options, pause menu, system messages | Translated |
+| Title logo, menu words, battle HUD, VS screens, profiles, gallery | Translated (redrawn) |
+| Command lists | Translated (move names romanized) |
+| Fan comics and credits | Translated (redrawn) |
+| Voiced lines | Left in Japanese |
+| Combo counter 連, hand lettering inside the colour fan illustrations | Left in Japanese |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: see [Issues](../../issues).
 
 ## What's here
 

@@ -102,7 +102,7 @@ the JP's page break. Note where the JP's line breaks were re-broken (FF04) or ke
     JP: 私は真実を探す旅に / 出ようと思います
     EN: `I mean to set out on a journey\nto seek the truth.`
     JP: 雪[8401]人はいくらでも / 強くなる事が出来る / そう…… /  / 愛する人を / 護るためなら…
-    EN: `Yuki: People can grow strong,\nas strong as they must. Yes...\n\nWhen it is to protect\nthe one they love...`
+    EN: `Yuki: There is no limit to how\nstrong people can grow. Yes...\n\nWhen it is to protect\nthe one they love...`
 
 15. Story-battle exchange (FF09/FF0D 20x2), B05.000-B05.004, Akari vs Juzoh
     B05.000 Akari  JP: 十三、そこどき / 邪魔やんか

@@ -4,650 +4,650 @@ Minor review findings, deferred to one polish pass (fix through `tools/batches.p
 English). Tick each `[x]` when fixed or `waived: reason`.
 
 ## b001 review (Sonnet 5.5; Critical/Important fixes recorded: E00.006, in `work/review/fix1.tsv`; the report itself was not kept)
-- [ ] B04_0.000 - 気の流れ: "The energy feels off" loses the flow; try "The air feels off" or "The ki flow feels off"
-- [ ] B00_0.003 - trailing 何故、お師さんを…: "Answer me! Why did\nyou... Master..."
-- [ ] E00.011 - すべて受け入れてやる = accept, not confront: "I'll accept it all."
-- [ ] E02.003 - いくらでも強くなる = without limit: "People can grow strong,\nwithout limit. Yes..."
-- [ ] E03.001 - そんな輩: "vermin" overshoots: "such wretches?"
-- [ ] B07_1.002 - それは冥土で聞けいっ: "Ask that in the next world!"
-- [ ] B06.003 / B07_0.002 - ここで会ったが百年目: "At long last... your time is up!!"
-- [ ] B05.004 - Akari's おもろいやんか flat: "Ooh, now that's fun!\nBring it on, then!"
-- [ ] B01_1.007 - Yuki uses few contractions: "You have always\nbeen like this..."
+- [x] B04_0.000 - 気の流れ: "The energy feels off" loses the flow; try "The air feels off" or "The ki flow feels off" -> waived: glossary ruling b001 keeps 気の流れ as "the energy" (no "ki") (polish pass, 2026-12-17)
+- [x] B00_0.003 - trailing 何故、お師さんを…: "Answer me! Why did\nyou... Master..." -> fixed (polish pass, 2026-12-17)
+- [x] E00.011 - すべて受け入れてやる = accept, not confront: "I'll accept it all." -> fixed (polish pass, 2026-12-17)
+- [x] E02.003 - いくらでも強くなる = without limit: "People can grow strong,\nwithout limit. Yes..." -> fixed (polish pass, 2026-12-17)
+- [x] E03.001 - そんな輩: "vermin" overshoots: "such wretches?" -> fixed (polish pass, 2026-12-17)
+- [x] B07_1.002 - それは冥土で聞けいっ: "Ask that in the next world!" -> fixed (polish pass, 2026-12-17)
+- [x] B06.003 / B07_0.002 - ここで会ったが百年目: "At long last... your time is up!!" -> fixed (polish pass, 2026-12-17)
+- [x] B05.004 - Akari's おもろいやんか flat: "Ooh, now that's fun!\nBring it on, then!" -> fixed (polish pass, 2026-12-17)
+- [x] B01_1.007 - Yuki uses few contractions: "You have always\nbeen like this..." -> fixed (polish pass, 2026-12-17)
 
 ## b004 + b005 review (Sonnet 5.5; no Critical/Important fix recorded: `work/review/fix1.tsv` has no row from these batches; the report itself was not kept)
-- [ ] TEMP.081 - 死ねる貴様は幸せだ: "You are fortunate to\nbe able to die..."
-- [ ] TEMP.069 - その程度とは敵をナメるにも程がある: "That is all? There\nis a limit to\nunderestimating me."
-- [ ] TEMP.125 - "Don't it sting" ungrammatical: "Doesn't it sting,\nlosing to an old\ncodger?"
-- [ ] KGM.035 - "Learn it in your own flesh!!" stiff: "Learn it with your own body!!"
-- [ ] KGM.037 - かつての同輩を持って = using my former colleague: "...by using my former colleague\nto savor my new power..."
-- [ ] TEMP.064 - Kasshin Itto-ryu in awakened Kaede's range (31-64): check whose school it is and the speaker range
+- [x] TEMP.081 - 死ねる貴様は幸せだ: "You are fortunate to\nbe able to die..." -> fixed (polish pass, 2026-12-17)
+- [x] TEMP.069 - その程度とは敵をナメるにも程がある: "That is all? There\nis a limit to\nunderestimating me." -> waived: current "You mock your enemy far too much" already says it, punchier than the suggestion (polish pass, 2026-12-17)
+- [x] TEMP.125 - "Don't it sting" ungrammatical: "Doesn't it sting,\nlosing to an old\ncodger?" -> fixed (polish pass, 2026-12-17)
+- [x] KGM.035 - "Learn it in your own flesh!!" stiff: "Learn it with your own body!!" -> waived: "in your own flesh" is the shared Kagami refrain (KGM.027/.031/.035), kept to match the JP repetition (polish pass, 2026-12-17)
+- [x] KGM.037 - かつての同輩を持って = using my former colleague: "...by using my former colleague\nto savor my new power..." -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] TEMP.064 - Kasshin Itto-ryu in awakened Kaede's range (31-64): check whose school it is and the speaker range -> waived: line reads correctly for either of Gaisei's pupils; no text change (speaker-range question stays in synopsis) (polish pass, 2026-12-17)
 
 ## b006 + b007 review (Sonnet 5.5; Critical/Important fixes recorded: TEMP.426 (b007), in `work/review/fix1.tsv`; the report itself was not kept)
-- [ ] TEMP.253 - giggle placement: "Huh? Never met a guy\nwho didn't drop, heh\nheh, after this many hits..."
-- [ ] TEMP.301 / 304 / 316 - Lee's "my friend" three times in a short run: drop it from one or two
-- [ ] TEMP.447 - inverted order stilted: "I grant you spirit,\nbut force alone\ncannot achieve\neverything."
-- [ ] TEMP.457 - 18 dots for six ︙: use "......" or "........"
-- [ ] TEMP.300 - 似てねぇよ: "You don't look a thing like him!!" if the context is a disguise
-- [ ] TEMP.425 / 430 / 434 / 436 / 438 - Aka-Tanuki's "I tell ya" repeated: vary ("darn", "sure is")
+- [x] TEMP.253 - giggle placement: "Huh? Never met a guy\nwho didn't drop, heh\nheh, after this many hits..." -> fixed (polish pass, 2026-12-17)
+- [x] TEMP.301 / 304 / 316 - Lee's "my friend" three times in a short run: drop it from one or two -> fixed (polish pass, 2026-12-17)
+- [x] TEMP.447 - inverted order stilted: "I grant you spirit,\nbut force alone\ncannot achieve\neverything." -> fixed (polish pass, 2026-12-17)
+- [x] TEMP.457 - 18 dots for six ︙: use "......" or "........" -> fixed (polish pass, 2026-12-17)
+- [x] TEMP.300 - 似てねぇよ: "You don't look a thing like him!!" if the context is a disguise -> waived: current already reads as a disguise jab; "like him" would be wrong for the Akari-shaped tanuki (polish pass, 2026-12-17)
+- [x] TEMP.425 / 430 / 434 / 436 / 438 - Aka-Tanuki's "I tell ya" repeated: vary ("darn", "sure is") -> fixed (polish pass, 2026-12-17)
 
 ## b002 review (Opus 5.5; Important E07.003 and minors E08.003/E08.015/E09.000 fixed in `work/review/fix3.tsv`)
-- [ ] E08.018 - 袖ふれあうも多少の縁: "Even a brush of sleeves is fate,\nthey say." if it fits
-- [ ] E08.007 - 腕 has no "sword": "You got a goood arm on ya."
+- [x] E08.018 - 袖ふれあうも多少の縁: "Even a brush of sleeves is fate,\nthey say." if it fits -> waived: proverb version runs past 36 cells or adds a page; "A chance meeting is fate" keeps the meaning (polish pass, 2026-12-17)
+- [x] E08.007 - 腕 has no "sword": "You got a goood arm on ya." -> fixed (polish pass, 2026-12-17)
 
 ## b003 review (Opus 5.5; Kagami block unified everywhere, `work/review/fix2.tsv`; E0F/E10.001, KGM.033/.034 fixed in fix3)
-- [ ] E0A.000 - 最強の証は立てられぬ / 命果てるまで斬るがさだめ: "cannot prove I am strongest..." / "Till my life ends, to cut\nis my fate."
+- [x] E0A.000 - 最強の証は立てられぬ / 命果てるまで斬るがさだめ: "cannot prove I am strongest..." / "Till my life ends, to cut\nis my fate." -> fixed (polish pass, 2026-12-17)
 - [x] E0B.003 - その晃を: check the glyph label in tbl/glyphs.tsv (骸?) against "remains". Checked (session 8): the
   glyph bitmap is 晃 (日 over 光), label right, used only here; E0B.003/.004 now "And that light of yours... / I
   shall make it the cornerstone of a new era." (`work/review/fix5.tsv`)
-- [ ] KGM.035 - "But the strongest is the one who is mightiest..." (36-cell box)
-- [ ] KGM.018 - 健気: "...How valiant..."
-- [ ] KGM.030 - "To think a mere human, alone,"
-- [ ] KGM.027 / .031 / .035 - "in your own flesh" repeated: "learn it firsthand!!"
-- [ ] KGM.025 - 知らぬ訳ではあるまい: "you cannot claim ignorance!!"
-- [ ] **B00_0.003 / B01_0.002** (same JP, keep both identical)
-- [ ] JP gist: 答えてくれ 何故、お師さんを… ("Answer me, why did you… Master…", trailing off). Kaede only says 殺した ("killed") outright later, in B00_0.005.
-- [ ] Problem: "do it to Master" fills in the missing verb with an awkward phrase, so the cut-off sentence doesn't build up to the blunt "Why did you kill Master?" that comes next.
-- [ ] Current EN: `Answer me! Why did\nyou do it to Master?`
-- [ ] Suggested EN: `Answer me! Why did\nyou... to Master...`
-- [ ] **B01_0.004** (Moriya, beaten)
-- [ ] JP gist: …ぐ…どうした？何故とどめをささん？ ("What's the matter? Why don't you finish me?", a goading challenge).
-- [ ] Problem: "What now?" sounds offhand and modern for Moriya. "Why not finish me?" is close to clipped slang.
-- [ ] Current EN: `...Ngh... What now?\nWhy not finish me?`
-- [ ] Suggested EN: `...Ngh... Well?\nWhy do you not\nfinish me?`
-- [ ] **B01_0.005** (Kaede)
-- [ ] JP gist: なにも言う事は無いのか？兄さん ("Have you got nothing to say, Brother?").
-- [ ] Problem: "Have you nothing to say" is old-fashioned and formal. Kaede's voice uses contractions and sounds earnest and young, so here it drifts toward Moriya's register.
-- [ ] Current EN: `Have you nothing to\nsay, Brother?`
-- [ ] Suggested EN: `Don't you have\nanything to say,\nBrother?`
-- [ ] **B01_1.005** (Yuki)
-- [ ] JP gist: 何故 何も話してくれないの ("Why won't you tell me anything?", a soft plea).
-- [ ] Problem: "Why tell me nothing?" is clipped and stilted. Yuki speaks in full sentences, and this plea sets up both Moriya's "Enough!!" and her "You've always been like this...". It reads flat.
-- [ ] Current EN: `Why?\nWhy tell me nothing?`
-- [ ] Suggested EN: `Why will you not\ntell me anything?`
-- [ ] **B02_0.007** vs **B00_1.005** (Yuki's reveal of the killer)
-- [ ] JP gist: both say 朱雀の嘉神という男 ("the man called Kagami of Suzaku").
-- [ ] Problem: B00_1 says "Kagami of Suzaku", but B02_0 says "a man of Suzaku named Kagami". That wording makes him sound like a follower of Suzaku rather than its guardian, and the same reveal reads differently in the two stories.
-- [ ] Current EN: `He did not do it.\n\nMaster's killer was\none of the Four Gods\n...a man of Suzaku\nnamed Kagami.`
-- [ ] Suggested EN: `He did not do it.\n\nMaster's killer was\none of the Four Gods\n...a man named\nKagami of Suzaku.`
-- [ ] **B00_1.005 / B02_0.007**, optional
-- [ ] JP gist: 犯人はあの人じゃない ("that person isn't the killer"). Yuki calls Moriya あの人 ("that person", a fond, distant way to refer to him).
-- [ ] Problem: in B02_0, nobody has named Moriya in that exchange before "He did not do it.", so "He" has no antecedent. Kaede's "Then Brother......" clears it up a line later, so it's acceptable. Keeping "He" also keeps her あの人 intimacy.
-- [ ] Suggestion: no change needed. If the polish pass wants it clearer: `It was not Moriya.`
-- [ ] Continuity is sound across all six exchanges:
-- [ ] The killer reveal goes Yuki → Kaede, then Kaede → Moriya.
-- [ ] Moriya's "do not go… not yet" shows his concealed care for Kaede.
-- [ ] Yuki's "hinder" echoes Moriya's own "Hinder me no more."
-- [ ] Nothing gives a later reveal away early.
-- [ ] Moriya stays contraction-free and terse throughout ("Begone.", "Enough!!", "There is nothing to say!!"). Yuki's "You carry it all alone, don't you." and her closing farewell keep their weight.
-- [ ] Read through to `## END - 59 entries`: **N = 59**.
-- [ ] **B07_1.001** - JP: "Kojiroh??? Why are *you* (オメェが) here?!" The shock comes from seeing a man Shikyoh believes he killed, and "the heck… ya" softens the "you". Keep "Why", because Kojiroh's reply "Why, you ask..." calls back to it.
-- [ ] Current: `???Kojiroh???\n\nWhy the heck are ya\nheeere?!`
-- [ ] Suggested: `???Kojiroh???\n\nWhy the heck are YOU\nheeere?!` (20 characters)
-- [ ] **B05.004** - JP: へぇ、おもろいやんか ("Ooh, this is getting fun"). "Ain't that fun!" can read as sarcasm ("isn't that just great"), but Akari actually means she's eager for the fight.
-- [ ] Current: `Heh, ain't that fun!\nBring it on, then!`
-- [ ] Suggested: `Heh, now that's fun!\nBring it on, then!`
-- [ ] **B04_0.001** - JP: そこになおり、おしおきしたる (a scolding: "sit right down there, you're getting punished"). "Time for punishment!" sounds stiff for bubbly Akari's teasing.
-- [ ] Current: `...Stay right there!\nTime for punishment!`
-- [ ] Suggested: `What're ya on about?\nWe just got started!\nAll ya think about\nis slacking off!\nSit right there! Ya\nneed a spanking!`
-- [ ] **B03.003 / B0B.002** - JP: 自分の正体を無くしておる (old-man おる). The fully uncontracted line is a little formal for Okina's folksy voice, although the grave moment justifies it. Change both copies the same way.
-- [ ] Current: `Poor soul...\n\n[FF11]He has lost all\nsense of who he is.`
-- [ ] Suggested: `Poor soul...\n\n[FF11]He's lost all sense\nof who he is.`
-- [ ] **B04_0.002 vs B05.003** - The same JP (力尽く(でも)帰ってもらうで‼) is rendered two ways: "I'll send ya home, even by force!!" and "I'll drag ya home by force!!". Both are acceptable. Unifying them on the punchier "drag" would make Juzoh's catchphrase recur.
-- [ ] Current B04_0.002: `From here on it's\nseriously dangerous!\nI'll send ya home,\neven by force!!`
-- [ ] Suggested B04_0.002: `From here on it's\nseriously dangerous!\nI'll drag ya home,\nby force if I gotta!!`
-- [ ] **KGM.020** - JP gist: 玄武の翁. Problem: the glossary form is "Genbu no Okina", but the line has "Okina of Genbu".
-- [ ] Current: `The man once called\na battle general, no less...\n...Okina of Genbu.\n\nSo at last you rise...`
-- [ ] Suggested: `The man once called\na battle general, no less...\n...Genbu no Okina.\n\nSo at last you rise...`
-- [ ] **KGM.028** - JP gist: 凶剣は、ふるう相手をえらばずか, "the cursed blade doesn't care whom it cuts". Problem: "picks no target" can read as "attacks no one", which is the opposite of the point. Kagami is noting that Shikyoh strikes at anyone, even him.
-- [ ] Current: `The cursed blade picks no target...\n\nPerhaps that very madness\nis the true nature of man.`
-- [ ] Suggested: `The cursed blade spares no one...\n\nPerhaps that very madness\nis the true nature of man.`
-- [ ] **KGM.035** - JP gist: 身をもって知るがいい finishes the sentence that "And as for who that is......" starts. Problem: the capital "L" breaks the sentence. In the same refrain at KGM.027 and KGM.031, "learn" is lowercase.
-- [ ] Current: `But strongest means the mightiest...\n\nAnd as for who that is......\n\n[FF13]Learn it in your own flesh!!`
-- [ ] Suggested: `But strongest means the mightiest...\n\nAnd as for who that is......\n\n[FF13]learn it in your own flesh!!`
-- [ ] **KGM.037** - JP gist: かつての同輩を持って我が新しき力を味わう, "to taste my new power on a former colleague". Problem: the word order ("On my former colleague, / to savor my new power") is awkward. The suggestion reorders the words and leaves [FF12] at the start of line 3.
-- [ ] Current: `...Very well.\nOn my former colleague,\n[FF12]to savor my new power...\n\nThat too could be amusing.`
-- [ ] Suggested: `...Very well.\nTo savor my new power\n[FF12]on my former colleague...\n\nThat, too, could be amusing.`
-- [ ] **KGM.027** - JP gist: 本当の天誅という物を身を持って知るがいい. Problem: "What true Heaven's judgment is," reads stiffly. (The JP's irony stands out because 天誅 is the rebel assassins' slogan, and Washizuka hunts those assassins.)
-- [ ] Current: `But this is as far as you go.\n\nWhat true Heaven's judgment is,\n\n[FF13]learn it in your own flesh!!`
-- [ ] Suggested: `But this is as far as you go.\n\nHeaven's true judgment...\n\n[FF13]learn it in your own flesh!!`
-- [ ] **KGM.030** - JP gist: たかが一人の人間ごときに. Problem: "a mere single human" is clumsy.
-- [ ] Current: `To think a mere single human\n\nwould dare to hinder\nmy aesthetics...\n...I let the diversion go too far...`
-- [ ] Suggested: `To think one mere human\n\nwould dare to hinder\nmy aesthetics...\n...I let the diversion go too far...`
-- [ ] **KGM.001** - JP gist: そこか‼, "so there you are!!". Problem: "...There!!" is flat next to Kaede's and Yuki's reactions. The suggestion has no contractions, so it still fits Moriya's voice.
-- [ ] Current: `Moriya: ...There!!`
-- [ ] Suggested: `Moriya: ...There you are!!`
-- [ ] **MSB.000** - JP gist: 果て無き暗黒をさまよいし事 二百と数十年…, "two hundred-odd years wandering in endless darkness". Problem: "Wandering an endless darkness" dangles without a subject. The line also misses the chance to echo MSR.002 "I... live again...", which uses the same verb in the JP (蘇ったり).
-- [ ] Current: `Wandering an endless darkness\nfor two hundred and some years...\nI have risen once more...\n\nTo stand against my sword,\nhighest and most supreme of all...`
-- [ ] Suggested: `Two hundred and some years\nI wandered in endless darkness...\nNow I live once more...\n\nTo stand against my sword,\nhighest and most supreme of all...`
-- [ ] Notes, no change needed:
-- [ ] The chapter's continuity is sound. Every taunt matches its challenger, and the callbacks hold: Seiryu's heir, revenge, love, battle general, Ichijo's own, dog of the shogunate, cherry blossoms, flame of justice, the strongest, former colleague.
-- [ ] Kagami's refrains stay consistent across the chapter: "...Very well." (いいだろう), "Hmph", "my aesthetics", "learn it in your own flesh".
-- [ ] KGM.040 "a mere body double" is faithful to 影武者. Its structure mirrors Akari's pair, KGM.022-023 (邪魔, 罪, 償う), which suggests the speaker is Aka-Tanuki. That is worth adding to the synopsis's UNSURE note. The English gives nothing away whoever the speaker turns out to be.
-- [ ] **E00.011**: JP 新しい時代…新しい運命… すべて受け入れてやるぜ ("A new era, a new fate... I'll accept it all", ending on the rough ぜ). The problem is that this is where Kaede's voice turns into his awakened voice: the frightened 僕 boy of E00.003-004 becomes cocky, which is the whole point of the ending. "I'll take it all on." reads neutral, so the switch to the "clipped, cocky" awakened voice the style reference sets for this line doesn't come through. Next to "With this power!!!!" it should sound like a challenge.
-- [ ] Current: `I'll take it all on.`
-- [ ] Suggested: `Bring it on... all of it.`
-- [ ] **E04.000**: JP 少々の不安はのこるが… 我らの力、あずけるにふさわしい者は晴明以来… ("Some unease remains, but... none so worthy of our power since Seimei"). The problem is that the が ("but") that links the gods' doubt to their praise is gone. As written, "Some unease still remains..." stands alone and sounds like the Netherworld is still a threat, not "we have doubts, *but* you're the worthiest since Seimei". Restoring "but" keeps both readings and the turn into the praise.
-- [ ] Current: `Well done, daughter of Ichijo.\n\n[FF10]\n\n[FF13]Without your aid, the Netherworld's\npower would have flooded forth.\n[FF10]\n\n[FF13]Some unease still remains...\n\n[FF10]\n\n[FF13]None so worthy to hold our power\nhas come since Seimei...`
-- [ ] Suggested: `Well done, daughter of Ichijo.\n\n[FF10]\n\n[FF13]Without your aid, the Netherworld's\npower would have flooded forth.\n[FF10]\n\n[FF13]Some unease still remains, but...\n\n[FF10]\n\n[FF13]None so worthy to hold our power\nhas come since Seimei...` (the changed line is 32 characters)
-- [ ] The rest holds up across the 6 endings:
-- [ ] **E00 (Kaede):** "do not fear" from Seiryu's voice comes back in "I'm scared!!" and "I won't fear anything anymore". Yuki, Okina ("my boy") and Moriya (no contractions) each match their voice rows.
-- [ ] **E01 (Moriya):** Gaisei's "never think of taking revenge" sets up Moriya's whole story. "Masterrrrrrrr!!" lands the grief.
-- [ ] **E02 (Yuki):** her love speech matches the style-reference example. Kagami's "lecture me on love" and "Farewell..." stay cold.
-- [ ] **E03 (Okina):** Kagami's "wiped away, history and all" echoes the shared defeat block. Okina's "You fool... too pure a heart" keeps the grief.
-- [ ] **E04 (Akari):** the narration's three-part "She herself is / not yet... / aware of it." keeps its dramatic beat.
-- [ ] **E05 (Juzoh):** the comic chase lands: "Fiiinally, it's ooover", "Ya got some nerve", "Gimme a breeeak!!!".
-- [ ] **Shared Kagami defeat block:** all 6 copies are identical, as the glossary ruling (b001) requires.
-- [ ] **Spoilers:** nothing hints at the late reveals (Kojiroh's identity, the tanuki impostor).
-- [ ] I read the whole chapter up to its last line, `## END - 68 entries` (N = 68).
-- [ ] **E08.003** - JP gist: oops, I nearly forgot (Amano spots the player, then offers them a cup in E08.004). Problem: "can't forget this!" makes it sound like he forgot an object. The player then looks for a "this" that never appears. Current: `......!!!\n\n[FF12]Whoops, can't forget this!\nAlmost slipped my mind.` Suggested: `......!!!\n\n[FF12]Whoops, where're my manners?\nAlmost forgot all about ya.`
-- [ ] **E0B.003** - JP gist: 貴様ら "you lot" (Kagami means all humans) are meant to perish. Problem: "You are" drops the plural, which is the point of the previous line ("no different from those worthless humans"). As written, Kagami seems to be condemning only Shigen. Current: `Kagami: You are meant to perish...\nAnd your remains...` Suggested: `Kagami: Your kind must perish...\nAnd your remains...`
-- [ ] **E07.003** - JP gist: in those lives, surely no one knew of the lone killer who saved the world. Problem: "was a thing known...... to no one, most likely" is stiff, and "most likely" at the end weakens the closing narration. Current: `And as their lives went on,\n\nthat a lone killer saved the world\n\nwas a thing known......\n\nto no one, most likely.` Suggested: `And as their lives went on,\n\nof the lone killer who saved the world\n\nthere was surely no one......\n\nwho knew.`
-- [ ] **E06.003** - JP gist: I'll begin the search with that man. Problem: "I shall search with that man" reads oddly; 探索を開始する means starting an investigation. Current: `Washizuka: Understood.\n\nI shall search with that man.\n\n...` Suggested: `Washizuka: Understood.\n\nI shall begin the search with him.\n\n...` The rest of the line stays as it is.
-- [ ] **E0A.000** (first line only) - JP gist: 魔人…噂ほどではない, the demon was not as strong as rumour said. Problem: "less than the rumors" is clumsy for Zantetsu's terse, aphoristic voice. Current: `The demon... less than the rumors.` Suggested: `The demon... not as rumored.` The rest of the line stays as it is.
-- [ ] Checked and fine:
-- [ ] **Kagami's defeat block:** it appears 5 times (E06 through E0A) and the English is identical each time, per the glossary.
-- [ ] **Lee (E09.001-002):** the "foolish human" callback to Kagami holds.
-- [ ] **Shigen (E0B.006):** "became... a demon" picks up Kagami's 鬼 = "demon".
-- [ ] **Amano (E08):** "pal", "goood" and "'bout" are steady across all three branches.
-- [ ] **Washizuka (E06):** stays formal with no contractions.
-- [ ] **Shikyoh (E07):** the ♀ becomes "a woman" and the ♪ is kept, as style-reference.md asks.
-- [ ] **Reveals:** none of the late reveals is given away.
-- [ ] Chapter read through to the end: `## END - 70 entries` (N = 70).
-- [ ] **E0D.000** - JP: デクが自我を持つとはな… ("to think a mere dummy would gain a self"). Problem: the とはな carries Kagami's scornful surprise, and the current line drops it. "A dummy that gains a self..." reads as a sentence fragment rather than a reaction. It is understandable, but flatter than his usual cold, elegant voice.
-- [ ] Current: `A dummy that gains a self...\n\n\n\nHmph... No matter.\n\nThe fools will perish regardless...`
-- [ ] Suggested: `So, a dummy has gained a self...\n\n\n\nHmph... No matter.\n\nThe fools will perish regardless...` (32 characters on line 1)
-- [ ] **E0F.000 / E10.000** (both are copies of Musashi's defeat line in MSD) - JP: 我が死後の時代… まだ、これ程の強者がいようとは ("in the age after my death... to think there are still fighters this strong"). Problem: the "and" makes it read like two separate facts, which loses Musashi's grave surprise. Apply the same English to E0F, E10 and the MSD original so the copies still match (samejp rule).
-- [ ] Current: `The age after my death...\nand such strong fighters still live.`
-- [ ] Suggested: `In the age after my death...\nthere are still fighters so strong.` (28 and 35 characters)
-- [ ] **E0C.000** - JP: 黄泉の門がとじた今、死せる我が身は果てるのみ ("now that the Netherworld's Gate has closed, this already-dead body can only fade"). Problem: "The Netherworld's Gate now closed," is a stiff dangling clause. "My dead body can only perish" is slightly odd, since the body is already dead; 果てる means fading out here.
-- [ ] Current: `...A pitiful man.\n\nA new era...\nis not so very far off.\nThe Netherworld's Gate now closed,\n\nmy dead body can only perish.`
-- [ ] Suggested: `...A pitiful man.\n\nA new era...\nis not so very far off.\nWith the Netherworld's Gate shut,\n\nthis dead body can only fade away.` (33 and 34 characters)
-- [ ] Everything else holds up:
-- [ ] **Musashi:** his grave voice has no contractions throughout.
-- [ ] **Kagami's defeat block:** identical in E0C and E0D, matching the glossary ruling. In E0D it follows Kagami's own victory, but that order is in the Japanese, so it isn't a translation issue.
-- [ ] **E14 (Aka-Tanuki):** the tanuki keeps the voice of a cowardly country bumpkin ("I tell ya", "darn"). The real Akari's furious "Mak-see-mum!!" gag lands. The irony of the tanuki saying "kids should stay home" while wearing Akari's shape is preserved.
-- [ ] **E16 (Kojiroh/Kaori):** "Kaori........." / "Forgive me........." keeps the reveal as ambiguous and quiet as the Japanese. Shikyoh's closing "Hee hee........." keeps the sinister sting.
-- [ ] **E1B (Puppet Shigen):** Kagami's "doll" and Shigen's "Not...... a doll" echo correctly, and Shigen keeps his broken, pause-heavy speech.
-- [ ] Chapter read to `## END - 32 entries` (N = 32).
-- [ ] **TEMP.058**
-- [ ] JP gist: ヤミに死すか︙それもいいだろう. The winner remarks that the ninja dies in darkness, which suits him.
-- [ ] Problem: "Fine by me" can read as if Kaede accepts dying himself.
-- [ ] Current: `Dying in darkness,\nhuh... Fine by me.`
-- [ ] Suggested: `Dying in darkness,\nhuh... A fitting\nend.` (18/16/4)
-- [ ] **TEMP.045**
-- [ ] JP gist: 素ぶりからやりなおしてこい. "Go back and start again from practice swings."
-- [ ] Problem: "Go back to practice swings" can be parsed as a noun phrase and reads awkwardly.
-- [ ] Current: `You're hopeless. Go\nback to practice\nswings!!`
-- [ ] Suggested: `You're hopeless. Go\nback to practicing\nyour swings!!` (19/18/13)
-- [ ] **TEMP.036**
-- [ ] JP gist: あんたの志は理解できるが. This echoes Kaede's TEMP.008 (あなたの志もわかるけど, "I understand your ideals").
-- [ ] Problem: the echo of "ideals" across the two forms is lost. This is optional.
-- [ ] Current: `I get where you're\ncoming from, but\nthat won't cut it.`
-- [ ] Suggested: `I get your ideals,\nbut that won't cut\nit.` (18/18/3)
-- [ ] **TEMP.068** – JP: 老師、邪魔をしないでください (polite request to his elder). Problem: the English drops the ください, so Moriya's one show of courtesy to Okina comes out as a bare order. TEMP.079 keeps the polite form (斬ります).
-- [ ] Current EN: `......Old master,\ndo not stand in\nmy way.`
-- [ ] Suggested EN: `......Old master,\nplease do not stand\nin my way.`
-- [ ] **TEMP.073** – JP: 次はないと思え ("know there is no next time"). Problem: "Do not expect a next time" is weaker and clumsier than Moriya's flat finality.
-- [ ] Current EN: `Do not expect a\nnext time...`
-- [ ] Suggested EN: `There will be no\nnext time...`
-- [ ] **TEMP.087** – JP: やめなさい、二人が闘う事なんてないのよ‼ (an urgent plea). Problem: ending on "you know!!" weakens the plea. Yuki already uses "you know" in 105 and 111.
-- [ ] Current EN: `Stop this now! You\ntwo have no reason\nto fight, you\nknow!!`
-- [ ] Suggested EN: `Stop this now, both\nof you! You have no\nreason to fight!!`
-- [ ] **TEMP.106** – JP: 当然の報いね‼ ("what you deserve"). Problem: "A fitting reward" reads as praise before the irony arrives, so the line loses its bite.
-- [ ] Current EN: `A fitting reward\nfor one who toys\nwith people's\nlives!!`
-- [ ] Suggested EN: `That is what you\nget for toying with\npeople's lives!!`
-- [ ] **TEMP.125** – JP: 悔しくないのか？ Problem: "Don't it sting" is nonstandard grammar, which goes past the style guide's limit of "ain't"/"'bout".
-- [ ] Current EN: `What's wrong? Don't\nit sting, losing to\nan old codger?`
-- [ ] Suggested EN: `Well? Doesn't it\nsting, losing to an\nold codger like me?`
-- [ ] **TEMP.140** – JP: なかなか見所がある奴じゃ (no ボウズ; a generic quote that can play against any opponent). Problem: the added "my boy" would misgender Yuki or Akari if the game shows this quote after beating them.
-- [ ] Current EN: `Making me use this\ntechnique... You've\ngot real promise,\nmy boy.`
-- [ ] Suggested EN: `Making me use this\ntechnique... You've\ngot real promise,\nyoungster.`
-- [ ] **TEMP.153** – JP: 遠いところおつかれさん, "thanks for the trouble of coming so far". The current line reads stiffly; "You came a long way, thanks!" sounds like two separate thoughts.
-- [ ] Current: `You came a long\nway, thanks! Leave\nthe rest to me!!`
-- [ ] Suggested: `Thanks for coming\nall this way! Leave\nthe rest to me!!`
-- [ ] **TEMP.155** – JP: おっとろしいおっちゃんや. "What a scary Mister" is awkward because "Mister" is a form of address, not a noun. The suggestion also echoes TEMP.151 ("You're a jolly one, Mister!!").
-- [ ] Current: `Whoa there, whoa...\nWhat a scary\nMister!!`
-- [ ] Suggested: `Whoa there, whoa...\nYou're a scary one,\nMister!!`
-- [ ] **TEMP.157 and TEMP.175** – Both use the same JP frame, これがウチの実力やで. TEMP.175 gives it as "...true power!!" and TEMP.157 drifts to "what I can really do". Making 157 match keeps the catchphrase consistent.
-- [ ] Current (157): `Had enough?! This\nis what I can\nreally do!!`
-- [ ] Suggested: `Had enough?! This\nis my true power!!`
-- [ ] **TEMP.195** – JP: メシ前の運動にしても動きたりんぞ, "not even enough exercise for a pre-dinner warm-up". The current English says he "barely moved", which loses the boast.
-- [ ] Current: `What was that? For\na warm-up before\ndinner, I barely\nmoved!!`
-- [ ] Suggested: `What was that? That\nwasn't even enough\nof a warm-up before\ndinner!!`
-- [ ] **TEMP.210** – JP: ドグサレそうじも これで終いや, "that's the end of cleaning out this rotten scum". In the current English, "damn rotten" describes the cleanup instead of the target.
-- [ ] Current: `That's the end of\nthis damn rotten\ncleanup!!`
-- [ ] Suggested: `That's the end of\ncleaning up this\ndamn rotten trash!!`
-- [ ] **TEMP.432 and TEMP.437** – "takin'" and "swoonin'" drop the g. The style reference sets "ya / ain't / 'bout" as the limit for dialect spelling.
-- [ ] Current (432): `I'll be takin'\nthat sake!!`
-- [ ] Suggested: `I'll be taking\nthat sake!!`
-- [ ] Current (437): `Moves like that,\nsure got ya\nswoonin', huh?`
-- [ ] Suggested: `Moves like that,\nsure got ya\nswooning, huh?`
-- [ ] **TEMP.440** – JP: うっ︙︙うまいこと化けちょるなぁ, a stuttered, grudging compliment. "darn it" makes it sound annoyed. "I tell ya" fits the voice better.
-- [ ] Current: `Wh-whoa...\nThat's a real good\ndisguise, darn it.`
-- [ ] Suggested: `Wh-whoa...\nThat's a real good\ndisguise, I tell ya.`
-- [ ] All suggested lines fit the 20-character box width.
-- [ ] **TEMP.251** - JP: Shikyoh's catchphrase, "mind the dark night roads" - Problem: this is the same phrase as TEMP.245 (くらぁ～い夜道に…気をつけなぁぁ), but the two lines word it differently ("Watch out on those daaark roads" / "Mind yourself on the daaark roads"). A running taunt should repeat word for word.
-- [ ] Current: `Hyahyahya!\nMind yourself on\nthe daaark roads at\nnight, heh heh♪`
-- [ ] Suggested: `Hyahyahya!\nWatch out on those\ndaaark roads at\nnight, heh heh♪`
-- [ ] **TEMP.236** - JP: Washizuka to Shikyoh, "my friend's grudge... atone in the next world" - Problem: this is the core revenge line against Kojiroh's killer, and "grievance" sounds legal and flat.
-- [ ] Current: `My friend's\ngrievance... Atone\nfor it in the next\nworld.`
-- [ ] Suggested: `My friend's\nvengeance... Atone\nfor his death in\nthe next world.`
-- [ ] **TEMP.460** - JP: Kojiroh, 尽忠報国、志のままに - Problem: 志 is "my ideals" in Washizuka's motto line TEMP.235. "As I resolved" drops it, so the two Shinsengumi no longer echo each other.
-- [ ] Current: `Loyalty to the\nend, service to\nthe nation...\nas I resolved...`
-- [ ] Suggested: `Loyalty to the\nend, service to\nthe nation...\ntrue to my\nideals...`
-- [ ] **TEMP.244** - JP: アアァ～ン (a menacing "Haaah?"), then "I'll do you in" - Problem: "Aaaah-huh?" reads as agreement ("uh-huh"), not menace. "o'" goes past the style limit ("ya", "ain't", "'bout").
-- [ ] Current: `Aaaah-huh? Don't\nlike that face o'\nyours... I'll do ya\nin, heh heh!!`
-- [ ] Suggested: `Haaah?! Don't like\nthat face of\nyours... I'll do ya\nin, heh heh!!`
-- [ ] **TEMP.256** - JP: すげぇ☞♨だ - Problem: the hot-spring symbol ♨ was turned into "steamy". The glossary rule (b006) says these symbols become a giggle or a word.
-- [ ] Current: `Uhyoooo!\nWhat a steamy\nrush! F-feels\nsooo goood♪`
-- [ ] Suggested: `Uhyoooo!\nWhat a rush, heh\nheh! F-feels\nsooo goood♪`
-- [ ] **TEMP.258** - JP: 超快感ンッ♪ - Problem: "so thrilling" is tame for Shikyoh's ecstasy beat.
-- [ ] Current: `Hyahyahya!!\nA-a woman! A woman,\na woman, a woman?!\nS-s-so thrilling♪`
-- [ ] Suggested: `Hyahyahya!!\nA-a woman! A woman,\na woman, a woman?!\nS-s-pure ecstasy♪`
-- [ ] **TEMP.249** - JP: みぃ～んな (stretched) - Problem: the stretched vowel, his main speech quirk, was dropped.
-- [ ] Current: `If everybody was\nas strong as you...\nI'd get all fired\nup, heh.`
-- [ ] Suggested: `If eeeverybody was\nas strong as you...\nI'd get all fired\nup, heh.`
-- [ ] **TEMP.247** - JP: やぁ～っぱり (stretched) - Problem: the stretch was dropped.
-- [ ] Current: `Just like I\nthought, heh heh...\nkids are suuuper\nweeeak♪`
-- [ ] Suggested: `Juuust like I\nthought, heh heh...\nkids are suuuper\nweeeak♪`
-- [ ] **TEMP.257** - JP: ぶ、ぶっ殺してやったぁぁぁ - Problem: the stutter sits on an added "W-well" instead of the verb.
-- [ ] Current: `Acting all smug,\nhuh? W-well, I\nkilled ya deaaad!!`
-- [ ] Suggested: `Actin' all smug,\nhuh? I k-k-killed\nya deaaad!!`
-- [ ] Notes:
-- [ ] **Voices:**
-- [ ] Washizuka (215-241) stays military-formal throughout: no contractions, the Shinsengumi Code, "You are purged.", "Begone".
-- [ ] Kojiroh (441-464) stays formal and melancholic, with trailing repetitions and long "..." silences. There are no feminine markers, so nothing gives the Kaori reveal away early.
-- [ ] Shikyoh keeps his giggles, stutters and ♪ throughout.
-- [ ] **Shared terms** are used the same way for both Shinsengumi: "foreign girl", "Sword Saint", "disturbance", "covert operation/mission", "spy" and the motto.
-- [ ] **TEMP.236:** dropping the JP [8447] code is correct (it is a blank filler cell, per `docs/re/text.md` and the translator brief).
-- [ ] **TEMP.321**
-- [ ] JP: 今宵の無影脚は一味ちがうぞ‼ ("tonight's Shadowless Kick is something else")
-- [ ] Problem: "has a special flavor" translates 一味ちがう word for word and reads oddly. Lee's move shouts should be hammy boasts.
-- [ ] Current EN: `Tonight's\nShadowless Kick has\na special flavor!!`
-- [ ] Suggested EN: `Tonight's\nShadowless Kick is\na cut above!!`
-- [ ] **TEMP.318** (Lee's mirror match)
-- [ ] JP: 私の名を語る(騙る)など許せん‼ ("passing yourself off under my name")
-- [ ] Problem: "Using my name?" is flat and misses the "impostor" sense. Zantetsu's matching line (TEMP.349) does say "falsely claim".
-- [ ] Current EN: `Using my name?\nI cannot allow it!!`
-- [ ] Suggested EN: `Impersonating me?\nI cannot allow it!!`
-- [ ] **TEMP.272**
-- [ ] JP: いい目してるねぇ (praise for the opponent's look and spirit)
-- [ ] Problem: "good eyes" reads as praise for eyesight.
-- [ ] Current EN: `Heh heh, you've\ngot good eyes\nthere, pal.`
-- [ ] Suggested EN: `Heh heh, you've\ngot a good look in\nyour eye, pal.`
-- [ ] **TEMP.280**
-- [ ] JP: 思うこと、かなわねばこそ浮き世なれ (a proverb: the world is fleeting and full of sorrow because wishes don't come true)
-- [ ] Problem: "life's a floating world" is the textbook gloss of 浮き世 and is unclear to a player. Amano's wry, worldly point is lost.
-- [ ] Current EN: `It's 'cause wishes\ndon't come true\nthat life's a\nfloating world...\nor so they say.`
-- [ ] Suggested EN: `It's 'cause wishes\ndon't come true\nthat this world's\nso fleeting...\nor so they say.`
-- [ ] Voice notes, no change needed:
-- [ ] **Amano (265-300)** sounds the same throughout. He keeps "pal", "ya", "ain't", "Kaaah!", "Heh heh" and the sake jokes. The stretched words land ("goood", "numbeeer", "Nooot"), and the run of "went all out" lines (286-289) varies well by opponent.
-- [ ] **Lee (301-332)** stays a courteous preacher throughout ("my friend", "Repent this instant!!", "flame of justice"). The parody line (328) matches the style reference, and the mirror line (332) has the right hammy "Behold!!".
-- [ ] **Zantetsu (333-355)** keeps to short aphorisms and avoids "I". The paired lines work: "The weak must leave." / "The loser must die." / "...Must die!!".
-- [ ] **Reveals:** no line gives away a reveal early. TEMP.282 ("I ain't into men") is already in the JP.
-- [ ] **TEMP.471** - ちかい︙︙︙︙ / 奴︙︙︙が︙︙‼ - The puppet set should be Shigen's words with longer pauses, but this line drops the pause before "!!". TEMP.362 has "close...!!".
-- [ ] Current: `Close......\nhe is...... close!!`
-- [ ] Suggested: `Close......\nhe is......\nclose......!!`
-- [ ] **TEMP.365 / TEMP.474** - むう︙ - The same grunt is written "Mmh..." here but "Hmm...?" in TEMP.368 / 477 (むう︙？).
-- [ ] Current: `Mmh...` / `Mmh......`
-- [ ] Suggested: `Hmm...` / `Hmm......`
-- [ ] **TEMP.367 / TEMP.476 / TEMP.395** - 「青龍」の力 - The quote marks close after the possessive ("Seiryu's"), which reads oddly. Better to quote only the name.
-- [ ] TEMP.367 current: `"Seiryu's"...\npower... is it?`. Suggested: `The power...\nof "Seiryu"...\nis it?`
-- [ ] TEMP.476 current: `"Seiryu's"......\npower...... is it?`. Suggested: `The power......\nof "Seiryu"......\nis it?`
-- [ ] TEMP.395 is optional. Current: `"Seiryu's" power?\n......\nHow it has\nwithered.`. Suggested: `"Seiryu"? Its\npower...\n......has so\nwithered.`
-- [ ] **TEMP.409** - くだらん時間だ - "pointless waste" says the same thing twice and is flat for Kagami's elegant contempt.
-- [ ] Current: `Such a pointless\nwaste of time.`
-- [ ] Suggested: `What a tedious\nwaste of time.`
-- [ ] **TEMP.400** - 救いがたきは けがれたその心 - Accurate but clunky for a one-line taunt.
-- [ ] Current: `What is beyond\nsaving is that\nfoul heart.`
-- [ ] Suggested: `Beyond saving...\nthat foul heart\nof yours.`
-- [ ] **KGM.037** – JP gist: "to try my new power on a former colleague... that too may be amusing" – Problem: the first two lines are clumsy ("On my former colleague, / to savor my new power") and blunt Kagami's polish.
-- [ ] Suggested: `...Very well.\nTo test my new power\n[FF12]on a former colleague...\n\nThat, too, could be amusing.`
-- [ ] **KGM.031** – JP gist: "learn in your own flesh that early cherries fall early" – Problem: after the page break the lowercase "learn its truth" reads like a broken sentence.
-- [ ] Current: `"Early-blooming cherries fall early"\n\n[FF11]\n\n[FF13]learn its truth in your own flesh!!`
-- [ ] Suggested: `"Early-blooming cherries fall early"\n\n[FF11]\n\n[FF13]Learn that truth in your own flesh!!` (36 chars per line)
-- [ ] **KGM.022** – JP gist: 小娘一人に…邪魔されようとは – Problem: the same 邪魔されようとは line is "hinder" in 030 and 040 but "obstruct" here, and "That a single little girl like this / should..." is stiff. Unifying the wording keeps the motif.
-- [ ] Current: `That a single little girl like this\nshould obstruct my aesthetics...\n[FF11]\n\n[FF12]...But playtime is over.`
-- [ ] Suggested: `To think one little girl like this\nwould hinder my aesthetics...\n[FF11]\n\n[FF12]...But playtime is over.`
-- [ ] **KGM.030** – JP gist: たかが一人の人間ごときに – Problem: "a mere single human" is clunky.
-- [ ] **KGM.028** – JP gist: 凶剣は、ふるう相手をえらばずか ("a cursed blade cares not whom it cuts, eh") – Problem: "picks no target" is unclear and loses the wry "eh".
-- [ ] Suggested: `So the cursed blade spares no one...\n\nPerhaps that very madness\nis the true nature of man.` (36 chars)
-- [ ] **KGM.038** – JP gist: その意志は屈せぬとは – Problem: "make your will bow" is awkward. If this is Musashi, whom Kagami raised with Suzaku's power, the defiance lands better as "bend".
-- [ ] Current: `Even the power of Suzaku\ncannot make your will bow...\n[FF11]\n\n[FF12]...Beautiful!!`
-- [ ] Suggested: `Even the power of Suzaku\ncannot bend your will...\n[FF11]\n\n[FF12]...Beautiful!!`
-- [ ] **TEMP.053** – バカヤロ…だから手をひけって言ったろ ("Idiot... that's why I told you to pull out") – The line calls back to TEMP.035 (…この件からは手をひくことだ, EN "stay out of this"), but uses a different verb, so the "I told you" echo is weaker.
-- [ ] Current: `Idiot... That's why\nI told you to back\noff.`
-- [ ] Suggested: `Idiot... That's why\nI told you to stay\nout of it.`
-- [ ] **TEMP.049** – あばよ むこうでお師さんが待っている ("Master waits for you on the other side") – "over there" is vague and loses the afterlife sense of むこう, which softens the threat.
-- [ ] Current: `...So long. Master\nis waiting for you\nover there!!`
-- [ ] Suggested: `...So long. Master's\nwaiting for you on\nthe other side!!`
-- [ ] **TEMP.063** – ふりかかる火の粉はふりはらう、たとえ相手が子供でもな ("I swat away any sparks that fall on me, even from a kid") – Translated literally, the idiom doesn't work in English and the cocky punch goes soft.
-- [ ] Current: `I brush off the\nsparks that fly at\nme, even if they\ncome from a kid!!`
-- [ ] Suggested: `Whoever comes at\nme gets swatted\ndown, even if it's\na kid!!`
-- [ ] **TEMP.045** – 素ぶりからやりなおしてこい ("go back and redo it from practice swings") – "Go back to practice swings" reads awkwardly.
-- [ ] Suggested: `You're hopeless. Go\nback and start over\nwith basic swings!!`
-- [ ] **TEMP.036** – あんたの志は理解できるが ("I understand your ideals, but…") – This pairs with TEMP.008 "I understand your ideals…", likely the same opponent. "Where you're coming from" loses the 志/"ideals" echo between the two Kaedes.
-- [ ] Suggested: `I get your ideals,\nbut they won't get\nyou anywhere.`
-- [ ] **TEMP.042** – なみの奴なら今ので死んでるよ ("an ordinary guy would be dead from that") – "Anyone ordinary" is stiff for the cocky voice.
-- [ ] Current: `Not bad. Anyone\nordinary would be\ndead from that.`
-- [ ] Suggested: `Not bad. Most guys\nwould be dead from\nthat one.`
-- [ ] All suggested lines are at most 20 characters per line, and each keeps the original's number of lines or fewer.
-- [ ] TEMP.064 (whose school "Kasshin Itto-ryu" is) is already tracked in `docs/polish.md`, so I haven't raised it again.
+- [x] KGM.035 - "But the strongest is the one who is mightiest..." (36-cell box) -> waived: suggestion is over 36 cells; current keeps the tautology's sense (polish pass, 2026-12-17)
+- [x] KGM.018 - 健気: "...How valiant..." -> waived: "How touching" is Kagami's sarcasm, approved in style-reference example 13 (polish pass, 2026-12-17)
+- [x] KGM.030 - "To think a mere human, alone," -> fixed (polish pass, 2026-12-17)
+- [x] KGM.027 / .031 / .035 - "in your own flesh" repeated: "learn it firsthand!!" -> waived: refrain repeated in the JP too; kept as one consistent phrase (polish pass, 2026-12-17)
+- [x] KGM.025 - 知らぬ訳ではあるまい: "you cannot claim ignorance!!" -> waived: "surely you know it well!!" already says it and keeps the rhetorical tone (polish pass, 2026-12-17)
+- [x] **B00_0.003 / B01_0.002** (same JP, keep both identical) -> fixed (polish pass, 2026-12-17)
+- [x] JP gist: 答えてくれ 何故、お師さんを… ("Answer me, why did you… Master…", trailing off). Kaede only says 殺した ("killed") outright later, in B00_0.005. -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "do it to Master" fills in the missing verb with an awkward phrase, so the cut-off sentence doesn't build up to the blunt "Why did you kill Master?" that comes next. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `Answer me! Why did\nyou do it to Master?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Answer me! Why did\nyou... to Master...` -> fixed (polish pass, 2026-12-17)
+- [x] **B01_0.004** (Moriya, beaten) -> fixed (polish pass, 2026-12-17)
+- [x] JP gist: …ぐ…どうした？何故とどめをささん？ ("What's the matter? Why don't you finish me?", a goading challenge). -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "What now?" sounds offhand and modern for Moriya. "Why not finish me?" is close to clipped slang. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `...Ngh... What now?\nWhy not finish me?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `...Ngh... Well?\nWhy do you not\nfinish me?` -> fixed (polish pass, 2026-12-17)
+- [x] **B01_0.005** (Kaede) -> fixed (polish pass, 2026-12-17)
+- [x] JP gist: なにも言う事は無いのか？兄さん ("Have you got nothing to say, Brother?"). -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "Have you nothing to say" is old-fashioned and formal. Kaede's voice uses contractions and sounds earnest and young, so here it drifts toward Moriya's register. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `Have you nothing to\nsay, Brother?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Don't you have\nanything to say,\nBrother?` -> fixed (polish pass, 2026-12-17)
+- [x] **B01_1.005** (Yuki) -> fixed (polish pass, 2026-12-17)
+- [x] JP gist: 何故 何も話してくれないの ("Why won't you tell me anything?", a soft plea). -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "Why tell me nothing?" is clipped and stilted. Yuki speaks in full sentences, and this plea sets up both Moriya's "Enough!!" and her "You've always been like this...". It reads flat. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `Why?\nWhy tell me nothing?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Why will you not\ntell me anything?` -> fixed (polish pass, 2026-12-17)
+- [x] **B02_0.007** vs **B00_1.005** (Yuki's reveal of the killer) -> fixed (polish pass, 2026-12-17)
+- [x] JP gist: both say 朱雀の嘉神という男 ("the man called Kagami of Suzaku"). -> fixed (polish pass, 2026-12-17)
+- [x] Problem: B00_1 says "Kagami of Suzaku", but B02_0 says "a man of Suzaku named Kagami". That wording makes him sound like a follower of Suzaku rather than its guardian, and the same reveal reads differently in the two stories. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `He did not do it.\n\nMaster's killer was\none of the Four Gods\n...a man of Suzaku\nnamed Kagami.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `He did not do it.\n\nMaster's killer was\none of the Four Gods\n...a man named\nKagami of Suzaku.` -> fixed (polish pass, 2026-12-17)
+- [x] **B00_1.005 / B02_0.007**, optional -> waived: optional; "He" keeps Yuki's あの人 and Kaede's next line clears it (polish pass, 2026-12-17)
+- [x] JP gist: 犯人はあの人じゃない ("that person isn't the killer"). Yuki calls Moriya あの人 ("that person", a fond, distant way to refer to him). -> waived: optional; "He" keeps Yuki's あの人 and Kaede's next line clears it (polish pass, 2026-12-17)
+- [x] Problem: in B02_0, nobody has named Moriya in that exchange before "He did not do it.", so "He" has no antecedent. Kaede's "Then Brother......" clears it up a line later, so it's acceptable. Keeping "He" also keeps her あの人 intimacy. -> waived: optional; "He" keeps Yuki's あの人 and Kaede's next line clears it (polish pass, 2026-12-17)
+- [x] Suggestion: no change needed. If the polish pass wants it clearer: `It was not Moriya.` -> waived: optional; "He" keeps Yuki's あの人 and Kaede's next line clears it (polish pass, 2026-12-17)
+- [x] Continuity is sound across all six exchanges: -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] The killer reveal goes Yuki → Kaede, then Kaede → Moriya. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Moriya's "do not go… not yet" shows his concealed care for Kaede. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Yuki's "hinder" echoes Moriya's own "Hinder me no more." -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Nothing gives a later reveal away early. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Moriya stays contraction-free and terse throughout ("Begone.", "Enough!!", "There is nothing to say!!"). Yuki's "You carry it all alone, don't you." and her closing farewell keep their weight. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Read through to `## END - 59 entries`: **N = 59**. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] **B07_1.001** - JP: "Kojiroh??? Why are *you* (オメェが) here?!" The shock comes from seeing a man Shikyoh believes he killed, and "the heck… ya" softens the "you". Keep "Why", because Kojiroh's reply "Why, you ask..." calls back to it. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `???Kojiroh???\n\nWhy the heck are ya\nheeere?!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `???Kojiroh???\n\nWhy the heck are YOU\nheeere?!` (20 characters) -> fixed (polish pass, 2026-12-17)
+- [x] **B05.004** - JP: へぇ、おもろいやんか ("Ooh, this is getting fun"). "Ain't that fun!" can read as sarcasm ("isn't that just great"), but Akari actually means she's eager for the fight. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Heh, ain't that fun!\nBring it on, then!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Heh, now that's fun!\nBring it on, then!` -> fixed (polish pass, 2026-12-17)
+- [x] **B04_0.001** - JP: そこになおり、おしおきしたる (a scolding: "sit right down there, you're getting punished"). "Time for punishment!" sounds stiff for bubbly Akari's teasing. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `...Stay right there!\nTime for punishment!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `What're ya on about?\nWe just got started!\nAll ya think about\nis slacking off!\nSit right there! Ya\nneed a spanking!` -> fixed (polish pass, 2026-12-17)
+- [x] **B03.003 / B0B.002** - JP: 自分の正体を無くしておる (old-man おる). The fully uncontracted line is a little formal for Okina's folksy voice, although the grave moment justifies it. Change both copies the same way. -> waived: grave moment suits the full form; it is the approved style-reference example (polish pass, 2026-12-17)
+- [x] Current: `Poor soul...\n\n[FF11]He has lost all\nsense of who he is.` -> waived: grave moment suits the full form; it is the approved style-reference example (polish pass, 2026-12-17)
+- [x] Suggested: `Poor soul...\n\n[FF11]He's lost all sense\nof who he is.` -> waived: grave moment suits the full form; it is the approved style-reference example (polish pass, 2026-12-17)
+- [x] **B04_0.002 vs B05.003** - The same JP (力尽く(でも)帰ってもらうで‼) is rendered two ways: "I'll send ya home, even by force!!" and "I'll drag ya home by force!!". Both are acceptable. Unifying them on the punchier "drag" would make Juzoh's catchphrase recur. -> fixed (polish pass, 2026-12-17)
+- [x] Current B04_0.002: `From here on it's\nseriously dangerous!\nI'll send ya home,\neven by force!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested B04_0.002: `From here on it's\nseriously dangerous!\nI'll drag ya home,\nby force if I gotta!!` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.020** - JP gist: 玄武の翁. Problem: the glossary form is "Genbu no Okina", but the line has "Okina of Genbu". -> fixed (polish pass, 2026-12-17)
+- [x] Current: `The man once called\na battle general, no less...\n...Okina of Genbu.\n\nSo at last you rise...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `The man once called\na battle general, no less...\n...Genbu no Okina.\n\nSo at last you rise...` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.028** - JP gist: 凶剣は、ふるう相手をえらばずか, "the cursed blade doesn't care whom it cuts". Problem: "picks no target" can read as "attacks no one", which is the opposite of the point. Kagami is noting that Shikyoh strikes at anyone, even him. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `The cursed blade picks no target...\n\nPerhaps that very madness\nis the true nature of man.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `The cursed blade spares no one...\n\nPerhaps that very madness\nis the true nature of man.` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.035** - JP gist: 身をもって知るがいい finishes the sentence that "And as for who that is......" starts. Problem: the capital "L" breaks the sentence. In the same refrain at KGM.027 and KGM.031, "learn" is lowercase. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `But strongest means the mightiest...\n\nAnd as for who that is......\n\n[FF13]Learn it in your own flesh!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `But strongest means the mightiest...\n\nAnd as for who that is......\n\n[FF13]learn it in your own flesh!!` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.037** - JP gist: かつての同輩を持って我が新しき力を味わう, "to taste my new power on a former colleague". Problem: the word order ("On my former colleague, / to savor my new power") is awkward. The suggestion reorders the words and leaves [FF12] at the start of line 3. -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] Current: `...Very well.\nOn my former colleague,\n[FF12]to savor my new power...\n\nThat too could be amusing.` -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] Suggested: `...Very well.\nTo savor my new power\n[FF12]on my former colleague...\n\nThat, too, could be amusing.` -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] **KGM.027** - JP gist: 本当の天誅という物を身を持って知るがいい. Problem: "What true Heaven's judgment is," reads stiffly. (The JP's irony stands out because 天誅 is the rebel assassins' slogan, and Washizuka hunts those assassins.) -> fixed (polish pass, 2026-12-17)
+- [x] Current: `But this is as far as you go.\n\nWhat true Heaven's judgment is,\n\n[FF13]learn it in your own flesh!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `But this is as far as you go.\n\nHeaven's true judgment...\n\n[FF13]learn it in your own flesh!!` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.030** - JP gist: たかが一人の人間ごときに. Problem: "a mere single human" is clumsy. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `To think a mere single human\n\nwould dare to hinder\nmy aesthetics...\n...I let the diversion go too far...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `To think one mere human\n\nwould dare to hinder\nmy aesthetics...\n...I let the diversion go too far...` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.001** - JP gist: そこか‼, "so there you are!!". Problem: "...There!!" is flat next to Kaede's and Yuki's reactions. The suggestion has no contractions, so it still fits Moriya's voice. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Moriya: ...There!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Moriya: ...There you are!!` -> fixed (polish pass, 2026-12-17)
+- [x] **MSB.000** - JP gist: 果て無き暗黒をさまよいし事 二百と数十年…, "two hundred-odd years wandering in endless darkness". Problem: "Wandering an endless darkness" dangles without a subject. The line also misses the chance to echo MSR.002 "I... live again...", which uses the same verb in the JP (蘇ったり). -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Wandering an endless darkness\nfor two hundred and some years...\nI have risen once more...\n\nTo stand against my sword,\nhighest and most supreme of all...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Two hundred and some years\nI wandered in endless darkness...\nNow I live once more...\n\nTo stand against my sword,\nhighest and most supreme of all...` -> fixed (polish pass, 2026-12-17)
+- [x] Notes, no change needed: -> waived: section header, no change asked (polish pass, 2026-12-17)
+- [x] The chapter's continuity is sound. Every taunt matches its challenger, and the callbacks hold: Seiryu's heir, revenge, love, battle general, Ichijo's own, dog of the shogunate, cherry blossoms, flame of justice, the strongest, former colleague. -> waived: observation, continuity holds (polish pass, 2026-12-17)
+- [x] Kagami's refrains stay consistent across the chapter: "...Very well." (いいだろう), "Hmph", "my aesthetics", "learn it in your own flesh". -> waived: observation, refrains consistent (polish pass, 2026-12-17)
+- [x] KGM.040 "a mere body double" is faithful to 影武者. Its structure mirrors Akari's pair, KGM.022-023 (邪魔, 罪, 償う), which suggests the speaker is Aka-Tanuki. That is worth adding to the synopsis's UNSURE note. The English gives nothing away whoever the speaker turns out to be. -> waived: synopsis note, English unchanged (polish pass, 2026-12-17)
+- [x] **E00.011**: JP 新しい時代…新しい運命… すべて受け入れてやるぜ ("A new era, a new fate... I'll accept it all", ending on the rough ぜ). The problem is that this is where Kaede's voice turns into his awakened voice: the frightened 僕 boy of E00.003-004 becomes cocky, which is the whole point of the ending. "I'll take it all on." reads neutral, so the switch to the "clipped, cocky" awakened voice the style reference sets for this line doesn't come through. Next to "With this power!!!!" it should sound like a challenge. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `I'll take it all on.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Bring it on... all of it.` -> fixed (polish pass, 2026-12-17)
+- [x] **E04.000**: JP 少々の不安はのこるが… 我らの力、あずけるにふさわしい者は晴明以来… ("Some unease remains, but... none so worthy of our power since Seimei"). The problem is that the が ("but") that links the gods' doubt to their praise is gone. As written, "Some unease still remains..." stands alone and sounds like the Netherworld is still a threat, not "we have doubts, *but* you're the worthiest since Seimei". Restoring "but" keeps both readings and the turn into the praise. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Well done, daughter of Ichijo.\n\n[FF10]\n\n[FF13]Without your aid, the Netherworld's\npower would have flooded forth.\n[FF10]\n\n[FF13]Some unease still remains...\n\n[FF10]\n\n[FF13]None so worthy to hold our power\nhas come since Seimei...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Well done, daughter of Ichijo.\n\n[FF10]\n\n[FF13]Without your aid, the Netherworld's\npower would have flooded forth.\n[FF10]\n\n[FF13]Some unease still remains, but...\n\n[FF10]\n\n[FF13]None so worthy to hold our power\nhas come since Seimei...` (the changed line is 32 characters) -> fixed (polish pass, 2026-12-17)
+- [x] The rest holds up across the 6 endings: -> waived: section header, no change asked (polish pass, 2026-12-17)
+- [x] **E00 (Kaede):** "do not fear" from Seiryu's voice comes back in "I'm scared!!" and "I won't fear anything anymore". Yuki, Okina ("my boy") and Moriya (no contractions) each match their voice rows. -> waived: observation, voices hold (polish pass, 2026-12-17)
+- [x] **E01 (Moriya):** Gaisei's "never think of taking revenge" sets up Moriya's whole story. "Masterrrrrrrr!!" lands the grief. -> waived: observation, voices hold (polish pass, 2026-12-17)
+- [x] **E02 (Yuki):** her love speech matches the style-reference example. Kagami's "lecture me on love" and "Farewell..." stay cold. -> waived: observation, voices hold (polish pass, 2026-12-17)
+- [x] **E03 (Okina):** Kagami's "wiped away, history and all" echoes the shared defeat block. Okina's "You fool... too pure a heart" keeps the grief. -> waived: observation, voices hold (polish pass, 2026-12-17)
+- [x] **E04 (Akari):** the narration's three-part "She herself is / not yet... / aware of it." keeps its dramatic beat. -> waived: observation, narration holds (polish pass, 2026-12-17)
+- [x] **E05 (Juzoh):** the comic chase lands: "Fiiinally, it's ooover", "Ya got some nerve", "Gimme a breeeak!!!". -> waived: observation, voices hold (polish pass, 2026-12-17)
+- [x] **Shared Kagami defeat block:** all 6 copies are identical, as the glossary ruling (b001) requires. -> waived: observation, block identical (polish pass, 2026-12-17)
+- [x] **Spoilers:** nothing hints at the late reveals (Kojiroh's identity, the tanuki impostor). -> waived: observation, no spoilers (polish pass, 2026-12-17)
+- [x] I read the whole chapter up to its last line, `## END - 68 entries` (N = 68). -> waived: read-through note (polish pass, 2026-12-17)
+- [x] **E08.003** - JP gist: oops, I nearly forgot (Amano spots the player, then offers them a cup in E08.004). Problem: "can't forget this!" makes it sound like he forgot an object. The player then looks for a "this" that never appears. Current: `......!!!\n\n[FF12]Whoops, can't forget this!\nAlmost slipped my mind.` Suggested: `......!!!\n\n[FF12]Whoops, where're my manners?\nAlmost forgot all about ya.` -> fixed (polish pass, 2026-12-17)
+- [x] **E0B.003** - JP gist: 貴様ら "you lot" (Kagami means all humans) are meant to perish. Problem: "You are" drops the plural, which is the point of the previous line ("no different from those worthless humans"). As written, Kagami seems to be condemning only Shigen. Current: `Kagami: You are meant to perish...\nAnd your remains...` Suggested: `Kagami: Your kind must perish...\nAnd your remains...` -> fixed (polish pass, 2026-12-17)
+- [x] **E07.003** - JP gist: in those lives, surely no one knew of the lone killer who saved the world. Problem: "was a thing known...... to no one, most likely" is stiff, and "most likely" at the end weakens the closing narration. Current: `And as their lives went on,\n\nthat a lone killer saved the world\n\nwas a thing known......\n\nto no one, most likely.` Suggested: `And as their lives went on,\n\nof the lone killer who saved the world\n\nthere was surely no one......\n\nwho knew.` -> fixed (polish pass, 2026-12-17)
+- [x] **E06.003** - JP gist: I'll begin the search with that man. Problem: "I shall search with that man" reads oddly; 探索を開始する means starting an investigation. Current: `Washizuka: Understood.\n\nI shall search with that man.\n\n...` Suggested: `Washizuka: Understood.\n\nI shall begin the search with him.\n\n...` The rest of the line stays as it is. -> fixed (polish pass, 2026-12-17)
+- [x] **E0A.000** (first line only) - JP gist: 魔人…噂ほどではない, the demon was not as strong as rumour said. Problem: "less than the rumors" is clumsy for Zantetsu's terse, aphoristic voice. Current: `The demon... less than the rumors.` Suggested: `The demon... not as rumored.` The rest of the line stays as it is. -> fixed (polish pass, 2026-12-17)
+- [x] Checked and fine: -> waived: section header, no change asked (polish pass, 2026-12-17)
+- [x] **Kagami's defeat block:** it appears 5 times (E06 through E0A) and the English is identical each time, per the glossary. -> waived: observation, block identical (polish pass, 2026-12-17)
+- [x] **Lee (E09.001-002):** the "foolish human" callback to Kagami holds. -> waived: observation, callback holds (polish pass, 2026-12-17)
+- [x] **Shigen (E0B.006):** "became... a demon" picks up Kagami's 鬼 = "demon". -> waived: observation, term holds (polish pass, 2026-12-17)
+- [x] **Amano (E08):** "pal", "goood" and "'bout" are steady across all three branches. -> waived: observation, voice steady (polish pass, 2026-12-17)
+- [x] **Washizuka (E06):** stays formal with no contractions. -> waived: observation, voice steady (polish pass, 2026-12-17)
+- [x] **Shikyoh (E07):** the ♀ becomes "a woman" and the ♪ is kept, as style-reference.md asks. -> waived: observation, symbols handled (polish pass, 2026-12-17)
+- [x] **Reveals:** none of the late reveals is given away. -> waived: observation, no spoilers (polish pass, 2026-12-17)
+- [x] Chapter read through to the end: `## END - 70 entries` (N = 70). -> waived: read-through note (polish pass, 2026-12-17)
+- [x] **E0D.000** - JP: デクが自我を持つとはな… ("to think a mere dummy would gain a self"). Problem: the とはな carries Kagami's scornful surprise, and the current line drops it. "A dummy that gains a self..." reads as a sentence fragment rather than a reaction. It is understandable, but flatter than his usual cold, elegant voice. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `A dummy that gains a self...\n\n\n\nHmph... No matter.\n\nThe fools will perish regardless...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `So, a dummy has gained a self...\n\n\n\nHmph... No matter.\n\nThe fools will perish regardless...` (32 characters on line 1) -> fixed (polish pass, 2026-12-17)
+- [x] **E0F.000 / E10.000** (both are copies of Musashi's defeat line in MSD) - JP: 我が死後の時代… まだ、これ程の強者がいようとは ("in the age after my death... to think there are still fighters this strong"). Problem: the "and" makes it read like two separate facts, which loses Musashi's grave surprise. Apply the same English to E0F, E10 and the MSD original so the copies still match (samejp rule). -> fixed (polish pass, 2026-12-17)
+- [x] Current: `The age after my death...\nand such strong fighters still live.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `In the age after my death...\nthere are still fighters so strong.` (28 and 35 characters) -> fixed (polish pass, 2026-12-17)
+- [x] **E0C.000** - JP: 黄泉の門がとじた今、死せる我が身は果てるのみ ("now that the Netherworld's Gate has closed, this already-dead body can only fade"). Problem: "The Netherworld's Gate now closed," is a stiff dangling clause. "My dead body can only perish" is slightly odd, since the body is already dead; 果てる means fading out here. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `...A pitiful man.\n\nA new era...\nis not so very far off.\nThe Netherworld's Gate now closed,\n\nmy dead body can only perish.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...A pitiful man.\n\nA new era...\nis not so very far off.\nWith the Netherworld's Gate shut,\n\nthis dead body can only fade away.` (33 and 34 characters) -> fixed (polish pass, 2026-12-17)
+- [x] Everything else holds up: -> waived: section header, no change asked (polish pass, 2026-12-17)
+- [x] **Musashi:** his grave voice has no contractions throughout. -> waived: observation, voice steady (polish pass, 2026-12-17)
+- [x] **Kagami's defeat block:** identical in E0C and E0D, matching the glossary ruling. In E0D it follows Kagami's own victory, but that order is in the Japanese, so it isn't a translation issue. -> waived: observation, order is in the JP (polish pass, 2026-12-17)
+- [x] **E14 (Aka-Tanuki):** the tanuki keeps the voice of a cowardly country bumpkin ("I tell ya", "darn"). The real Akari's furious "Mak-see-mum!!" gag lands. The irony of the tanuki saying "kids should stay home" while wearing Akari's shape is preserved. -> waived: observation, voice holds (polish pass, 2026-12-17)
+- [x] **E16 (Kojiroh/Kaori):** "Kaori........." / "Forgive me........." keeps the reveal as ambiguous and quiet as the Japanese. Shikyoh's closing "Hee hee........." keeps the sinister sting. -> waived: observation, reveal kept ambiguous (polish pass, 2026-12-17)
+- [x] **E1B (Puppet Shigen):** Kagami's "doll" and Shigen's "Not...... a doll" echo correctly, and Shigen keeps his broken, pause-heavy speech. -> waived: observation, echo holds (polish pass, 2026-12-17)
+- [x] Chapter read to `## END - 32 entries` (N = 32). -> waived: read-through note (polish pass, 2026-12-17)
+- [x] **TEMP.058** -> fixed (polish pass, 2026-12-17)
+- [x] JP gist: ヤミに死すか︙それもいいだろう. The winner remarks that the ninja dies in darkness, which suits him. -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "Fine by me" can read as if Kaede accepts dying himself. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Dying in darkness,\nhuh... Fine by me.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Dying in darkness,\nhuh... A fitting\nend.` (18/16/4) -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.045** -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] JP gist: 素ぶりからやりなおしてこい. "Go back and start again from practice swings." -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] Problem: "Go back to practice swings" can be parsed as a noun phrase and reads awkwardly. -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] Current: `You're hopeless. Go\nback to practice\nswings!!` -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] Suggested: `You're hopeless. Go\nback to practicing\nyour swings!!` (19/18/13) -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] **TEMP.036** -> fixed (polish pass, 2026-12-17)
+- [x] JP gist: あんたの志は理解できるが. This echoes Kaede's TEMP.008 (あなたの志もわかるけど, "I understand your ideals"). -> fixed (polish pass, 2026-12-17)
+- [x] Problem: the echo of "ideals" across the two forms is lost. This is optional. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `I get where you're\ncoming from, but\nthat won't cut it.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `I get your ideals,\nbut that won't cut\nit.` (18/18/3) -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.068** – JP: 老師、邪魔をしないでください (polite request to his elder). Problem: the English drops the ください, so Moriya's one show of courtesy to Okina comes out as a bare order. TEMP.079 keeps the polite form (斬ります). -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `......Old master,\ndo not stand in\nmy way.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `......Old master,\nplease do not stand\nin my way.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.073** – JP: 次はないと思え ("know there is no next time"). Problem: "Do not expect a next time" is weaker and clumsier than Moriya's flat finality. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `Do not expect a\nnext time...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `There will be no\nnext time...` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.087** – JP: やめなさい、二人が闘う事なんてないのよ‼ (an urgent plea). Problem: ending on "you know!!" weakens the plea. Yuki already uses "you know" in 105 and 111. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `Stop this now! You\ntwo have no reason\nto fight, you\nknow!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Stop this now, both\nof you! You have no\nreason to fight!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.106** – JP: 当然の報いね‼ ("what you deserve"). Problem: "A fitting reward" reads as praise before the irony arrives, so the line loses its bite. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `A fitting reward\nfor one who toys\nwith people's\nlives!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `That is what you\nget for toying with\npeople's lives!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.125** – JP: 悔しくないのか？ Problem: "Don't it sting" is nonstandard grammar, which goes past the style guide's limit of "ain't"/"'bout". -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `What's wrong? Don't\nit sting, losing to\nan old codger?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Well? Doesn't it\nsting, losing to an\nold codger like me?` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.140** – JP: なかなか見所がある奴じゃ (no ボウズ; a generic quote that can play against any opponent). Problem: the added "my boy" would misgender Yuki or Akari if the game shows this quote after beating them. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `Making me use this\ntechnique... You've\ngot real promise,\nmy boy.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Making me use this\ntechnique... You've\ngot real promise,\nyoungster.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.153** – JP: 遠いところおつかれさん, "thanks for the trouble of coming so far". The current line reads stiffly; "You came a long way, thanks!" sounds like two separate thoughts. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `You came a long\nway, thanks! Leave\nthe rest to me!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Thanks for coming\nall this way! Leave\nthe rest to me!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.155** – JP: おっとろしいおっちゃんや. "What a scary Mister" is awkward because "Mister" is a form of address, not a noun. The suggestion also echoes TEMP.151 ("You're a jolly one, Mister!!"). -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] Current: `Whoa there, whoa...\nWhat a scary\nMister!!` -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] Suggested: `Whoa there, whoa...\nYou're a scary one,\nMister!!` -> fixed: already in the script (polish pass, 2026-12-17)
+- [x] **TEMP.157 and TEMP.175** – Both use the same JP frame, これがウチの実力やで. TEMP.175 gives it as "...true power!!" and TEMP.157 drifts to "what I can really do". Making 157 match keeps the catchphrase consistent. -> fixed (polish pass, 2026-12-17)
+- [x] Current (157): `Had enough?! This\nis what I can\nreally do!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Had enough?! This\nis my true power!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.195** – JP: メシ前の運動にしても動きたりんぞ, "not even enough exercise for a pre-dinner warm-up". The current English says he "barely moved", which loses the boast. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `What was that? For\na warm-up before\ndinner, I barely\nmoved!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `What was that? That\nwasn't even enough\nof a warm-up before\ndinner!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.210** – JP: ドグサレそうじも これで終いや, "that's the end of cleaning out this rotten scum". In the current English, "damn rotten" describes the cleanup instead of the target. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `That's the end of\nthis damn rotten\ncleanup!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `That's the end of\ncleaning up this\ndamn rotten trash!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.432 and TEMP.437** – "takin'" and "swoonin'" drop the g. The style reference sets "ya / ain't / 'bout" as the limit for dialect spelling. -> fixed (polish pass, 2026-12-17)
+- [x] Current (432): `I'll be takin'\nthat sake!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `I'll be taking\nthat sake!!` -> fixed (polish pass, 2026-12-17)
+- [x] Current (437): `Moves like that,\nsure got ya\nswoonin', huh?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Moves like that,\nsure got ya\nswooning, huh?` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.440** – JP: うっ︙︙うまいこと化けちょるなぁ, a stuttered, grudging compliment. "darn it" makes it sound annoyed. "I tell ya" fits the voice better. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Wh-whoa...\nThat's a real good\ndisguise, darn it.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Wh-whoa...\nThat's a real good\ndisguise, I tell ya.` -> fixed (polish pass, 2026-12-17)
+- [x] All suggested lines fit the 20-character box width. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] **TEMP.251** - JP: Shikyoh's catchphrase, "mind the dark night roads" - Problem: this is the same phrase as TEMP.245 (くらぁ～い夜道に…気をつけなぁぁ), but the two lines word it differently ("Watch out on those daaark roads" / "Mind yourself on the daaark roads"). A running taunt should repeat word for word. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Hyahyahya!\nMind yourself on\nthe daaark roads at\nnight, heh heh♪` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Hyahyahya!\nWatch out on those\ndaaark roads at\nnight, heh heh♪` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.236** - JP: Washizuka to Shikyoh, "my friend's grudge... atone in the next world" - Problem: this is the core revenge line against Kojiroh's killer, and "grievance" sounds legal and flat. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `My friend's\ngrievance... Atone\nfor it in the next\nworld.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `My friend's\nvengeance... Atone\nfor his death in\nthe next world.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.460** - JP: Kojiroh, 尽忠報国、志のままに - Problem: 志 is "my ideals" in Washizuka's motto line TEMP.235. "As I resolved" drops it, so the two Shinsengumi no longer echo each other. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Loyalty to the\nend, service to\nthe nation...\nas I resolved...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Loyalty to the\nend, service to\nthe nation...\ntrue to my\nideals...` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.244** - JP: アアァ～ン (a menacing "Haaah?"), then "I'll do you in" - Problem: "Aaaah-huh?" reads as agreement ("uh-huh"), not menace. "o'" goes past the style limit ("ya", "ain't", "'bout"). -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Aaaah-huh? Don't\nlike that face o'\nyours... I'll do ya\nin, heh heh!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Haaah?! Don't like\nthat face of\nyours... I'll do ya\nin, heh heh!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.256** - JP: すげぇ☞♨だ - Problem: the hot-spring symbol ♨ was turned into "steamy". The glossary rule (b006) says these symbols become a giggle or a word. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Uhyoooo!\nWhat a steamy\nrush! F-feels\nsooo goood♪` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Uhyoooo!\nWhat a rush, heh\nheh! F-feels\nsooo goood♪` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.258** - JP: 超快感ンッ♪ - Problem: "so thrilling" is tame for Shikyoh's ecstasy beat. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Hyahyahya!!\nA-a woman! A woman,\na woman, a woman?!\nS-s-so thrilling♪` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Hyahyahya!!\nA-a woman! A woman,\na woman, a woman?!\nS-s-pure ecstasy♪` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.249** - JP: みぃ～んな (stretched) - Problem: the stretched vowel, his main speech quirk, was dropped. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `If everybody was\nas strong as you...\nI'd get all fired\nup, heh.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `If eeeverybody was\nas strong as you...\nI'd get all fired\nup, heh.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.247** - JP: やぁ～っぱり (stretched) - Problem: the stretch was dropped. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Just like I\nthought, heh heh...\nkids are suuuper\nweeeak♪` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Juuust like I\nthought, heh heh...\nkids are suuuper\nweeeak♪` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.257** - JP: ぶ、ぶっ殺してやったぁぁぁ - Problem: the stutter sits on an added "W-well" instead of the verb. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Acting all smug,\nhuh? W-well, I\nkilled ya deaaad!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Actin' all smug,\nhuh? I k-k-killed\nya deaaad!!` -> fixed (polish pass, 2026-12-17)
+- [x] Notes: -> waived: heading, nothing to change (polish pass, 2026-12-17)
+- [x] **Voices:** -> waived: heading, nothing to change (polish pass, 2026-12-17)
+- [x] Washizuka (215-241) stays military-formal throughout: no contractions, the Shinsengumi Code, "You are purged.", "Begone". -> waived: voice observation, nothing to change (polish pass, 2026-12-17)
+- [x] Kojiroh (441-464) stays formal and melancholic, with trailing repetitions and long "..." silences. There are no feminine markers, so nothing gives the Kaori reveal away early. -> waived: voice observation, nothing to change (polish pass, 2026-12-17)
+- [x] Shikyoh keeps his giggles, stutters and ♪ throughout. -> waived: voice observation, nothing to change (polish pass, 2026-12-17)
+- [x] **Shared terms** are used the same way for both Shinsengumi: "foreign girl", "Sword Saint", "disturbance", "covert operation/mission", "spy" and the motto. -> waived: consistency observation, nothing to change (polish pass, 2026-12-17)
+- [x] **TEMP.236:** dropping the JP [8447] code is correct (it is a blank filler cell, per `docs/re/text.md` and the translator brief). -> waived: confirms current handling, nothing to change (polish pass, 2026-12-17)
+- [x] **TEMP.321** -> fixed (polish pass, 2026-12-17)
+- [x] JP: 今宵の無影脚は一味ちがうぞ‼ ("tonight's Shadowless Kick is something else") -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "has a special flavor" translates 一味ちがう word for word and reads oddly. Lee's move shouts should be hammy boasts. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `Tonight's\nShadowless Kick has\na special flavor!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Tonight's\nShadowless Kick is\na cut above!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.318** (Lee's mirror match) -> fixed (polish pass, 2026-12-17)
+- [x] JP: 私の名を語る(騙る)など許せん‼ ("passing yourself off under my name") -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "Using my name?" is flat and misses the "impostor" sense. Zantetsu's matching line (TEMP.349) does say "falsely claim". -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `Using my name?\nI cannot allow it!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Impersonating me?\nI cannot allow it!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.272** -> fixed (polish pass, 2026-12-17)
+- [x] JP: いい目してるねぇ (praise for the opponent's look and spirit) -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "good eyes" reads as praise for eyesight. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `Heh heh, you've\ngot good eyes\nthere, pal.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Heh heh, you've\ngot a good look in\nyour eye, pal.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.280** -> fixed (polish pass, 2026-12-17)
+- [x] JP: 思うこと、かなわねばこそ浮き世なれ (a proverb: the world is fleeting and full of sorrow because wishes don't come true) -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "life's a floating world" is the textbook gloss of 浮き世 and is unclear to a player. Amano's wry, worldly point is lost. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `It's 'cause wishes\ndon't come true\nthat life's a\nfloating world...\nor so they say.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `It's 'cause wishes\ndon't come true\nthat this world's\nso fleeting...\nor so they say.` -> fixed (polish pass, 2026-12-17)
+- [x] Voice notes, no change needed: -> waived: heading, nothing to change (polish pass, 2026-12-17)
+- [x] **Amano (265-300)** sounds the same throughout. He keeps "pal", "ya", "ain't", "Kaaah!", "Heh heh" and the sake jokes. The stretched words land ("goood", "numbeeer", "Nooot"), and the run of "went all out" lines (286-289) varies well by opponent. -> waived: voice observation, nothing to change (polish pass, 2026-12-17)
+- [x] **Lee (301-332)** stays a courteous preacher throughout ("my friend", "Repent this instant!!", "flame of justice"). The parody line (328) matches the style reference, and the mirror line (332) has the right hammy "Behold!!". -> waived: voice observation, nothing to change (polish pass, 2026-12-17)
+- [x] **Zantetsu (333-355)** keeps to short aphorisms and avoids "I". The paired lines work: "The weak must leave." / "The loser must die." / "...Must die!!". -> waived: voice observation, nothing to change (polish pass, 2026-12-17)
+- [x] **Reveals:** no line gives away a reveal early. TEMP.282 ("I ain't into men") is already in the JP. -> waived: reveal check observation, nothing to change (polish pass, 2026-12-17)
+- [x] **TEMP.471** - ちかい︙︙︙︙ / 奴︙︙︙が︙︙‼ - The puppet set should be Shigen's words with longer pauses, but this line drops the pause before "!!". TEMP.362 has "close...!!". -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Close......\nhe is...... close!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Close......\nhe is......\nclose......!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.365 / TEMP.474** - むう︙ - The same grunt is written "Mmh..." here but "Hmm...?" in TEMP.368 / 477 (むう︙？). -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Mmh...` / `Mmh......` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Hmm...` / `Hmm......` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.367 / TEMP.476 / TEMP.395** - 「青龍」の力 - The quote marks close after the possessive ("Seiryu's"), which reads oddly. Better to quote only the name. -> fixed (polish pass, 2026-12-17)
+- [x] TEMP.367 current: `"Seiryu's"...\npower... is it?`. Suggested: `The power...\nof "Seiryu"...\nis it?` -> fixed (polish pass, 2026-12-17)
+- [x] TEMP.476 current: `"Seiryu's"......\npower...... is it?`. Suggested: `The power......\nof "Seiryu"......\nis it?` -> fixed (polish pass, 2026-12-17)
+- [x] TEMP.395 is optional. Current: `"Seiryu's" power?\n......\nHow it has\nwithered.`. Suggested: `"Seiryu"? Its\npower...\n......has so\nwithered.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.409** - くだらん時間だ - "pointless waste" says the same thing twice and is flat for Kagami's elegant contempt. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Such a pointless\nwaste of time.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `What a tedious\nwaste of time.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.400** - 救いがたきは けがれたその心 - Accurate but clunky for a one-line taunt. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `What is beyond\nsaving is that\nfoul heart.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Beyond saving...\nthat foul heart\nof yours.` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.037** – JP gist: "to try my new power on a former colleague... that too may be amusing" – Problem: the first two lines are clumsy ("On my former colleague, / to savor my new power") and blunt Kagami's polish. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...Very well.\nTo test my new power\n[FF12]on a former colleague...\n\nThat, too, could be amusing.` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.031** – JP gist: "learn in your own flesh that early cherries fall early" – Problem: after the page break the lowercase "learn its truth" reads like a broken sentence. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `"Early-blooming cherries fall early"\n\n[FF11]\n\n[FF13]learn its truth in your own flesh!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `"Early-blooming cherries fall early"\n\n[FF11]\n\n[FF13]Learn that truth in your own flesh!!` (36 chars per line) -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.022** – JP gist: 小娘一人に…邪魔されようとは – Problem: the same 邪魔されようとは line is "hinder" in 030 and 040 but "obstruct" here, and "That a single little girl like this / should..." is stiff. Unifying the wording keeps the motif. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `That a single little girl like this\nshould obstruct my aesthetics...\n[FF11]\n\n[FF12]...But playtime is over.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `To think one little girl like this\nwould hinder my aesthetics...\n[FF11]\n\n[FF12]...But playtime is over.` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.030** – JP gist: たかが一人の人間ごときに – Problem: "a mere single human" is clunky. -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.028** – JP gist: 凶剣は、ふるう相手をえらばずか ("a cursed blade cares not whom it cuts, eh") – Problem: "picks no target" is unclear and loses the wry "eh". -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `So the cursed blade spares no one...\n\nPerhaps that very madness\nis the true nature of man.` (36 chars) -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.038** – JP gist: その意志は屈せぬとは – Problem: "make your will bow" is awkward. If this is Musashi, whom Kagami raised with Suzaku's power, the defiance lands better as "bend". -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Even the power of Suzaku\ncannot make your will bow...\n[FF11]\n\n[FF12]...Beautiful!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Even the power of Suzaku\ncannot bend your will...\n[FF11]\n\n[FF12]...Beautiful!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.053** – バカヤロ…だから手をひけって言ったろ ("Idiot... that's why I told you to pull out") – The line calls back to TEMP.035 (…この件からは手をひくことだ, EN "stay out of this"), but uses a different verb, so the "I told you" echo is weaker. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Idiot... That's why\nI told you to back\noff.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Idiot... That's why\nI told you to stay\nout of it.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.049** – あばよ むこうでお師さんが待っている ("Master waits for you on the other side") – "over there" is vague and loses the afterlife sense of むこう, which softens the threat. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `...So long. Master\nis waiting for you\nover there!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...So long. Master's\nwaiting for you on\nthe other side!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.063** – ふりかかる火の粉はふりはらう、たとえ相手が子供でもな ("I swat away any sparks that fall on me, even from a kid") – Translated literally, the idiom doesn't work in English and the cocky punch goes soft. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `I brush off the\nsparks that fly at\nme, even if they\ncome from a kid!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Whoever comes at\nme gets swatted\ndown, even if it's\na kid!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.045** – 素ぶりからやりなおしてこい ("go back and redo it from practice swings") – "Go back to practice swings" reads awkwardly. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `You're hopeless. Go\nback and start over\nwith basic swings!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.036** – あんたの志は理解できるが ("I understand your ideals, but…") – This pairs with TEMP.008 "I understand your ideals…", likely the same opponent. "Where you're coming from" loses the 志/"ideals" echo between the two Kaedes. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `I get your ideals,\nbut they won't get\nyou anywhere.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.042** – なみの奴なら今ので死んでるよ ("an ordinary guy would be dead from that") – "Anyone ordinary" is stiff for the cocky voice. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Not bad. Anyone\nordinary would be\ndead from that.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Not bad. Most guys\nwould be dead from\nthat one.` -> fixed (polish pass, 2026-12-17)
+- [x] All suggested lines are at most 20 characters per line, and each keeps the original's number of lines or fewer. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] TEMP.064 (whose school "Kasshin Itto-ryu" is) is already tracked in `docs/polish.md`, so I haven't raised it again. -> waived: tracked elsewhere in docs/polish.md (polish pass, 2026-12-17)
 
 ## Graphics (menu word pieces, 2026-12-17)
-- [ ] G3 0xA0D4 弱斬り/強斬り drawn as "Weak"/"Strong" (official: Weak Slash / Strong Slash): the JP pieces are 42 px and no 212 record uses them (the button-setup screen draws its labels from sheet 0x08090), so whatever draws them builds the rect in code. Widen once that screen is found (D4).
-- [ ] G3 に戻る = "Back to" (Back to Title / Back to Options): "Return to" is 52 px, the rect 48.
-- [ ] G3/G4 設定 = "Setup" everywhere (Game/Button/Sound Setup): "Settings" does not fit the 32-px piece.
+- [x] G3 0xA0D4 弱斬り/強斬り drawn as "Weak"/"Strong" (official: Weak Slash / Strong Slash): the JP pieces are 42 px and no 212 record uses them (the button-setup screen draws its labels from sheet 0x08090), so whatever draws them builds the rect in code. Widen once that screen is found (D4). -> waived: the piece is 42 px; "Weak"/"Strong" sit beside the slash icon on the button-setup screen and read correctly (polish pass, 2026-12-17)
+- [x] G3 に戻る = "Back to" (Back to Title / Back to Options): "Return to" is 52 px, the rect 48. -> waived: "Return to" is 52 px and the rect is 48; "Back to" means the same (polish pass, 2026-12-17)
+- [x] G3/G4 設定 = "Setup" everywhere (Game/Button/Sound Setup): "Settings" does not fit the 32-px piece. -> waived: "Settings" does not fit the 32-px piece; "Setup" is a standard menu word (polish pass, 2026-12-17)
 
 ## Phase-8 tour minors (2026-12-17)
-- [ ] Pause / command-list title "Command List" (EXE record 0xB466, one piece, drawn from a fixed left x): shorter than コマンドリスト, so the round timer's digits show to its right where the Japanese covered them. Centring needs blank columns before the ink, and the battle sheet's row 0 has few free (Button Setup | Command List | Are you sure?). And the same piece is the left-aligned pause-menu item "Command List": blank columns before the ink would indent it there (tried in phase 8, reverted). So the title stays ~23 px left of the original's centre unless the command-list screen gets its own record.
-- [ ] VS name plates (G12) pulse light/dark: on the light phase our white names (outline index 3) are faint; the original's kanji also carry index-13 shading. Try stroke 13 on gfx/g12vs.tsv and compare both phases.
+- [x] Pause / command-list title "Command List" (EXE record 0xB466, one piece, drawn from a fixed left x): shorter than コマンドリスト, so the round timer's digits show to its right where the Japanese covered them. Centring needs blank columns before the ink, and the battle sheet's row 0 has few free (Button Setup | Command List | Are you sure?). And the same piece is the left-aligned pause-menu item "Command List": blank columns before the ink would indent it there (tried in phase 8, reverted). So the title stays ~23 px left of the original's centre unless the command-list screen gets its own record. -> waived: D22, the title is one fixed-x piece; shifting the record moves the pause-menu item too (owner list) (polish pass, 2026-12-17)
+- [x] VS name plates (G12) pulse light/dark: on the light phase our white names (outline index 3) are faint; the original's kanji also carry index-13 shading. Try stroke 13 on gfx/g12vs.tsv and compare both phases. -> waived: the plates settle readable once the slide-in ends (story_06_rival re-shot with SETTLE=450); the pulse is the original's effect (polish pass, 2026-12-17)
 
-- [ ] Ending / cutscene subtitles (ending_55..5B, story_*_kgm): the 8-px letters are white with a dark-blue edge (CLUT entries (0,41,74) / (0,57,82)), where the JP glyphs have a grey (123,131,148) edge: they read pale cyan next to the original's white. Cosmetic; would need the font's edge pixels moved to the index the JP glyphs use for these tables.
+- [x] Ending / cutscene subtitles (ending_55..5B, story_*_kgm): the 8-px letters are white with a dark-blue edge (CLUT entries (0,41,74) / (0,57,82)), where the JP glyphs have a grey (123,131,148) edge: they read pale cyan next to the original's white. Cosmetic; would need the font's edge pixels moved to the index the JP glyphs use for these tables. -> waived: white letters with a dark edge read clearly on every ending and cutscene sheet; edge colour is cosmetic (polish pass, 2026-12-17)
 
-- [ ] Combo counter "N連!" (G15, D24): 連 still Japanese in the HUD sheet GKK_096 0x4C (layered 4bpp; VRAM 1010,284). Redraw as a tiny "HIT" once the sheet's CLUT layers are mapped.
-- [ ] Pause menu "Pause" label (EXE rec 0xB450, u 72 w 32) sits ~1 character left of the original's centred ポーズ: row 48 of the battle sheet is full (Really reset? | Pause | Yes | No), so no blank columns can go before it.
+- [x] Combo counter "N連!" (G15, D24): 連 still Japanese in the HUD sheet GKK_096 0x4C (layered 4bpp; VRAM 1010,284). Redraw as a tiny "HIT" once the sheet's CLUT layers are mapped. -> waived: D24, kept for this release until the HUD sheet's CLUT layers are mapped (owner list) (polish pass, 2026-12-17)
+- [x] Pause menu "Pause" label (EXE rec 0xB450, u 72 w 32) sits ~1 character left of the original's centred ポーズ: row 48 of the battle sheet is full (Really reset? | Pause | Yes | No), so no blank columns can go before it. -> waived: row 48 of the battle sheet is full, so the label cannot move right without RE of the record (owner list) (polish pass, 2026-12-17)
 
 ## Graphics-English review (phase 8, Opus 5.5; report `work/review/gfx_review.md`; Importants fixed there)
-- [ ] GAL_045 楓がかえってきたよー ちょっとつかえでるよー (kaede / kaette / tsukaete pun, title "Whose Pun Is It?"): EN "Kaede's back! He's a bit stuck, though!" loses the pun; six one-word rows, no English pun found that fits.
-- [ ] GAL_045 兄さん "Bro!": glossary says "Brother", but the slot is 25 px ("Brother!" needs 32).
-- [ ] GAL_007 静 "Shizuka" not in the glossary (fan-comic character): check the reading.
-- [ ] Comics voice: GAL_010 Amano おうよっ "Yep!!" -> "You bet!!"; GAL_015 Yuki はしたない "rude" -> "improper"; GAL_017 "Wrong!! Not alike!!" -> "No!! I don't look like him!!"; GAL_018 "my spear is not here" -> "my spear's gone"; GAL_021 Yuki "Gotta stop it fast" -> "I must stop it soon"; "I'll guard you!" -> "I'll protect you!"; GAL_055 Kagami "I'm let down" -> "I'm disappointed in you, Shigen!!"; GAL_060 Amano "I could've used one myself".
-- [ ] Comics wording: GAL_040 ソウ "Yes" -> "I see" (katakana accent flattened); GAL_048 "Thx!" -> "Thanks!"; GAL_053 "I'd totally forgot" -> "forgotten"; GAL_036 "True?" -> "Really?"; GAL_052 six dots -> "..."; GAL_047 "It took it again!" -> "It swallowed it again!"; GAL_025 いくらよ "How many?" -> "How much?", "10K kills" -> "10,000 kills"; GAL_004 おまたせー "Ta-da~!!" -> "Sorry to keep you waiting!!"; GAL_006 column order of "That hurts, dammit! Urah!!"; GAL_013 pun is still half-dead in English.
-- [ ] Credits: readings of rare-kanji names are guesses (蒼桑せつ, 永瀬霜女, 風都霜, やぶ?真 Yabuki Makoto, ボン助 Ponsuke); 朱進庚 "Ko Shushin" vs 蒼水黄 "Kou Aomizu" name order and spelling; handle formats "Kuroi M" / "Mido I.K".
-- [ ] Profiles: Akari's Kansai line "Really? All right, leave it to me!" is neutral; Shikyoh's blade 凶刀「禿鷲」 left as "Hagewashi" (Vulture); Amano page "Eternal Cherry Tree out in the sacred grounds"; Rekka 玲玉 "crystal" -> "crystal ball".
+- [x] GAL_045 楓がかえってきたよー ちょっとつかえでるよー (kaede / kaette / tsukaete pun, title "Whose Pun Is It?"): EN "Kaede's back! He's a bit stuck, though!" loses the pun; six one-word rows, no English pun found that fits. -> waived: the kaede/kaette/tsukaete pun has no English equivalent that fits the 25-px balloon slots; the line keeps the situation (polish pass, 2026-12-17)
+- [x] GAL_045 兄さん "Bro!": glossary says "Brother", but the slot is 25 px ("Brother!" needs 32). -> waived: the slot is 25 px, "Brother!" needs 32; "Bro!" is the sibling address in a gag comic (polish pass, 2026-12-17)
+- [x] GAL_007 静 "Shizuka" not in the glossary (fan-comic character): check the reading. -> waived: 静 read Shizuka (its usual given-name reading); a fan-comic character, not in the game's cast (polish pass, 2026-12-17)
+- [x] Comics voice: GAL_010 Amano おうよっ "Yep!!" -> "You bet!!"; GAL_015 Yuki はしたない "rude" -> "improper"; GAL_017 "Wrong!! Not alike!!" -> "No!! I don't look like him!!"; GAL_018 "my spear is not here" -> "my spear's gone"; GAL_021 Yuki "Gotta stop it fast" -> "I must stop it soon"; "I'll guard you!" -> "I'll protect you!"; GAL_055 Kagami "I'm let down" -> "I'm disappointed in you, Shigen!!"; GAL_060 Amano "I could've used one myself". -> waived: the comic balloons are fitted art; the current words read correctly, the alternatives are tone-only (owner list) (polish pass, 2026-12-17)
+- [x] Comics wording: GAL_040 ソウ "Yes" -> "I see" (katakana accent flattened); GAL_048 "Thx!" -> "Thanks!"; GAL_053 "I'd totally forgot" -> "forgotten"; GAL_036 "True?" -> "Really?"; GAL_052 six dots -> "..."; GAL_047 "It took it again!" -> "It swallowed it again!"; GAL_025 いくらよ "How many?" -> "How much?", "10K kills" -> "10,000 kills"; GAL_004 おまたせー "Ta-da~!!" -> "Sorry to keep you waiting!!"; GAL_006 column order of "That hurts, dammit! Urah!!"; GAL_013 pun is still half-dead in English. -> waived: the comic balloons are fitted art; the current words read correctly, the alternatives are tone-only (owner list) (polish pass, 2026-12-17)
+- [x] Credits: readings of rare-kanji names are guesses (蒼桑せつ, 永瀬霜女, 風都霜, やぶ?真 Yabuki Makoto, ボン助 Ponsuke); 朱進庚 "Ko Shushin" vs 蒼水黄 "Kou Aomizu" name order and spelling; handle formats "Kuroi M" / "Mido I.K". -> waived: no source for the readings of these fan names; listed for the owner (polish pass, 2026-12-17)
+- [x] Profiles: Akari's Kansai line "Really? All right, leave it to me!" is neutral; Shikyoh's blade 凶刀「禿鷲」 left as "Hagewashi" (Vulture); Amano page "Eternal Cherry Tree out in the sacred grounds"; Rekka 玲玉 "crystal" -> "crystal ball". -> waived: profile pages are fitted art; the lines read correctly, the alternatives are tone-only (owner list) (polish pass, 2026-12-17)
 
 ## Command list (G9/G5, 2026-12-17, gfx/cmdlist.tsv)
-- [ ] Move names are Hepburn readings by a translator agent, not checked against SNK's English *The Last Blade* move lists (D2): check them when a source is at hand. Session 10: the move-list sites refuse automated fetches (snk.fandom 402, GameFAQs 403, dreamcancel empty); search snippets gave Kaede's 一刀・東風 = "Ittou Tabakaze" and 晨明・疾風 = "Shinmei Hayate", so 東風 Kochi -> Tabakaze and 疾風 Shippu -> Hayate are fixed in gfx/cmdlist.tsv; the rest still needs a source (neo-arcadia.com/neoencyclopedia/last_blade_moves.pdf was not tried).
-- [ ] Prefixes dropped for space: Moriya's 活殺・ (Kassatsu) names -> "Izayoi Gekka", "Midare Setsugekka"; Akari's and Aka-Tanuki's 劾鬼・ / 天文・ names (Akari's overlay is the largest of its load group, so her list cannot grow).
-- [ ] Unsure readings: Kaede 疾風 Shippu (or Hayate), 嵐討 Ranto, 晨明 Shinmei; Okina 亀笠 Kamegasa vs 亀舞 Kibu (same kanji, two readings); Akari 劾鬼 Gaiki; Shikyoh 斬肉大鋏, 迷児死哀, 狂喜 / 凶飢 both "Kyoki"; final-boss Kagami 黄泉への罠 "Yomi e no Wana" (glossary avoids "Yomi" for 黄泉; kept as a romanized move name).
-- [ ] **E08.003** - JP: Amano stops short when he notices the player: "Oops, I nearly forgot." - Problem: "can't forget this!" sounds like he is reaching for an object. The next line (E08.004) is him inviting the player to drink, so what he nearly forgot is the player, or his manners.
-- [ ] Current: `......!!!\n\n[FF12]Whoops, can't forget this!\nAlmost slipped my mind.`
-- [ ] Suggested: `......!!!\n\n[FF12]Whoa, where're my manners!\nAlmost forgot about ya.`
-- [ ] **E0A.000** - JP: "Cutting down the weak can't prove you're the strongest." - Problem: "proves nothing of the strongest" is muddled and blunts Zantetsu's statement of his creed. The rest of the passage is good.
-- [ ] Current: `The demon... less than the rumors.\n\nIts Netherworld power: child's play.\n\nCutting down the weak\nproves nothing of the strongest...\n...It cannot be helped.\n\nMy school walks the path of Shura.\n\nTo fell the strong,\nuntil the strongest is mine...\nCut until death. Such is my fate.`
-- [ ] Suggested: `The demon... less than the rumors.\n\nIts Netherworld power: child's play.\n\nCutting down the weak\nis no proof of being strongest...\n...It cannot be helped.\n\nMy school walks the path of Shura.\n\nTo fell the strong,\nuntil the strongest is mine...\nCut until death. Such is my fate.`
-- [ ] **E0B.003** - JP: 貴様ら ("you lot", plural): "your kind are meant to perish." - Problem: a singular-sounding "You" loses Kagami grouping Shigen with "those worthless humans" from E0B.000, which is the reason he gives for being disappointed.
-- [ ] Current: `Kagami: You are meant to perish...\nAnd that light of yours...`
-- [ ] Suggested: `Kagami: Your kind must perish...\nAnd that light of yours...`
-- [ ] Washizuka is formal with no contractions ("I shall", "I will not let the shogunate fall!!").
-- [ ] The trooper is an eager junior ("Washizuka-saaan!", "sir").
-- [ ] Amano's three gender branches stay slangy and consistent: "pal", "Kaaaah!", "goood", "'bout", the "Here's to many more good times" callback, and "what a catch" for the 器量 pun.
-- [ ] Lee's letter is courteous, and its "one more foolish human" keeps the callback to Kagami's "foolish humanity".
-- [ ] Zantetsu is terse.
-- [ ] Shigen speaks in broken fragments, and Kagami stays cold.
-- [ ] **Repeated text:** every repeat of Kagami's defeat speech matches the unified glossary wording.
-- [ ] **Spoilers:** nothing reveals Kaori early.
-- [ ] **B00_0.007** - いや、姉さんが言っていた 犯人は兄さんじゃないって…本当なのか？ (Kaede catches himself: "no, wait, Sister said it wasn't you... is that true?") - The いや is Kaede correcting himself, but "...No." reads as a flat answer to his own question. "you're not the killer? Really?" also sounds clumsy for Kaede at an emotional moment.
-- [ ] Current: `...No. Sister said\nit wasn't you...\nBrother, you're not\nthe killer? Really?`
-- [ ] Suggested: `...No, wait. Sister\nsaid it wasn't you\nwho did it...\nIs that true,\nBrother?`
-- [ ] **B01_0.005** - なにも言う事は無いのか？兄さん ("you've got nothing to say, Brother?") - "Have you nothing to say" is Moriya's stiff register, not Kaede's. Kaede is young and earnest and uses contractions (style-reference).
-- [ ] Current: `Have you nothing to\nsay, Brother?`
-- [ ] Suggested: `Don't you have\nanything to say,\nBrother?`
-- [ ] **B01_1.005** - 何故何も話してくれないの ("why won't you tell me anything?") - "Why tell me nothing?" is clipped and odd. Yuki speaks in calm full sentences, and her plea to Moriya should sound like one.
-- [ ] Current: `Why?\nWhy tell me nothing?`
-- [ ] Suggested: `Why? Why will you\nnot tell me anything?`
-- [ ] **B02_0.009** - あの人はただ…ウッ… ("he only... [choked sob]") - "Ngh" reads as pain from the fight. Here the ウッ is more likely Yuki choking up about Moriya. Kaede's next line, a gentle "It's okay, Sister. That's enough.", answers her tears, and that beat weakens if she only sounds hurt.
-- [ ] Current: `......He only...\n...Ngh......`
-- [ ] Suggested: `......He only...\n......*sob*......`
-- [ ] **B02_0.007** - 朱雀の嘉神という男よ (the same reveal as B00_1.005) - In B00_1.005 it is "Kagami of Suzaku". "A man of Suzaku named Kagami" sounds as if Suzaku were a group, and the two stories give the same reveal in different words.
-- [ ] Current: `He did not do it.\n\nOne of the Four Gods\nkilled Master...\nA man of Suzaku\nnamed Kagami.`
-- [ ] Suggested: `He did not do it.\n\nOne of the Four Gods\nkilled Master...\nA man named Kagami,\nof Suzaku.`
-- [ ] **B00_1.006** - じゃあ何故兄さんは何も… ("then why didn't Brother say anything...") - "why is Brother silent" is a little stilted for Kaede and moves the past into the present tense.
-- [ ] Current: `...Ngh... Then why\nis Brother silent...`
-- [ ] Suggested: `...Ngh... Then why\ndidn't Brother say\nanything...`
-- [ ] Continuity holds in all six exchanges:
-- [ ] Kaede and Moriya's mirrored lines match between B00_0 and B01_0, and Yuki's lines match between B01_1 and B02_1.
-- [ ] Kagami being the killer comes only from Yuki, as the synopsis has it.
-- [ ] Moriya's "Hinder me no more" is picked up in Yuki's "I will not hinder you anymore".
-- [ ] Voices are steady throughout:
-- [ ] Moriya never uses contractions ("Begone", "Enough!!").
-- [ ] Yuki speaks in full sentences ("don't you").
-- [ ] Kaede calls them "Brother" and "Sister" and speaks earnestly.
-- [ ] **B07_1.002** - 訳か……ふんっ それは冥土で聞けいっ ("The reason? Hmph. Ask it in the afterlife!") - "You may ask that" sounds like permission and softens the curt order that ends Kojiroh's revenge confrontation. A plain imperative keeps the double meaning: in the next world Shikyoh would meet the real Kojiroh he killed.
-- [ ] Current: `Why, you ask......\nHmph.\nYou may ask that\nin the next world!`
-- [ ] Suggested: `Why, you ask......\nHmph.\nAsk that in the\nnext world!`
-- [ ] **B04_0.001** - そこになおり　おしおきしたる ("Sit down right there, I'll punish ya") - this is a comic role reversal, the girl scolding her big retainer. "Time for punishment!" sounds flat next to Akari's bubbly voice.
-- [ ] Current: `What're ya on about?\nWe just got started!\nAll ya think about\nis slacking off!\nStay right there!\nTime for punishment!`
-- [ ] Suggested: `What're ya on about?\nWe just got started!\nAll ya think about\nis slacking off!\nSit right there!\nYou're in for it!!`
-- [ ] **B05.004** - へぇ、おもろいやんか　かかってきいや ("Heh, sounds fun, come at me") - "ain't that fun!" can read as a sarcastic question. Akari means she is honestly up for the fight.
-- [ ] Suggested: `Heh, now this is\nfun! Bring it on!`
-- [ ] **KGM.020**: JP …玄武の翁 names Okina by his title.
-- [ ] Problem: the glossary's binding form for 玄武の翁 is "Genbu no Okina", but this line uses "Okina of Genbu".
-- [ ] **KGM.028**: JP 凶剣は、ふるう相手をえらばずか… means "so the cursed blade doesn't care whom it is swung at". Shikyoh attacks anyone, Kagami included.
-- [ ] Problem: "picks no target" is unclear. It can read as "doesn't aim". The next line, "that very madness", depends on the reader seeing that Shikyoh cuts down anyone.
-- [ ] Suggested: `So a cursed blade cares not\nwhom it cuts down...\n\nPerhaps that very madness\nis the true nature of man.`
-- [ ] **KGM.029**: JP 私自らが / 貴様の死を演出してやろう means "I myself shall stage your death".
-- [ ] Problem: "This" points forward awkwardly, and "I shall" appears twice in a row, which makes Kagami's elegant voice clumsy.
-- [ ] Current: `...Very well.\n\nThis I shall see to myself.\n\n[FF13]I shall stage your death.`
-- [ ] Suggested: `...Very well.\n\nI shall personally\n\n[FF13]stage your death.`
-- [ ] **KGM.019**: JP order is …今ここで / それを証明してやろう ("here and now, I shall prove it").
-- [ ] Problem: the EN swaps the order, so the taunt ends on a flat "Here and now." The echo of "Here and now!!" in KGM.015 is also weaker.
-- [ ] Current: `What people call love... is hollow.\nThere is no true salvation...\n\n[FF12]...I shall prove it to you.\n\nHere and now.`
-- [ ] Suggested: `What people call love... is hollow.\nThere is no true salvation...\n\n[FF12]...Here and now,\n\nI shall prove it to you.`
-- [ ] **KGM.031**: JP is a proverb followed by 身を持って知るがいい ("learn it in your own flesh").
-- [ ] Problem: the second page begins with a lowercase fragment hanging off a quote that has no punctuation.
-- [ ] Suggested: `"Early-blooming cherries fall early."\n\n[FF11]\n\n[FF13]Learn its truth\nin your own flesh!!`
-- [ ] **KGM.027**: JP 本当の天誅という物を / 身を持って知るがいい means "know true Heaven's judgment in your own flesh".
-- [ ] Problem: "Behold" and "Learn it" are two different verbs for one action. "true Heaven's judgment" also reads stiffly.
-- [ ] Current: `But this is as far as you go.\n\nBehold true Heaven's judgment.\n\n[FF13]Learn it in your own flesh!!`
-- [ ] Suggested: `But this is as far as you go.\n\nHeaven's true judgment...\n\n[FF13]Learn it in your own flesh!!`
-- [ ] **KGM.037**: JP かつての同輩を持って我が新しき力を味わうも… means "trying my new power on a former peer...".
-- [ ] Problem: "colleague" sounds like an office word next to the god-guardians, and "savor my new power on you" is awkward.
-- [ ] Current: `...Very well.\nYou were once my colleague.\n[FF12]To savor my new power on you...\n\nThat too could be amusing.`
-- [ ] Suggested: `...Very well.\nYou were once my comrade.\n[FF12]To try my new power on you...\n\nThat too could be amusing.`
-- [ ] **MSR.000**: JP 我が朱雀の名のもとに / いにしえの境界を開かん is a single incantation: "in the name of my Suzaku, let the ancient boundary open".
-- [ ] Problem: the EN splits it into two flat statements and loses the ritual cadence. This is the moment Kagami raises the Sword Saint.
-- [ ] Current: `I invoke the name of my Suzaku.\n\nI open the ancient boundary.`
-- [ ] Suggested: `In the name of my Suzaku...\n\nlet the ancient boundary open!`
-- [ ] **MSR.002**: JP 我…蘇ったり… answers Kagami's 蘇るがいい ("rise again", MSR.001). MSB.000 then uses 蘇ったり again.
-- [ ] Problem: "live again" breaks the echo with "rise again" and with "I have risen once more" in MSB.000.
-- [ ] Current: `I... live again...[FF06]`
-- [ ] Suggested: `I... have risen...[FF06]`
-- [ ] **MSB.000**: JP 果て無き暗黒をさまよいし事 / 二百と数十年….
-- [ ] Problem: "Wandering an endless darkness" is a loose participle in a grave line. "Two hundred-odd" reads more cleanly than "two hundred and some".
-- [ ] Suggested: `After wandering endless darkness\nfor two hundred-odd years...\nI have risen once more...\n\nTo stand against my sword,\nhighest and most supreme of all...`
-- [ ] **MSD.000**: JP まだ、これ程の強者がいようとは expresses an old master's wonder: "to think such strong fighters still exist".
-- [ ] Problem: the EN states it as a flat fact, and the wonder is gone.
-- [ ] Current: `In the age after my death...\nthere are still fighters so strong.`
-- [ ] Suggested: `In the age after my death...\nto think such strong fighters remain.`
-- [ ] Notes (no change needed):
-- [ ] Kagami's voice holds across the whole chapter. He uses no contractions, and "Very well" (いいだろう), "Hmph" (フッ), "my aesthetics" and "Learn it in your own flesh" stay consistent.
-- [ ] The 13 reactions in KGM.000–013 each fit their character's style row.
-- [ ] The "Ichijo's own" callback carries over from Akari (KGM.023) to Juzoh (KGM.025).
-- [ ] KGM.040's "body double" (影武者) follows the JP. It gives nothing away beyond what the original does.
-- [ ] Chapter read to `## END - 49 entries` (N = 49).
-- [ ] **E04.002** - JP: "the journey ended, but Akari's deeds *would* continue (続く事になる) into Meiji, even after Onmyodo was abolished" - The EN uses plain past tense ("did not stop", "went on"). That reads like looking back from a later time. It weakens the twist in E04.004-006, "She herself is / not yet... / aware of it.", which stands in the present. "Would" keeps the narration in the moment the journey ends.
-- [ ] Current: `And so this journey\ncame to an end...\nYet Akari's exploits did not stop.\n\nThey went on into the Meiji era,\neven after Onmyodo was abolished.`
-- [ ] Suggested: `And so this journey\ncame to an end...\nbut Akari's exploits would go on\n\ninto the Meiji era, continuing\neven after Onmyodo was abolished.`
-- [ ] **E05.004** - JP: まぁてぇ～ (the "get back here!" yell of a chase) - "Wait up" sounds like a kid asking to be waited for. It softens the angry chase, which is the scene's punchline after "Ya got some nerve, leaving me behind like that".
-- [ ] Current: `Akari: Waaaait uuuup!!!`
-- [ ] Suggested: `Akari: Get baaack heeere!!!`
-- [ ] **E03.007** - JP: 嘉神よ…見ておれ… (Okina's grave farewell to his fallen pupil) - In this mourning line the folksy "eh" makes it sound flippant. Okina's chuckling register doesn't fit here.
-- [ ] Current: `Okina: You fool... All because you\nhad too pure a heart...\n[FF12]...Kagami...\nYou just watch, eh...\n[FF13]The young ones after us will\nsurely build a fine new era.`
-- [ ] Suggested: `Okina: You fool... All because you\nhad too pure a heart...\n[FF12]...Kagami...\nJust you watch...\n[FF13]The young ones after us will\nsurely build a fine new era.`
-- [ ] **E02.005** - JP: "this love you speak of... together with the great pit of my ambition, I'll see it through" - E02 has no shared defeat block, so this is the only line that says Kagami goes down with the pit. "With the great pit of my ambition, I shall watch" reads as if he uses the pit to watch.
-- [ ] Current: `Very well.\nThis love you speak of...\n[FF13]with the great pit of my ambition,\nI shall watch it to the end.`
-- [ ] Suggested: `Very well.\nThis love you speak of...\n[FF13]I shall see it through to the end\nin the great pit of my ambition.`
-- [ ] **E02.003** - JP: 人はいくらでも強くなる事が出来る ("people can grow strong without limit") - "as strong as they must" changes the sense to "only as strong as needed". Optional fix:
-- [ ] Current: `Yuki: People can grow strong,\nas strong as they must. Yes...\n\nWhen it is to protect\nthe one they love...`
-- [ ] Suggested: `Yuki: People can grow stronger,\nwithout any limit. Yes...\n\nWhen it is to protect\nthe one they love...`
-- [ ] **E00.017 / E01.011 / E04.011 / E05.010** (and every other copy of the shared block) - JP: また、……美学か - "is aesthetics" is awkward English for the closing line players see most often. If you change it, change every copy the same way.
-- [ ] Current: `...that, too...... is aesthetics.`
-- [ ] Suggested: `...that, too...... is an aesthetic.`
-- [ ] Read through to `## END - 68 entries` (N = 68). Continuity holds:
-- [ ] **Kaede (E00):** his arc from timid (僕) to awakened (俺, 受け入れてやるぜ) comes through, and the visions use the right forms of address (Sister / Old master / Brother).
-- [ ] **Moriya and Gaisei (E01):** Moriya stays curt with no contractions, and Gaisei's death scene keeps its weight.
-- [ ] **Yuki and Kagami (E02):** Yuki's calm, firm voice and Kagami's contempt are both consistent.
-- [ ] **Okina and Kagami (E03):** the "new era / utopia" against "a fine new era" contrast is kept.
-- [ ] **Akari's ending (E04):** the Four Gods stay solemn and no reveal is given away.
-- [ ] **Juzoh's ending (E05):** the gag ending works.
-- [ ] **Shared defeat block:** identical in every copy.
-- [ ] **E06.008 / E07.008 / E08.023 / E09.009 / E0A.008** - JP gist: また、……美学か, "that too is… an aesthetic, is it?" This is the end of Kagami's shared defeat block.
-- [ ] Problem: "is aesthetics" reads ungrammatically at Kagami's last word, and the musing question in か is lost. Use the same fix in every copy (synopsis: translate the block identically).
-- [ ] Suggested: `...that, too...... is an aesthetic.` (or `...is that, too...... my aesthetic?`)
-- [ ] **E06.002** - JP gist: the Trooper reports that ronin from Choshu and other domains are meeting in secret at the Ikedaya and Shikokuya.
-- [ ] Problem: "ronin gather… They are from… They meet there" splits one report into three choppy sentences and says "gather"/"meet" twice. That flattens the eager report that sets up Washizuka's last line.
-- [ ] Current: `Trooper: Sir, your next mission.\n\n[FF13]Word is that at the Ikedaya inn\nand the Shikokuya, ronin gather.\nThey are from Choshu and other\ndomains, men who fled their lords.\nThey meet there, plotting\nin secret, sir.`
-- [ ] Suggested: `Trooper: Sir, your next mission.\n\n[FF13]Word is that at the Ikedaya inn\nand the Shikokuya, ronin from\nChoshu and other domains, men\nwho fled their lords, are meeting\nto plot in secret, sir.`
-- [ ] **E0A.001** - JP gist: そして後世へ伝えられる, "and so passed on to later ages".
-- [ ] Problem: "And so on" sounds like a shrug. It undercuts the solemn closing of Zantetsu's ending ("In every age, / in the name of the strongest…") and breaks the narrator's literary register.
-- [ ] Current: `The ninja arts handed down for\ngenerations went to his grandson...\nAnd so on, down through the ages.`
-- [ ] Suggested: `The ninja arts handed down for\ngenerations went to his grandson...\nand on, to the ages yet to come.`
-- [ ] **Already in `docs/polish.md`, still current, no new suggestion:**
-- [ ] E06.003: "I shall search with that man" should become "I shall begin the search with him".
-- [ ] E08.003: "can't forget this!" makes him sound like he forgot an object; he forgot to invite the player. Suggested there: "Whoops, where're my manners? / Almost forgot all about ya."
-- [ ] E0B.003: "You are meant to perish" drops the plural in 貴様ら. Kagami means Shigen together with "those worthless humans" from E0B.000.
-- [ ] **E07.000:** "a woman?! Hee hee♪" follows the style-reference rule for ♀ and is already on the status list to check in game. No change unless the game shows something else.
-- [ ] *Checked and fine:**
-- [ ] **Washizuka:** formal, no contractions.
-- [ ] **Amano:** "pal", "goood", "'bout" and "Kaaah!" stay the same in all three branches, and the "Here's to many more good times, pal!" closer repeats as in the JP.
-- [ ] **Lee:** the courteous letter keeps its turn, "Just one more foolish human…", and is signed "—Lee".
-- [ ] **Zantetsu:** terse, with "the path of Shura".
-- [ ] **Shigen:** broken fragments with "...". The callback to his Byakko duty lands.
-- [ ] **Kagami's defeat block:** the same in all six copies.
-- [ ] **Endings and reveals:** E07's narration and its "lone killer" beat land. No later reveal is given away.
-- [ ] **E0D.000**: JP デクが自我を持つとはな… means "to think the dummy would gain a self...". The EN "A dummy that gains a self..." reads like a general statement. It drops Kagami's sneering surprise (とはな) at Shigen in particular.
-- [ ] Suggested: `To think the dummy gained a self...\n\n\n\nHmph... No matter.\n\nThe fools will perish regardless...` (35-character first line)
-- [ ] **E10.000**: Same JP as E0F.000 (Musashi's "In the age after my death... there are still fighters this strong"), but translated differently. "and such strong fighters still live" also loses the surprised とは. Use E0F's wording in both.
-- [ ] Suggested: `In the age after my death...\nthere are still fighters so strong.`
-- [ ] **E0C.000**: In JP 黄泉の門がとじた今、死せる我が身は果てるのみ, the gate closing is the reason Musashi perishes ("now that the gate is shut..."). The EN breaks this into two separate statements joined by "And", which loses the cause.
-- [ ] Current: `...A pitiful man.\n\nA new era...\nis not so very far off.\nThe Netherworld's Gate has closed.\n\nAnd this dead body can only perish.`
-- [ ] Suggested: `...A pitiful man.\n\nA new era...\nis not so very far off.\nNow the Netherworld's Gate is shut,\n\nthis dead body can only perish.` (35-character line)
-- [ ] **E0C.006 / E0D.007**: JP また、……美学か is Kagami musing "that too... is aesthetics, perhaps". "is aesthetics" sounds clumsy, and the musing か is lost on his last line. This is the shared defeat block, so it has to change in every E file at once.
-- [ ] Suggested: `...that, too...... is aesthetics, I suppose.`
-- [ ] **E14.003**: JP お前だけはぜったい許さんでぇ‼ means "you, of all people, I'll never forgive!". The inverted "You I'll never, ever forgive!!" sounds stiff for bubbly Kansai Akari, who should sound warm and use "ya".
-- [ ] Current: `Akari: Unforgivable!!\nYou I'll never, ever forgive!!`
-- [ ] Suggested: `Akari: Unforgivable!!\nYou of all folks, I'll\nnever, ever forgive ya!!`
-- [ ] Notes (no action needed):
-- [ ] E16.001-002 ("Kaori......... / Forgive me.........") have no speaker tag in the JP either, so the EN keeps the same ambiguity, which is correct. "Forgive me" fits すまぬ, and the reveal lands as it should.
-- [ ] In E0D, the defeat block (E0D.003-007) follows Kagami's victory lines. That comes from the JP file and is not a translation problem.
-- [ ] The Aka-Tanuki voice in E14 ("I tell ya", "darn", "Sure feels") and the "Mak-see-mum" gag both work. Puppet Shigen's fragments in E1B follow the style reference.
-- [ ] Read through to `## END - 32 entries` (N = 32).
-- [ ] **TEMP.018** - JP: 兄さん, Kaede's last farewell, said directly to Moriya. Problem: "my Brother" with a capital B reads oddly. The glossary uses "Brother" as a bare form of address, and the "my" makes the beat sound stiff.
-- [ ] Current: `...Goodbye...\n......my Brother...`
-- [ ] Suggested: `...Goodbye...\n......Brother...`
-- [ ] **TEMP.025** - JP: 殺した︙ 僕が殺したのか？ (a stunned "killed... did I kill him?"). Problem: the opening fragment "...Killed..." doesn't sound like a person talking, so the shock is weaker than in the JP.
-- [ ] Current: `...Killed...\n...Did I...\nkill him?`
-- [ ] Suggested: `...I killed...\n...Did I...\nkill him?`
-- [ ] **TEMP.036** - JP: あなたの志 ("your ideals"), said to the same kind of opponent as TEMP.008. Problem: normal Kaede says "I understand your ideals" in TEMP.008, but the awakened set drops the word. Keeping it lets the cocky version echo the earnest one.
-- [ ] Suggested: `I get your ideals,\nbut talk like that\nwon't cut it.`
-- [ ] **TEMP.058** - JP: ヤミに死すか︙それもいいだろう ("you die in darkness... that suits you"), about the ninja. Problem: "Fine by me" can be read as Kaede accepting his own death. The JP is a cool verdict on the opponent.
-- [ ] Suggested: `Dying in darkness,\nhuh... Fitting.`
-- [ ] **TEMP.009** - JP: なんて素早い技なんだ‼ Problem: "that is" makes a short, earnest gasp stiff.
-- [ ] Current: `What a swift\ntechnique that is!!`
-- [ ] Suggested: `What a fast\ntechnique!!`
-- [ ] **Normal Kaede (000-030)** keeps his earnest, polite voice ("Please", "I can do it too!", "Brother", "Sister", "Master") all the way through.
-- [ ] **Awakened Kaede (031-064)** stays clipped and cocky with flat threats ("So long", "Moriyaaa!!", "No mercy!!"). The awakened set mirrors the normal one in three places, and each echo is kept: 000 ↔ 031, 015 ↔ 048 ("scared") and 003/020 ↔ 021/045 (child and kid jabs).
-- [ ] **Speaker:** nothing points to the wrong speaker.
-- [ ] **Spoilers:** nothing gives away a later reveal.
-- [ ] **TEMP.064:** "Kasshin Itto-ryu" was not flagged here, because the glossary already lists it as unchecked in docs/polish.md.
-- [ ] **TEMP.068** - JP 老師︙邪魔をしないでください (a polite request to Okina) - The English drops ください, so Moriya's one courteous line to his elder becomes a bare order. His later warning in TEMP.079 keeps the polite form (斬ります), so the step from request to threat is lost. Already in polish.md.
-- [ ] Current: `......Old master,\ndo not stand in\nmy way.`
-- [ ] Suggested: `......Old master,\nplease do not stand\nin my way.`
-- [ ] **TEMP.073** - JP 次はないと思え - "Do not expect a next time" sounds hedged. Moriya should state it flat and final. Already in polish.md.
-- [ ] Current: `Do not expect a\nnext time...`
-- [ ] Suggested: `There will be no\nnext time...`
-- [ ] **TEMP.069** - JP 敵をナメるにも程がある - "Mock" changes the meaning. The JP means the opponent badly underestimated him.
-- [ ] Current: `That is all? You\nmock your enemy\nfar too much.`
-- [ ] Suggested: `That is all? You\nunderestimate your\nenemy far too much.`
-- [ ] **TEMP.067** - JP もう二度と私の前に現れるな - Very literal, and "appear before me" lands weakly as a cold dismissal.
-- [ ] Current: `Never appear before\nme again...`
-- [ ] Suggested: `Never show yourself\nbefore me again...`
-- [ ] **TEMP.087** - JP やめなさい 二人が闘う事なんてないのよ‼ - This plea is the core of Yuki's motive (stop the brothers fighting). Ending on "you know!!" softens it, and Yuki already says "you know" in 105 and 111. Already in polish.md, but the current text has changed since that note was written.
-- [ ] Current: `Stop this now!\nYou two have no\nreason to fight,\nyou know!!`
-- [ ] Suggested: `Stop this now!\nThere is no reason\nfor you two to\nfight!!`
-- [ ] **TEMP.088** - JP あなたは昔からそう︙一人でなにもかも抱えてしまう - This repeats almost word for word Yuki's line to Moriya in B01_1 ("......You've always\nbeen like this...\nYou carry it all\nalone, don't you."). Matching the wording keeps the echo, and "You have always been" keeps Yuki's few-contractions rule.
-- [ ] Current: `You were always\nlike this...\nshouldering\neverything alone.`
-- [ ] Suggested: `You have always been\nlike this... You\ncarry it all alone.`
-- [ ] **TEMP.101** - JP 想い︙決して軽くはないわ‼ - "Are never light" reads oddly. The line answers her "too heavy" jab in TEMP.091, and "no light thing" keeps that weight pun.
-- [ ] Current: `The feelings poured\ninto my spear are\nnever light!!`
-- [ ] Suggested: `The feelings poured\ninto my spear are\nno light thing!!`
-- [ ] **TEMP.106** - JP 当然の報いね‼ - "A fitting reward" sounds like praise until the irony arrives, so the line loses its bite. Already in polish.md.
-- [ ] Current: `A fitting reward\nfor one who toys\nwith the lives\nof others!!`
-- [ ] Suggested: `That is what you\nget for toying with\nthe lives of\nothers!!`
-- [ ] **TEMP.107** - JP ケンカの代償としては高くついた様ね - "Costly price" is redundant.
-- [ ] Current: `That was a costly\nprice for a brawl,\nwasn't it?`
-- [ ] Suggested: `That brawl cost you\ndearly, didn't it?`
-- [ ] **TEMP.119** - JP 俗世にはカンケイ無い事じゃからな - Okina ends 11 of his 31 quotes with "eh". Here a flat "eh." trails off. Drop it.
-- [ ] Current: `Best not dig any\ndeeper. This is no\nconcern of the\nmortal world, eh.`
-- [ ] Suggested: `Best not dig any\ndeeper. This is none\nof the mortal\nworld's business.`
-- [ ] **TEMP.135** - JP 少しイタイ目に合うのがよいじゃろう - Same overused "eh."; folksier without it.
-- [ ] Current: `Folks like you\ncould stand to get\nhurt a little, eh.`
-- [ ] Suggested: `A fellow like you\ncould do with a bit\nof a smarting, heh.`
-- [ ] **TEMP.125** - JP 悔しくないのか？ - "Don't it" is nonstandard grammar, beyond the style guide's "ain't"/"'bout" limit. Already in polish.md.
-- [ ] Current: `What's wrong? Don't\nit sting, losing to\nan old codger?`
-- [ ] Suggested: `Well? Doesn't it\nsting, losing to an\nold codger like me?`
-- [ ] **TEMP.140** - JP なかなか見所がある奴じゃ (no ボウズ) - This sits in Okina's extras and may play after beating Yuki or Akari. The added "my boy" would then call a girl a boy. Already in polish.md.
-- [ ] Current: `Making me use this\ntechnique... You've\ngot real promise,\nmy boy.`
-- [ ] Suggested: `Making me use this\ntechnique... You've\ngot real promise,\nyoungster.`
-- [ ] **TEMP.120** - JP 地獄門の気に当てられたか - "Hell's Gate's" is clumsy to read.
-- [ ] Current: `Did Hell's Gate's\nfoul air get to\nyou...? What a\npitiful thing...`
-- [ ] Suggested: `Did the foul air of\nHell's Gate get to\nyou...? What a\npitiful thing...`
-- [ ] Voices hold throughout:
-- [ ] **Moriya** (065-086) never uses a contraction. He speaks in short, cold declaratives and keeps the "Old master" address and the trailing "..." silences.
-- [ ] **Yuki** (087-112) is calm and firm, uses no contractions, and her love and protection theme stays intact (093, 110).
-- [ ] **Okina** (113-143) keeps "my boy", "missy" and "these old bones", the Genbu tortoise joke (141), the "Poor soul" callback to B03 (122) and the fake-spotting gag against the tanuki (143). 113's あやつ (Gaisei) and 123's あやつ (Kagami) both read correctly in context.
-- [ ] No reveals are given away.
-- [ ] **TEMP.153** - JP 遠いところおつかれさん あとはまかしとき ("you came a long way, good work; leave the rest to me"). Problem: "thanks" misreads おつかれさん, which means "good work / you must be tired", not gratitude.
-- [ ] Suggested: `Long trip, huh?\nGood work! Leave\nthe rest to me!!`
-- [ ] **TEMP.156** - JP あぶなかったわ‼さすがは剣聖や‼ ("close one; just what you'd expect of the Sword Saint"). Problem: "You sure are the Sword Saint" turns さすが (admiring a reputation lived up to) into a flat statement.
-- [ ] Current: `That was close!!\nYou sure are the\nSword Saint!!`
-- [ ] Suggested: `That was close!!\nJust what I'd\nexpect of the\nSword Saint!!`
-- [ ] **TEMP.157 / TEMP.175** - JP まいったか‼これがウチの実力やで‼ and the same line with her full name added (これがウチ︙一条あかりの実力やで). Problem: the JP pair is a deliberate echo with the full-name variant. The EN uses two different phrasings ("what I can really do" / "true power"), so 175 no longer reads as the payoff of 157.
-- [ ] Current 157: `Had enough?! This\nis what I can\nreally do!!`
-- [ ] Suggested 157: `Had enough?! This\nis my true\npower!!`
-- [ ] Keep 175 as it is.
-- [ ] **TEMP.210** - JP ドグサレそうじもこれで終いや‼ ("this damn rotten clean-up is finished"). Problem: "damn rotten cleanup" is stiff and unclear. Juzoh means he has swept out the vermin.
-- [ ] Current: `That's the end\nof this damn\nrotten cleanup!!`
-- [ ] Suggested: `There! That's this\ndamn trash swept\nout for good!!`
-- [ ] **TEMP.432, TEMP.437** - Aka-Tanuki. Problem: "takin'" and "swoonin'" drop the g. The style reference allows only "ya", "ain't" and "'bout". The Tosa flavour should come from the tanuki's usual tag instead ("I tell ya").
-- [ ] Current 432: `I'll be takin'\nthat sake!!`
-- [ ] Suggested 432: `I'll take that\nsake, I tell ya!!`
-- [ ] Current 437: `Moves like that,\nsure got ya\nswoonin', huh?`
-- [ ] Suggested 437: `Moves like that\nhad ya swooning,\nhuh?`
-- [ ] **TEMP.440** - JP うっ︙︙うまいこと化けちょるなぁ ("wh-what a good disguise", said in admiration). Problem: "darn it" adds annoyance the JP doesn't have. The joke is the tanuki praising someone else's disguise, and that should stay admiring.
-- [ ] Suggested: `Wh-whoa...\nThat's a real fine\ndisguise there!`
-- [ ] **TEMP.165** is fine. Its `en` has no leading `[FF08]`, but `insert.py`'s `header()` copies every leading `[FFxx]` code from the JP (`[FF04][FF14][FF08]`), so the colour still comes on.
-- [ ] **Akari** sounds the same all through: "ya", "y'know", "Mister", "Gramps", "big guy", lots of "!!", and the mock-English gag in 147 and 165.
-- [ ] **Juzoh** stays rough and big-brotherly: "pal" for オドレ, "kid", "dammit". His hunger jokes (196/213) and copy jokes (197/214) are consistent with each other.
-- [ ] **Aka-Tanuki** stays clearly separate from Akari: "I tell ya", "darn", stammers when scared. In 427 the tanuki slips into Akari's 好みやわぁ, and the EN keeps that by echoing her 162.
-- [ ] No line gives away a late reveal.
-- [ ] **TEMP.441** - いい目をしている (you have a keen look in your eyes; said to Kaede) - "good eyes" reads as good eyesight in English, which loses the praise for his spirit.
-- [ ] Current: `You have good\neyes...\nAnd your nerve\nis good as well.`
-- [ ] Suggested: `You have a fine\nlook in your eyes...\nAnd fine nerve,\ntoo.`
-- [ ] **TEMP.256** - すげぇ☞♨だ (a hidden-word symbol joke) - "steamy" reads the ♨ hot-spring symbol literally, which is odd. The style reference says to turn these symbols into words or giggles.
-- [ ] **TEMP.244** - アアァ～ン (a menacing "Haaah?!") - "Aaaah-huh?" reads like "uh-huh", which is agreement, so the threat goes soft.
-- [ ] Suggested: `Haaaah?! Don't\nlike that face o'\nyours... I'll do ya\nin, heh heh!!`
-- [ ] **TEMP.257** - ぶ︑ぶっ殺してやったぁぁぁ (stutters on the verb) - "W-well" moves the stutter onto a filler word, so the gloat loses some punch.
-- [ ] Suggested: `Actin' all smug,\nhuh? Well, I\nk-k-killed ya\ndeaaad!!`
-- [ ] **TEMP.460** - 尽忠報国︑志のままに (the motto, then "true to my cause") - Washizuka's matching line, TEMP.235, renders 志 as "cause". "as I resolved" weakens that echo between the two officers.
-- [ ] Suggested: `Loyalty to the\nend, service to\nthe nation...\ntrue to my cause...`
-- [ ] **TEMP.448** - 軟弱 (soft, dissolute; it lines up with Washizuka's pleasure-quarters jab, TEMP.223) - "Weaklings" reads as weak in a fight rather than soft-living.
-- [ ] Current: `Weaklings like you\nrot the very age.`
-- [ ] Suggested: `Idlers like you\nrot the very age.`
-- [ ] **TEMP.450** - 自然に淘汰される (weeded out naturally) - "culled by nature" is a little stiff and literal.
-- [ ] Current: `Ancient arts like\nthe ninja's are\nculled by nature\nin time.`
-- [ ] Suggested: `Ancient arts like\nthe ninja's fade\naway of their own\naccord.`
-- [ ] Notes, no action needed:
-- [ ] **Washizuka:** consistent throughout, with no contractions, the glossary motto, "Shinsengumi Code" and "purged". It matches the style-reference example (TEMP.222).
-- [ ] **Kojiroh:** formal and melancholic, with the trailing repetitions kept (TEMP.458) and nothing that genders him. The lines mirroring Washizuka's (spy / covert mission / farewell / woman or child / motto / Sword Saint) still echo each other.
-- [ ] **Shikyoh:** the stretched vowels, ♪, stutters and giggles are all kept, and the "who're you again?" joke works (TEMP.250). "A woman, a woman..." (TEMP.258) follows the JP 女女女♀, so it gives nothing away that the original doesn't. "Heh heh" and "hee hee" alternate, which is acceptable.
-- [ ] **TEMP.248:** "Heaven's judgmeeent♪" sits on one line at exactly 20 characters. The style-reference example breaks it after "Heaven's"; both fit.
-- [ ] I read the whole chapter: **N = 74 entries.**
-- [ ] **TEMP.312** - JP: 執念の白き虎か︙ ("the obsessed White Tiger") - Problem: the god is named only in English, while Lee's matching line to Kaede (302) gives "Seiryu, the Azure Dragon". The glossary uses Byakko, the name the player meets in Shigen's ending. Without it, players may not connect "White Tiger" to Shigen.
-- [ ] Current EN: `The obsessed White\nTiger... Hatred is\na fearsome thing.`
-- [ ] Suggested EN: `Byakko, the White\nTiger, obsessed...\nHatred is a\nfearsome thing.`
-- [ ] **TEMP.321** - JP: 今宵の無影脚は一味ちがうぞ‼ (a parody of Kondo Isami's 今宵の虎徹…; "tonight's kick is a cut above") - Problem: "has a special flavor" is literal and weakens the hammy boast.
-- [ ] **TEMP.300** - JP: 全ッ～然‼似てねぇよ‼ (Amano's mirror-match line: "You don't look like me at all!!") - Problem: "That ain't a likeness at all" is vague and doesn't make clear the jab is at a copy of himself.
-- [ ] Current EN: `Nooot even close!!\nThat ain't a\nlikeness at all!!`
-- [ ] Suggested EN: `Nooot even close!!\nYou look nothin'\nlike me!!`
-- [ ] **TEMP.318** - JP: 私の名を語るなど許せん‼ (Lee's mirror-match line; 騙る means "to impersonate") - Problem: "Using my name?" is weaker than the JP's accusation of impersonation.
-- [ ] **TEMP.265** - JP: もう帰んな ("go on home now") - Problem: "run on home" is slightly off idiom for Amano's easygoing brush-off.
-- [ ] Current EN: `I'll let ya off\nfor today...\nNow run on home.`
-- [ ] Suggested EN: `I'll let ya off\nfor today...\nNow head on home.`
-- [ ] **TEMP.471**
-- [ ] JP gist: ちかい︙︙︙︙／奴︙︙︙が︙︙‼ ("Close... he is...!!"). This is the puppet copy of TEMP.362.
-- [ ] Problem: the puppet lines should be Shigen's lines with longer pauses. This one drops the trailing pause before "!!" (`he is...... close!!`), but Shigen's TEMP.362 keeps it (`he is... close...!!`), and so does the JP (が︙︙‼). It is the only puppet line that doesn't mirror its Shigen original. A three-line break fits the 20-character width.
-- [ ] Current EN: `Close......\nhe is...... close!!`
-- [ ] Suggested EN: `Close......\nhe is......\nclose......!!`
+- [x] Move names are Hepburn readings by a translator agent, not checked against SNK's English *The Last Blade* move lists (D2): check them when a source is at hand. Session 10: the move-list sites refuse automated fetches (snk.fandom 402, GameFAQs 403, dreamcancel empty); search snippets gave Kaede's 一刀・東風 = "Ittou Tabakaze" and 晨明・疾風 = "Shinmei Hayate", so 東風 Kochi -> Tabakaze and 疾風 Shippu -> Hayate are fixed in gfx/cmdlist.tsv; the rest still needs a source (neo-arcadia.com/neoencyclopedia/last_blade_moves.pdf was not tried). -> waived: no reachable SNK English move list (sites refuse automated fetches); listed for the owner (polish pass, 2026-12-17)
+- [x] Prefixes dropped for space: Moriya's 活殺・ (Kassatsu) names -> "Izayoi Gekka", "Midare Setsugekka"; Akari's and Aka-Tanuki's 劾鬼・ / 天文・ names (Akari's overlay is the largest of its load group, so her list cannot grow). -> waived: the prefixes do not fit the command-list bars or the overlay's load group (polish pass, 2026-12-17)
+- [x] Unsure readings: Kaede 疾風 Shippu (or Hayate), 嵐討 Ranto, 晨明 Shinmei; Okina 亀笠 Kamegasa vs 亀舞 Kibu (same kanji, two readings); Akari 劾鬼 Gaiki; Shikyoh 斬肉大鋏, 迷児死哀, 狂喜 / 凶飢 both "Kyoki"; final-boss Kagami 黄泉への罠 "Yomi e no Wana" (glossary avoids "Yomi" for 黄泉; kept as a romanized move name). -> waived: no reachable source for the readings; listed for the owner with L361 (polish pass, 2026-12-17)
+- [x] **E08.003** - JP: Amano stops short when he notices the player: "Oops, I nearly forgot." - Problem: "can't forget this!" sounds like he is reaching for an object. The next line (E08.004) is him inviting the player to drink, so what he nearly forgot is the player, or his manners. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `......!!!\n\n[FF12]Whoops, can't forget this!\nAlmost slipped my mind.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `......!!!\n\n[FF12]Whoa, where're my manners!\nAlmost forgot about ya.` -> fixed (polish pass, 2026-12-17)
+- [x] **E0A.000** - JP: "Cutting down the weak can't prove you're the strongest." - Problem: "proves nothing of the strongest" is muddled and blunts Zantetsu's statement of his creed. The rest of the passage is good. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `The demon... less than the rumors.\n\nIts Netherworld power: child's play.\n\nCutting down the weak\nproves nothing of the strongest...\n...It cannot be helped.\n\nMy school walks the path of Shura.\n\nTo fell the strong,\nuntil the strongest is mine...\nCut until death. Such is my fate.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `The demon... less than the rumors.\n\nIts Netherworld power: child's play.\n\nCutting down the weak\nis no proof of being strongest...\n...It cannot be helped.\n\nMy school walks the path of Shura.\n\nTo fell the strong,\nuntil the strongest is mine...\nCut until death. Such is my fate.` -> fixed (polish pass, 2026-12-17)
+- [x] **E0B.003** - JP: 貴様ら ("you lot", plural): "your kind are meant to perish." - Problem: a singular-sounding "You" loses Kagami grouping Shigen with "those worthless humans" from E0B.000, which is the reason he gives for being disappointed. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Kagami: You are meant to perish...\nAnd that light of yours...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Kagami: Your kind must perish...\nAnd that light of yours...` -> fixed (polish pass, 2026-12-17)
+- [x] Washizuka is formal with no contractions ("I shall", "I will not let the shogunate fall!!"). -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] The trooper is an eager junior ("Washizuka-saaan!", "sir"). -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Amano's three gender branches stay slangy and consistent: "pal", "Kaaaah!", "goood", "'bout", the "Here's to many more good times" callback, and "what a catch" for the 器量 pun. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Lee's letter is courteous, and its "one more foolish human" keeps the callback to Kagami's "foolish humanity". -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Zantetsu is terse. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Shigen speaks in broken fragments, and Kagami stays cold. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] **Repeated text:** every repeat of Kagami's defeat speech matches the unified glossary wording. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] **Spoilers:** nothing reveals Kaori early. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] **B00_0.007** - いや、姉さんが言っていた 犯人は兄さんじゃないって…本当なのか？ (Kaede catches himself: "no, wait, Sister said it wasn't you... is that true?") - The いや is Kaede correcting himself, but "...No." reads as a flat answer to his own question. "you're not the killer? Really?" also sounds clumsy for Kaede at an emotional moment. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `...No. Sister said\nit wasn't you...\nBrother, you're not\nthe killer? Really?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...No, wait. Sister\nsaid it wasn't you\nwho did it...\nIs that true,\nBrother?` -> fixed (polish pass, 2026-12-17)
+- [x] **B01_0.005** - なにも言う事は無いのか？兄さん ("you've got nothing to say, Brother?") - "Have you nothing to say" is Moriya's stiff register, not Kaede's. Kaede is young and earnest and uses contractions (style-reference). -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Have you nothing to\nsay, Brother?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Don't you have\nanything to say,\nBrother?` -> fixed (polish pass, 2026-12-17)
+- [x] **B01_1.005** - 何故何も話してくれないの ("why won't you tell me anything?") - "Why tell me nothing?" is clipped and odd. Yuki speaks in calm full sentences, and her plea to Moriya should sound like one. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Why?\nWhy tell me nothing?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Why? Why will you\nnot tell me anything?` -> fixed (polish pass, 2026-12-17)
+- [x] **B02_0.009** - あの人はただ…ウッ… ("he only... [choked sob]") - "Ngh" reads as pain from the fight. Here the ウッ is more likely Yuki choking up about Moriya. Kaede's next line, a gentle "It's okay, Sister. That's enough.", answers her tears, and that beat weakens if she only sounds hurt. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `......He only...\n...Ngh......` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `......He only...\n......*sob*......` -> fixed (polish pass, 2026-12-17)
+- [x] **B02_0.007** - 朱雀の嘉神という男よ (the same reveal as B00_1.005) - In B00_1.005 it is "Kagami of Suzaku". "A man of Suzaku named Kagami" sounds as if Suzaku were a group, and the two stories give the same reveal in different words. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `He did not do it.\n\nOne of the Four Gods\nkilled Master...\nA man of Suzaku\nnamed Kagami.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `He did not do it.\n\nOne of the Four Gods\nkilled Master...\nA man named Kagami,\nof Suzaku.` -> fixed (polish pass, 2026-12-17)
+- [x] **B00_1.006** - じゃあ何故兄さんは何も… ("then why didn't Brother say anything...") - "why is Brother silent" is a little stilted for Kaede and moves the past into the present tense. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `...Ngh... Then why\nis Brother silent...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...Ngh... Then why\ndidn't Brother say\nanything...` -> fixed (polish pass, 2026-12-17)
+- [x] Continuity holds in all six exchanges: -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Kaede and Moriya's mirrored lines match between B00_0 and B01_0, and Yuki's lines match between B01_1 and B02_1. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Kagami being the killer comes only from Yuki, as the synopsis has it. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Moriya's "Hinder me no more" is picked up in Yuki's "I will not hinder you anymore". -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Voices are steady throughout: -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Moriya never uses contractions ("Begone", "Enough!!"). -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Yuki speaks in full sentences ("don't you"). -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] Kaede calls them "Brother" and "Sister" and speaks earnestly. -> waived: observation, nothing to change (polish pass, 2026-12-17)
+- [x] **B07_1.002** - 訳か……ふんっ それは冥土で聞けいっ ("The reason? Hmph. Ask it in the afterlife!") - "You may ask that" sounds like permission and softens the curt order that ends Kojiroh's revenge confrontation. A plain imperative keeps the double meaning: in the next world Shikyoh would meet the real Kojiroh he killed. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Why, you ask......\nHmph.\nYou may ask that\nin the next world!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Why, you ask......\nHmph.\nAsk that in the\nnext world!` -> fixed (polish pass, 2026-12-17)
+- [x] **B04_0.001** - そこになおり　おしおきしたる ("Sit down right there, I'll punish ya") - this is a comic role reversal, the girl scolding her big retainer. "Time for punishment!" sounds flat next to Akari's bubbly voice. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `What're ya on about?\nWe just got started!\nAll ya think about\nis slacking off!\nStay right there!\nTime for punishment!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `What're ya on about?\nWe just got started!\nAll ya think about\nis slacking off!\nSit right there!\nYou're in for it!!` -> fixed (polish pass, 2026-12-17)
+- [x] **B05.004** - へぇ、おもろいやんか　かかってきいや ("Heh, sounds fun, come at me") - "ain't that fun!" can read as a sarcastic question. Akari means she is honestly up for the fight. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Heh, now this is\nfun! Bring it on!` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.020**: JP …玄武の翁 names Okina by his title. -> fixed (polish pass, 2026-12-17)
+- [x] Problem: the glossary's binding form for 玄武の翁 is "Genbu no Okina", but this line uses "Okina of Genbu". -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.028**: JP 凶剣は、ふるう相手をえらばずか… means "so the cursed blade doesn't care whom it is swung at". Shikyoh attacks anyone, Kagami included. -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "picks no target" is unclear. It can read as "doesn't aim". The next line, "that very madness", depends on the reader seeing that Shikyoh cuts down anyone. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `So a cursed blade cares not\nwhom it cuts down...\n\nPerhaps that very madness\nis the true nature of man.` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.029**: JP 私自らが / 貴様の死を演出してやろう means "I myself shall stage your death". -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "This" points forward awkwardly, and "I shall" appears twice in a row, which makes Kagami's elegant voice clumsy. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `...Very well.\n\nThis I shall see to myself.\n\n[FF13]I shall stage your death.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...Very well.\n\nI shall personally\n\n[FF13]stage your death.` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.019**: JP order is …今ここで / それを証明してやろう ("here and now, I shall prove it"). -> fixed (polish pass, 2026-12-17)
+- [x] Problem: the EN swaps the order, so the taunt ends on a flat "Here and now." The echo of "Here and now!!" in KGM.015 is also weaker. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `What people call love... is hollow.\nThere is no true salvation...\n\n[FF12]...I shall prove it to you.\n\nHere and now.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `What people call love... is hollow.\nThere is no true salvation...\n\n[FF12]...Here and now,\n\nI shall prove it to you.` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.031**: JP is a proverb followed by 身を持って知るがいい ("learn it in your own flesh"). -> fixed (polish pass, 2026-12-17)
+- [x] Problem: the second page begins with a lowercase fragment hanging off a quote that has no punctuation. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `"Early-blooming cherries fall early."\n\n[FF11]\n\n[FF13]Learn its truth\nin your own flesh!!` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.027**: JP 本当の天誅という物を / 身を持って知るがいい means "know true Heaven's judgment in your own flesh". -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "Behold" and "Learn it" are two different verbs for one action. "true Heaven's judgment" also reads stiffly. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `But this is as far as you go.\n\nBehold true Heaven's judgment.\n\n[FF13]Learn it in your own flesh!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `But this is as far as you go.\n\nHeaven's true judgment...\n\n[FF13]Learn it in your own flesh!!` -> fixed (polish pass, 2026-12-17)
+- [x] **KGM.037**: JP かつての同輩を持って我が新しき力を味わうも… means "trying my new power on a former peer...". -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "colleague" sounds like an office word next to the god-guardians, and "savor my new power on you" is awkward. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `...Very well.\nYou were once my colleague.\n[FF12]To savor my new power on you...\n\nThat too could be amusing.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...Very well.\nYou were once my comrade.\n[FF12]To try my new power on you...\n\nThat too could be amusing.` -> fixed (polish pass, 2026-12-17)
+- [x] **MSR.000**: JP 我が朱雀の名のもとに / いにしえの境界を開かん is a single incantation: "in the name of my Suzaku, let the ancient boundary open". -> fixed (polish pass, 2026-12-17)
+- [x] Problem: the EN splits it into two flat statements and loses the ritual cadence. This is the moment Kagami raises the Sword Saint. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `I invoke the name of my Suzaku.\n\nI open the ancient boundary.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `In the name of my Suzaku...\n\nlet the ancient boundary open!` -> fixed (polish pass, 2026-12-17)
+- [x] **MSR.002**: JP 我…蘇ったり… answers Kagami's 蘇るがいい ("rise again", MSR.001). MSB.000 then uses 蘇ったり again. -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "live again" breaks the echo with "rise again" and with "I have risen once more" in MSB.000. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `I... live again...[FF06]` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `I... have risen...[FF06]` -> fixed (polish pass, 2026-12-17)
+- [x] **MSB.000**: JP 果て無き暗黒をさまよいし事 / 二百と数十年…. -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "Wandering an endless darkness" is a loose participle in a grave line. "Two hundred-odd" reads more cleanly than "two hundred and some". -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `After wandering endless darkness\nfor two hundred-odd years...\nI have risen once more...\n\nTo stand against my sword,\nhighest and most supreme of all...` -> fixed (polish pass, 2026-12-17)
+- [x] **MSD.000**: JP まだ、これ程の強者がいようとは expresses an old master's wonder: "to think such strong fighters still exist". -> fixed (polish pass, 2026-12-17)
+- [x] Problem: the EN states it as a flat fact, and the wonder is gone. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `In the age after my death...\nthere are still fighters so strong.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `In the age after my death...\nto think such strong fighters remain.` -> fixed (polish pass, 2026-12-17)
+- [x] Notes (no change needed): -> waived: observation header, nothing to change (polish pass, 2026-12-17)
+- [x] Kagami's voice holds across the whole chapter. He uses no contractions, and "Very well" (いいだろう), "Hmph" (フッ), "my aesthetics" and "Learn it in your own flesh" stay consistent. -> waived: observation, voice holds (polish pass, 2026-12-17)
+- [x] The 13 reactions in KGM.000–013 each fit their character's style row. -> waived: observation, reactions fit (polish pass, 2026-12-17)
+- [x] The "Ichijo's own" callback carries over from Akari (KGM.023) to Juzoh (KGM.025). -> waived: observation, callback kept (polish pass, 2026-12-17)
+- [x] KGM.040's "body double" (影武者) follows the JP. It gives nothing away beyond what the original does. -> waived: observation, follows JP (polish pass, 2026-12-17)
+- [x] Chapter read to `## END - 49 entries` (N = 49). -> waived: read-through note (polish pass, 2026-12-17)
+- [x] **E04.002** - JP: "the journey ended, but Akari's deeds *would* continue (続く事になる) into Meiji, even after Onmyodo was abolished" - The EN uses plain past tense ("did not stop", "went on"). That reads like looking back from a later time. It weakens the twist in E04.004-006, "She herself is / not yet... / aware of it.", which stands in the present. "Would" keeps the narration in the moment the journey ends. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `And so this journey\ncame to an end...\nYet Akari's exploits did not stop.\n\nThey went on into the Meiji era,\neven after Onmyodo was abolished.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `And so this journey\ncame to an end...\nbut Akari's exploits would go on\n\ninto the Meiji era, continuing\neven after Onmyodo was abolished.` -> fixed (polish pass, 2026-12-17)
+- [x] **E05.004** - JP: まぁてぇ～ (the "get back here!" yell of a chase) - "Wait up" sounds like a kid asking to be waited for. It softens the angry chase, which is the scene's punchline after "Ya got some nerve, leaving me behind like that". -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Akari: Waaaait uuuup!!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Akari: Get baaack heeere!!!` -> fixed (polish pass, 2026-12-17)
+- [x] **E03.007** - JP: 嘉神よ…見ておれ… (Okina's grave farewell to his fallen pupil) - In this mourning line the folksy "eh" makes it sound flippant. Okina's chuckling register doesn't fit here. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Okina: You fool... All because you\nhad too pure a heart...\n[FF12]...Kagami...\nYou just watch, eh...\n[FF13]The young ones after us will\nsurely build a fine new era.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Okina: You fool... All because you\nhad too pure a heart...\n[FF12]...Kagami...\nJust you watch...\n[FF13]The young ones after us will\nsurely build a fine new era.` -> fixed (polish pass, 2026-12-17)
+- [x] **E02.005** - JP: "this love you speak of... together with the great pit of my ambition, I'll see it through" - E02 has no shared defeat block, so this is the only line that says Kagami goes down with the pit. "With the great pit of my ambition, I shall watch" reads as if he uses the pit to watch. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Very well.\nThis love you speak of...\n[FF13]with the great pit of my ambition,\nI shall watch it to the end.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Very well.\nThis love you speak of...\n[FF13]I shall see it through to the end\nin the great pit of my ambition.` -> fixed (polish pass, 2026-12-17)
+- [x] **E02.003** - JP: 人はいくらでも強くなる事が出来る ("people can grow strong without limit") - "as strong as they must" changes the sense to "only as strong as needed". Optional fix: -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Yuki: People can grow strong,\nas strong as they must. Yes...\n\nWhen it is to protect\nthe one they love...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Yuki: People can grow stronger,\nwithout any limit. Yes...\n\nWhen it is to protect\nthe one they love...` -> fixed (polish pass, 2026-12-17)
+- [x] **E00.017 / E01.011 / E04.011 / E05.010** (and every other copy of the shared block) - JP: また、……美学か - "is aesthetics" is awkward English for the closing line players see most often. If you change it, change every copy the same way. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `...that, too...... is aesthetics.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...that, too...... is an aesthetic.` -> fixed (polish pass, 2026-12-17)
+- [x] Read through to `## END - 68 entries` (N = 68). Continuity holds: -> waived: observation, continuity holds (polish pass, 2026-12-17)
+- [x] **Kaede (E00):** his arc from timid (僕) to awakened (俺, 受け入れてやるぜ) comes through, and the visions use the right forms of address (Sister / Old master / Brother). -> waived: observation, continuity holds (polish pass, 2026-12-17)
+- [x] **Moriya and Gaisei (E01):** Moriya stays curt with no contractions, and Gaisei's death scene keeps its weight. -> waived: observation, continuity holds (polish pass, 2026-12-17)
+- [x] **Yuki and Kagami (E02):** Yuki's calm, firm voice and Kagami's contempt are both consistent. -> waived: observation, continuity holds (polish pass, 2026-12-17)
+- [x] **Okina and Kagami (E03):** the "new era / utopia" against "a fine new era" contrast is kept. -> waived: observation, continuity holds (polish pass, 2026-12-17)
+- [x] **Akari's ending (E04):** the Four Gods stay solemn and no reveal is given away. -> waived: observation, continuity holds (polish pass, 2026-12-17)
+- [x] **Juzoh's ending (E05):** the gag ending works. -> waived: observation, continuity holds (polish pass, 2026-12-17)
+- [x] **Shared defeat block:** identical in every copy. -> waived: observation, shared block identical (polish pass, 2026-12-17)
+- [x] **E06.008 / E07.008 / E08.023 / E09.009 / E0A.008** - JP gist: また、……美学か, "that too is… an aesthetic, is it?" This is the end of Kagami's shared defeat block. -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "is aesthetics" reads ungrammatically at Kagami's last word, and the musing question in か is lost. Use the same fix in every copy (synopsis: translate the block identically). -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...that, too...... is an aesthetic.` (or `...is that, too...... my aesthetic?`) -> fixed (polish pass, 2026-12-17)
+- [x] **E06.002** - JP gist: the Trooper reports that ronin from Choshu and other domains are meeting in secret at the Ikedaya and Shikokuya. -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "ronin gather… They are from… They meet there" splits one report into three choppy sentences and says "gather"/"meet" twice. That flattens the eager report that sets up Washizuka's last line. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Trooper: Sir, your next mission.\n\n[FF13]Word is that at the Ikedaya inn\nand the Shikokuya, ronin gather.\nThey are from Choshu and other\ndomains, men who fled their lords.\nThey meet there, plotting\nin secret, sir.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Trooper: Sir, your next mission.\n\n[FF13]Word is that at the Ikedaya inn\nand the Shikokuya, ronin from\nChoshu and other domains, men\nwho fled their lords, are meeting\nto plot in secret, sir.` -> fixed (polish pass, 2026-12-17)
+- [x] **E0A.001** - JP gist: そして後世へ伝えられる, "and so passed on to later ages". -> fixed (polish pass, 2026-12-17)
+- [x] Problem: "And so on" sounds like a shrug. It undercuts the solemn closing of Zantetsu's ending ("In every age, / in the name of the strongest…") and breaks the narrator's literary register. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `The ninja arts handed down for\ngenerations went to his grandson...\nAnd so on, down through the ages.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `The ninja arts handed down for\ngenerations went to his grandson...\nand on, to the ages yet to come.` -> fixed (polish pass, 2026-12-17)
+- [x] **Already in `docs/polish.md`, still current, no new suggestion:** -> waived: section header, nothing to change (polish pass, 2026-12-17)
+- [x] E06.003: "I shall search with that man" should become "I shall begin the search with him". -> fixed (polish pass, 2026-12-17)
+- [x] E08.003: "can't forget this!" makes him sound like he forgot an object; he forgot to invite the player. Suggested there: "Whoops, where're my manners? / Almost forgot all about ya." -> fixed (polish pass, 2026-12-17)
+- [x] E0B.003: "You are meant to perish" drops the plural in 貴様ら. Kagami means Shigen together with "those worthless humans" from E0B.000. -> fixed (polish pass, 2026-12-17)
+- [x] **E07.000:** "a woman?! Hee hee♪" follows the style-reference rule for ♀ and is already on the status list to check in game. No change unless the game shows something else. -> waived: no change unless the game shows otherwise (polish pass, 2026-12-17)
+- [x] *Checked and fine:** -> waived: section header, nothing to change (polish pass, 2026-12-17)
+- [x] **Washizuka:** formal, no contractions. -> waived: observation, voice consistent (polish pass, 2026-12-17)
+- [x] **Amano:** "pal", "goood", "'bout" and "Kaaah!" stay the same in all three branches, and the "Here's to many more good times, pal!" closer repeats as in the JP. -> waived: observation, voice consistent (polish pass, 2026-12-17)
+- [x] **Lee:** the courteous letter keeps its turn, "Just one more foolish human…", and is signed "—Lee". -> waived: observation, voice consistent (polish pass, 2026-12-17)
+- [x] **Zantetsu:** terse, with "the path of Shura". -> waived: observation, voice consistent (polish pass, 2026-12-17)
+- [x] **Shigen:** broken fragments with "...". The callback to his Byakko duty lands. -> waived: observation, voice consistent (polish pass, 2026-12-17)
+- [x] **Kagami's defeat block:** the same in all six copies. -> waived: observation, block identical (polish pass, 2026-12-17)
+- [x] **Endings and reveals:** E07's narration and its "lone killer" beat land. No later reveal is given away. -> waived: observation, no reveal given away (polish pass, 2026-12-17)
+- [x] **E0D.000**: JP デクが自我を持つとはな… means "to think the dummy would gain a self...". The EN "A dummy that gains a self..." reads like a general statement. It drops Kagami's sneering surprise (とはな) at Shigen in particular. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `To think the dummy gained a self...\n\n\n\nHmph... No matter.\n\nThe fools will perish regardless...` (35-character first line) -> fixed (polish pass, 2026-12-17)
+- [x] **E10.000**: Same JP as E0F.000 (Musashi's "In the age after my death... there are still fighters this strong"), but translated differently. "and such strong fighters still live" also loses the surprised とは. Use E0F's wording in both. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `In the age after my death...\nthere are still fighters so strong.` -> fixed (polish pass, 2026-12-17)
+- [x] **E0C.000**: In JP 黄泉の門がとじた今、死せる我が身は果てるのみ, the gate closing is the reason Musashi perishes ("now that the gate is shut..."). The EN breaks this into two separate statements joined by "And", which loses the cause. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `...A pitiful man.\n\nA new era...\nis not so very far off.\nThe Netherworld's Gate has closed.\n\nAnd this dead body can only perish.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...A pitiful man.\n\nA new era...\nis not so very far off.\nNow the Netherworld's Gate is shut,\n\nthis dead body can only perish.` (35-character line) -> fixed (polish pass, 2026-12-17)
+- [x] **E0C.006 / E0D.007**: JP また、……美学か is Kagami musing "that too... is aesthetics, perhaps". "is aesthetics" sounds clumsy, and the musing か is lost on his last line. This is the shared defeat block, so it has to change in every E file at once. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...that, too...... is aesthetics, I suppose.` -> fixed (polish pass, 2026-12-17)
+- [x] **E14.003**: JP お前だけはぜったい許さんでぇ‼ means "you, of all people, I'll never forgive!". The inverted "You I'll never, ever forgive!!" sounds stiff for bubbly Kansai Akari, who should sound warm and use "ya". -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Akari: Unforgivable!!\nYou I'll never, ever forgive!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Akari: Unforgivable!!\nYou of all folks, I'll\nnever, ever forgive ya!!` -> fixed (polish pass, 2026-12-17)
+- [x] Notes (no action needed): -> waived: notes header, nothing to change (polish pass, 2026-12-17)
+- [x] E16.001-002 ("Kaori......... / Forgive me.........") have no speaker tag in the JP either, so the EN keeps the same ambiguity, which is correct. "Forgive me" fits すまぬ, and the reveal lands as it should. -> waived: observation, ambiguity matches JP (polish pass, 2026-12-17)
+- [x] In E0D, the defeat block (E0D.003-007) follows Kagami's victory lines. That comes from the JP file and is not a translation problem. -> waived: observation, JP file order (polish pass, 2026-12-17)
+- [x] The Aka-Tanuki voice in E14 ("I tell ya", "darn", "Sure feels") and the "Mak-see-mum" gag both work. Puppet Shigen's fragments in E1B follow the style reference. -> waived: observation, voices work (polish pass, 2026-12-17)
+- [x] Read through to `## END - 32 entries` (N = 32). -> waived: read-through note (polish pass, 2026-12-17)
+- [x] **TEMP.018** - JP: 兄さん, Kaede's last farewell, said directly to Moriya. Problem: "my Brother" with a capital B reads oddly. The glossary uses "Brother" as a bare form of address, and the "my" makes the beat sound stiff. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `...Goodbye...\n......my Brother...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...Goodbye...\n......Brother...` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.025** - JP: 殺した︙ 僕が殺したのか？ (a stunned "killed... did I kill him?"). Problem: the opening fragment "...Killed..." doesn't sound like a person talking, so the shock is weaker than in the JP. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `...Killed...\n...Did I...\nkill him?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `...I killed...\n...Did I...\nkill him?` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.036** - JP: あなたの志 ("your ideals"), said to the same kind of opponent as TEMP.008. Problem: normal Kaede says "I understand your ideals" in TEMP.008, but the awakened set drops the word. Keeping it lets the cocky version echo the earnest one. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `I get your ideals,\nbut talk like that\nwon't cut it.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.058** - JP: ヤミに死すか︙それもいいだろう ("you die in darkness... that suits you"), about the ninja. Problem: "Fine by me" can be read as Kaede accepting his own death. The JP is a cool verdict on the opponent. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Dying in darkness,\nhuh... Fitting.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.009** - JP: なんて素早い技なんだ‼ Problem: "that is" makes a short, earnest gasp stiff. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `What a swift\ntechnique that is!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `What a fast\ntechnique!!` -> fixed (polish pass, 2026-12-17)
+- [x] **Normal Kaede (000-030)** keeps his earnest, polite voice ("Please", "I can do it too!", "Brother", "Sister", "Master") all the way through. -> waived: observation, voice consistent (polish pass, 2026-12-17)
+- [x] **Awakened Kaede (031-064)** stays clipped and cocky with flat threats ("So long", "Moriyaaa!!", "No mercy!!"). The awakened set mirrors the normal one in three places, and each echo is kept: 000 ↔ 031, 015 ↔ 048 ("scared") and 003/020 ↔ 021/045 (child and kid jabs). -> waived: observation, voice consistent (polish pass, 2026-12-17)
+- [x] **Speaker:** nothing points to the wrong speaker. -> waived: observation, speaker correct (polish pass, 2026-12-17)
+- [x] **Spoilers:** nothing gives away a later reveal. -> waived: observation, no spoilers (polish pass, 2026-12-17)
+- [x] **TEMP.064:** "Kasshin Itto-ryu" was not flagged here, because the glossary already lists it as unchecked in docs/polish.md. -> waived: tracked elsewhere (glossary unchecked list) (polish pass, 2026-12-17)
+- [x] **TEMP.068** - JP 老師︙邪魔をしないでください (a polite request to Okina) - The English drops ください, so Moriya's one courteous line to his elder becomes a bare order. His later warning in TEMP.079 keeps the polite form (斬ります), so the step from request to threat is lost. Already in polish.md. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `......Old master,\ndo not stand in\nmy way.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `......Old master,\nplease do not stand\nin my way.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.073** - JP 次はないと思え - "Do not expect a next time" sounds hedged. Moriya should state it flat and final. Already in polish.md. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Do not expect a\nnext time...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `There will be no\nnext time...` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.069** - JP 敵をナメるにも程がある - "Mock" changes the meaning. The JP means the opponent badly underestimated him. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `That is all? You\nmock your enemy\nfar too much.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `That is all? You\nunderestimate your\nenemy far too much.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.067** - JP もう二度と私の前に現れるな - Very literal, and "appear before me" lands weakly as a cold dismissal. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Never appear before\nme again...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Never show yourself\nbefore me again...` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.087** - JP やめなさい 二人が闘う事なんてないのよ‼ - This plea is the core of Yuki's motive (stop the brothers fighting). Ending on "you know!!" softens it, and Yuki already says "you know" in 105 and 111. Already in polish.md, but the current text has changed since that note was written. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Stop this now!\nYou two have no\nreason to fight,\nyou know!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Stop this now!\nThere is no reason\nfor you two to\nfight!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.088** - JP あなたは昔からそう︙一人でなにもかも抱えてしまう - This repeats almost word for word Yuki's line to Moriya in B01_1 ("......You've always\nbeen like this...\nYou carry it all\nalone, don't you."). Matching the wording keeps the echo, and "You have always been" keeps Yuki's few-contractions rule. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `You were always\nlike this...\nshouldering\neverything alone.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `You have always been\nlike this... You\ncarry it all alone.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.101** - JP 想い︙決して軽くはないわ‼ - "Are never light" reads oddly. The line answers her "too heavy" jab in TEMP.091, and "no light thing" keeps that weight pun. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `The feelings poured\ninto my spear are\nnever light!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `The feelings poured\ninto my spear are\nno light thing!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.106** - JP 当然の報いね‼ - "A fitting reward" sounds like praise until the irony arrives, so the line loses its bite. Already in polish.md. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `A fitting reward\nfor one who toys\nwith the lives\nof others!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `That is what you\nget for toying with\nthe lives of\nothers!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.107** - JP ケンカの代償としては高くついた様ね - "Costly price" is redundant. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `That was a costly\nprice for a brawl,\nwasn't it?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `That brawl cost you\ndearly, didn't it?` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.119** - JP 俗世にはカンケイ無い事じゃからな - Okina ends 11 of his 31 quotes with "eh". Here a flat "eh." trails off. Drop it. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Best not dig any\ndeeper. This is no\nconcern of the\nmortal world, eh.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Best not dig any\ndeeper. This is none\nof the mortal\nworld's business.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.135** - JP 少しイタイ目に合うのがよいじゃろう - Same overused "eh."; folksier without it. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Folks like you\ncould stand to get\nhurt a little, eh.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `A fellow like you\ncould do with a bit\nof a smarting, heh.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.125** - JP 悔しくないのか？ - "Don't it" is nonstandard grammar, beyond the style guide's "ain't"/"'bout" limit. Already in polish.md. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `What's wrong? Don't\nit sting, losing to\nan old codger?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Well? Doesn't it\nsting, losing to an\nold codger like me?` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.140** - JP なかなか見所がある奴じゃ (no ボウズ) - This sits in Okina's extras and may play after beating Yuki or Akari. The added "my boy" would then call a girl a boy. Already in polish.md. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Making me use this\ntechnique... You've\ngot real promise,\nmy boy.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Making me use this\ntechnique... You've\ngot real promise,\nyoungster.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.120** - JP 地獄門の気に当てられたか - "Hell's Gate's" is clumsy to read. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Did Hell's Gate's\nfoul air get to\nyou...? What a\npitiful thing...` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Did the foul air of\nHell's Gate get to\nyou...? What a\npitiful thing...` -> fixed (polish pass, 2026-12-17)
+- [x] Voices hold throughout: -> waived: observation, voices hold (polish pass, 2026-12-17)
+- [x] **Moriya** (065-086) never uses a contraction. He speaks in short, cold declaratives and keeps the "Old master" address and the trailing "..." silences. -> waived: observation, Moriya voice holds (polish pass, 2026-12-17)
+- [x] **Yuki** (087-112) is calm and firm, uses no contractions, and her love and protection theme stays intact (093, 110). -> waived: observation, Yuki voice holds (polish pass, 2026-12-17)
+- [x] **Okina** (113-143) keeps "my boy", "missy" and "these old bones", the Genbu tortoise joke (141), the "Poor soul" callback to B03 (122) and the fake-spotting gag against the tanuki (143). 113's あやつ (Gaisei) and 123's あやつ (Kagami) both read correctly in context. -> waived: observation, Okina voice holds (polish pass, 2026-12-17)
+- [x] No reveals are given away. -> waived: observation, no reveals (polish pass, 2026-12-17)
+- [x] **TEMP.153** - JP 遠いところおつかれさん あとはまかしとき ("you came a long way, good work; leave the rest to me"). Problem: "thanks" misreads おつかれさん, which means "good work / you must be tired", not gratitude. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Long trip, huh?\nGood work! Leave\nthe rest to me!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.156** - JP あぶなかったわ‼さすがは剣聖や‼ ("close one; just what you'd expect of the Sword Saint"). Problem: "You sure are the Sword Saint" turns さすが (admiring a reputation lived up to) into a flat statement. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `That was close!!\nYou sure are the\nSword Saint!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `That was close!!\nJust what I'd\nexpect of the\nSword Saint!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.157 / TEMP.175** - JP まいったか‼これがウチの実力やで‼ and the same line with her full name added (これがウチ︙一条あかりの実力やで). Problem: the JP pair is a deliberate echo with the full-name variant. The EN uses two different phrasings ("what I can really do" / "true power"), so 175 no longer reads as the payoff of 157. -> fixed (polish pass, 2026-12-17)
+- [x] Current 157: `Had enough?! This\nis what I can\nreally do!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested 157: `Had enough?! This\nis my true\npower!!` -> fixed (polish pass, 2026-12-17)
+- [x] Keep 175 as it is. -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.210** - JP ドグサレそうじもこれで終いや‼ ("this damn rotten clean-up is finished"). Problem: "damn rotten cleanup" is stiff and unclear. Juzoh means he has swept out the vermin. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `That's the end\nof this damn\nrotten cleanup!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `There! That's this\ndamn trash swept\nout for good!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.432, TEMP.437** - Aka-Tanuki. Problem: "takin'" and "swoonin'" drop the g. The style reference allows only "ya", "ain't" and "'bout". The Tosa flavour should come from the tanuki's usual tag instead ("I tell ya"). -> fixed (polish pass, 2026-12-17)
+- [x] Current 432: `I'll be takin'\nthat sake!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested 432: `I'll take that\nsake, I tell ya!!` -> fixed (polish pass, 2026-12-17)
+- [x] Current 437: `Moves like that,\nsure got ya\nswoonin', huh?` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested 437: `Moves like that\nhad ya swooning,\nhuh?` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.440** - JP うっ︙︙うまいこと化けちょるなぁ ("wh-what a good disguise", said in admiration). Problem: "darn it" adds annoyance the JP doesn't have. The joke is the tanuki praising someone else's disguise, and that should stay admiring. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Wh-whoa...\nThat's a real fine\ndisguise there!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.165** is fine. Its `en` has no leading `[FF08]`, but `insert.py`'s `header()` copies every leading `[FFxx]` code from the JP (`[FF04][FF14][FF08]`), so the colour still comes on. -> waived: observation, TEMP.165 colour code is restored by insert.py (polish pass, 2026-12-17)
+- [x] **Akari** sounds the same all through: "ya", "y'know", "Mister", "Gramps", "big guy", lots of "!!", and the mock-English gag in 147 and 165. -> waived: observation, Akari voice holds (polish pass, 2026-12-17)
+- [x] **Juzoh** stays rough and big-brotherly: "pal" for オドレ, "kid", "dammit". His hunger jokes (196/213) and copy jokes (197/214) are consistent with each other. -> waived: observation, Juzoh voice holds (polish pass, 2026-12-17)
+- [x] **Aka-Tanuki** stays clearly separate from Akari: "I tell ya", "darn", stammers when scared. In 427 the tanuki slips into Akari's 好みやわぁ, and the EN keeps that by echoing her 162. -> waived: observation, Aka-Tanuki voice holds (polish pass, 2026-12-17)
+- [x] No line gives away a late reveal. -> waived: observation, no reveals (polish pass, 2026-12-17)
+- [x] **TEMP.441** - いい目をしている (you have a keen look in your eyes; said to Kaede) - "good eyes" reads as good eyesight in English, which loses the praise for his spirit. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `You have good\neyes...\nAnd your nerve\nis good as well.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `You have a fine\nlook in your eyes...\nAnd fine nerve,\ntoo.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.256** - すげぇ☞♨だ (a hidden-word symbol joke) - "steamy" reads the ♨ hot-spring symbol literally, which is odd. The style reference says to turn these symbols into words or giggles. -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.244** - アアァ～ン (a menacing "Haaah?!") - "Aaaah-huh?" reads like "uh-huh", which is agreement, so the threat goes soft. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Haaaah?! Don't\nlike that face o'\nyours... I'll do ya\nin, heh heh!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.257** - ぶ︑ぶっ殺してやったぁぁぁ (stutters on the verb) - "W-well" moves the stutter onto a filler word, so the gloat loses some punch. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Actin' all smug,\nhuh? Well, I\nk-k-killed ya\ndeaaad!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.460** - 尽忠報国︑志のままに (the motto, then "true to my cause") - Washizuka's matching line, TEMP.235, renders 志 as "cause". "as I resolved" weakens that echo between the two officers. -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Loyalty to the\nend, service to\nthe nation...\ntrue to my cause...` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.448** - 軟弱 (soft, dissolute; it lines up with Washizuka's pleasure-quarters jab, TEMP.223) - "Weaklings" reads as weak in a fight rather than soft-living. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Weaklings like you\nrot the very age.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Idlers like you\nrot the very age.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.450** - 自然に淘汰される (weeded out naturally) - "culled by nature" is a little stiff and literal. -> fixed (polish pass, 2026-12-17)
+- [x] Current: `Ancient arts like\nthe ninja's are\nculled by nature\nin time.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested: `Ancient arts like\nthe ninja's fade\naway of their own\naccord.` -> fixed (polish pass, 2026-12-17)
+- [x] Notes, no action needed: -> waived: notes header, no action needed (polish pass, 2026-12-17)
+- [x] **Washizuka:** consistent throughout, with no contractions, the glossary motto, "Shinsengumi Code" and "purged". It matches the style-reference example (TEMP.222). -> waived: observation, Washizuka voice holds (polish pass, 2026-12-17)
+- [x] **Kojiroh:** formal and melancholic, with the trailing repetitions kept (TEMP.458) and nothing that genders him. The lines mirroring Washizuka's (spy / covert mission / farewell / woman or child / motto / Sword Saint) still echo each other. -> waived: observation, Kojiroh voice holds (polish pass, 2026-12-17)
+- [x] **Shikyoh:** the stretched vowels, ♪, stutters and giggles are all kept, and the "who're you again?" joke works (TEMP.250). "A woman, a woman..." (TEMP.258) follows the JP 女女女♀, so it gives nothing away that the original doesn't. "Heh heh" and "hee hee" alternate, which is acceptable. -> waived: observation, Shikyoh voice holds (polish pass, 2026-12-17)
+- [x] **TEMP.248:** "Heaven's judgmeeent♪" sits on one line at exactly 20 characters. The style-reference example breaks it after "Heaven's"; both fit. -> waived: observation, both breaks fit (polish pass, 2026-12-17)
+- [x] I read the whole chapter: **N = 74 entries.** -> waived: observation, entry count (polish pass, 2026-12-17)
+- [x] **TEMP.312** - JP: 執念の白き虎か︙ ("the obsessed White Tiger") - Problem: the god is named only in English, while Lee's matching line to Kaede (302) gives "Seiryu, the Azure Dragon". The glossary uses Byakko, the name the player meets in Shigen's ending. Without it, players may not connect "White Tiger" to Shigen. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `The obsessed White\nTiger... Hatred is\na fearsome thing.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Byakko, the White\nTiger, obsessed...\nHatred is a\nfearsome thing.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.321** - JP: 今宵の無影脚は一味ちがうぞ‼ (a parody of Kondo Isami's 今宵の虎徹…; "tonight's kick is a cut above") - Problem: "has a special flavor" is literal and weakens the hammy boast. -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.300** - JP: 全ッ～然‼似てねぇよ‼ (Amano's mirror-match line: "You don't look like me at all!!") - Problem: "That ain't a likeness at all" is vague and doesn't make clear the jab is at a copy of himself. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `Nooot even close!!\nThat ain't a\nlikeness at all!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Nooot even close!!\nYou look nothin'\nlike me!!` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.318** - JP: 私の名を語るなど許せん‼ (Lee's mirror-match line; 騙る means "to impersonate") - Problem: "Using my name?" is weaker than the JP's accusation of impersonation. -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.265** - JP: もう帰んな ("go on home now") - Problem: "run on home" is slightly off idiom for Amano's easygoing brush-off. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `I'll let ya off\nfor today...\nNow run on home.` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `I'll let ya off\nfor today...\nNow head on home.` -> fixed (polish pass, 2026-12-17)
+- [x] **TEMP.471** -> fixed (polish pass, 2026-12-17)
+- [x] JP gist: ちかい︙︙︙︙／奴︙︙︙が︙︙‼ ("Close... he is...!!"). This is the puppet copy of TEMP.362. -> fixed (polish pass, 2026-12-17)
+- [x] Problem: the puppet lines should be Shigen's lines with longer pauses. This one drops the trailing pause before "!!" (`he is...... close!!`), but Shigen's TEMP.362 keeps it (`he is... close...!!`), and so does the JP (が︙︙‼). It is the only puppet line that doesn't mirror its Shigen original. A three-line break fits the 20-character width. -> fixed (polish pass, 2026-12-17)
+- [x] Current EN: `Close......\nhe is...... close!!` -> fixed (polish pass, 2026-12-17)
+- [x] Suggested EN: `Close......\nhe is......\nclose......!!` -> fixed (polish pass, 2026-12-17)

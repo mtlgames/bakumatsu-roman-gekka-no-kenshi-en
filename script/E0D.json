@@ -11,7 +11,7 @@
    "id": "E0D.000",
    "ptr": "0x54CF0",
    "jp": "[FF03][FF12]　　　　デクが自我を持つとはな…\n\n\n\n　　　　　　　　　フッ…まあいい\n\n　　愚者が滅ぶ事に変わりはない…",
-   "en": "A dummy that gains a self...\n\n\n\nHmph... No matter.\n\nThe fools will perish regardless...",
+   "en": "So, a dummy has gained a self...\n\n\n\nHmph... No matter.\n\nThe fools will perish regardless...",
    "status": "done",
    "notes": ""
   },
@@ -67,7 +67,7 @@
    "id": "E0D.007",
    "ptr": "0x54F20",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "...that, too...... is aesthetics.",
+   "en": "...that, too... is aesthetics, then.",
    "status": "done",
    "notes": ""
   }

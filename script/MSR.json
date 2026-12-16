@@ -11,7 +11,7 @@
    "id": "MSR.000",
    "ptr": "0x2E50C",
    "jp": "[FF03][FF12]　　　　　我が[8401]朱雀[8401]の名のもとに\n\n　　　　　いにしえの境界を開かん",
-   "en": "I invoke the name of my Suzaku.\n\nI open the ancient boundary.",
+   "en": "In the name of my Suzaku...\n\nlet the ancient boundary open!",
    "status": "done",
    "notes": ""
   },
@@ -27,7 +27,7 @@
    "id": "MSR.002",
    "ptr": "0x2E5D0",
    "jp": "[FF03][FF12][FF07]　　　　　　　　　我…蘇ったり…[FF06]",
-   "en": "I... live again...[FF06]",
+   "en": "I... have risen...[FF06]",
    "status": "done",
    "notes": ""
   }

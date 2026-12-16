@@ -43,7 +43,7 @@
    "id": "E05.004",
    "ptr": "0x555F0",
    "jp": "[FF03][FF12]　　　　あかり[8401]まぁてぇ[8402][8403][8403][8403][8403][8403][8403][8403][8403][8404]",
-   "en": "Akari: Waaaait uuuup!!!",
+   "en": "Akari: Get baaack heeere!!!",
    "status": "done",
    "notes": ""
   },
@@ -91,7 +91,7 @@
    "id": "E05.010",
    "ptr": "0x557C2",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "...that, too...... is aesthetics.",
+   "en": "...that, too... is aesthetics, then.",
    "status": "done",
    "notes": ""
   }

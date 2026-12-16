@@ -27,7 +27,7 @@
    "id": "E06.002",
    "ptr": "0x50A7C",
    "jp": "[FF03][FF12]　　　　　　　隊士[8401]次の任務です\n\n[FF13]　　　　　　　何でも、旅籠池田屋\n　　　　　　　および四国屋に\n　　　　　　　　長州藩や諸国の\n　　　　　　　　脱藩浪士が集まり\n　　　　　　　密議をこらしている\n　　　　　　　との事です",
-   "en": "Trooper: Sir, your next mission.\n\n[FF13]Word is that at the Ikedaya inn\nand the Shikokuya, ronin gather.\nThey are from Choshu and other\ndomains, men who fled their lords.\nThey meet there, plotting\nin secret, sir.",
+   "en": "Trooper: Sir, your next mission.\n\n[FF13]Word is that at the Ikedaya inn\nand the Shikokuya, ronin from\nChoshu and other domains, men\nwho fled their lords, are meeting\nto plot in secret, sir.",
    "status": "done",
    "notes": ""
   },
@@ -35,7 +35,7 @@
    "id": "E06.003",
    "ptr": "0x50B64",
    "jp": "[FF03][FF12]　　　　　　　　　　鷲塚[8401]解った　\n\n　　　　　あの人と探索を開始する\n\n\n\n　　　　　　イヤな予感がするな…\n\n[FF13]　　　　しかし何があろうとも\n　　　　御上をつぶさせはせんぞ‼",
-   "en": "Washizuka: Understood.\n\nI shall search with that man.\n\n\n\nI have a bad feeling about this...\n\n[FF13]Yet whatever may come,\nI will not let the shogunate fall!!",
+   "en": "Washizuka: Understood.\n\nI shall begin the search with him.\n\n\n\nI have a bad feeling about this...\n\n[FF13]Yet whatever may come,\nI will not let the shogunate fall!!",
    "status": "done",
    "notes": ""
   },
@@ -75,7 +75,7 @@
    "id": "E06.008",
    "ptr": "0x50D8E",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "...that, too...... is aesthetics.",
+   "en": "...that, too... is aesthetics, then.",
    "status": "done",
    "notes": ""
   }

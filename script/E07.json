@@ -35,7 +35,7 @@
    "id": "E07.003",
    "ptr": "0x656AC",
    "jp": "[FF03][FF12]　　[8401][8402][8402][8402][8402][8402][8402][8403]そして、その生活の中\n\n　　　世界を救った一人の人斬りを\n\n　　　　　　　　　知る者など……\n\n　　　　　　　　いなかっただろう",
-   "en": "And as their lives went on...\n\nA lone killer had saved the world.\n\nYet who would know of him......?\n\nNo one, most likely.",
+   "en": "And as their lives went on...\n\nA lone killer had saved the world.\n\nYet who would know of him......?\n\nSurely no one.",
    "status": "done",
    "notes": ""
   },
@@ -75,7 +75,7 @@
    "id": "E07.008",
    "ptr": "0x658B8",
    "jp": "[FF03][FF12]　　　　　　　　また、……美学か",
-   "en": "...that, too...... is aesthetics.",
+   "en": "...that, too... is aesthetics, then.",
    "status": "done",
    "notes": ""
   }

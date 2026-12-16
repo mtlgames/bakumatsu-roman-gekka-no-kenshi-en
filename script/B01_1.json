@@ -51,7 +51,7 @@
    "id": "B01_1.005",
    "ptr": "0x13E36",
    "jp": "[FF0D][FF11]何故\n何も話してくれないの",
-   "en": "Why?\nWhy tell me nothing?",
+   "en": "Why? Why won't you\ntell me anything?",
    "status": "done",
    "notes": ""
   },
@@ -67,7 +67,7 @@
    "id": "B01_1.007",
    "ptr": "0x13E66",
    "jp": "[FF0D][FF11]……\nあなたは昔からそう…\n何もかも一人で\n抱えこんでしまうのね",
-   "en": "......You've always\nbeen like this...\nYou carry it all\nalone, don't you.",
+   "en": "...You have always\nbeen like this...\nYou carry it all\nalone, don't you.",
    "status": "done",
    "notes": ""
   },
