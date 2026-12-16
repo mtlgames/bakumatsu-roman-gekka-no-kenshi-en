@@ -6,7 +6,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`        -> build/gekka_en.bin + .cue (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/gekka_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title screen; on the original: `rom/Bakumatsu Roman - Gekka no Kenshi (Japan).cue`)
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/gekka_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/gekka_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames <budget> --sheet` (scenes and frame budgets: `tools/debug/scenes.tsv`, from `tools/debug/gen_scenes.py`; `<scene>_v<N>` = string viewer on string N; never ask the user to play to a scene)
+- States:   `python -X utf8 tools/debug_check.py [--rom build/gekka_en.cue]` (phase-2 check: every scene from a cold boot -> `work/states/<scene>.sstate/.png`, plus edited saves; ~15 min). Save editor: `tools/debug/save.py` (layout `tools/debug/save_layout.md`). RAM facts: `docs/re/state.md`.
 - Release:  `python -X utf8 tools/release.py --version X.Y` (xdelta patch against Track 1 .bin + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
@@ -21,6 +22,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
 - Cold boot runs a memory-card check, "no save data" and the intro movie: the title takes Start from about frame 2400. Japanese games confirm with circle (`--mash-key circle`).
 - Don't pipe `emu.py` through tail/head: redirect to a file and read the exit code.
+- Don't edit `tools/debug/warp.lua` while a regen or tour runs: every scene re-reads it (a mid-run edit failed one).
+- PS1 exec/read hooks need `--debugger` (~7 fps here): debug tooling uses RAM pokes only.
 
 ## Status
 `docs/status.md`: done, next, open bugs. `docs/status.json`: each phase's check and whether it passed (rules inside); flip `passes` only after its check exits 0. Update both at the end of every session.

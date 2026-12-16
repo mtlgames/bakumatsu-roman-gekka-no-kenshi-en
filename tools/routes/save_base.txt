@@ -1,0 +1,31 @@
+# Write a game-made save with default settings: title > Options > Memory Card > Save > Yes (Left, Circle).
+# emu.py CUE --out work/qa/save_base --route tools/routes/save_base.txt ; cp work/qa/save_base/memcard1.mcd work/saves/base.mcd
+2400 -
+6 start
+580 -
+6 start
+300 -
+6 down
+20 -
+6 down
+20 -
+6 down
+20 -
+6 down
+20 -
+6 circle
+300 -
+6 down
+20 -
+6 down
+20 -
+6 down
+20 -
+6 circle
+300 -
+6 circle
+400 -
+6 left
+20 -
+6 circle
+1200 -
