@@ -1,0 +1,328 @@
+png	op	rect	clear	text	font	size	fill	stroke	align	xscale	note
+GAL_002_g01_01_000000	text	0,224,160,16	0	Copy It Exactly	sans-b		3	-	lm		title strip: 正確にコピーしましょう
+GAL_002_g01_01_000000	text	181,14,45,84	14	Time to\nbecome\nLee!!	comic-b		15	-	cm		烈火はんに変身や〜‼ (Akari, narration; 烈火 = Lee)
+GAL_002_g01_01_0078C0	text	0,224,96,16	0	Ryuzo Hattori-san	sans-b		4	-	lm		author strip: 服部隆蔵さん (隆 uncertain)
+GAL_002_g01_01_0078C0	text	92,44,26,50	14	Well?	comic-b		15	-	cm		どや?
+GAL_002_g01_01_0078C0	text	13,12,42,48	14	Whoa!!\nSpitting\nimage!	comic-b		15	-	cm		おおっ‼そっくりだ
+GAL_002_g01_01_00F100	text	77,30,36,68	14	Except\nthe\nhair.	comic-b		2	-	cm		髪以外。
+GAL_002_g01_01_013C40	text	174,13,52,63	14	It's a\nqueue!!\nI'm not\nbald!!	comic-b		15	-	cm		弁髪だっつーの‼ハゲじゃないっつーの‼
+GAL_002_g01_01_013C40	text	13,56,43,90	14	He says,\nbut he's\nclearly\nbothered\nby it —!!	comic-b		15	-	cm		とか言って気にしてるやんけ ——‼
+GAL_003_g01_02_000000	text	0,224,160,16	0	A Little Slip-Up	sans-b		3	-	lm		title strip: ちょっと不覚
+GAL_003_g01_02_000000	text	184,13,42,86	14	"Final\nWolf\nFang"!!	comic-b		15	-	cm		「最終・狼牙」‼
+GAL_003_g01_02_0078C0	text	0,224,96,16	0	Ryuzo Hattori-san	sans-b		4	-	lm		author strip: 服部隆蔵さん
+GAL_003_g01_02_0078C0	clear	199,78,27,70	14		comic-b		15	-	cm		キマった… (clear the JP column)
+GAL_003_g01_02_0078C0	text	195,78,31,70	-	Nailed\nit...	comic-b		15	-	cm		キマった…
+GAL_003_g01_02_013C40	text	138,17,22,45	2	Oh,\nno~	comic-b		15	-	cm		やだ〜
+GAL_003_g01_02_013C40	text	184,12,42,50	2	Wrong\nkanji!\nWrong\nkanji!!	comic-b		15	-	cm		字が違ってる違ってる
+GAL_004_g01_03_000000	text	0,224,160,16	0	Next Time	sans-b		3	-	lm		title strip: 次回予告
+GAL_004_g01_03_0078C0	text	0,224,96,16	0	Atsushi Yamato-san	sans-b		1	-	lm		author strip: 大和敦司さん
+GAL_004_g01_03_0078C0	clear	26,11,17,81	1		comic-b		15	-	cm		ちょっとまて。 (clear)
+GAL_004_g01_03_0078C0	clear	46,16,12,50	1		comic-b		15	-	cm		……。 (clear)
+GAL_004_g01_03_0078C0	text	12,11,47,81	-	......\nHold on\na second.	comic-b		15	-	cm		……。ちょっとまて。
+GAL_004_g01_03_00F100	clear	22,11,70,67	1		comic-b		15	-	cm		月に咲く華はいいとして散りゆく花って何だ？ (clear)
+GAL_004_g01_03_00F100	text	14,11,82,67	-	"Moon Blossoms"\nis fine, but\nwhat are\n"Falling\nFlowers"?	comic-b		15	-	cm		月に咲く華はいいとして散りゆく花って何だ？
+GAL_004_g01_03_013C40	clear	192,12,34,61	1		comic-b		15	-	cm		ロゴマークは雪よん (clear)
+GAL_004_g01_03_013C40	text	188,12,38,61	-	The logo\nmark is\n"Yuki"~!	comic-b		15	-	cm		ロゴマークは“雪”よん♡
+GAL_004_g01_03_013C40	clear	24,97,196,49	1		comic-b		15	-	cm		teaser box (clear)
+GAL_004_g01_03_013C40	text	14,96,213,52	-	Bakumatsu Roman Act 2: The Last Blade\n~ Moon Blossoms, Falling Flowers ~\nStay tuned!!	comic-b		15	-	cm		幕末浪漫 第二幕 月華の剣士／〜月に咲く華 散りゆく花〜／乞う御期待!!
+GAL_005_g01_04_000000	text	0,224,160,16	0	Nicknames	sans-b		3	-	lm		title strip: あだ名
+GAL_005_g01_04_000000	text	12,19,31,44	1	.....	comic-b	14	15	-	cm		・・・。
+GAL_005_g01_04_000000	text	180,13,48,78	1	Oh,\ngood\nmorning!\nAwakening\nso early?	comic-b		15	-	cm		あら、おはよう朝から覚醒？
+GAL_005_g01_04_0078C0	text	0,224,96,16	0	Atsushi Yamato-san	sans-b		1	-	lm		author strip: 大和敦司さん
+GAL_005_g01_04_0078C0	text	21,15,44,18	1	Pickles~	comic-b		13	-	cm		しばづけー (柴漬け)
+GAL_005_g01_04_0078C0	text	172,14,50,17	1	Takuan~	comic-b		13	-	cm		たくあーん (沢庵)
+GAL_005_g01_04_0078C0	text	20,56,46,92	1	Kyaa!!\nHe's half\nasleep...\nDon't try\nto eat me!	comic-b		13	-	cm		キャーッ‼寝ぼけてるー。食べようとするな。
+GAL_005_g01_04_00F100	text	186,12,40,75	1	Hey!!\nWake\nup.	comic-b		15	-	cm		えーい‼目え覚ませ。
+GAL_005_g01_04_013C40	text	14,12,63,99	1	So Kaede is\n"Eggplant" and\nawakening is\n"Pickle Jar"?\nThey've both\ngot nicknames.	comic-b		15	-	cm		楓が“なすび”で覚醒が“つぼづけ”か？各々、あだ名がついているんだな。
+GAL_005_g01_04_013C40	text	175,12,52,97	1	In my\ndream,\n"Pickle Jar"\nyelled\n"Eggplant!"\nand tried\nto chomp\nmy head!	comic-b		15	-	cm		夢の中で“つぼづけ”が“なすびー”って僕の頭かじりつこうとした—
+GAL_006_g01_05_000000	text	0,224,160,16	0	Listen to Me!	sans-b		3	-	lm		title strip: 僕の話を聞いてくれッ
+GAL_006_g01_05_000000	text	172,16,54,70	1	Excuse\nme, have\nyou seen\nmy brother?	comic-b		15	-	cm		すいません僕の兄さんしりませんか？ (Kaede; handwritten aside above left untouched)
+GAL_006_g01_05_0078C0	text	0,224,96,16	0	Shino Mizukami-san	sans-b		1	-	lm		author strip: 水神紫乃さん
+GAL_006_g01_05_0078C0	text	12,13,26,134	1	Waaa\naaaa\naah!!	comic-b		15	-	cm		うわあぁぁぁぁッ‼
+GAL_006_g01_05_00F100	text	185,16,42,128	1	That\nhurts,\ndammit!\nUrah!!\n—!!	comic-b		15	-	cm		──って‼痛てーじゃねえか！ウラ‼ (column order uncertain)
+GAL_006_g01_05_013C40	text	188,14,39,96	1	It's\nbecause\nyou won't\nlisten to\npeople!!	comic-b		15	-	cm		人の話を聞こうとしないからだ‼
+GAL_006_g01_05_013C40	clear	35,31,34,36	1		comic-b		15	-	cm		楓… (clear)
+GAL_006_g01_05_013C40	text	28,31,41,36	-	Kaede...	comic-b		15	-	cm		楓…
+GAL_007_g01_06_000000	text	0,224,160,16	0	Heart-Pounding Talk	sans-b		3	-	lm		title strip: トキメキトーク
+GAL_007_g01_06_000000	text	12,14,69,67	1	Hmm, not sure.\nI'm all for\nWashizuka-san,\nmyself.	comic-b		15	-	cm		そうかなぁウチは断然鷲塚さんやと思うケド
+GAL_007_g01_06_000000	text	183,14,44,128	1	Minakata-\nsan is\nsuch a\nreal man~\nI just\nadore\nhim!	comic-b		15	-	cm		御名方さんってぇ〜男やな〜♥ウチ憧れるわぁ
+GAL_007_g01_06_0078C0	text	0,224,96,16	0	Shino Mizukami-san	sans-b		1	-	lm		author strip: 水神紫乃さん
+GAL_007_g01_06_0078C0	text	12,12,46,71	1	Me...?\nWell, the\nguy I'm\nfighting\nright now...	comic-b		15	-	cm		ウチ…？今戦ってる人やけど…
+GAL_007_g01_06_0078C0	clear	126,14,15,56	1		comic-b		15	-	cm		静は—？ (clear)
+GAL_007_g01_06_0078C0	text	119,13,24,62	-	And\nShi-\nzuka?	comic-b		15	-	cm		静は—？
+GAL_007_g01_06_0078C0	text	12,92,33,55	1	Yep,\nit's\nhim~!	comic-b		15	-	cm		やっぱりぃ♥
+GAL_007_g01_06_00F100	text	12,13,51,130	1	Translucent\nskin...\nThat's what\nya call it,\nhuh?\nAnd those\npiercing\neyes too...\nI can't\nresist!	comic-b		15	-	cm		透き通るような肌ってあーゆーの言うんやろなぁ／突き刺さるような鋭い瞳もたまらんわッ
+GAL_007_g01_06_00F100	text	173,13,54,58	1	Shizuka-\nchan, you\ntoo? Mina-\nkata-san?!	comic-b		15	-	cm		静ちゃんも御名方はんやのおッ⁉
+GAL_008_g01_07_000000	text	0,224,160,16	0	Practice	sans-b		3	-	lm		title strip: おけいこ
+GAL_008_g01_07_000000	clear	88,29,28,96	2		comic-b		15	-	cm		兄さーんけーこつけてよ。 (clear)
+GAL_008_g01_07_000000	text	80,28,38,96	-	Brother,\ngive me\nsome\ntraining!	comic-b		15	-	cm		兄さーんけーこつけてよ。 (Kaede)
+GAL_008_g01_07_000000	text	129,45,26,74	2	Ah,\nvery\nwell.	comic-b		15	-	cm		ああ、いいぞ (Moriya)
+GAL_008_g01_07_0078C0	text	0,224,96,16	0	Kocha-san	sans-b		1	-	lm		author strip: 紅茶さん
+GAL_008_g01_07_00F100	text	12,35,44,104	1	Don't cry,\nKaede!\nBrother\nwill do\nsomething\nnice for\nyou...	comic-b		15	-	cm		泣くな楓！兄さんがいいことして…‥‥ (Moriya)
+GAL_008_g01_07_00F100	text	173,136,54,12	1	It hurts~!	comic-b		15	-	cm		いたいよー
+GAL_008_g01_07_013C40	text	126,13,24,52	3	Huh?	comic-b		15	-	cm		ああん？
+GAL_008_g01_07_013C40	text	12,36,38,110	3	N-no-\nthing\nat all.	comic-b		15	-	cm		な…なんでもないです。
+GAL_009_g01_08_000000	text	0,224,160,16	0	Ultimate Weapon	sans-b		3	-	lm		title strip: 最終兵機
+GAL_009_g01_08_000000	clear	204,15,17,129	4		comic-b		15	-	cm		愚かな人間どもよ (clear)
+GAL_009_g01_08_000000	text	188,12,39,132	-	Foolish\nhumans...	comic-b		15	-	cm		愚かな人間どもよ (Kagami)
+GAL_009_g01_08_000000	text	12,12,39,131	4	This\nis the\nend!	comic-b		15	-	cm		これで最後だ！ (Kagami)
+GAL_009_g01_08_0078C0	text	0,224,96,16	0	Kocha-san	sans-b		2	-	lm		author strip: 紅茶さん
+GAL_009_g01_08_0078C0	copy	194,39,22,62	-	162,39							いで よ (bg restored from the strip to the left)
+GAL_009_g01_08_0078C0	text	186,38,34,62	-	Come\nforth,	comic-b		15	2:1	cm		いでよ (outlined lettering on textured grey)
+GAL_009_g01_08_0078C0	copy	21,25,28,103	-	50,25							我がしもべ (bg restored from the strip to the right)
+GAL_009_g01_08_0078C0	text	20,25,45,103	-	my\nservants!	comic-b		15	2:1	cm		我がしもべ (outlined lettering)
+GAL_009_g01_08_00F100	text	43,47,77,78	5	Th-this\nis...!!	comic-b		15	-	cm		こ……これは‼
+GAL_010_g01_09_000000	text	0,224,160,16	0	Cherry Blossoms	sans-b		3	-	lm		title strip: 桜
+GAL_010_g01_09_000000	clear	192,25,25,46	4		comic-b		15	-	cm		アマノッちー。 (clear)
+GAL_010_g01_09_000000	text	186,22,36,50	-	Amano-\ntchi~.	comic-b		15	-	cm		アマノッちー。
+GAL_010_g01_09_000000	clear	31,116,18,28	4		comic-b		15	-	cm		ん？ (clear)
+GAL_010_g01_09_000000	text	28,116,26,28	-	Hm?	comic-b		15	-	cm		ん？
+GAL_010_g01_09_0078C0	text	0,224,96,16	0	Kocha-san	sans-b		3	-	lm		author strip: 紅茶さん
+GAL_010_g01_09_0078C0	clear	72,61,19,61	5		comic-b		15	-	cm		きれいな桜やねー。 (clear, col 2)
+GAL_010_g01_09_0078C0	clear	93,24,20,91	5		comic-b		15	-	cm		(clear, col 1)
+GAL_010_g01_09_0078C0	text	70,24,50,98	-	Pretty\ncherry\nblossoms,\nhuh~.	comic-b		15	-	cm		きれいな桜やねー。
+GAL_010_g01_09_0078C0	clear	14,91,31,53	5		comic-b		15	-	cm		おうよっ‼ (clear)
+GAL_010_g01_09_0078C0	text	13,91,32,53	-	Yep!!	comic-b		15	-	cm		おうよっ‼
+GAL_010_g01_09_00F100	clear	162,30,16,97	3		comic-b		15	-	cm		でもなんでここだけこんなに咲いてるん？ (clear, col 3)
+GAL_010_g01_09_00F100	clear	178,20,15,97	3		comic-b		15	-	cm		(clear, col 2)
+GAL_010_g01_09_00F100	clear	193,34,14,69	3		comic-b		15	-	cm		(clear, col 1)
+GAL_010_g01_09_00F100	clear	206,99,5,5	3		comic-b		15	-	cm		(clear, dot)
+GAL_010_g01_09_00F100	text	159,20,51,107	-	But why is\nit blooming\nso much\nonly here?	comic-b		15	-	cm		でもなんでここだけこんなに咲いてるん？
+GAL_010_g01_09_00F100	clear	34,24,17,91	3		comic-b		15	-	cm		えーー？それはなーあ。 (clear, col 2)
+GAL_010_g01_09_00F100	clear	53,39,15,44	3		comic-b		15	-	cm		(clear, col 1)
+GAL_010_g01_09_00F100	text	22,24,48,91	-	Huh?\nWell,\nyou see...	comic-b		15	-	cm		えーー？それはなーあ。
+GAL_010_g01_09_013C40	clear	204,19,18,118	4		comic-b		15	-	cm		肥料がいいんだよ (clear)
+GAL_010_g01_09_013C40	text	197,22,29,114	-	It's\ngood\nmanure,\nyou\nsee.	comic-b	10	15	-	cm	0.8	肥料がいいんだよ (xscale: balloon is 28 px wide)
+GAL_010_g01_09_013C40	clear	147,31,14,74	4		comic-b		15	-	cm		ギャーッかえでー‼？とおっちゃん‼？ (clear, col 2)
+GAL_010_g01_09_013C40	clear	161,32,28,80	4		comic-b		15	-	cm		(clear, col 1)
+GAL_010_g01_09_013C40	text	128,24,62,94	-	Gyaaah!\nKaede?!\nAnd Mister?!	comic-b		15	-	cm		ギャーッかえでー‼？とおっちゃん‼？
+GAL_011_g01_0A_000000	text	0,224,160,16	0	Greetings	sans-b		3	-	lm		title strip: あいさつ
+GAL_011_g01_0A_000000	clear	153,35,14,68	4		comic-b		15	-	cm		メリケンだと (clear, col 1)
+GAL_011_g01_0A_000000	clear	140,15,14,81	4		comic-b		15	-	cm		あいさつは接吻 (clear, col 2)
+GAL_011_g01_0A_000000	clear	125,16,14,70	4		comic-b		15	-	cm		するんやて‼ (clear, col 3)
+GAL_011_g01_0A_000000	clear	110,20,14,80	4		comic-b		15	-	cm		びっくりやー！ (clear, col 4)
+GAL_011_g01_0A_000000	text	111,16,52,88	-	They say\nAmericans\ngreet with\na kiss!!\nWhat a\nshock~!	comic-b		15	-	cm		メリケンだとあいさつは接吻するんやて‼びっくりやー！ (Akari)
+GAL_011_g01_0A_0078C0	text	0,224,96,16	0	Kocha-san	sans-b		1	-	lm		author strip: 紅茶さん
+GAL_011_g01_0A_0078C0	clear	50,35,14,87	1		comic-b		14	-	cm		よーうし！ (clear)
+GAL_011_g01_0A_0078C0	clear	68,18,16,88	1		comic-b		14	-	cm		るとか……。 (clear)
+GAL_011_g01_0A_0078C0	clear	84,18,16,122	1		comic-b		14	-	cm		もしかして流行って (clear)
+GAL_011_g01_0A_0078C0	clear	99,20,16,106	1		comic-b		14	-	cm		それがあいさつ？ (clear)
+GAL_011_g01_0A_0078C0	clear	121,45,22,61	1		comic-b		14	-	cm		接吻‼？ (clear)
+GAL_011_g01_0A_0078C0	text	46,18,98,116	-	Kiss!?\nThat's a greeting?\nMaybe it's in\nfashion lately...\nAll right!	comic-b		14	-	cm		接吻‼？／それがあいさつ？もしかして流行ってるとか……。／よーうし！
+GAL_011_g01_0A_00F100	clear	22,89,17,58	5		comic-b		15	-	cm		うわあっ (clear)
+GAL_011_g01_0A_00F100	text	13,88,32,60	-	Waah!	comic-b		15	-	cm		うわあっ (Kaede)
+GAL_011_g01_0A_013C40	clear	138,31,14,98	5		comic-b		15	-	cm		くだらねー事すんな (clear, col 1)
+GAL_011_g01_0A_013C40	clear	117,37,20,69	5		comic-b		15	-	cm		バーカ。 (clear, col 2)
+GAL_011_g01_0A_013C40	text	113,26,40,104	-	Don't do\nstupid\nstuff,\nidiot.	comic-b		15	-	cm		くだらねー事すんなバーカ。
+GAL_011_g01_0A_013C40	clear	207,17,12,69	5		comic-b		15	-	cm		か…かえで… (clear, col 1)
+GAL_011_g01_0A_013C40	clear	194,16,13,56	5		comic-b		15	-	cm		お兄ちゃんと (clear, col 2)
+GAL_011_g01_0A_013C40	clear	182,21,12,53	5		comic-b		15	-	cm		あいさつ… (clear, col 3)
+GAL_011_g01_0A_013C40	text	179,14,45,74	-	K-Kaede...\nGreeting\nwith Big\nBrother...	comic-b		15	-	cm		か…かえで…お兄ちゃんとあいさつ…
+GAL_012_g01_0B_000000	text	0,224,160,16	0	I Won't Quit.	sans-b		3	-	lm		title strip: やめません。
+GAL_012_g01_0B_000000	clear	197,13,20,76	6		comic-b		15	-	cm		変化人形 (clear)
+GAL_012_g01_0B_000000	text	186,12,33,78	-	Trans-\nforming\nDoll	comic-b		15	-	cm		変化人形
+GAL_012_g01_0B_0078C0	text	0,224,96,16	0	Haruka Ei-san	sans-b		4	-	lm		author strip: 詠はるかさん (読み不確か: first kanji 詠 uncertain; order Western)
+GAL_012_g01_0B_0078C0	clear	196,17,22,43	3		comic-b		15	-	cm		違う (clear)
+GAL_012_g01_0B_0078C0	text	191,12,36,59	-	Wrong.	comic-b		15	-	cm		違う
+GAL_012_g01_0B_0078C0	clear	12,73,19,52	3		comic-b		15	-	cm		太いっ (clear)
+GAL_012_g01_0B_0078C0	clear	35,74,19,71	3		comic-b		15	-	cm		足が少し (clear)
+GAL_012_g01_0B_0078C0	text	12,72,42,76	-	The legs\nare a bit\nthick!	comic-b		15	-	cm		足が少し太いっ
+GAL_012_g01_0B_00F100	clear	36,12,14,67	2		comic-b		15	-	cm		へあーいず (clear)
+GAL_012_g01_0B_00F100	clear	52,16,14,63	2		comic-b		15	-	cm		びゅりほー (clear)
+GAL_012_g01_0B_00F100	text	24,12,42,67	-	Hia eez\nbyoori-\nhoh~	comic-b		15	-	cm		へあーいず びゅりほー (Akari's mock English, "Here is beautiful")
+GAL_012_g01_0B_00F100	clear	187,14,16,61	2		comic-b		15	-	cm		すとっぷ (clear)
+GAL_012_g01_0B_00F100	clear	205,14,16,61	2		comic-b		15	-	cm		すとっぷ (clear)
+GAL_012_g01_0B_00F100	text	187,12,38,69	-	Stop it,\nstop it!	comic-b		15	-	cm		すとっぷ すとっぷ
+GAL_012_g01_0B_00F100	text	139,18,30,11	2	Akari	sans-b		15	-	cm		name tag: あかり
+GAL_012_g01_0B_013C40	clear	184,18,16,63	1		comic-b		14	-	cm		ないすばでー (clear)
+GAL_012_g01_0B_013C40	clear	202,18,17,49	1		comic-b		14	-	cm		(clear)
+GAL_012_g01_0B_013C40	text	184,12,41,71	-	Nai-su\nba-dee~	comic-b		14	-	cm		ないすばでー♡ (Akari's mock English, "Nice body")
+GAL_012_g01_0B_013C40	clear	19,13,26,78	1		impact		14	-	cm		やめい (clear)
+GAL_012_g01_0B_013C40	text	13,12,37,79	-	Cut it\nout!	impact		14	-	cm		やめい (sfx class: impact, painted on paper)
+GAL_013_g01_0C_000000	text	0,224,160,16	0	Straight Talk	sans-b		3	-	lm		title strip: 直球
+GAL_013_g01_0C_000000	clear	146,16,18,68	1		comic-b		14	-	cm		本当か？ (clear, col 4)
+GAL_013_g01_0C_000000	clear	166,16,18,69	1		comic-b		14	-	cm		(clear, col 3)
+GAL_013_g01_0C_000000	clear	186,17,18,51	1		comic-b		14	-	cm		(clear, col 2)
+GAL_013_g01_0C_000000	clear	206,17,17,34	1		comic-b		14	-	cm		(clear, col 1)
+GAL_013_g01_0C_000000	text	145,12,82,69	-	You there, is it\ntrue that you\ncan control\nyokai?	comic-b		14	-	cm		お主妖怪を操るって本当か？
+GAL_013_g01_0C_0078C0	text	0,224,96,16	0	Haruka Ei-san	sans-b		4	-	lm		author strip: 詠はるかさん
+GAL_013_g01_0C_0078C0	clear	24,24,18,89	4		comic-b		1	-	cm		ようかい？ (clear)
+GAL_013_g01_0C_0078C0	clear	50,25,19,54	4		comic-b		1	-	cm		なんか (clear)
+GAL_013_g01_0C_0078C0	text	20,12,53,101	-	Yokai...\nor what?	comic-b		1	-	cm		なんか ようかい？ (pun on なんか用かい, "need something?")
+GAL_013_g01_0C_013C40	clear	22,15,16,47	4		comic-b		15	-	cm		いいっ (clear)
+GAL_013_g01_0C_013C40	clear	41,13,18,51	4		comic-b		15	-	cm		言わんで (clear)
+GAL_013_g01_0C_013C40	clear	62,15,16,33	4		comic-b		15	-	cm		２回 (clear)
+GAL_013_g01_0C_013C40	text	15,14,64,51	-	Don't say\nit twice!	comic-b		15	-	cm		２回言わんでいいっ
+GAL_013_g01_0C_013C40	clear	205,13,16,71	4		comic-b		15	-	cm		なんか… (clear)
+GAL_013_g01_0C_013C40	text	198,12,29,72	-	Um...	comic-b		15	-	cm		なんか…
+GAL_014_g01_0D_000000	text	0,224,160,16	0	Tenko-san	sans-b		3	-	lm		title strip: テンコーさん
+GAL_014_g01_0D_0078C0	text	0,224,96,16	0	Haruka Ei-san	sans-b		1	-	lm		author strip: 詠はるかさん
+GAL_014_g01_0D_013C40	clear	95,11,22,73	7		comic-b		1	-	cm		やらん。 (clear)
+GAL_014_g01_0D_013C40	text	80,14,50,70	-	I won't\ndo it.	comic-b		1	-	cm		やらん。
+GAL_014_g01_0D_013C40	clear	209,13,17,72	7		comic-b		1	-	cm		で、その後 (clear)
+GAL_014_g01_0D_013C40	clear	193,13,15,29	7		comic-b		1	-	cm		荒技 (clear)
+GAL_014_g01_0D_013C40	clear	175,16,19,67	7		comic-b		1	-	cm		「六合乗り」 (clear)
+GAL_014_g01_0D_013C40	clear	183,82,13,7	7		comic-b		1	-	cm		」 (clear)
+GAL_014_g01_0D_013C40	clear	162,36,13,28	7		comic-b		1	-	cm		を！ (clear)
+GAL_014_g01_0D_013C40	text	156,12,70,70	-	And then, the\nbrutal move\n"Rokugo-nori"!	comic-b		1	-	cm		で、その後荒技「六合乗り」を！
+GAL_015_g01_0E_000000	text	0,224,160,16	0	Moriya-kun Is Right!	sans-b		3	-	lm		title strip: 守矢くん正解!
+GAL_015_g01_0E_000000	clear	198,24,18,68	6		comic-b		15	-	cm		暑いなぁ (clear)
+GAL_015_g01_0E_000000	text	189,24,35,68	-	It's so\nhot...	comic-b		15	-	cm		暑いなぁ
+GAL_015_g01_0E_0078C0	text	0,224,96,16	0	Haruka Ei-san	sans-b		3	-	lm		author strip: 詠はるかさん
+GAL_015_g01_0E_0078C0	clear	185,14,16,30	3		comic-b		15	-	cm		かな (clear)
+GAL_015_g01_0E_0078C0	clear	203,14,16,88	3		comic-b		15	-	cm		脱いじゃおっ (clear)
+GAL_015_g01_0E_0078C0	text	176,14,51,88	-	Think I'll\ntake it\noff~	comic-b		15	-	cm		脱いじゃおっかな
+GAL_015_g01_0E_0078C0	text	14,123,62,24	3	Awakening	sans-b		15	-	cm		placard: 覚醒
+GAL_015_g01_0E_00F100	clear	146,11,16,64	4		comic-b		15	-	cm		はしたない (clear)
+GAL_015_g01_0E_00F100	clear	163,19,14,44	4		comic-b		15	-	cm		だめよ (clear)
+GAL_015_g01_0E_00F100	text	135,12,40,66	-	No,\nthat's\nrude.	comic-b		15	-	cm		だめよ はしたない (Yuki)
+GAL_015_g01_0E_00F100	text	20,121,50,27	4	END	sans-b		15	-	cm		placard: 終了
+GAL_015_g01_0E_013C40	clear	186,13,15,29	1		comic-b		15	-	cm		別に (clear)
+GAL_015_g01_0E_013C40	clear	204,13,16,74	1		comic-b		15	-	cm		ええやんか (clear)
+GAL_015_g01_0E_013C40	text	179,13,48,74	-	So what?\nIt's no\nbig deal!	comic-b		15	-	cm		ええやんか 別に
+GAL_015_g01_0E_013C40	clear	19,12,19,56	1		comic-b		15	-	cm		変態ッ (clear)
+GAL_015_g01_0E_013C40	text	12,12,33,56	-	Per-\nvert!	comic-b		15	-	cm		変態ッ
+GAL_015_g01_0E_013C40	text	14,124,62,23	1	Awakening	sans-b		15	-	cm		placard: 覚醒
+GAL_016_g01_0F_000000	text	0,224,160,16	0	Fatal Fury Swordsman	sans-b		3	-	lm		title strip: 餓狼の剣士 (Fatal Fury = official name of 餓狼伝説)
+GAL_016_g01_0F_000000	clear	197,105,10,24	1		comic-b		15	-	cm		と！ (clear)
+GAL_016_g01_0F_000000	clear	210,86,13,59	1		comic-b		15	-	cm		よいしょっ (clear)
+GAL_016_g01_0F_000000	text	197,86,30,62	-	Heave-\nho!	comic-b		15	-	cm		よいしょっと！
+GAL_016_g01_0F_0078C0	text	0,224,96,16	0	Yohei Sakai-san	sans-b		1	-	lm		author strip: 酒井洋平さん
+GAL_016_g01_0F_0078C0	clear	40,40,14,64	1		comic-b		14	-	cm		ちょっと (clear)
+GAL_016_g01_0F_0078C0	clear	21,54,14,48	1		comic-b		14	-	cm		コラ‼ (clear)
+GAL_016_g01_0F_0078C0	text	14,36,50,70	-	Hey, cut\nit out!!	comic-b		14	-	cm		ちょっとコラ‼
+GAL_016_g01_0F_0078C0	clear	206,12,13,42	1		comic-b		14	-	cm		ちょ… (clear)
+GAL_016_g01_0F_0078C0	text	200,12,27,42	-	Hey...	comic-b		14	-	cm		ちょ…
+GAL_016_g01_0F_00F100	clear	160,12,15,40	1		comic-b		15	-	cm		ねん‼ (clear)
+GAL_016_g01_0F_00F100	clear	177,12,14,53	1		comic-b		15	-	cm		なにすんねん‼ (clear)
+GAL_016_g01_0F_00F100	clear	194,15,12,37	1		comic-b		15	-	cm		コラー (clear)
+GAL_016_g01_0F_00F100	text	160,12,48,53	-	Hey!\nWhat\nare ya\ndoing?!	comic-b		15	-	cm		コラーなにすんねん‼
+GAL_016_g01_0F_00F100	clear	18,14,15,56	1		comic-b		15	-	cm		アホー‼ (clear)
+GAL_016_g01_0F_00F100	clear	39,12,14,52	1		comic-b		15	-	cm		やめんか (clear)
+GAL_016_g01_0F_00F100	text	13,12,40,58	-	Cut it\nout, ya\nidiot!!	comic-b		15	-	cm		やめんか アホー‼
+GAL_016_g01_0F_013C40	clear	194,11,6,38	1		comic-b		15	-	cm		…… (clear)
+GAL_016_g01_0F_013C40	clear	202,11,14,70	1		comic-b		15	-	cm		誰だよアイツ (clear)
+GAL_016_g01_0F_013C40	clear	216,11,12,45	1		comic-b		15	-	cm		てゆうか (clear)
+GAL_016_g01_0F_013C40	text	194,11,34,70	-	I mean,\nwho is\nthat\nguy?\n......	comic-b		15	-	cm		てゆうか誰だよアイツ ……
+GAL_016_g01_0F_013C40	clear	15,86,10,40	1		comic-b		15	-	cm		… (clear)
+GAL_016_g01_0F_013C40	clear	27,93,13,49	1		comic-b		15	-	cm		投げてるし (clear)
+GAL_016_g01_0F_013C40	clear	41,88,15,53	1		comic-b		15	-	cm		せんべい (clear)
+GAL_016_g01_0F_013C40	clear	59,101,6,22	1		comic-b		15	-	cm		(clear, dots)
+GAL_016_g01_0F_013C40	text	15,86,50,62	-	He's even\nthrowing\nrice\ncrackers...	comic-b		15	-	cm		せんべい投げてるし…
+GAL_017_g01_10_000000	text	0,224,160,16	0	Art of Fighting Swordsman	sans-b		3	-	lm		title strip: 龍虎の剣士 (Art of Fighting = official name of 龍虎の拳)
+GAL_017_g01_10_000000	clear	19,14,12,48	1		comic-b		15	-	cm		なるほど (clear)
+GAL_017_g01_10_000000	clear	33,14,12,25	1		comic-b		15	-	cm		ほう (clear)
+GAL_017_g01_10_000000	text	12,12,33,50	-	Oh?\nI see.	comic-b		15	-	cm		ほう なるほど
+GAL_017_g01_10_000000	clear	170,16,13,59	1		comic-b		15	-	cm		子孫やて！ (clear)
+GAL_017_g01_10_000000	clear	184,15,13,61	1		comic-b		15	-	cm		おっさんの (clear)
+GAL_017_g01_10_000000	clear	197,15,14,37	1		comic-b		15	-	cm		斬鉄の (clear)
+GAL_017_g01_10_000000	clear	211,18,14,70	1		comic-b		15	-	cm		ヘェー これが (clear)
+GAL_017_g01_10_000000	text	170,12,57,76	-	Wow, so this\nis old man\nZantetsu's\ndescendant!	comic-b		15	-	cm		ヘェー これが斬鉄のおっさんの子孫やて！ (Akari)
+GAL_017_g01_10_0078C0	text	0,224,96,16	0	Yohei Sakai-san	sans-b		1	-	lm		author strip: 酒井洋平さん
+GAL_017_g01_10_0078C0	clear	18,18,13,68	1		comic-b		14	-	cm		一緒やしな！ (clear)
+GAL_017_g01_10_0078C0	clear	32,14,13,36	1		comic-b		14	-	cm		技とか (clear)
+GAL_017_g01_10_0078C0	clear	46,14,13,48	1		comic-b		14	-	cm		せやなァ (clear)
+GAL_017_g01_10_0078C0	text	12,12,47,74	-	Yeah, and\nthe moves\nare the\nsame too!	comic-b		14	-	cm		せやなァ技とか一緒やしな！
+GAL_017_g01_10_00F100	clear	174,12,13,46	3		comic-b		15	-	cm		…けど (clear)
+GAL_017_g01_10_00F100	clear	187,12,13,34	3		comic-b		15	-	cm		手足逆 (clear)
+GAL_017_g01_10_00F100	clear	200,14,13,32	3		comic-b		15	-	cm		ハッ‼ (clear)
+GAL_017_g01_10_00F100	clear	213,12,13,52	3		comic-b		15	-	cm		技とか… (clear)
+GAL_017_g01_10_00F100	text	174,12,53,56	-	The moves...\nHah!! Hands\nand feet are\nreversed...	comic-b		15	-	cm		技とか…ハッ‼手足逆やけど…
+GAL_017_g01_10_00F100	clear	12,70,13,58	3		comic-b		15	-	cm		もしやっ‼ (clear)
+GAL_017_g01_10_00F100	clear	25,75,12,45	3		comic-b		15	-	cm		似とるし (clear)
+GAL_017_g01_10_00F100	clear	38,75,12,34	3		comic-b		15	-	cm		なんや (clear)
+GAL_017_g01_10_00F100	text	12,70,38,58	-	What?\nHe looks\nlike\nhim...!!	comic-b		15	-	cm		なんや 似とるし もしやっ‼
+GAL_017_g01_10_013C40	clear	199,12,15,66	5		comic-b		15	-	cm		似てないっ‼ (clear)
+GAL_017_g01_10_013C40	clear	214,12,13,56	5		comic-b		15	-	cm		ちがうっ‼ (clear)
+GAL_017_g01_10_013C40	text	196,12,31,66	-	Wrong!!\nNot\nalike!!	comic-b		15	-	cm		ちがうっ‼似てないっ‼
+GAL_017_g01_10_013C40	clear	12,50,21,76	5		comic-b		15	-	cm		出てくんねん！ (clear)
+GAL_017_g01_10_013C40	clear	33,40,22,71	5		comic-b		15	-	cm		まだ何も言うてへんやんか (clear)
+GAL_017_g01_10_013C40	text	12,40,44,86	-	I haven't\nsaid a\nthing yet\n-where'd\nyou pop\nout\nfrom?!	comic-b		15	-	cm		まだ何も言うてへんやんか、どっから出てくんねん！ (Akari)
+GAL_018_g01_11_000000	text	0,224,160,16	0	Invincible	sans-b		3	-	lm		title strip: 天下無敵
+GAL_018_g01_11_000000	clear	179,25,16,77	1		comic-b		14	-	cm		槍がないわ (clear)
+GAL_018_g01_11_000000	clear	197,25,16,68	1		comic-b		14	-	cm		あら、私の (clear)
+GAL_018_g01_11_000000	text	172,25,44,77	-	Oh my,\nmy spear\nis not\nhere.	comic-b		14	-	cm		あら、私の槍がないわ (Yuki)
+GAL_018_g01_11_000000	clear	22,65,15,65	1		comic-b		14	-	cm		のかしら⁉ (clear)
+GAL_018_g01_11_000000	clear	39,55,14,79	1		comic-b		14	-	cm		どこに行った (clear)
+GAL_018_g01_11_000000	text	18,55,40,79	-	Where\ncould it\nhave\ngone?!	comic-b		14	-	cm		どこに行ったのかしら⁉
+GAL_018_g01_11_0078C0	text	0,224,98,16	0	Yukieru-san	sans-b		1	-	lm		author strip: ユキエールさん
+GAL_018_g01_11_0078C0	clear	126,32,14,61	1		comic-b		14	-	cm		あったわ♡ (clear)
+GAL_018_g01_11_0078C0	clear	141,24,13,60	1		comic-b		14	-	cm		こんな所に (clear)
+GAL_018_g01_11_0078C0	clear	155,23,13,53	1		comic-b		14	-	cm		あらやだ、 (clear)
+GAL_018_g01_11_0078C0	text	126,23,42,70	-	Oh dear,\nit was\nright\nhere~	comic-b		14	-	cm		あらやだ、こんな所にあったわ♡ (Yuki; heart dropped)
+GAL_018_g01_11_0078C0	clear	18,68,24,78	1		comic-b		14	-	cm		使ってたのね (clear)
+GAL_018_g01_11_0078C0	clear	43,68,23,59	1		comic-b		14	-	cm		私ったら (clear)
+GAL_018_g01_11_0078C0	text	18,68,48,78	-	Silly me,\nI used it\nas a\nclothes\npole.	comic-b		14	-	cm		私ったらもの干しの代わりに使ってたのね
+GAL_018_g01_11_00F100	clear	174,42,15,56	4		comic-b		15	-	cm		いないわ (clear)
+GAL_018_g01_11_00F100	clear	189,28,30,63	4		comic-b		15	-	cm		あら、楓と守矢が (clear)
+GAL_018_g01_11_00F100	text	174,27,45,73	-	Oh my,\nKaede and\nMoriya\nare gone.	comic-b		15	-	cm		あら、楓と守矢がいないわ (Yuki)
+GAL_018_g01_11_00F100	clear	23,69,14,63	4		comic-b		15	-	cm		のかしら⁉ (clear)
+GAL_018_g01_11_00F100	clear	40,53,14,79	4		comic-b		15	-	cm		どこへ行った (clear)
+GAL_018_g01_11_00F100	text	18,53,41,79	-	Where\ncould\nthey have\ngone?!	comic-b		15	-	cm		どこへ行ったのかしら⁉
+GAL_018_g01_11_013C40	clear	126,38,14,47	1		comic-b		14	-	cm		いたわ♡ (clear)
+GAL_018_g01_11_013C40	clear	141,22,14,60	1		comic-b		14	-	cm		あらやだ、こんな所に (clear)
+GAL_018_g01_11_013C40	clear	155,21,14,54	1		comic-b		14	-	cm		あらやだ、 (clear)
+GAL_018_g01_11_013C40	text	126,21,43,69	-	Oh dear,\nthere\nthey are~	comic-b		14	-	cm		あらやだ、こんな所にいたわ♡ (heart dropped)
+GAL_018_g01_11_013C40	clear	21,76,11,61	1		comic-b		14	-	cm		干してたのね (clear)
+GAL_018_g01_11_013C40	clear	32,72,11,50	1		comic-b		14	-	cm		いっしょに (clear)
+GAL_018_g01_11_013C40	clear	43,70,12,56	1		comic-b		14	-	cm		洗たく物と (clear)
+GAL_018_g01_11_013C40	clear	55,84,12,45	1		comic-b		14	-	cm		私ったら (clear)
+GAL_018_g01_11_013C40	text	21,70,46,70	-	Silly me,\nI hung\nthem out\nwith the\nlaundry!	comic-b		14	-	cm		私ったら洗たく物といっしょに干してたのね
+GAL_019_g01_12_000000	text	0,224,160,16	0	Rhyme	sans-b		3	-	lm		title strip: 韻
+GAL_019_g01_12_000000	clear	173,14,12,48	1		comic-b		15	-	cm		ええよ!! (clear)
+GAL_019_g01_12_000000	clear	191,14,13,85	1		comic-b		15	-	cm		占ってやっても (clear)
+GAL_019_g01_12_000000	clear	210,14,13,84	1		comic-b		15	-	cm		人を探してる!? (clear)
+GAL_019_g01_12_000000	text	173,12,54,87	-	Looking\nfor\nsomeone!?\nI'll tell\nyour\nfortune!!	comic-b		15	-	cm		人を探してる!? 占ってやってもええよ!! (Akari)
+GAL_019_g01_12_000000	clear	14,14,13,72	1		comic-b		15	-	cm		書いてえな♡ (clear)
+GAL_019_g01_12_000000	clear	28,14,13,49	1		comic-b		15	-	cm		御名前を (clear)
+GAL_019_g01_12_000000	clear	42,14,13,72	1		comic-b		15	-	cm		探したい人の (clear)
+GAL_019_g01_12_000000	clear	56,15,13,65	1		comic-b		15	-	cm		ほな、これに (clear)
+GAL_019_g01_12_000000	text	17,12,52,74	-	Write the\nname of\nwho you're\nlooking\nfor here!	comic-b		15	-	cm		ほな、これに探したい人の御名前を書いてえな♡ (heart dropped)
+GAL_019_g01_12_0078C0	text	0,224,98,16	0	Yukieru-san	sans-b		1	-	lm		author strip: ユキエールさん
+GAL_019_g01_12_00F100	clear	35,49,13,58	1		comic-b		15	-	cm		…こう!? (clear)
+GAL_019_g01_12_00F100	text	25,49,34,58	-	...Like\nthis!?	comic-b		15	-	cm		…こう!?
+GAL_019_g01_12_013C40	clear	85,49,35,68	1		comic-b		15	-	cm		御名前は / 御名方!? (clear)
+GAL_019_g01_12_013C40	clear	123,52,5,56	1		comic-b		15	-	cm		…… dots (clear)
+GAL_019_g01_12_013C40	text	82,45,50,76	-	...Is your\nname\nMinakata!?	comic-b		15	-	cm		……御名前は御名方!? (Minakata, Moriya's rival/glossary)
+GAL_020_g01_13_000000	text	0,224,195,16	0	Is Gardening Your Hobby?	sans-b		3	-	lm		title strip: シュミはお庭の手入れです？
+GAL_020_g01_13_000000	clear	29,22,14,74	7		comic-b		15	-	cm		ここに奴が… (clear)
+GAL_020_g01_13_000000	text	19,22,26,74	-	He's\nhere...	comic-b		15	-	cm		ここに奴が…
+GAL_020_g01_13_0078C0	text	0,224,96,16	0	Katorimatto-san	sans-b		3	-	lm		author strip: カトリマットさん
+GAL_020_g01_13_0078C0	text	150,19,26,26	3	Yard	sans-b		15	-	cm		sign 庭 (garden) in box
+GAL_020_g01_13_00F100	clear	37,23,15,53	3		comic-b		15	-	cm		青龍の! (clear)
+GAL_020_g01_13_00F100	clear	53,23,14,40	3		comic-b		15	-	cm		貴様は (clear)
+GAL_020_g01_13_00F100	text	30,21,41,58	-	You're\nSeiryu's\n...!	comic-b		15	-	cm		貴様は青龍の! (Seiryu = glossary)
+GAL_020_g01_13_00F100	clear	200,28,16,26	3		comic-b		15	-	cm		む! (clear)
+GAL_020_g01_13_00F100	text	198,28,19,26	-	Hm!	comic-b		15	-	cm		む!
+GAL_020_g01_13_013C40	clear	88,16,16,90	3		comic-b		15	-	cm		人違いでした (clear)
+GAL_020_g01_13_013C40	text	77,19,38,76	-	Sorry,\nwrong\nperson.	comic-b		15	-	cm		人違いでした
+GAL_020_g01_13_013C40	clear	208,17,15,39	3		comic-b		15	-	cm		兄さん (clear)
+GAL_020_g01_13_013C40	text	203,18,24,38	-	Brother	comic-b	10	15	-	cm	0.75	兄さん (glossary: Brother)
+GAL_021_g01_14_000000	text	0,224,195,16	0	Snowdrop	sans-b		3	-	lm		title strip: スノードロップ
+GAL_021_g01_14_000000	clear	52,11,24,39	1		comic-b		15	-	cm		早く… (clear)
+GAL_021_g01_14_000000	text	52,11,24,39	-	Hurry\n...	comic-b	9	15	-	cm		早く… (narration box)
+GAL_021_g01_14_000000	clear	13,63,28,80	1		comic-b		15	-	cm		早く止めなければ (clear)
+GAL_021_g01_14_000000	text	13,63,28,80	-	Gotta\nstop\nit\nfast...	comic-b	10	15	-	cm		早く止めなければ (narration box)
+GAL_021_g01_14_000000	clear	192,11,36,73	1		comic-b		15	-	cm		ああ 楓一体どこにいるの (clear)
+GAL_021_g01_14_000000	text	192,11,36,73	-	Oh,\nKaede,\nwhere\nare\nyou?	comic-b	11	15	-	cm		ああ 楓 一体どこにいるの
+GAL_021_g01_14_000000	clear	156,75,32,72	1		comic-b		15	-	cm		あなたは誤解している (clear)
+GAL_021_g01_14_000000	text	154,86,33,62	-	You've\ngot it\nwrong.	comic-b	10	15	-	cm		あなたは誤解している
+GAL_021_g01_14_0078C0	text	0,224,96,16	0	Katorimatto-san	sans-b		1	-	lm		author strip: カトリマットさん
+GAL_021_g01_14_0078C0	clear	114,20,60,17	2		comic-b		15	-	cm		ここに。 (clear)
+GAL_021_g01_14_0078C0	text	114,20,60,17	-	Here.	comic-b		15	-	cm		ここに。 (speech box)
+GAL_021_g01_14_00F100	clear	193,12,36,75	1		comic-b		15	-	cm		ああ守矢 兄さんいったいどこにいるの (clear)
+GAL_021_g01_14_00F100	text	193,12,36,75	-	Oh,\nBrother\nMoriya,\nwhere\nare\nyou?	comic-b	9	15	-	cm		ああ守矢 兄さんいったいどこにいるの
+GAL_021_g01_14_00F100	clear	152,78,43,65	1		comic-b		15	-	cm		お願い一人で抱え込まないで (clear)
+GAL_021_g01_14_00F100	text	152,78,43,65	-	Please,\ndon't\nbear it\nalone.	comic-b		15	-	cm		お願い 一人で抱え込まないで
+GAL_021_g01_14_00F100	clear	13,47,27,100	1		comic-b		15	-	cm		あなたは私が護る! (clear)
+GAL_021_g01_14_00F100	text	13,47,27,100	-	I'll\nguard\nyou!	comic-b	10	15	-	cm		あなたは私が護る!
+GAL_021_g01_14_013C40	clear	21,12,17,85	1		comic-b		14	-	cm		そんなモン!? (clear)
+GAL_021_g01_14_013C40	clear	39,12,17,56	1		comic-b		14	-	cm		現実って (clear)
+GAL_021_g01_14_013C40	text	14,13,42,80	-	Is that\nwhat\nreality\nis!?	comic-b		14	-	cm		現実ってそんなモン!?
+GAL_021_g01_14_013C40	clear	116,20,60,17	1		comic-b		14	-	cm		ここに。 (clear)
+GAL_021_g01_14_013C40	text	116,20,60,17	-	Here.	comic-b		14	-	cm		ここに。 (speech box)
+GAL_021_g01_14_013C40	clear	207,17,12,38	1		comic-b		14	-	cm		小銭だ。 (clear)
+GAL_021_g01_14_013C40	text	204,18,19,38	-	Coins	comic-b	8	14	-	cm	0.9	小銭だ。 (tiny balloon)
+GAL_021_g01_14_013C40	clear	107,52,18,53	1		comic-b		14	-	cm		あーあ。 (clear)
+GAL_021_g01_14_013C40	text	107,56,32,22	-	Aww.	comic-b		14	-	cm		あーあ。 (replaced by horizontal)
+# END

@@ -85,3 +85,4 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Era names romanized with the year in parentheses: 弘化3年 = Koka 3 (1846). Units kept with metric: 5 shaku 8 sun (176 cm), 16 kan (60 kg).
 - Menus: 設定 = Setup; に戻る = Back to; 対戦 = VS; 弱斬り/強斬り = Weak/Strong (Slash where it fits); 弾き = Repel.
 - Fan comics: エングリッシュ = Engrish; 守矢んジャー = Moriyanger; お師さん = Master.
+- 餓狼の剣士 = Fatal Fury Swordsman, 龍虎の剣士 = Art of Fighting Swordsman (comic parodies of the SNK titles); キャラクター列伝 = Character Biographies; 中間デモ = Mid Demo; 特典 = Bonus; 4コマ漫画鑑賞 = 4-Koma Comics; おみくじ = fortune slip.

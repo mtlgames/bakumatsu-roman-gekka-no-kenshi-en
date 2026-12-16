@@ -4,16 +4,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 6. Translate - text done and reviewed (every batch + story pass); graphics redraws still to do.
   Check: `python -X utf8 tools/phase6_check.py` (lint + story manifest + every survey row in `gfx/rows.tsv`);
-  today it fails only on the graphics rows (6/21 settled: G4 done, 5 keep). Last build: `python -X utf8 tools/build.py`,
+  today it fails only on the graphics rows (13/21 settled; left: G2 G3 G5 G8 G9 G12 G13 G14, all GKK). Last build: `python -X utf8 tools/build.py`,
   Track 1 sha1 ecb10c5f143f62f3baa0db291fb5535203147eff, smoke ok.
 - **Next (phase 6, in order):**
   1. Graphics redraws (`docs/re/graphics.md` "Redraw state"). Done: G4 (orange titles), G3 sheet 0xA0D4 except the
      name pieces; 212's records re-pointed (`gfx/menurec.tsv`, build step `menurec.py apply`). Pipeline:
      `tools/gfxtext.py` (TSV -> TrueType lettering, OFL fonts in `fonts/`), `tools/gfxpieces.py` (pixel words),
-     `docs/graphics-brief.md` (filled), groups `work/gfx/<group>.txt`. Graphics agents were dispatched for
-     comics1-3 (A2) and credits + sketches (A4, A3): merge their `gfx/<group>.tsv` + `gfx/out/<group>/` if present
-     (re-run `gfxtext.py build <group>`, look at the compare sheets), then mark A2 (`gfx/out/comics1,gfx/out/comics2,
-     gfx/out/comics3`), A3, A4 done in `gfx/rows.tsv`. Still to redraw: G3 rest (0x08090 button/pause words,
+     `docs/graphics-brief.md` (filled), groups `work/gfx/<group>.txt`. Gallery all done by graphics agents and
+     committed: A2 comics (`gfx/comics1-3.tsv`), A3 sketches, A4 credits, A5 profiles, A1/A6/G15 galmenus (built by
+     `tools/gfx_galmenus.py`, NOT plain `gfxtext.py build galmenus`, which drops its finishing). Painted sfx and
+     handwriting inside comic art left Japanese on purpose (agents' reports; listed per comic in the TSV notes is
+     not complete - a phase-8 `jp_left` look at the gallery will show them). Not yet seen in the emulator: any
+     gallery redraw (warp to the extras menu, 列伝 pages, comic viewer). Check GAL_248's two-line name split
+     (Mori / ya) in game: wrong if the game draws a name glyph by glyph. Still to redraw: G3 rest (0x08090 button/pause words,
      0x12118 memory-card messages, 0xA0D4 names: code-built, trace each screen with `gpuprims.py`), G2 title menu
      (records 1-7 of 212 are the title-menu items: check the title menu in game; the `title_menu` warp ended on Now
      Loading with 4900 frames), G5 training, G8/G14 player select, G9 move names, G12 VS banners, G13 round
