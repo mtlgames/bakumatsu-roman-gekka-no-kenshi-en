@@ -1,0 +1,35 @@
+desc	frags	english	jp
+0x2C34	fmt cq	Format the memory card?	フォーマットしますか？
+0x2C40	fing	Formatting...	フォーマットしています。
+0x2C4C	fmt cpl	Format complete.	フォーマットが終了しました。
+0x2C58	fmt cnc	Format cancelled.	フォーマットを取りやめます。
+0x2C64	fmt stp	Format stopped.	フォーマットを中止します。
+0x2C70	sav gq	Save the game?	セーブしますか？ (its list is shared with 0x2DB4)
+0x2C7C	sing	Saving...	セーブしています。
+0x2C88	ovw	Overwrite the data?	上書きしてもよろしいですか？
+0x2C94	sav cpl	Save complete.	セーブが終了しました。
+0x2CA0	sav cnc	Save cancelled.	セーブを取りやめます。
+0x2CAC	sav stp	Save stopped.	セーブを中止します。
+0x2CB8	lod gq	Load the game?	ロードしますか？ (its list is shared with 0x2DC0)
+0x2CC4	ling	Loading...	ロードしています。
+0x2CD0	lod cpl	Load complete.	ロードが終了しました。
+0x2CDC	lod cnc	Load cancelled.	ロードを取りやめます。
+0x2CE8	nocard	No memory card inserted.	！メモリーカードが差されていません。
+0x2CF4	acc err	Access error.	！アクセスエラーが発生しました。
+0x2D00	fmt err	Format error.	！フォーマットエラーが発生しました。
+0x2D0C	space	Not enough free space on the memory card.	！メモリーカードの空き容量不足です。
+0x2D18	nofile	Could not create the file.	！ファイルの作成に失敗しました。
+0x2D24	sav err	Save error.	！セーブエラーが発生しました。
+0x2D30	nodata	No save data found.	！セーブデータが見つかりません。
+0x2D3C	lod err	Load error.	！ロードエラーが発生しました。
+0x2D48	thiscard	This memory card	！メモリーカードが (line 1)
+0x2D54	notfmt	is not formatted.	フォーマットされていません。 (line 2)
+0x2D60	changed	The memory card was changed.	！メモリーカードが差しかえられました。
+0x2D6C	yes	Yes	はい
+0x2D78	no	No	いいえ
+0x2D84	noremove	Do not remove the memory card.	！メモリーカードを抜かないでください。
+0x2D90	other	Use another memory card?	他のメモリーカードと変更しますか？
+0x2D9C	chk	Checking...	チェックしています。
+0x2DA8	cre	Creating file...	ファイルを作成しています。
+0x2DB4	sav	Save	セーブ
+0x2DC0	lod	Load	ロード

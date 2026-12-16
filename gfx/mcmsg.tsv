@@ -1,0 +1,57 @@
+png	op	rect	clear	text	fill	outline	align	note
+GKK_096_g00_7F_012118	clear	0,0,256,256	0	-	2	3	l	memory-card message sheet: every fragment is drawn by MCRD (210) from its fragment table; all rewritten by tools/mcmsg.py
+GKK_096_g00_7F_012118	text	0,0,40,16	-	Format	2	3	l	frag:fmt フォーマット
+GKK_096_g00_7F_012118	text	40,0,28,16	-	Save	2	3	l	frag:sav セーブ
+GKK_096_g00_7F_012118	text	68,0,28,16	-	Load	2	3	l	frag:lod ロード
+GKK_096_g00_7F_012118	text	96,0,40,16	-	Access	2	3	l	frag:acc アクセス
+GKK_096_g00_7F_012118	text	136,0,44,16	-	 error.	2	3	l	frag:err エラーが発生しました。
+GKK_096_g00_7F_012118	text	180,0,64,16	-	 complete.	2	3	l	frag:cpl が終了しました。
+GKK_096_g00_7F_012118	text	0,16,62,16	-	 cancelled.	2	3	l	frag:cnc を取りやめます。
+GKK_096_g00_7F_012118	text	62,16,54,16	-	 stopped.	2	3	l	frag:stp を中止します。
+GKK_096_g00_7F_012118	text	116,16,60,16	-	 the game?	2	3	l	frag:gq しますか？ (save / load)
+GKK_096_g00_7F_012118	text	176,16,24,16	-	Yes	2	3	l	frag:yes はい
+GKK_096_g00_7F_012118	text	200,16,20,16	-	No	2	3	l	frag:no いいえ
+GKK_096_g00_7F_012118	text	0,32,96,16	-	 the memory card?	2	3	l	frag:cq しますか？ (format)
+GKK_096_g00_7F_012118	text	96,32,76,16	-	Formatting...	2	3	l	frag:fing フォーマットしています。
+GKK_096_g00_7F_012118	text	172,32,58,16	-	Saving...	2	3	l	frag:sing セーブしています。
+GKK_096_g00_7F_012118	text	0,48,58,16	-	Loading...	2	3	l	frag:ling ロードしています。
+GKK_096_g00_7F_012118	text	58,48,62,16	-	Checking...	2	3	l	frag:chk チェックしています。
+GKK_096_g00_7F_012118	text	120,48,90,16	-	Creating file...	2	3	l	frag:cre ファイルを作成しています。
+GKK_096_g00_7F_012118	text	0,64,112,16	-	Overwrite the data?	2	3	l	frag:ovw 上書きしてもよろしいですか？
+GKK_096_g00_7F_012118	text	112,64,112,16	-	No save data found.	2	3	l	frag:nodata ！セーブデータが見つかりません。
+GKK_096_g00_7F_012118	text	0,80,144,16	-	No memory card inserted.	2	3	l	frag:nocard ！メモリーカードが差されていません。
+GKK_096_g00_7F_012118	text	144,80,100,16	-	This memory card	2	3	l	frag:thiscard ！メモリーカードが (line 1 of 2)
+GKK_096_g00_7F_012118	text	0,96,256,16	-	Not enough free space on the memory card.	2	3	l	frag:space ！メモリーカードの空き容量不足です。
+GKK_096_g00_7F_012118	text	0,112,148,16	-	Could not create the file.	2	3	l	frag:nofile ！ファイルの作成に失敗しました。
+GKK_096_g00_7F_012118	text	148,112,100,16	-	is not formatted.	2	3	l	frag:notfmt フォーマットされていません。 (line 2 of 2)
+GKK_096_g00_7F_012118	text	0,128,256,16	-	The memory card was changed.	2	3	l	frag:changed ！メモリーカードが差しかえられました。
+GKK_096_g00_7F_012118	text	0,144,256,16	-	Do not remove the memory card.	2	3	l	frag:noremove ！メモリーカードを抜かないでください。
+GKK_096_g00_7F_012118	text	0,160,256,16	-	Use another memory card?	2	3	l	frag:other 他のメモリーカードと変更しますか？
+GKK_215_g04_F8_00BD04	clear	0,0,256,256	0	-	2	3	l	PSEL's identical copy of the sheet: same layout
+GKK_215_g04_F8_00BD04	text	0,0,40,16	-	Format	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	40,0,28,16	-	Save	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	68,0,28,16	-	Load	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	96,0,40,16	-	Access	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	136,0,44,16	-	 error.	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	180,0,64,16	-	 complete.	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	0,16,62,16	-	 cancelled.	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	62,16,54,16	-	 stopped.	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	116,16,60,16	-	 the game?	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	176,16,24,16	-	Yes	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	200,16,20,16	-	No	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	0,32,96,16	-	 the memory card?	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	96,32,76,16	-	Formatting...	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	172,32,58,16	-	Saving...	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	0,48,58,16	-	Loading...	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	58,48,62,16	-	Checking...	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	120,48,90,16	-	Creating file...	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	0,64,112,16	-	Overwrite the data?	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	112,64,112,16	-	No save data found.	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	0,80,144,16	-	No memory card inserted.	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	144,80,100,16	-	This memory card	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	0,96,256,16	-	Not enough free space on the memory card.	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	0,112,148,16	-	Could not create the file.	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	148,112,100,16	-	is not formatted.	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	0,128,256,16	-	The memory card was changed.	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	0,144,256,16	-	Do not remove the memory card.	2	3	l	copy
+GKK_215_g04_F8_00BD04	text	0,160,256,16	-	Use another memory card?	2	3	l	copy
