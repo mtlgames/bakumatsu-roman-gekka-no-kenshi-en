@@ -13,7 +13,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tools/gfx_lettering.py` (gradient display lettering, `gfx/g12emblem.tsv`, `gfx/g13battle.tsv`), `tools/gridscan.py`.
   G9/G5 command list: format cracked (byte strings in each character's battle overlay, drawn by EXE 0x8001D07C);
   redraw not started.
-- **G9/G5 pipeline built (session 6, not yet run on real data):** `tools/cmdlist.py render DIR` (JP lists as
+- **Session 6 end state:** G9 done (19 command lists English, `gfx/cmdlist.tsv`, seen for Kaede/Akari/Amano in
+  `work/qa/s6/cl00z.png`, `cl0408z.png`); G12, G13 done; phase-6 check fails only on G3 and G5.
+  **Left (resume here):** the code-built leftover cells of GKK_096 0x08090 (プレイヤー ゲム, 弾き立屈同時, 中段攻撃,
+  オショ) and 0x231E4 (コンティニュ, リセット, セレクトボタンで) are single 16-px kana/kanji glyph cells
+  (`work/qa/s6/g3left.png`), so whatever draws them composes words glyph by glyph: find the screen (continue after a
+  loss: warp with {"lose", on}; training hints; 2P handicap), then the code (watch the sprite packet writer like
+  0x8001D07C in session 6: `scrdump.py` + RAM packet walk, `probes/watch.lua` on the packet's uv word), then re-point
+  or redraw. The 0xA0D4 name pieces (G3) are on a 2P-only screen: `tools/lua/p2press.lua` presses pad 2, but P2 did
+  not join in VS mode (pad 2 may be unplugged in this PCSX-Redux setup: check `PCSX.SIO0.slots[2]` / settings).
+  When G3 and G5 are settled, add them to `gfx/rows.tsv` and flip phase 6 once `tools/phase6_check.py` exits 0.
+- **G9/G5 pipeline (session 6):** `tools/cmdlist.py render DIR` (JP lists as
   images: `work/cmdlist/jp/`), `plan`/`draw` (English cells packed per CLST sheet + shared rows 1-6 of page 960,0,
   deduped, narrow-advance codes avoided, kept bytes reserved) -> `gfx/out/g9cmdlist/`, build step `cmdlist.apply`
   (rewrites each list in place in 000-017 and 098-115; fails if a list grows or a name > 9 cells). Input
