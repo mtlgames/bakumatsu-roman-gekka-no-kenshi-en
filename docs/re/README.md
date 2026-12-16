@@ -14,12 +14,13 @@ re-checks the core claims against the disc.
 | File | Covers | State |
 |---|---|---|
 | [disc.md](disc.md) | disc files, GKK/GAL archive index, overlay packages and load bases, RAM limits, free-space candidates | index and package layout verified; load bases partly guessed |
-| [text.md](text.md) | glyph-cell string encoding, control codes, string tables per overlay, open items | E00 verified; TEMP bank mapping and control-code meanings guessed |
+| [text.md](text.md) | glyph-cell string encoding, glyph lists, labels (`tbl/glyphs.tsv`), 40 string tables, coverage, CLST gap | encoding + tables verified by roundtrip; control-code meanings guessed |
 | [state.md](state.md) | RAM globals (HP, timer, stage counter), overlay ids at the group bases, ending tables, menu-screen byte, story path timeline, debug tool | verified by runs (named there) except where marked guess |
 | [graphics.md](graphics.md) | graphics-text survey: GKK menus, gallery manga/credits/profiles, untraced sprite lettering | sweep complete; sprite lettering to trace |
 
 Recon tools: `tools/ovl.py` (archives), `tools/pkg.py` (package pointers), `tools/tim.py` + `tools/timdedupe.py`
-(TIM sweep), `tools/findtab.py` (string tables), `tools/glyphstr.py` (render a glyph-cell string),
+(TIM sweep), `tools/findtab.py` (string tables), `tools/gcell.py` + `tools/extract.py` (codec, dump, check),
+`tools/glyphstr.py TABLE out.png` (render a table with the game's glyphs),
 `tools/vramview.py` / `tools/vramsrc.py` (VRAM dumps from `tools/lua/dump_at.lua`).
 
 Prior work: no earlier fan translation found (web search, 2026-12-16). Official English names come from SNK's

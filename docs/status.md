@@ -2,9 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract (phase 3 identity build passed 2026-12-16: `tools/build.py --identity`). Last build:
-  `build/gekka_en.bin` 4593b5f8... = the dump (no edits yet), smoke ok.
+- **Phase:** 5. Engine spike and marker build (phase 4 extract passed 2026-12-17: `tools/extract.py check`). Last
+  build: `build/gekka_en.bin` 4593b5f8... = the dump (no edits yet), smoke ok.
 - **Done:**
+  - Phase 4 extract (`docs/re/text.md`): `tools/gcell.py` (tables, glyph sheets, codec), `tools/extract.py`
+    (dump/check/glyphs), `script/<table>.json` (40 tables, 1273 strings; ids `<table>.<NNN>`, `jp` decoded,
+    `en` empty; g01 copies carry `same_as`). Glyph lookup fixed: per 16-px sheet row, 16 glyphs in layer 0 then 16
+    in layer 1 (TEMP bank mapping solved: shared font = banks 4-7, own sheet 8-9). Labels: `tbl/glyphs.tsv`
+    (672 distinct glyph bitmaps, read by eye + one reviewer pass). Check: every string roundtrips, every table
+    rebuilds byte for byte, no glyph strings outside the tables on the whole disc (14 data hits allowlisted).
+    `tests/test_extract.py` runs in `tools/check.py`.
   - Phase 3 identity: `tools/build.py` unpacks once (dumpsxiso -> `work/disc`, `ovl.py unpack` -> `work/ovl`),
     repacks GKKOVLCD/GALOVLCD (`ovl.py pack`, edit dirs in front of `work/ovl`), mkpsxiso with `source=`
     overrides, splits into Track 1/Track 2 files + cue. `tests/test_identity.py`: both tracks byte-identical,
@@ -20,10 +27,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     ending (E00-E0B); hidden endings E0C-E1B via the ending table; Kaede's results and "The End"; the 4-koma
     loading comic. String viewer: scene `<scene>_v<N>` (KGM, TEMP, MSD rows in scenes.tsv). Save editor
     `tools/debug/save.py` (XOR checksum; `save_layout.md`). States + proof shots: `work/states/`.
-- **Next (phase 4, extract):** extract the glyph-cell strings of every text overlay (TEMP, MSD/MSB/MSM/MSR, KGM,
-  E00-E1B, B00-B0B; `tools/glyphstr.py`, `docs/re/`) to `script/`, with a roundtrip test (`encode(decode())` =
-  original bytes) and full coverage of the text ranges. The build's edit hook: write changed entries into an edit
-  dir (e.g. `build/edit/GKK/NNN_gGG_II.bin`) and pass it to `build.build()`.
+- **Next (phase 5, engine spike + marker build):** decide the English glyph source per scene (each table draws
+  from its own sheet: build an English sheet per table from the codes the English uses, 2 layers x 16 per row;
+  TEMP can use the shared font's Latin A-Z/0-9 or its own sheet; 16-px cells = 20 chars/line, so look at a
+  narrower cell or VWF), write the insert path (re-encode `script/` -> `gcell.build_table` -> patched entry in an
+  edit dir `build/edit/GKK/NNN_gGG_II.bin` -> `build.build()`; mind each overlay's RAM limit, `disc.md`), then the
+  marker build (`[id]` in every box) and the width gate (`boxes.py`). Check whether TEMP win quotes are vertical.
+  Trace the CLST command-list move-name strings (format unknown, `text.md` "Coverage").
 - **Debug-tool gaps to close by phase 8** (not in the done-when list; add scenes when needed): character profile
   pages in キャラクター列伝 (GAL_230-243: the warp reaches the 列伝 intro and one art page only), the illustration
   viewer's full-size view, which 4-koma the loading screen picks (61 comics), locked extras (アートギャラリー,

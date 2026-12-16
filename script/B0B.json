@@ -1,0 +1,43 @@
+{
+ "table": "B0B",
+ "file": "178_g02_D3.bin",
+ "offset": "0x13F40",
+ "end": "0x13FCC",
+ "sheets": [
+  "0x13FCC"
+ ],
+ "strings": [
+  {
+   "id": "B0B.000",
+   "ptr": "0x13F50",
+   "jp": "[FF0D][FF11]示源ではないか　\nお主…",
+   "en": "",
+   "status": "",
+   "notes": ""
+  },
+  {
+   "id": "B0B.001",
+   "ptr": "0x13F6E",
+   "jp": "[FF09][FF10]…ぬう…",
+   "en": "",
+   "status": "",
+   "notes": ""
+  },
+  {
+   "id": "B0B.002",
+   "ptr": "0x13F7C",
+   "jp": "[FF0D][FF10]哀れな…\n\n[FF11]自分の正体を無くして\nおる",
+   "en": "",
+   "status": "",
+   "notes": ""
+  },
+  {
+   "id": "B0B.003",
+   "ptr": "0x13FAA",
+   "jp": "[FF09][FF11]…ワシの邪魔を…\nするな…　",
+   "en": "",
+   "status": "",
+   "notes": ""
+  }
+ ]
+}

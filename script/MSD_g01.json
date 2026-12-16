@@ -1,0 +1,29 @@
+{
+ "table": "MSD_g01",
+ "file": "116_g01_12.bin",
+ "offset": "0x15204",
+ "end": "0x1529E",
+ "sheets": [
+  "0x152A0"
+ ],
+ "strings": [
+  {
+   "id": "MSD_g01.000",
+   "ptr": "0x1520C",
+   "jp": "[FF01][FF12]　　　　　　　　我が死後の時代…\n　まだ、これ程の強者がいようとは",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "MSD.000"
+  },
+  {
+   "id": "MSD_g01.001",
+   "ptr": "0x15254",
+   "jp": "[FF01][FF12]　　　　　　　　良い闘いであった\n\n　　　　　　　　　　　　さらば‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "MSD.001"
+  }
+ ]
+}

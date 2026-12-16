@@ -1,0 +1,4341 @@
+{
+ "table": "TEMP_g01",
+ "file": "118_g01_14.bin",
+ "offset": "0x3500C",
+ "end": "0x3AC7C",
+ "sheets": [
+  "0x3AC7C",
+  "0x42CBC"
+ ],
+ "strings": [
+  {
+   "id": "TEMP_g01.000",
+   "ptr": "0x35790",
+   "jp": "[FF04][FF14]\n︙答えてくれ\n何故︑お師さんを\n殺したんだ？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.000"
+  },
+  {
+   "id": "TEMP_g01.001",
+   "ptr": "0x357C4",
+   "jp": "[FF04][FF14]わかってくれ︑\n姉さん\nもうあの時には\n戻れないんだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.001"
+  },
+  {
+   "id": "TEMP_g01.002",
+   "ptr": "0x357FE",
+   "jp": "[FF04][FF14]\n止めないで下さい\n僕には目的が\nあるんです",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.002"
+  },
+  {
+   "id": "TEMP_g01.003",
+   "ptr": "0x35830",
+   "jp": "[FF04][FF14]僕だって男だ\n子供に\nなめられて\nばかりじゃない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.003"
+  },
+  {
+   "id": "TEMP_g01.004",
+   "ptr": "0x35866",
+   "jp": "[FF04][FF14]やめてくれ‼\n僕は人を\n探している\nだけなんだ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.004"
+  },
+  {
+   "id": "TEMP_g01.005",
+   "ptr": "0x3589C",
+   "jp": "[FF04][FF14]新撰組の中に︑\nコ︱トを着た\n侍は\nいませんか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.005"
+  },
+  {
+   "id": "TEMP_g01.006",
+   "ptr": "0x358D2",
+   "jp": "[FF04][FF14]\nこっちの話を\n聞こうとしない\nからだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.006"
+  },
+  {
+   "id": "TEMP_g01.007",
+   "ptr": "0x358FE",
+   "jp": "[FF04][FF14]\nあなたは真面目に\nはたらかないん\nですか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.007"
+  },
+  {
+   "id": "TEMP_g01.008",
+   "ptr": "0x35930",
+   "jp": "[FF04][FF14]あなたの志も\nわかるけど\n僕だって目的が\nあるんだ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.008"
+  },
+  {
+   "id": "TEMP_g01.009",
+   "ptr": "0x3596A",
+   "jp": "[FF04][FF14]\nなんて\n素早い技\nなんだ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.009"
+  },
+  {
+   "id": "TEMP_g01.010",
+   "ptr": "0x3598C",
+   "jp": "[FF04][FF14]なんて力なんだ\nこれが\n﹁白虎﹂の力\nなのか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.010"
+  },
+  {
+   "id": "TEMP_g01.011",
+   "ptr": "0x359C0",
+   "jp": "[FF04][FF14]\nあなたの事︙\n僕は忘れない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.011"
+  },
+  {
+   "id": "TEMP_g01.012",
+   "ptr": "0x359E2",
+   "jp": "[FF04][FF14]ダメだ‼\n僕には\nとどめをさす事は\n出来ない‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.012"
+  },
+  {
+   "id": "TEMP_g01.013",
+   "ptr": "0x35A16",
+   "jp": "[FF04][FF14]\nどうだ‼\n僕だってやる時は\nやるんだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.013"
+  },
+  {
+   "id": "TEMP_g01.014",
+   "ptr": "0x35A42",
+   "jp": "[FF04][FF14]\nやめてくれ‼\n無益な闘いは\nしたくないんだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.014"
+  },
+  {
+   "id": "TEMP_g01.015",
+   "ptr": "0x35A74",
+   "jp": "[FF04][FF14]僕だって怖い‼\nだけど︑\n立ち止まったら\n終わりなんだ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.015"
+  },
+  {
+   "id": "TEMP_g01.016",
+   "ptr": "0x35AB2",
+   "jp": "[FF04][FF14]僕の真似なんか\nしなくても\nキミは十分強い\nじゃないか",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.016"
+  },
+  {
+   "id": "TEMP_g01.017",
+   "ptr": "0x35AEE",
+   "jp": "[FF04][FF14]\n勝てた？\nでも︙でも︙\nこいつは︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.017"
+  },
+  {
+   "id": "TEMP_g01.018",
+   "ptr": "0x35B18",
+   "jp": "[FF04][FF14]\n︙さよなら︙\n︙︙兄さん︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.018"
+  },
+  {
+   "id": "TEMP_g01.019",
+   "ptr": "0x35B3A",
+   "jp": "[FF04][FF14]姉さん\nあいつのカタを\n持つのは\nやめてくれ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.019"
+  },
+  {
+   "id": "TEMP_g01.020",
+   "ptr": "0x35B6C",
+   "jp": "[FF04][FF14]\n見ましたか？\nもう子供あつかい\nしないで下さい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.020"
+  },
+  {
+   "id": "TEMP_g01.021",
+   "ptr": "0x35BA2",
+   "jp": "[FF04][FF14]\n帰るんだ‼\n子供の出てくる\n世界じゃない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.021"
+  },
+  {
+   "id": "TEMP_g01.022",
+   "ptr": "0x35BD2",
+   "jp": "[FF04][FF14]\nはあはあ︑\nや︙\nやったのか︙？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.022"
+  },
+  {
+   "id": "TEMP_g01.023",
+   "ptr": "0x35BFA",
+   "jp": "[FF04][FF14]︙や\n︙やらなければ︙\n︙こっちが\nやられる︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.023"
+  },
+  {
+   "id": "TEMP_g01.024",
+   "ptr": "0x35C2E",
+   "jp": "[FF04][FF14]\nはあはあ︙\nもう︙\nおきあがらないで",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.024"
+  },
+  {
+   "id": "TEMP_g01.025",
+   "ptr": "0x35C5A",
+   "jp": "[FF04][FF14]\n︙殺した︙\n︙僕が\n殺したのか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.025"
+  },
+  {
+   "id": "TEMP_g01.026",
+   "ptr": "0x35C82",
+   "jp": "[FF04][FF14]\nこれが︙\nこんなのが\n結末だなんて︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.026"
+  },
+  {
+   "id": "TEMP_g01.027",
+   "ptr": "0x35CAE",
+   "jp": "[FF04][FF14]\n\n︙︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.027"
+  },
+  {
+   "id": "TEMP_g01.028",
+   "ptr": "0x35CBE",
+   "jp": "[FF04][FF14]僕の技の方が\nおそかったら︙\n︙結果は\n違っていた",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.028"
+  },
+  {
+   "id": "TEMP_g01.029",
+   "ptr": "0x35CF6",
+   "jp": "[FF04][FF14]\n︙はあ︙\nはあ︙\n︙負けるものか‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.029"
+  },
+  {
+   "id": "TEMP_g01.030",
+   "ptr": "0x35D20",
+   "jp": "[FF04][FF14]いつか僕も\nこんな運命に︙\nいや︑\n気弱になっては\nだめだ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.030"
+  },
+  {
+   "id": "TEMP_g01.031",
+   "ptr": "0x35D62",
+   "jp": "[FF04][FF14]\n何故︑お師さんを\n殺した？\n答えろ守矢ァ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.031"
+  },
+  {
+   "id": "TEMP_g01.032",
+   "ptr": "0x35D94",
+   "jp": "[FF04][FF14]何を言っても\nムダだ\n奴を見かけたら\n容赦なく殺す‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.032"
+  },
+  {
+   "id": "TEMP_g01.033",
+   "ptr": "0x35DCE",
+   "jp": "[FF04][FF14]コシが\n抜けちまったのか\nほら︑\nつかまりな‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.033"
+  },
+  {
+   "id": "TEMP_g01.034",
+   "ptr": "0x35E02",
+   "jp": "[FF04][FF14]悪いな\nいきなり来るから\n手加減\nできなかった",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.034"
+  },
+  {
+   "id": "TEMP_g01.035",
+   "ptr": "0x35E36",
+   "jp": "[FF04][FF14]悪い事は言わない\nあの子のタメにも\nこの件からは\n手をひくことだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.035"
+  },
+  {
+   "id": "TEMP_g01.036",
+   "ptr": "0x35E7C",
+   "jp": "[FF04][FF14]あんたの志は\n理解できるが\nそれじゃ\n話にならないな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.036"
+  },
+  {
+   "id": "TEMP_g01.037",
+   "ptr": "0x35EB6",
+   "jp": "[FF04][FF14]俺も人殺しだが\nお前みたいに\n無益な\n殺しはしない‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.037"
+  },
+  {
+   "id": "TEMP_g01.038",
+   "ptr": "0x35EF0",
+   "jp": "[FF04][FF14]先を急いで\nいるんだ\n遊び相手なら\n他を\n当たってくれ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.038"
+  },
+  {
+   "id": "TEMP_g01.039",
+   "ptr": "0x35F2C",
+   "jp": "[FF04][FF14]カンゲイの\nあいさつが\n少々手荒くなって\nしまったかな？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.039"
+  },
+  {
+   "id": "TEMP_g01.040",
+   "ptr": "0x35F6A",
+   "jp": "[FF04][FF14]俺が剣士に\n見えないって？\nあんたも忍者に\n見えないね",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.040"
+  },
+  {
+   "id": "TEMP_g01.041",
+   "ptr": "0x35FA6",
+   "jp": "[FF04][FF14]﹁白虎﹂の力とは\nその程度なのか？\nネコがじゃれてる\nのかと思ったよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.041"
+  },
+  {
+   "id": "TEMP_g01.042",
+   "ptr": "0x35FF0",
+   "jp": "[FF04][FF14]さすがだな\nなみの奴なら\n今ので\n死んでるよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.042"
+  },
+  {
+   "id": "TEMP_g01.043",
+   "ptr": "0x36022",
+   "jp": "[FF04][FF14]\n貴様のために\n俺達は︙︙‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.043"
+  },
+  {
+   "id": "TEMP_g01.044",
+   "ptr": "0x36044",
+   "jp": "[FF04][FF14]自分のカラを\n破ってみな\nもっと\n大きくなれる",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.044"
+  },
+  {
+   "id": "TEMP_g01.045",
+   "ptr": "0x36078",
+   "jp": "[FF04][FF14]話にならないな\n素ぶりから\nやりなおして\nこい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.045"
+  },
+  {
+   "id": "TEMP_g01.046",
+   "ptr": "0x360AE",
+   "jp": "[FF04][FF14]\n俺をここまで\n追いつめるとはね\n恐れ入ったよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.046"
+  },
+  {
+   "id": "TEMP_g01.047",
+   "ptr": "0x360E2",
+   "jp": "[FF04][FF14]\n確かに外見は\nそっくりだな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.047"
+  },
+  {
+   "id": "TEMP_g01.048",
+   "ptr": "0x36104",
+   "jp": "[FF04][FF14]誰だって不安さ\nだからこそ\n自分を信じて\nやるんだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.048"
+  },
+  {
+   "id": "TEMP_g01.049",
+   "ptr": "0x3613C",
+   "jp": "[FF04][FF14]︙あばよ\nむこうで\nお師さんが\n待っている‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.049"
+  },
+  {
+   "id": "TEMP_g01.050",
+   "ptr": "0x3616E",
+   "jp": "[FF04][FF14]すまないな\n姉さん\n俺はこの技で\n奴を殺す‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.050"
+  },
+  {
+   "id": "TEMP_g01.051",
+   "ptr": "0x361A0",
+   "jp": "[FF04][FF14]あんたを\n殺したくは\nないんだ\nひっ込んで\nいてくれ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.051"
+  },
+  {
+   "id": "TEMP_g01.052",
+   "ptr": "0x361DA",
+   "jp": "[FF04][FF14]死ぬカクゴが\n出来てないなら\nこれ以上\n深入りしない\n事だな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.052"
+  },
+  {
+   "id": "TEMP_g01.053",
+   "ptr": "0x3621C",
+   "jp": "[FF04][FF14]バカヤロ︙\nだから手を\nひけって\n言ったろ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.053"
+  },
+  {
+   "id": "TEMP_g01.054",
+   "ptr": "0x3624C",
+   "jp": "[FF04][FF14]\nウワサの\n壬生狼も\n名がなくな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.054"
+  },
+  {
+   "id": "TEMP_g01.055",
+   "ptr": "0x36272",
+   "jp": "[FF04][FF14]\nご希望どおり\n真っ赤な血を\nふらせて見せたぜ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.055"
+  },
+  {
+   "id": "TEMP_g01.056",
+   "ptr": "0x362A6",
+   "jp": "[FF04][FF14]桜は散るから\n美しい\n︙そうは\n思わないか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.056"
+  },
+  {
+   "id": "TEMP_g01.057",
+   "ptr": "0x362D8",
+   "jp": "[FF04][FF14]あんたにゃ\nウラミは無いが︑\n俺も先を\n急ぐんでね",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.057"
+  },
+  {
+   "id": "TEMP_g01.058",
+   "ptr": "0x36310",
+   "jp": "[FF04][FF14]\nヤミに死すか︙\nそれも\nいいだろう",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.058"
+  },
+  {
+   "id": "TEMP_g01.059",
+   "ptr": "0x3633A",
+   "jp": "[FF04][FF14]\nあんたには︑\nもう﹁四神﹂の\n資格はない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.059"
+  },
+  {
+   "id": "TEMP_g01.060",
+   "ptr": "0x3636A",
+   "jp": "[FF04][FF14]安らかに眠れ\nもう誰も\nあんたを\nおこしやしない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.060"
+  },
+  {
+   "id": "TEMP_g01.061",
+   "ptr": "0x363A0",
+   "jp": "[FF04][FF14]\n\n︙︙終わった",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.061"
+  },
+  {
+   "id": "TEMP_g01.062",
+   "ptr": "0x363B6",
+   "jp": "[FF04][FF14]理屈なんか\nじゃない\nやるか︑\nやられるかだ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.062"
+  },
+  {
+   "id": "TEMP_g01.063",
+   "ptr": "0x363EA",
+   "jp": "[FF04][FF14]ふりかかる\n火の粉は\nふりはらう\nたとえ相手が\n子供でもな‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.063"
+  },
+  {
+   "id": "TEMP_g01.064",
+   "ptr": "0x3642C",
+   "jp": "[FF04][FF14]\nこれが\n活心一刀流の\n真の力だ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.064"
+  },
+  {
+   "id": "TEMP_g01.065",
+   "ptr": "0x36452",
+   "jp": "[FF04][FF14]\n\n私にかまうな︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.065"
+  },
+  {
+   "id": "TEMP_g01.066",
+   "ptr": "0x3646A",
+   "jp": "[FF04][FF14]\n貴様︙\n死にたいのか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.066"
+  },
+  {
+   "id": "TEMP_g01.067",
+   "ptr": "0x36488",
+   "jp": "[FF04][FF14]\nもう二度と\n私の前に\n現れるな︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.067"
+  },
+  {
+   "id": "TEMP_g01.068",
+   "ptr": "0x364B0",
+   "jp": "[FF04][FF14]\n︙︙老師\n邪魔をしないで\nください",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.068"
+  },
+  {
+   "id": "TEMP_g01.069",
+   "ptr": "0x364DA",
+   "jp": "[FF04][FF14]\nその程度とは\n敵をナメるにも\n程があるぞ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.069"
+  },
+  {
+   "id": "TEMP_g01.070",
+   "ptr": "0x3650A",
+   "jp": "[FF04][FF14]\nくだらぬ︙\n己の器を\n知るがいい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.070"
+  },
+  {
+   "id": "TEMP_g01.071",
+   "ptr": "0x36532",
+   "jp": "[FF04][FF14]\nこの世に\n不滅の物など\n無い︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.071"
+  },
+  {
+   "id": "TEMP_g01.072",
+   "ptr": "0x36558",
+   "jp": "[FF04][FF14]貴様を斬っても\n師は戻らぬ︙\n敗北の中で\n生きるがいい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.072"
+  },
+  {
+   "id": "TEMP_g01.073",
+   "ptr": "0x36594",
+   "jp": "[FF04][FF14]\n\n次はないと思え︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.073"
+  },
+  {
+   "id": "TEMP_g01.074",
+   "ptr": "0x365AE",
+   "jp": "[FF04][FF14]\nクッ︙\n敵に情けを\nかけられるとは︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.074"
+  },
+  {
+   "id": "TEMP_g01.075",
+   "ptr": "0x365DA",
+   "jp": "[FF04][FF14]\n真の敵は︑\n我が内なる\n空虚か︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.075"
+  },
+  {
+   "id": "TEMP_g01.076",
+   "ptr": "0x36602",
+   "jp": "[FF04][FF14]死に急ぐのは\n貴様の勝手だが\nこれ以上︑\n私の邪魔を\nするな︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.076"
+  },
+  {
+   "id": "TEMP_g01.077",
+   "ptr": "0x36646",
+   "jp": "[FF04][FF14]\nもうこれ以上は\n語るまい︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.077"
+  },
+  {
+   "id": "TEMP_g01.078",
+   "ptr": "0x36668",
+   "jp": "[FF04][FF14]\nこれ以上\n邪魔だてすれば︑\n斬る",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.078"
+  },
+  {
+   "id": "TEMP_g01.079",
+   "ptr": "0x36690",
+   "jp": "[FF04][FF14]老師︙\nこれ以上\n邪魔するのなら\n斬ります",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.079"
+  },
+  {
+   "id": "TEMP_g01.080",
+   "ptr": "0x366C0",
+   "jp": "[FF04][FF14]\n子供をいたぶる\nシュミはない︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.080"
+  },
+  {
+   "id": "TEMP_g01.081",
+   "ptr": "0x366E6",
+   "jp": "[FF04][FF14]\n死ねる貴様は\n幸せだ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.081"
+  },
+  {
+   "id": "TEMP_g01.082",
+   "ptr": "0x36704",
+   "jp": "[FF04][FF14]\n愚かな︙\n死してなお︑\n蘇るなど︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.082"
+  },
+  {
+   "id": "TEMP_g01.083",
+   "ptr": "0x3672E",
+   "jp": "[FF04][FF14]\nおのれの\n所業を\nくやめ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.083"
+  },
+  {
+   "id": "TEMP_g01.084",
+   "ptr": "0x36750",
+   "jp": "[FF04][FF14]\nこれ以上︑\nつまらぬものを\n斬らせるな‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.084"
+  },
+  {
+   "id": "TEMP_g01.085",
+   "ptr": "0x36780",
+   "jp": "[FF04][FF14]\nさすがに\n本気を出さねば\n危なかったか︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.085"
+  },
+  {
+   "id": "TEMP_g01.086",
+   "ptr": "0x367B0",
+   "jp": "[FF04][FF14]\n\n同情はせん︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.086"
+  },
+  {
+   "id": "TEMP_g01.087",
+   "ptr": "0x367C6",
+   "jp": "[FF04][FF14]やめなさい\n二人が\n闘う事なんて\nないのよ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.087"
+  },
+  {
+   "id": "TEMP_g01.088",
+   "ptr": "0x367F8",
+   "jp": "[FF04][FF14]あなたは\n昔からそう︙\n一人でなにもかも\n抱えてしまう",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.088"
+  },
+  {
+   "id": "TEMP_g01.089",
+   "ptr": "0x36834",
+   "jp": "[FF04][FF14]\nあの二人は私が\n止めてみせます\n行かせて下さい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.089"
+  },
+  {
+   "id": "TEMP_g01.090",
+   "ptr": "0x3686A",
+   "jp": "[FF04][FF14]興味本位で\nクビを\n突っ込める程\nこの世界は\n甘くはないわ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.090"
+  },
+  {
+   "id": "TEMP_g01.091",
+   "ptr": "0x368AC",
+   "jp": "[FF04][FF14]大した得物だけど\n私に当てるには\n少々おもすぎた\n様ね",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.091"
+  },
+  {
+   "id": "TEMP_g01.092",
+   "ptr": "0x368E8",
+   "jp": "[FF04][FF14]\nさすが新撰組[8447]\n︙︙けど‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.092"
+  },
+  {
+   "id": "TEMP_g01.093",
+   "ptr": "0x3690A",
+   "jp": "[FF04][FF14]愛する人を\n守る闘いなど\nあなたには\n無縁の様ね‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.093"
+  },
+  {
+   "id": "TEMP_g01.094",
+   "ptr": "0x36942",
+   "jp": "[FF04][FF14]所詮︑あなたは\nケンカの延長︙\n命をかけた私には\n勝てないわ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.094"
+  },
+  {
+   "id": "TEMP_g01.095",
+   "ptr": "0x36984",
+   "jp": "[FF04][FF14]たくさんの人を\n救いたいなら\nまず自分が\n強くなる事ね",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.095"
+  },
+  {
+   "id": "TEMP_g01.096",
+   "ptr": "0x369C0",
+   "jp": "[FF04][FF14]\n力は技では無く\n心にやどるもの︙\n覚えておきなさい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.096"
+  },
+  {
+   "id": "TEMP_g01.097",
+   "ptr": "0x369FA",
+   "jp": "[FF04][FF14]深い事情が\nあるようだけど\n私の邪魔は\nさせないわ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.097"
+  },
+  {
+   "id": "TEMP_g01.098",
+   "ptr": "0x36A32",
+   "jp": "[FF04][FF14]\n︙深い悲しみを\n感じる",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.098"
+  },
+  {
+   "id": "TEMP_g01.099",
+   "ptr": "0x36A50",
+   "jp": "[FF04][FF14]\n\n︙︙消えなさい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.099"
+  },
+  {
+   "id": "TEMP_g01.100",
+   "ptr": "0x36A6A",
+   "jp": "[FF04][FF14]女だからって\n気を抜いたわね‼\nそれがあなたの\n敗因よ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.100"
+  },
+  {
+   "id": "TEMP_g01.101",
+   "ptr": "0x36AA8",
+   "jp": "[FF04][FF14]我がヤリに\n込められし想い︙\n決して軽くは\nないわ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.101"
+  },
+  {
+   "id": "TEMP_g01.102",
+   "ptr": "0x36AE2",
+   "jp": "[FF04][FF14]外見は\n真似出来ても\nこの心までは\n真似できないわ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.102"
+  },
+  {
+   "id": "TEMP_g01.103",
+   "ptr": "0x36B1C",
+   "jp": "[FF04][FF14]\n楓︑私の話を\n聞いて\nちょうだい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.103"
+  },
+  {
+   "id": "TEMP_g01.104",
+   "ptr": "0x36B46",
+   "jp": "[FF04][FF14]\n命がけの闘いに\n男も女も無いわ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.104"
+  },
+  {
+   "id": "TEMP_g01.105",
+   "ptr": "0x36B6E",
+   "jp": "[FF04][FF14]\n武士だけが\n命をかけていると\n思わないでね",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.105"
+  },
+  {
+   "id": "TEMP_g01.106",
+   "ptr": "0x36BA0",
+   "jp": "[FF04][FF14]人の命を\nもてあそぶ\nあなたには\n当然の報いね‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.106"
+  },
+  {
+   "id": "TEMP_g01.107",
+   "ptr": "0x36BD6",
+   "jp": "[FF04][FF14]\nケンカの\n代償としては︑\n高くついた様ね",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.107"
+  },
+  {
+   "id": "TEMP_g01.108",
+   "ptr": "0x36C06",
+   "jp": "[FF04][FF14]さあ︑\n帰りなさい[8447]\nあなたのいた\n世界へ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.108"
+  },
+  {
+   "id": "TEMP_g01.109",
+   "ptr": "0x36C38",
+   "jp": "[FF04][FF14]\nあなたのタメに\nつぶされた時間は\n戻らない︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.109"
+  },
+  {
+   "id": "TEMP_g01.110",
+   "ptr": "0x36C6C",
+   "jp": "[FF04][FF14]私の心︙\n私の命︙\n私の全てを\nこの一撃に‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.110"
+  },
+  {
+   "id": "TEMP_g01.111",
+   "ptr": "0x36C9E",
+   "jp": "[FF04][FF14]弱い者は\n生きては行けない\nそれが\nこの世界なのよ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.111"
+  },
+  {
+   "id": "TEMP_g01.112",
+   "ptr": "0x36CD8",
+   "jp": "[FF04][FF14]最後は精神力で\n全てが決まる‼\nそれがこの命運を\n分けたのよ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.112"
+  },
+  {
+   "id": "TEMP_g01.113",
+   "ptr": "0x36D1C",
+   "jp": "[FF04][FF14]ほれ︑どうした？\nあやつが\n黄泉で\n泣いとるぞ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.113"
+  },
+  {
+   "id": "TEMP_g01.114",
+   "ptr": "0x36D52",
+   "jp": "[FF04][FF14]ほう︑\n目覚めたか︙\nその境地を\n忘れるでない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.114"
+  },
+  {
+   "id": "TEMP_g01.115",
+   "ptr": "0x36D86",
+   "jp": "[FF04][FF14]\nどうした？\n貴様の師は︑\nもっと強かったぞ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.115"
+  },
+  {
+   "id": "TEMP_g01.116",
+   "ptr": "0x36DB8",
+   "jp": "[FF04][FF14]\nボウズ達の\nおもりなら\n任せておけ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.116"
+  },
+  {
+   "id": "TEMP_g01.117",
+   "ptr": "0x36DE2",
+   "jp": "[FF04][FF14]陰陽師としては\nまだまだじゃのう\nさらなる精進を\nせいよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.117"
+  },
+  {
+   "id": "TEMP_g01.118",
+   "ptr": "0x36E20",
+   "jp": "[FF04][FF14]\n一条も\nいろんな奴を\n抱えておるのう",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.118"
+  },
+  {
+   "id": "TEMP_g01.119",
+   "ptr": "0x36E4C",
+   "jp": "[FF04][FF14]これ以上深入り\nせんほうがええ\n俗世には\nカンケイ無い\n事じゃからな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.119"
+  },
+  {
+   "id": "TEMP_g01.120",
+   "ptr": "0x36E96",
+   "jp": "[FF04][FF14]\n地獄門の気に\n当てられたか︙\n哀れなものじゃ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.120"
+  },
+  {
+   "id": "TEMP_g01.121",
+   "ptr": "0x36ECC",
+   "jp": "[FF04][FF14]ここは\nわしらの国じゃ\nわしらが\n何とかする",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.121"
+  },
+  {
+   "id": "TEMP_g01.122",
+   "ptr": "0x36EFE",
+   "jp": "[FF04][FF14]不憫な︙\nまっとれ︑\nわしが全てを\n精算してくる",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.122"
+  },
+  {
+   "id": "TEMP_g01.123",
+   "ptr": "0x36F34",
+   "jp": "[FF04][FF14]\nあやつめ︙\nこんな化け物を\n蘇らせるとは︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.123"
+  },
+  {
+   "id": "TEMP_g01.124",
+   "ptr": "0x36F66",
+   "jp": "[FF04][FF14]\n何故じゃ？\n何故地獄門を\n開けた？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.124"
+  },
+  {
+   "id": "TEMP_g01.125",
+   "ptr": "0x36F90",
+   "jp": "[FF04][FF14]どうした？\n老いぼれ爺に\n負けて\n悔しくないのか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.125"
+  },
+  {
+   "id": "TEMP_g01.126",
+   "ptr": "0x36FC8",
+   "jp": "[FF04][FF14]ほれほれ︑\nまだわしは\nぴんぴん\nしとるぞ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.126"
+  },
+  {
+   "id": "TEMP_g01.127",
+   "ptr": "0x36FF8",
+   "jp": "[FF04][FF14]さすがに歳には\n勝てんかのう︙\n危ないところ\nじゃったわい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.127"
+  },
+  {
+   "id": "TEMP_g01.128",
+   "ptr": "0x37038",
+   "jp": "[FF04][FF14]\nあんたさんは\n誰かいのう？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.128"
+  },
+  {
+   "id": "TEMP_g01.129",
+   "ptr": "0x3705A",
+   "jp": "[FF04][FF14]ありゃ︑\nつい力が\n入りすぎたわい\nすまんかったな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.129"
+  },
+  {
+   "id": "TEMP_g01.130",
+   "ptr": "0x37092",
+   "jp": "[FF04][FF14]ついに\nそこまでに\n達したか\nわしも危うい所\nじゃったぞ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.130"
+  },
+  {
+   "id": "TEMP_g01.131",
+   "ptr": "0x370D0",
+   "jp": "[FF04][FF14]良くやったが︑\nここまでの\n様じゃな\n後始末は\nまかしとけ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.131"
+  },
+  {
+   "id": "TEMP_g01.132",
+   "ptr": "0x37110",
+   "jp": "[FF04][FF14]その歳にして\nわしを本気に\nさせるか︙\nさすが一条の血\nじゃな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.132"
+  },
+  {
+   "id": "TEMP_g01.133",
+   "ptr": "0x37154",
+   "jp": "[FF04][FF14]\n\nわしゃ\n手加減はせんぞ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.133"
+  },
+  {
+   "id": "TEMP_g01.134",
+   "ptr": "0x37174",
+   "jp": "[FF04][FF14]\n老いたといえど︑\nこの﹁玄武﹂の力\nまだまだ健在ぞ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.134"
+  },
+  {
+   "id": "TEMP_g01.135",
+   "ptr": "0x371AE",
+   "jp": "[FF04][FF14]お主の様な奴は\n少しイタイ目に\n合うのが\nよいじゃろう",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.135"
+  },
+  {
+   "id": "TEMP_g01.136",
+   "ptr": "0x371EA",
+   "jp": "[FF04][FF14]この先は\nケンカでは\nすまんぞ\nわしに任せて\n酒でも飲んどれ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.136"
+  },
+  {
+   "id": "TEMP_g01.137",
+   "ptr": "0x3722C",
+   "jp": "[FF04][FF14]我が国の事は\nわしらに\n任せて\nもらおうか",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.137"
+  },
+  {
+   "id": "TEMP_g01.138",
+   "ptr": "0x3725C",
+   "jp": "[FF04][FF14]わしが解らぬか\n示源‼\n目を覚ますん\nじゃ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.138"
+  },
+  {
+   "id": "TEMP_g01.139",
+   "ptr": "0x3728E",
+   "jp": "[FF04][FF14]すまんな︙︙\n四神の一角\n﹁玄武﹂\nとしての仕事じゃ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.139"
+  },
+  {
+   "id": "TEMP_g01.140",
+   "ptr": "0x372C8",
+   "jp": "[FF04][FF14]この技を\n使わすとは︑\nなかなか見所が\nある奴じゃ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.140"
+  },
+  {
+   "id": "TEMP_g01.141",
+   "ptr": "0x37300",
+   "jp": "[FF04][FF14]のろまな\nカメでも︑\nやるときゃ\nやるわい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.141"
+  },
+  {
+   "id": "TEMP_g01.142",
+   "ptr": "0x37330",
+   "jp": "[FF04][FF14]ふう︑\nやっと終わった\nわい︙\n老体にはチト酷\nじゃったがな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.142"
+  },
+  {
+   "id": "TEMP_g01.143",
+   "ptr": "0x37372",
+   "jp": "[FF04][FF14]はは︱ん︑\nお主あれじゃな\nニセ物って\n言うヤツじゃろ？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.143"
+  },
+  {
+   "id": "TEMP_g01.144",
+   "ptr": "0x373B0",
+   "jp": "[FF04][FF14]\nさがし物？\n占ってやっても\nええけど？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.144"
+  },
+  {
+   "id": "TEMP_g01.145",
+   "ptr": "0x373DE",
+   "jp": "[FF04][FF14]その光︑式のと\n似とるなぁ‼\n兄ちゃんも\n式を使うんか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.145"
+  },
+  {
+   "id": "TEMP_g01.146",
+   "ptr": "0x3741C",
+   "jp": "[FF04][FF14]\n何があったか\n知らんけど︑\n元気出してな‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.146"
+  },
+  {
+   "id": "TEMP_g01.147",
+   "ptr": "0x3744E",
+   "jp": "[FF04][FF14]キレイな髪やなぁ\n[FF08]ゆあへあ︱︙[FF06]\nえ︱っと︙\n[FF08]びゅ︱りほ︱‼[FF06]や",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.147"
+  },
+  {
+   "id": "TEMP_g01.148",
+   "ptr": "0x37498",
+   "jp": "[FF04][FF14]無理しなや\nジイちゃん‼\nコシにきてる\nみたいやで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.148"
+  },
+  {
+   "id": "TEMP_g01.149",
+   "ptr": "0x374D2",
+   "jp": "[FF04][FF14]\nウチに\nさからうにゃ\n二百年早いで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.149"
+  },
+  {
+   "id": "TEMP_g01.150",
+   "ptr": "0x374FE",
+   "jp": "[FF04][FF14]あんまり\n力まんときや\n老けるの\nはようなるで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.150"
+  },
+  {
+   "id": "TEMP_g01.151",
+   "ptr": "0x37534",
+   "jp": "[FF04][FF14]\n明るい\nおっちゃんやな‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.151"
+  },
+  {
+   "id": "TEMP_g01.152",
+   "ptr": "0x37554",
+   "jp": "[FF04][FF14]\n今度おごってな‼\n忘れたら\nあかんで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.152"
+  },
+  {
+   "id": "TEMP_g01.153",
+   "ptr": "0x37582",
+   "jp": "[FF04][FF14]遠いところ\nおつかれさん\nあとは\nまかしとき‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.153"
+  },
+  {
+   "id": "TEMP_g01.154",
+   "ptr": "0x375B6",
+   "jp": "[FF04][FF14]世の中︑\n上も下もキリ\nないんや\n気楽に行こうで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.154"
+  },
+  {
+   "id": "TEMP_g01.155",
+   "ptr": "0x375EE",
+   "jp": "[FF04][FF14]\nどうどう︙︙\nおっとろしい\nおっちゃんや‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.155"
+  },
+  {
+   "id": "TEMP_g01.156",
+   "ptr": "0x37620",
+   "jp": "[FF04][FF14]\nあぶなかったわ‼\nさすがは剣聖や‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.156"
+  },
+  {
+   "id": "TEMP_g01.157",
+   "ptr": "0x3764A",
+   "jp": "[FF04][FF14]\nまいったか‼\nこれがウチの\n実力やで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.157"
+  },
+  {
+   "id": "TEMP_g01.158",
+   "ptr": "0x37678",
+   "jp": "[FF04][FF14]ウチのひき出し\nの多さ︑\nあまく見とったら\nあかんで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.158"
+  },
+  {
+   "id": "TEMP_g01.159",
+   "ptr": "0x376B4",
+   "jp": "[FF04][FF14]\nなんや︑\nあっけないなぁ\n調子悪いんか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.159"
+  },
+  {
+   "id": "TEMP_g01.160",
+   "ptr": "0x376E4",
+   "jp": "[FF04][FF14]\n乱暴やなぁ‼\nちっとは\n落ちつきや‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.160"
+  },
+  {
+   "id": "TEMP_g01.161",
+   "ptr": "0x37710",
+   "jp": "[FF04][FF14]マネするんは\n勝手やけど︙\nウチ︑\nそんなブサイク\nちゃうで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.161"
+  },
+  {
+   "id": "TEMP_g01.162",
+   "ptr": "0x37754",
+   "jp": "[FF04][FF14]好みやわぁ‼\nおつきあい\nしたっても\nええで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.162"
+  },
+  {
+   "id": "TEMP_g01.163",
+   "ptr": "0x37788",
+   "jp": "[FF04][FF14]\nカッコだけや\nないわけや\nあぶなかったわ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.163"
+  },
+  {
+   "id": "TEMP_g01.164",
+   "ptr": "0x377BA",
+   "jp": "[FF04][FF14]\nふう︙‼\nこわい兄ちゃんや",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.164"
+  },
+  {
+   "id": "TEMP_g01.165",
+   "ptr": "0x377DC",
+   "jp": "[FF04][FF14][FF08]あいむそ︱り︱︙[FF06]\nありゃ？\nちがった？\n[FF08]ふぁっつぁまた？[FF06]",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.165"
+  },
+  {
+   "id": "TEMP_g01.166",
+   "ptr": "0x37822",
+   "jp": "[FF04][FF14]\nありゃ︑\nやりすぎやろか？\nだいじょうぶ？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.166"
+  },
+  {
+   "id": "TEMP_g01.167",
+   "ptr": "0x37854",
+   "jp": "[FF04][FF14]そんくらい\nナメときゃ\nなおる‼\nチャッチャと\n行くで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.167"
+  },
+  {
+   "id": "TEMP_g01.168",
+   "ptr": "0x37892",
+   "jp": "[FF04][FF14]\n突進もええけど\nそれだけじゃ\n勝てへんで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.168"
+  },
+  {
+   "id": "TEMP_g01.169",
+   "ptr": "0x378C4",
+   "jp": "[FF04][FF14]\nとことん\n楽しい\nおっちゃんやな‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.169"
+  },
+  {
+   "id": "TEMP_g01.170",
+   "ptr": "0x378EE",
+   "jp": "[FF04][FF14]\nお酒は\nひかえめが\nええで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.170"
+  },
+  {
+   "id": "TEMP_g01.171",
+   "ptr": "0x37912",
+   "jp": "[FF04][FF14]\nおもろい髪やな‼\nさわってもええ？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.171"
+  },
+  {
+   "id": "TEMP_g01.172",
+   "ptr": "0x3793C",
+   "jp": "[FF04][FF14]\n術くらべなら\n勝ちは\nゆずれへん‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.172"
+  },
+  {
+   "id": "TEMP_g01.173",
+   "ptr": "0x37966",
+   "jp": "[FF04][FF14]あんまり\n暴れてると\nホンマの鬼に\nなってまうで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.173"
+  },
+  {
+   "id": "TEMP_g01.174",
+   "ptr": "0x3799E",
+   "jp": "[FF04][FF14]\nゆっくり\n眠ってや",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.174"
+  },
+  {
+   "id": "TEMP_g01.175",
+   "ptr": "0x379B8",
+   "jp": "[FF04][FF14]まいったか‼\nこれがウチ︙\n一条あかり[FF06]の\n実力やで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.175"
+  },
+  {
+   "id": "TEMP_g01.176",
+   "ptr": "0x379F4",
+   "jp": "[FF04][FF14]\nウチの勝ちやな‼\n悪く思わん\nとってや‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.176"
+  },
+  {
+   "id": "TEMP_g01.177",
+   "ptr": "0x37A24",
+   "jp": "[FF04][FF14]\n悪い‼\nちょっと\nやりすぎたわ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.177"
+  },
+  {
+   "id": "TEMP_g01.178",
+   "ptr": "0x37A4C",
+   "jp": "[FF04][FF14]\nあぶなかったわ︑\nホンマ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.178"
+  },
+  {
+   "id": "TEMP_g01.179",
+   "ptr": "0x37A6E",
+   "jp": "[FF04][FF14]なんや︑\n人形やったんか\nしまうの\n忘れとったわ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.179"
+  },
+  {
+   "id": "TEMP_g01.180",
+   "ptr": "0x37AA4",
+   "jp": "[FF04][FF14]シケた面すんな\nボウズ‼\n男は元気が\n一番じゃ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.180"
+  },
+  {
+   "id": "TEMP_g01.181",
+   "ptr": "0x37ADA",
+   "jp": "[FF04][FF14]ええ根性\nもっとるやんけ‼\nそれでこそ\n男じゃ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.181"
+  },
+  {
+   "id": "TEMP_g01.182",
+   "ptr": "0x37B10",
+   "jp": "[FF04][FF14]シンキくさい\n奴っちゃ‼\nもっとムネはって\n生きんかい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.182"
+  },
+  {
+   "id": "TEMP_g01.183",
+   "ptr": "0x37B4E",
+   "jp": "[FF04][FF14]女はなぐらん\n主義やけど︑\nここで負ける\n訳には\nいかんのや‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.183"
+  },
+  {
+   "id": "TEMP_g01.184",
+   "ptr": "0x37B92",
+   "jp": "[FF04][FF14]歳のわりに\nやりおるな‼\nジイさんも\n男っちゅう事か‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.184"
+  },
+  {
+   "id": "TEMP_g01.185",
+   "ptr": "0x37BCE",
+   "jp": "[FF04][FF14]スマンな︙\nこっから先は\n遊びでは\n済まんのや‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.185"
+  },
+  {
+   "id": "TEMP_g01.186",
+   "ptr": "0x37C04",
+   "jp": "[FF04][FF14]\n気に入った‼\nオドレの生き方\nつらぬいてみぃ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.186"
+  },
+  {
+   "id": "TEMP_g01.187",
+   "ptr": "0x37C3A",
+   "jp": "[FF04][FF14]\nわらい過ぎじゃ‼\nちったあ︑\nだまっとけ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.187"
+  },
+  {
+   "id": "TEMP_g01.188",
+   "ptr": "0x37C6C",
+   "jp": "[FF04][FF14]ええ腕しとる\nやんけ‼\nケンカなら\nいつでもかうで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.188"
+  },
+  {
+   "id": "TEMP_g01.189",
+   "ptr": "0x37CA6",
+   "jp": "[FF04][FF14]キバリ過ぎや‼\nも︱ちっと\nカタの力\n抜いてみぃ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.189"
+  },
+  {
+   "id": "TEMP_g01.190",
+   "ptr": "0x37CDE",
+   "jp": "[FF04][FF14]ちょこまか\nウットオシイ\n奴やのう\n男やったら\n力で来んかい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.190"
+  },
+  {
+   "id": "TEMP_g01.191",
+   "ptr": "0x37D22",
+   "jp": "[FF04][FF14]なんや訳ありの\nようやけど︑\nオドレ自身に\n負けたら\nあかんぞ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.191"
+  },
+  {
+   "id": "TEMP_g01.192",
+   "ptr": "0x37D68",
+   "jp": "[FF04][FF14]\n魔人のおっさん\n成仏せえよ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.192"
+  },
+  {
+   "id": "TEMP_g01.193",
+   "ptr": "0x37D8C",
+   "jp": "[FF04][FF14]オドレも\n男やろうが‼\nカクゴを\n決めんかい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.193"
+  },
+  {
+   "id": "TEMP_g01.194",
+   "ptr": "0x37DC0",
+   "jp": "[FF04][FF14]ワシの勝ちじゃ‼\n悔しかったら\nいつでも\n相手になるで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.194"
+  },
+  {
+   "id": "TEMP_g01.195",
+   "ptr": "0x37DFE",
+   "jp": "[FF04][FF14]なんじゃそら？\nメシ前の\n運動にしても\n動きたりんぞ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.195"
+  },
+  {
+   "id": "TEMP_g01.196",
+   "ptr": "0x37E3A",
+   "jp": "[FF04][FF14]\n腹がへってもうて\n力が出ぇへん\nかったわ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.196"
+  },
+  {
+   "id": "TEMP_g01.197",
+   "ptr": "0x37E6A",
+   "jp": "[FF04][FF14]\nこの次は\n食いっぷりを\nマネしてみんかい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.197"
+  },
+  {
+   "id": "TEMP_g01.198",
+   "ptr": "0x37E9A",
+   "jp": "[FF04][FF14]見たかよ\nボウズ‼\n全ては気合いの\nモンダイじゃ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.198"
+  },
+  {
+   "id": "TEMP_g01.199",
+   "ptr": "0x37ED2",
+   "jp": "[FF04][FF14]\nワシを本気に\nさせるたぁ︑\n大したボウズや‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.199"
+  },
+  {
+   "id": "TEMP_g01.200",
+   "ptr": "0x37F06",
+   "jp": "[FF04][FF14]何を迷とんねん‼\n男は信念に\n忠実に\n生きんかい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.200"
+  },
+  {
+   "id": "TEMP_g01.201",
+   "ptr": "0x37F3E",
+   "jp": "[FF04][FF14]ケンカは男気や‼\n女の立ち入る\n世界と\nちゃうんじゃ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.201"
+  },
+  {
+   "id": "TEMP_g01.202",
+   "ptr": "0x37F7A",
+   "jp": "[FF04][FF14]たとえジイさん\n相手でも︑\nやる以上は\n手は抜かへんで‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.202"
+  },
+  {
+   "id": "TEMP_g01.203",
+   "ptr": "0x37FB8",
+   "jp": "[FF04][FF14]ええ加減に\nせんかい‼\nこの先が\nどんなけ危険か\nわかっとんのか‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.203"
+  },
+  {
+   "id": "TEMP_g01.204",
+   "ptr": "0x38000",
+   "jp": "[FF04][FF14]\n立ちあがらんかぁ\n男としての\n意地を見さらせ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.204"
+  },
+  {
+   "id": "TEMP_g01.205",
+   "ptr": "0x38036",
+   "jp": "[FF04][FF14]\nこれでしずかに\nなったわ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.205"
+  },
+  {
+   "id": "TEMP_g01.206",
+   "ptr": "0x38058",
+   "jp": "[FF04][FF14]こないに\nあつうなってまう\nとは\nオドレも相当の\nケンカ屋やな‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.206"
+  },
+  {
+   "id": "TEMP_g01.207",
+   "ptr": "0x3809E",
+   "jp": "[FF04][FF14]オドレのやりかた\nシンセツの\n押し売りっちゅう\nやつや‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.207"
+  },
+  {
+   "id": "TEMP_g01.208",
+   "ptr": "0x380DC",
+   "jp": "[FF04][FF14]オドレの無念は\n受け取った‼\n後はワシに\n任せとけ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.208"
+  },
+  {
+   "id": "TEMP_g01.209",
+   "ptr": "0x38116",
+   "jp": "[FF04][FF14]\nこの技を正面から\n受けるたぁ︑\nさすがやな‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.209"
+  },
+  {
+   "id": "TEMP_g01.210",
+   "ptr": "0x3814A",
+   "jp": "[FF04][FF14]\nドグサレそうじも\nこれで終いや‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.210"
+  },
+  {
+   "id": "TEMP_g01.211",
+   "ptr": "0x38172",
+   "jp": "[FF04][FF14]売られたケンカは\nバイにして返す‼\nそれがワシの\nやり方や‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.211"
+  },
+  {
+   "id": "TEMP_g01.212",
+   "ptr": "0x381B4",
+   "jp": "[FF04][FF14]\nアホンダラァ‼\nもっと本気\nださんかい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.212"
+  },
+  {
+   "id": "TEMP_g01.213",
+   "ptr": "0x381E4",
+   "jp": "[FF04][FF14]今の奴が\n最後の力や\nもう腹が減って\nへロへロや",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.213"
+  },
+  {
+   "id": "TEMP_g01.214",
+   "ptr": "0x3821A",
+   "jp": "[FF04][FF14]\n次はこの技を\nマネして\nみんかい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.214"
+  },
+  {
+   "id": "TEMP_g01.215",
+   "ptr": "0x38244",
+   "jp": "[FF04][FF14]子供ごときに\n負けるほど\n落ちぶれては\nおらぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.215"
+  },
+  {
+   "id": "TEMP_g01.216",
+   "ptr": "0x38278",
+   "jp": "[FF04][FF14]この力は︙︙？\nこたびの異変と\nカンケイが\nあるのか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.216"
+  },
+  {
+   "id": "TEMP_g01.217",
+   "ptr": "0x382B4",
+   "jp": "[FF04][FF14]\n貴様︙\nただの浪人では\nないな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.217"
+  },
+  {
+   "id": "TEMP_g01.218",
+   "ptr": "0x382DA",
+   "jp": "[FF04][FF14]立ち去れ‼\n異人の娘\n攘夷派の手の者が\n来る前にな︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.218"
+  },
+  {
+   "id": "TEMP_g01.219",
+   "ptr": "0x38314",
+   "jp": "[FF04][FF14]かような\n老いぼれも\nこの件に関わりが\nあるのか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.219"
+  },
+  {
+   "id": "TEMP_g01.220",
+   "ptr": "0x3834C",
+   "jp": "[FF04][FF14]\n子供を斬る剣は\n持ち合わせて\nおらぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.220"
+  },
+  {
+   "id": "TEMP_g01.221",
+   "ptr": "0x38378",
+   "jp": "[FF04][FF14]\n時勢は急速に\n動いている\n急がねばなるまい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.221"
+  },
+  {
+   "id": "TEMP_g01.222",
+   "ptr": "0x383AA",
+   "jp": "[FF04][FF14]\n局中法度により︑\n貴様を粛正する",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.222"
+  },
+  {
+   "id": "TEMP_g01.223",
+   "ptr": "0x383D2",
+   "jp": "[FF04][FF14]遊郭で遊んでいる\n様な輩に︑\nわが志︑\n理解できまい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.223"
+  },
+  {
+   "id": "TEMP_g01.224",
+   "ptr": "0x3840C",
+   "jp": "[FF04][FF14]\n異国の修行僧か？\n早々に\n立ち去られよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.224"
+  },
+  {
+   "id": "TEMP_g01.225",
+   "ptr": "0x3843A",
+   "jp": "[FF04][FF14]\n忍びの技も\n今の時代には\n役に立たぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.225"
+  },
+  {
+   "id": "TEMP_g01.226",
+   "ptr": "0x38466",
+   "jp": "[FF04][FF14]まさか\n伝説の剣聖とは︙\n最早悠長に\n構えては\nおられぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.226"
+  },
+  {
+   "id": "TEMP_g01.227",
+   "ptr": "0x384A4",
+   "jp": "[FF04][FF14]\n貴様が\n全ての元凶か？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.227"
+  },
+  {
+   "id": "TEMP_g01.228",
+   "ptr": "0x384C2",
+   "jp": "[FF04][FF14]\n我が剣は捨て身\n心を決めて\nかかってこい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.228"
+  },
+  {
+   "id": "TEMP_g01.229",
+   "ptr": "0x384F2",
+   "jp": "[FF04][FF14]弱者に手をかけた\nとあっては︑\n武士としての\n面目にかかわる",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.229"
+  },
+  {
+   "id": "TEMP_g01.230",
+   "ptr": "0x38534",
+   "jp": "[FF04][FF14]我が隊に間者が\n潜入している\nというウワサは\n誠であったか",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.230"
+  },
+  {
+   "id": "TEMP_g01.231",
+   "ptr": "0x38574",
+   "jp": "[FF04][FF14]すまぬな少年\n隠密行動故︑\n帰すわけには\n行かない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.231"
+  },
+  {
+   "id": "TEMP_g01.232",
+   "ptr": "0x385AC",
+   "jp": "[FF04][FF14]\n\n︙︙さらばだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.232"
+  },
+  {
+   "id": "TEMP_g01.233",
+   "ptr": "0x385C2",
+   "jp": "[FF04][FF14]女︑子供と\nいえども\n我が任務を\n邪魔するものは\n容赦せん",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.233"
+  },
+  {
+   "id": "TEMP_g01.234",
+   "ptr": "0x38602",
+   "jp": "[FF04][FF14]\nいつまでも\n年寄りの酔狂に\n関わっておられぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.234"
+  },
+  {
+   "id": "TEMP_g01.235",
+   "ptr": "0x38636",
+   "jp": "[FF04][FF14]\n尽忠報国︑\n我が志\nつらぬくまで",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.235"
+  },
+  {
+   "id": "TEMP_g01.236",
+   "ptr": "0x3865E",
+   "jp": "[FF04][FF14]\n我が友のウラミ︙\nあの世で\n償うがよい[8447]",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.236"
+  },
+  {
+   "id": "TEMP_g01.237",
+   "ptr": "0x3868E",
+   "jp": "[FF04][FF14]\nかつての剣聖も\nおちたもの\nだな︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.237"
+  },
+  {
+   "id": "TEMP_g01.238",
+   "ptr": "0x386B8",
+   "jp": "[FF04][FF14]\n\n︙︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.238"
+  },
+  {
+   "id": "TEMP_g01.239",
+   "ptr": "0x386C8",
+   "jp": "[FF04][FF14]\n死に急ぐか︙\nそれも良かろう",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.239"
+  },
+  {
+   "id": "TEMP_g01.240",
+   "ptr": "0x386EC",
+   "jp": "[FF04][FF14]\nまたしても\n命びろいを\nしたか︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.240"
+  },
+  {
+   "id": "TEMP_g01.241",
+   "ptr": "0x38714",
+   "jp": "[FF04][FF14]\n\n︙間者は粛正する",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.241"
+  },
+  {
+   "id": "TEMP_g01.242",
+   "ptr": "0x3872E",
+   "jp": "[FF04][FF14]\nアン？\nおめぇ誰だ？\n︙まぁいいか︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.242"
+  },
+  {
+   "id": "TEMP_g01.243",
+   "ptr": "0x3875A",
+   "jp": "[FF04][FF14]\n︙何だぁ？\nおめぇ\n︙まぁいいか︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.243"
+  },
+  {
+   "id": "TEMP_g01.244",
+   "ptr": "0x38784",
+   "jp": "[FF04][FF14]アアァ︴ン\n気に入らねえ\nツラだなぁ︙\nおめぇ♨☺るぞ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.244"
+  },
+  {
+   "id": "TEMP_g01.245",
+   "ptr": "0x387C2",
+   "jp": "[FF04][FF14]お嬢さぁ︴ん\nくらぁ︴い夜道に\n☞♨しなぁぁ♪\nウフッ♪",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.245"
+  },
+  {
+   "id": "TEMP_g01.246",
+   "ptr": "0x38800",
+   "jp": "[FF04][FF14]\n︙︙あ？\nやっぱジジイだ\n︙血が少ねぇ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.246"
+  },
+  {
+   "id": "TEMP_g01.247",
+   "ptr": "0x3882E",
+   "jp": "[FF04][FF14]\nやぁ︴っぱり☺\nガキは︙\n超弱えぇぇぇ♪",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.247"
+  },
+  {
+   "id": "TEMP_g01.248",
+   "ptr": "0x3885E",
+   "jp": "[FF04][FF14]\nウヒヒヒッッ‼\n天ぇ︴誅ぅ♪",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.248"
+  },
+  {
+   "id": "TEMP_g01.249",
+   "ptr": "0x38882",
+   "jp": "[FF04][FF14]みぃ︴んな\nおめぇくらい\n強けりゃ︙\nもえるナ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.249"
+  },
+  {
+   "id": "TEMP_g01.250",
+   "ptr": "0x388B6",
+   "jp": "[FF04][FF14]︙？‼\nおめぇ確か︙\n︙︙\nいや︑誰だっけ？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.250"
+  },
+  {
+   "id": "TEMP_g01.251",
+   "ptr": "0x388E8",
+   "jp": "[FF04][FF14]ヒャヒャヒャッ\nくらぁ︴い\n夜道☞に\n気をつけなぁぁ♪",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.251"
+  },
+  {
+   "id": "TEMP_g01.252",
+   "ptr": "0x38924",
+   "jp": "[FF04][FF14]\n血︑血がたりねぇ\nもっと血を︙\n血をくれぇぇぇ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.252"
+  },
+  {
+   "id": "TEMP_g01.253",
+   "ptr": "0x3895A",
+   "jp": "[FF04][FF14]アレ？\nこの手数で\n☺☞れねぇ奴は\nはじめてだ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.253"
+  },
+  {
+   "id": "TEMP_g01.254",
+   "ptr": "0x38990",
+   "jp": "[FF04][FF14]アレェェェ？\nおめぇ︙\n俺様と同じ\n♨☺がするな？‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.254"
+  },
+  {
+   "id": "TEMP_g01.255",
+   "ptr": "0x389CA",
+   "jp": "[FF04][FF14]\nウヒヒッ☞☺？‼\nひ︴ひ︴人斬りは\nやめられねぇ♪",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.255"
+  },
+  {
+   "id": "TEMP_g01.256",
+   "ptr": "0x38A04",
+   "jp": "[FF04][FF14]\nウヒョォォォ\nすげぇ☞♨だ\nき︑気持ちぃぃ♪",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.256"
+  },
+  {
+   "id": "TEMP_g01.257",
+   "ptr": "0x38A38",
+   "jp": "[FF04][FF14]\nすかしやがって\nぶ︑ぶっ殺して\nやったぁぁぁ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.257"
+  },
+  {
+   "id": "TEMP_g01.258",
+   "ptr": "0x38A6E",
+   "jp": "[FF04][FF14]ヒャヒャヒャ‼\nお︑女♀\n女女女♀？‼\nちょ超快感ンッ♪",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.258"
+  },
+  {
+   "id": "TEMP_g01.259",
+   "ptr": "0x38AAC",
+   "jp": "[FF04][FF14]\n血︑血が少ねえ\nも︑物たりねぇぇ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.259"
+  },
+  {
+   "id": "TEMP_g01.260",
+   "ptr": "0x38AD4",
+   "jp": "[FF04][FF14]\n☺イヒッ︙♪\nガキは︑ガキは\nちょ超弱えぇぇ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.260"
+  },
+  {
+   "id": "TEMP_g01.261",
+   "ptr": "0x38B0A",
+   "jp": "[FF04][FF14]\nウヒヒヒッッ‼\n天誅︑天誅︑天誅\n天ぇ︴誅ぅぅ‼♪",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.261"
+  },
+  {
+   "id": "TEMP_g01.262",
+   "ptr": "0x38B44",
+   "jp": "[FF04][FF14]\n魔人の血︑\n魔人の血は\nゲ︑ゲロうま︴♪",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.262"
+  },
+  {
+   "id": "TEMP_g01.263",
+   "ptr": "0x38B74",
+   "jp": "[FF04][FF14]\nイヒッ︙☞☺‼\nキマッてる︑\n俺キマッてる︴♪",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.263"
+  },
+  {
+   "id": "TEMP_g01.264",
+   "ptr": "0x38BAA",
+   "jp": "[FF04][FF14]\nイヒッ︙☞☺‼\nなぁ︴んか\nイイねぇ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.264"
+  },
+  {
+   "id": "TEMP_g01.265",
+   "ptr": "0x38BD8",
+   "jp": "[FF04][FF14]\n今日んとこは\n見逃してやっから\n︙もう帰んな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.265"
+  },
+  {
+   "id": "TEMP_g01.266",
+   "ptr": "0x38C0C",
+   "jp": "[FF04][FF14]\nおどろいたねぇ\nすごいの\n持ってんじゃない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.266"
+  },
+  {
+   "id": "TEMP_g01.267",
+   "ptr": "0x38C3E",
+   "jp": "[FF04][FF14]\n暗いねぇ︙\nイロ男が\n台無しだゼ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.267"
+  },
+  {
+   "id": "TEMP_g01.268",
+   "ptr": "0x38C66",
+   "jp": "[FF04][FF14]カァ︴\nたまんねぇなあ\nどっかで\n一杯どうだい？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.268"
+  },
+  {
+   "id": "TEMP_g01.269",
+   "ptr": "0x38C9C",
+   "jp": "[FF04][FF14]アラララ︙\n年寄りが\n無理するもんじゃ\nないよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.269"
+  },
+  {
+   "id": "TEMP_g01.270",
+   "ptr": "0x38CD0",
+   "jp": "[FF04][FF14]\n気はすんだかい？\nお嬢ちゃん",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.270"
+  },
+  {
+   "id": "TEMP_g01.271",
+   "ptr": "0x38CF4",
+   "jp": "[FF04][FF14]い︴い\nケンカだったよ♪\nお前さんとは\n気が合いそうだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.271"
+  },
+  {
+   "id": "TEMP_g01.272",
+   "ptr": "0x38D30",
+   "jp": "[FF04][FF14]\nへへッお前さん︑\nいい目\nしてるねぇ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.272"
+  },
+  {
+   "id": "TEMP_g01.273",
+   "ptr": "0x38D5C",
+   "jp": "[FF04][FF14]イヤなにおいの\nするヤロ︱だなぁ\nとっとと\n失せな‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.273"
+  },
+  {
+   "id": "TEMP_g01.274",
+   "ptr": "0x38D96",
+   "jp": "[FF04][FF14]ケンカなんだから\nパァ︴ッと\n行こうゼ\nパァ︴ッと‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.274"
+  },
+  {
+   "id": "TEMP_g01.275",
+   "ptr": "0x38DD0",
+   "jp": "[FF04][FF14]アン？\n最強？\n堅苦しいねぇ\n楽しくやろうゼ︑\n楽しく︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.275"
+  },
+  {
+   "id": "TEMP_g01.276",
+   "ptr": "0x38E0E",
+   "jp": "[FF04][FF14]\nお前さんとは\nシュミが\nあわないねぇ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.276"
+  },
+  {
+   "id": "TEMP_g01.277",
+   "ptr": "0x38E3A",
+   "jp": "[FF04][FF14]へへッ\nお前さん\nい︴い腕\nしてるねぇ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.277"
+  },
+  {
+   "id": "TEMP_g01.278",
+   "ptr": "0x38E68",
+   "jp": "[FF04][FF14]︙その面\n︙そのカッコ︑\nその口調‼\n全く気にいらねぇ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.278"
+  },
+  {
+   "id": "TEMP_g01.279",
+   "ptr": "0x38EA4",
+   "jp": "[FF04][FF14]へッ\nいいねぇ\nお前さん\nやるじゃない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.279"
+  },
+  {
+   "id": "TEMP_g01.280",
+   "ptr": "0x38ED0",
+   "jp": "[FF04][FF14]思うこと︑\nかなわねばこそ\n浮き世なれ\n︙ッてな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.280"
+  },
+  {
+   "id": "TEMP_g01.281",
+   "ptr": "0x38F06",
+   "jp": "[FF04][FF14]チッ︑\nな︴んか\nナットク\nいかねぇ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.281"
+  },
+  {
+   "id": "TEMP_g01.282",
+   "ptr": "0x38F30",
+   "jp": "[FF04][FF14]お前さん︑\n俺の[FF08]ファン[FF06]かぃ？\n悪いが男にゃ\n興味ねぇよ[8447]‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.282"
+  },
+  {
+   "id": "TEMP_g01.283",
+   "ptr": "0x38F74",
+   "jp": "[FF04][FF14]\n男だったら︑\nでっかい花火\nあげてみな‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.283"
+  },
+  {
+   "id": "TEMP_g01.284",
+   "ptr": "0x38FA4",
+   "jp": "[FF04][FF14]\nおどかすなよ‼\n思わず︑本気\n出しちまったゼ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.284"
+  },
+  {
+   "id": "TEMP_g01.285",
+   "ptr": "0x38FD8",
+   "jp": "[FF04][FF14]\nカァ︴\nにえきらねぇ\nヤロウだゼ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.285"
+  },
+  {
+   "id": "TEMP_g01.286",
+   "ptr": "0x39002",
+   "jp": "[FF04][FF14]俺に本気\n出させるとは︙\n大した器量だねぇ\n気に入ったよ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.286"
+  },
+  {
+   "id": "TEMP_g01.287",
+   "ptr": "0x39042",
+   "jp": "[FF04][FF14]年寄り相手に\n本気になるとは︙\n俺もヤキが\nまわったねぇ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.287"
+  },
+  {
+   "id": "TEMP_g01.288",
+   "ptr": "0x39080",
+   "jp": "[FF04][FF14]アチャ︴\nガキ相手に\n本気\n出しちまったよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.288"
+  },
+  {
+   "id": "TEMP_g01.289",
+   "ptr": "0x390B0",
+   "jp": "[FF04][FF14]お前さんとは\nもえるねえ︙♪\nついつい︑\n本気\n出しちまったよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.289"
+  },
+  {
+   "id": "TEMP_g01.290",
+   "ptr": "0x390F4",
+   "jp": "[FF04][FF14]義理堅いのも︑\nそこまで行くと\nイヤミだゼ︙\n気をつけな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.290"
+  },
+  {
+   "id": "TEMP_g01.291",
+   "ptr": "0x39132",
+   "jp": "[FF04][FF14]\nもういいだろ？\n失せな︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.291"
+  },
+  {
+   "id": "TEMP_g01.292",
+   "ptr": "0x39152",
+   "jp": "[FF04][FF14]︙修行？\nそんなもん\n弱い奴の\nする事だゼ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.292"
+  },
+  {
+   "id": "TEMP_g01.293",
+   "ptr": "0x39182",
+   "jp": "[FF04][FF14]本当に強え奴は\n好んで\n闘いなんざ\nしねぇもんよ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.293"
+  },
+  {
+   "id": "TEMP_g01.294",
+   "ptr": "0x391BA",
+   "jp": "[FF04][FF14]\nまあ︙\nそうムキに\nなりなさんな‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.294"
+  },
+  {
+   "id": "TEMP_g01.295",
+   "ptr": "0x391E4",
+   "jp": "[FF04][FF14]俺は殺しは\nやんない主義でね\n悪いが\n失礼するよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.295"
+  },
+  {
+   "id": "TEMP_g01.296",
+   "ptr": "0x3921A",
+   "jp": "[FF04][FF14]てめぇみてえな奴\nいっっっち番\nきらい\nなんだよ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.296"
+  },
+  {
+   "id": "TEMP_g01.297",
+   "ptr": "0x39252",
+   "jp": "[FF04][FF14]へへッ\nお前さん\nい︴の\n持ってんじゃない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.297"
+  },
+  {
+   "id": "TEMP_g01.298",
+   "ptr": "0x39282",
+   "jp": "[FF04][FF14]ッタコスケがぁ\n酒が不味くなるゼ\nもっと本気で\n来いよ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.298"
+  },
+  {
+   "id": "TEMP_g01.299",
+   "ptr": "0x392C0",
+   "jp": "[FF04][FF14]\nアララ︴\nちょいとムキに\nなっちまったゼ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.299"
+  },
+  {
+   "id": "TEMP_g01.300",
+   "ptr": "0x392F0",
+   "jp": "[FF04][FF14]\n全ッ︴然‼\n似てねぇよ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.300"
+  },
+  {
+   "id": "TEMP_g01.301",
+   "ptr": "0x39310",
+   "jp": "[FF04][FF14]憎しみに\n心を\nうばわれれば\n気は乱れる物です\n気をつけなさい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.301"
+  },
+  {
+   "id": "TEMP_g01.302",
+   "ptr": "0x39354",
+   "jp": "[FF04][FF14]\n青き龍に護られし\n少年とは︑\nおどろきました",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.302"
+  },
+  {
+   "id": "TEMP_g01.303",
+   "ptr": "0x39388",
+   "jp": "[FF04][FF14]それほどの\n資質が\nありながら︙\n修羅と化すとは︙\n残念な事です",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.303"
+  },
+  {
+   "id": "TEMP_g01.304",
+   "ptr": "0x393CE",
+   "jp": "[FF04][FF14]本当の敗北とは\n心が折れる事︙\nあなたは\n大丈夫です",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.304"
+  },
+  {
+   "id": "TEMP_g01.305",
+   "ptr": "0x39408",
+   "jp": "[FF04][FF14]\nご老体︙\n無理をしては\nいけません",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.305"
+  },
+  {
+   "id": "TEMP_g01.306",
+   "ptr": "0x39432",
+   "jp": "[FF04][FF14]\n陰陽道か︙\n不思議な術を\n使う子ですね",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.306"
+  },
+  {
+   "id": "TEMP_g01.307",
+   "ptr": "0x39460",
+   "jp": "[FF04][FF14]\n力まかせで\n私を倒す事は\n出来ません",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.307"
+  },
+  {
+   "id": "TEMP_g01.308",
+   "ptr": "0x3948C",
+   "jp": "[FF04][FF14]\n良い闘いでした\nその忠義の心︙\nこれからも大切に",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.308"
+  },
+  {
+   "id": "TEMP_g01.309",
+   "ptr": "0x394C4",
+   "jp": "[FF04][FF14]\n何という邪気だ‼\n今すぐに\n改心しなさい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.309"
+  },
+  {
+   "id": "TEMP_g01.310",
+   "ptr": "0x394F6",
+   "jp": "[FF04][FF14]この闘いを︑\nただのケンカと\n言うのですか？\n気楽なお人だ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.310"
+  },
+  {
+   "id": "TEMP_g01.311",
+   "ptr": "0x39538",
+   "jp": "[FF04][FF14]\nこれが忍術か︙\n私も修行に\nなりました",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.311"
+  },
+  {
+   "id": "TEMP_g01.312",
+   "ptr": "0x39566",
+   "jp": "[FF04][FF14]\n執念の白き虎か︙\n憎しみとは\n恐ろしい物です",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.312"
+  },
+  {
+   "id": "TEMP_g01.313",
+   "ptr": "0x3959A",
+   "jp": "[FF04][FF14]すさまじい剣気‼\n私でなければ\n勝てなかった\nでしょう",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.313"
+  },
+  {
+   "id": "TEMP_g01.314",
+   "ptr": "0x395D6",
+   "jp": "[FF04][FF14]悪の栄えた\nためしなどない‼\n暗黒の大穴に\n散りなさい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.314"
+  },
+  {
+   "id": "TEMP_g01.315",
+   "ptr": "0x39614",
+   "jp": "[FF04][FF14]\n自分をはげます\n心を\n持ちなさい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.315"
+  },
+  {
+   "id": "TEMP_g01.316",
+   "ptr": "0x3963C",
+   "jp": "[FF04][FF14]\nどうやら\nあなたは\n二流の様です",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.316"
+  },
+  {
+   "id": "TEMP_g01.317",
+   "ptr": "0x39664",
+   "jp": "[FF04][FF14]\n私とした事が︙\nまだ修行が\nたりない様だ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.317"
+  },
+  {
+   "id": "TEMP_g01.318",
+   "ptr": "0x39694",
+   "jp": "[FF04][FF14]\n私の名を\n語るなど許せん‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.318"
+  },
+  {
+   "id": "TEMP_g01.319",
+   "ptr": "0x396B6",
+   "jp": "[FF04][FF14]\n心に乱れが\nある限り\n私には勝てません",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.319"
+  },
+  {
+   "id": "TEMP_g01.320",
+   "ptr": "0x396E4",
+   "jp": "[FF04][FF14]\nその力︙\nむやみに使うと\n危険です‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.320"
+  },
+  {
+   "id": "TEMP_g01.321",
+   "ptr": "0x39710",
+   "jp": "[FF04][FF14]\n今宵の\n無影脚は\n一味ちがうぞ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.321"
+  },
+  {
+   "id": "TEMP_g01.322",
+   "ptr": "0x39738",
+   "jp": "[FF04][FF14]\n女性相手に\n奥義を出して\nしまうとは︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.322"
+  },
+  {
+   "id": "TEMP_g01.323",
+   "ptr": "0x39766",
+   "jp": "[FF04][FF14]︙ハッ？‼\nつい本気を\nご老体︙\nご無事ですか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.323"
+  },
+  {
+   "id": "TEMP_g01.324",
+   "ptr": "0x3979C",
+   "jp": "[FF04][FF14]私とした事が\n子供相手に\n奥義を出して\nしまった︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.324"
+  },
+  {
+   "id": "TEMP_g01.325",
+   "ptr": "0x397D4",
+   "jp": "[FF04][FF14]\n奥義︑無影脚‼\nあなたには\n見えない‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.325"
+  },
+  {
+   "id": "TEMP_g01.326",
+   "ptr": "0x39802",
+   "jp": "[FF04][FF14]正義の炎を\n味わって\n少しはこりた\nでしょう",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.326"
+  },
+  {
+   "id": "TEMP_g01.327",
+   "ptr": "0x39834",
+   "jp": "[FF04][FF14]\nケンカの相手を\nまちがえた様\nですね",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.327"
+  },
+  {
+   "id": "TEMP_g01.328",
+   "ptr": "0x39860",
+   "jp": "[FF04][FF14]\nあなたはもう︙\n死んでいます",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.328"
+  },
+  {
+   "id": "TEMP_g01.329",
+   "ptr": "0x39884",
+   "jp": "[FF04][FF14]\n正義の炎に︑\nその身を\n焼かれなさい‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.329"
+  },
+  {
+   "id": "TEMP_g01.330",
+   "ptr": "0x398B2",
+   "jp": "[FF04][FF14]\n私の中の正義は\nおとろえなど\n知らない‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.330"
+  },
+  {
+   "id": "TEMP_g01.331",
+   "ptr": "0x398E2",
+   "jp": "[FF04][FF14]\n最後まで\nあきらめない事\n︙これが結果です",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.331"
+  },
+  {
+   "id": "TEMP_g01.332",
+   "ptr": "0x39914",
+   "jp": "[FF04][FF14]\n見たまえ‼\nこれが本物の\n無影脚だ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.332"
+  },
+  {
+   "id": "TEMP_g01.333",
+   "ptr": "0x39940",
+   "jp": "[FF04][FF14]\n弱き者は斬らぬ\n︙失せよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.333"
+  },
+  {
+   "id": "TEMP_g01.334",
+   "ptr": "0x39960",
+   "jp": "[FF04][FF14]\n\n異な術を使う",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.334"
+  },
+  {
+   "id": "TEMP_g01.335",
+   "ptr": "0x39976",
+   "jp": "[FF04][FF14]\n\nやるものよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.335"
+  },
+  {
+   "id": "TEMP_g01.336",
+   "ptr": "0x3998A",
+   "jp": "[FF04][FF14]\n去れ︑\n異国の娘よ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.336"
+  },
+  {
+   "id": "TEMP_g01.337",
+   "ptr": "0x399A4",
+   "jp": "[FF04][FF14]なかなかの\n手前なれど\n我が流派の\n敵ではない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.337"
+  },
+  {
+   "id": "TEMP_g01.338",
+   "ptr": "0x399D8",
+   "jp": "[FF04][FF14]\n\nワラシは斬らぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.338"
+  },
+  {
+   "id": "TEMP_g01.339",
+   "ptr": "0x399F0",
+   "jp": "[FF04][FF14]\n身にふれねば\n意味なし",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.339"
+  },
+  {
+   "id": "TEMP_g01.340",
+   "ptr": "0x39A0E",
+   "jp": "[FF04][FF14]\n武士は滅する\n運命なり",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.340"
+  },
+  {
+   "id": "TEMP_g01.341",
+   "ptr": "0x39A2C",
+   "jp": "[FF04][FF14]\n\n凶剣に強さなし",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.341"
+  },
+  {
+   "id": "TEMP_g01.342",
+   "ptr": "0x39A44",
+   "jp": "[FF04][FF14]\n\n失せよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.342"
+  },
+  {
+   "id": "TEMP_g01.343",
+   "ptr": "0x39A54",
+   "jp": "[FF04][FF14]\n異国の拳など\n我が流派の前には\n児戯にひとしい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.343"
+  },
+  {
+   "id": "TEMP_g01.344",
+   "ptr": "0x39A8A",
+   "jp": "[FF04][FF14]\n\nまさに修羅よ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.344"
+  },
+  {
+   "id": "TEMP_g01.345",
+   "ptr": "0x39AA0",
+   "jp": "[FF04][FF14]\n︙この程度では\n証は立てられぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.345"
+  },
+  {
+   "id": "TEMP_g01.346",
+   "ptr": "0x39AC6",
+   "jp": "[FF04][FF14]\n黄泉の力︑\n己の力と信ずるは\n愚かなり",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.346"
+  },
+  {
+   "id": "TEMP_g01.347",
+   "ptr": "0x39AF4",
+   "jp": "[FF04][FF14]\n\n弱者去るべし",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.347"
+  },
+  {
+   "id": "TEMP_g01.348",
+   "ptr": "0x39B0A",
+   "jp": "[FF04][FF14]\n\nこれぞ忍が闘いよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.348"
+  },
+  {
+   "id": "TEMP_g01.349",
+   "ptr": "0x39B24",
+   "jp": "[FF04][FF14]\n許すまじ‼\n我が流派を\nかたる者",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.349"
+  },
+  {
+   "id": "TEMP_g01.350",
+   "ptr": "0x39B4C",
+   "jp": "[FF04][FF14]\n\n敗者死すべし",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.350"
+  },
+  {
+   "id": "TEMP_g01.351",
+   "ptr": "0x39B62",
+   "jp": "[FF04][FF14]\n\n味な真似をする",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.351"
+  },
+  {
+   "id": "TEMP_g01.352",
+   "ptr": "0x39B7A",
+   "jp": "[FF04][FF14]\n\n︙他愛なし",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.352"
+  },
+  {
+   "id": "TEMP_g01.353",
+   "ptr": "0x39B8E",
+   "jp": "[FF04][FF14]\n我が流派[8447]\n最強なり",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.353"
+  },
+  {
+   "id": "TEMP_g01.354",
+   "ptr": "0x39BAA",
+   "jp": "[FF04][FF14]\n敗者に生きる\n意味なし",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.354"
+  },
+  {
+   "id": "TEMP_g01.355",
+   "ptr": "0x39BC8",
+   "jp": "[FF04][FF14]\n\n︙死すべし‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.355"
+  },
+  {
+   "id": "TEMP_g01.356",
+   "ptr": "0x39BDE",
+   "jp": "[FF04][FF14]\n\n︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.356"
+  },
+  {
+   "id": "TEMP_g01.357",
+   "ptr": "0x39BEC",
+   "jp": "[FF04][FF14]\n\nむ︙‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.357"
+  },
+  {
+   "id": "TEMP_g01.358",
+   "ptr": "0x39BFC",
+   "jp": "[FF04][FF14]\n\n行け︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.358"
+  },
+  {
+   "id": "TEMP_g01.359",
+   "ptr": "0x39C0C",
+   "jp": "[FF04][FF14]\nそこを︙\nどけ︙︙‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.359"
+  },
+  {
+   "id": "TEMP_g01.360",
+   "ptr": "0x39C28",
+   "jp": "[FF04][FF14]\nワシに︙\nちかよるな︙‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.360"
+  },
+  {
+   "id": "TEMP_g01.361",
+   "ptr": "0x39C48",
+   "jp": "[FF04][FF14]\nお前も︙\n狂っておる︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.361"
+  },
+  {
+   "id": "TEMP_g01.362",
+   "ptr": "0x39C66",
+   "jp": "[FF04][FF14]\nちかい︙\n奴︙が︙︙‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.362"
+  },
+  {
+   "id": "TEMP_g01.363",
+   "ptr": "0x39C84",
+   "jp": "[FF04][FF14]\n\n︙許さん‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.363"
+  },
+  {
+   "id": "TEMP_g01.364",
+   "ptr": "0x39C98",
+   "jp": "[FF04][FF14]\n\nぬう︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.364"
+  },
+  {
+   "id": "TEMP_g01.365",
+   "ptr": "0x39CA8",
+   "jp": "[FF04][FF14]\n\nむう︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.365"
+  },
+  {
+   "id": "TEMP_g01.366",
+   "ptr": "0x39CB8",
+   "jp": "[FF04][FF14]\n邪魔を︙\nするな︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.366"
+  },
+  {
+   "id": "TEMP_g01.367",
+   "ptr": "0x39CD2",
+   "jp": "[FF04][FF14]\n﹁青龍﹂の︙\n力︙か",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.367"
+  },
+  {
+   "id": "TEMP_g01.368",
+   "ptr": "0x39CEE",
+   "jp": "[FF04][FF14]\n\nむう︙？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.368"
+  },
+  {
+   "id": "TEMP_g01.369",
+   "ptr": "0x39D00",
+   "jp": "[FF04][FF14]\n\n報いだ︙‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.369"
+  },
+  {
+   "id": "TEMP_g01.370",
+   "ptr": "0x39D14",
+   "jp": "[FF04][FF14]\n\n︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.370"
+  },
+  {
+   "id": "TEMP_g01.371",
+   "ptr": "0x39D22",
+   "jp": "[FF04][FF14]\n奴は︙\nどこだ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.371"
+  },
+  {
+   "id": "TEMP_g01.372",
+   "ptr": "0x39D3A",
+   "jp": "[FF04][FF14]\n内なる力︑\nそれがしに\nみせよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.372"
+  },
+  {
+   "id": "TEMP_g01.373",
+   "ptr": "0x39D60",
+   "jp": "[FF04][FF14]\n今のそなたでは\nその力︑\n活かせぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.373"
+  },
+  {
+   "id": "TEMP_g01.374",
+   "ptr": "0x39D8A",
+   "jp": "[FF04][FF14]\n良いスジだ\n精進いたせ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.374"
+  },
+  {
+   "id": "TEMP_g01.375",
+   "ptr": "0x39DA8",
+   "jp": "[FF04][FF14]\n娘︙\n早々に立ち去る\nがよかろう",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.375"
+  },
+  {
+   "id": "TEMP_g01.376",
+   "ptr": "0x39DD0",
+   "jp": "[FF04][FF14]\n\n養生いたせ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.376"
+  },
+  {
+   "id": "TEMP_g01.377",
+   "ptr": "0x39DE4",
+   "jp": "[FF04][FF14]\n\n帰られよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.377"
+  },
+  {
+   "id": "TEMP_g01.378",
+   "ptr": "0x39DF6",
+   "jp": "[FF04][FF14]\n力だけでは\n勝てぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.378"
+  },
+  {
+   "id": "TEMP_g01.379",
+   "ptr": "0x39E10",
+   "jp": "[FF04][FF14]\nそなたの剣︑\nくもっては\nおらぬか︙？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.379"
+  },
+  {
+   "id": "TEMP_g01.380",
+   "ptr": "0x39E3E",
+   "jp": "[FF04][FF14]狂気に身を\n任せては\n真の強さは\n得られぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.380"
+  },
+  {
+   "id": "TEMP_g01.381",
+   "ptr": "0x39E6E",
+   "jp": "[FF04][FF14]\n兵法は\n遊びではない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.381"
+  },
+  {
+   "id": "TEMP_g01.382",
+   "ptr": "0x39E8A",
+   "jp": "[FF04][FF14]\n兵法は\n剣のみにあらず\n良い闘いであった",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.382"
+  },
+  {
+   "id": "TEMP_g01.383",
+   "ptr": "0x39EBA",
+   "jp": "[FF04][FF14]\n天下無双の道は\n果てなきものと\n心得よ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.383"
+  },
+  {
+   "id": "TEMP_g01.384",
+   "ptr": "0x39EE8",
+   "jp": "[FF04][FF14]\n心なくして\n己には勝てぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.384"
+  },
+  {
+   "id": "TEMP_g01.385",
+   "ptr": "0x39F08",
+   "jp": "[FF04][FF14]\n己の力\n過信する事なかれ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.385"
+  },
+  {
+   "id": "TEMP_g01.386",
+   "ptr": "0x39F28",
+   "jp": "[FF04][FF14]\n良い闘いで\nあった",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.386"
+  },
+  {
+   "id": "TEMP_g01.387",
+   "ptr": "0x39F42",
+   "jp": "[FF04][FF14]\n\n精進いたせ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.387"
+  },
+  {
+   "id": "TEMP_g01.388",
+   "ptr": "0x39F56",
+   "jp": "[FF04][FF14]\n\n︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.388"
+  },
+  {
+   "id": "TEMP_g01.389",
+   "ptr": "0x39F64",
+   "jp": "[FF04][FF14]\n\n成仏いたせ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.389"
+  },
+  {
+   "id": "TEMP_g01.390",
+   "ptr": "0x39F78",
+   "jp": "[FF04][FF14]\n\n惜しい事をした",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.390"
+  },
+  {
+   "id": "TEMP_g01.391",
+   "ptr": "0x39F90",
+   "jp": "[FF04][FF14]\n\n帰られよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.391"
+  },
+  {
+   "id": "TEMP_g01.392",
+   "ptr": "0x39FA2",
+   "jp": "[FF04][FF14]\nそれがしに\n勝てるものは\nおらぬのか︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.392"
+  },
+  {
+   "id": "TEMP_g01.393",
+   "ptr": "0x39FD0",
+   "jp": "[FF04][FF14]\n\n︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.393"
+  },
+  {
+   "id": "TEMP_g01.394",
+   "ptr": "0x39FDE",
+   "jp": "[FF04][FF14]愚かしく︙\nそしてもろい︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.394"
+  },
+  {
+   "id": "TEMP_g01.395",
+   "ptr": "0x39FFE",
+   "jp": "[FF04][FF14]﹁青龍﹂の力か\n︙︙\nおとろえた\nものだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.395"
+  },
+  {
+   "id": "TEMP_g01.396",
+   "ptr": "0x3A02C",
+   "jp": "[FF04][FF14]\n私が憎いか︙\n貴様が人である\n証だ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.396"
+  },
+  {
+   "id": "TEMP_g01.397",
+   "ptr": "0x3A056",
+   "jp": "[FF04][FF14]\n\nおろかな娘だ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.397"
+  },
+  {
+   "id": "TEMP_g01.398",
+   "ptr": "0x3A06E",
+   "jp": "[FF04][FF14]\n\n老いたものだ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.398"
+  },
+  {
+   "id": "TEMP_g01.399",
+   "ptr": "0x3A086",
+   "jp": "[FF04][FF14]\n\n子供とて\n容赦せぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.399"
+  },
+  {
+   "id": "TEMP_g01.400",
+   "ptr": "0x3A0A2",
+   "jp": "[FF04][FF14]\n\n救いがたきは\nけがれたその心",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.400"
+  },
+  {
+   "id": "TEMP_g01.401",
+   "ptr": "0x3A0C8",
+   "jp": "[FF04][FF14]\n\n武士だと？\n︙フッ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.401"
+  },
+  {
+   "id": "TEMP_g01.402",
+   "ptr": "0x3A0E4",
+   "jp": "[FF04][FF14]\n人こそ狂気[8447]\nそれ故︑\n滅ぼすのだ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.402"
+  },
+  {
+   "id": "TEMP_g01.403",
+   "ptr": "0x3A110",
+   "jp": "[FF04][FF14]\n\nおのれの愚かしさ\n理解できぬか",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.403"
+  },
+  {
+   "id": "TEMP_g01.404",
+   "ptr": "0x3A138",
+   "jp": "[FF04][FF14]\n人に正義など︙\nあるはずもない︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.404"
+  },
+  {
+   "id": "TEMP_g01.405",
+   "ptr": "0x3A160",
+   "jp": "[FF04][FF14]斬ることで\n生きる︙\nどこまで\n愚かなものか",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.405"
+  },
+  {
+   "id": "TEMP_g01.406",
+   "ptr": "0x3A192",
+   "jp": "[FF04][FF14]\n憎しみに\n鬼となるか\n︙失望したよ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.406"
+  },
+  {
+   "id": "TEMP_g01.407",
+   "ptr": "0x3A1BC",
+   "jp": "[FF04][FF14]\n所詮は過去のもの\n新たな時代には\n︙︙いらぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.407"
+  },
+  {
+   "id": "TEMP_g01.408",
+   "ptr": "0x3A1F0",
+   "jp": "[FF04][FF14]\n\nフッ︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.408"
+  },
+  {
+   "id": "TEMP_g01.409",
+   "ptr": "0x3A200",
+   "jp": "[FF04][FF14]\n\nくだらん時間だ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.409"
+  },
+  {
+   "id": "TEMP_g01.410",
+   "ptr": "0x3A218",
+   "jp": "[FF04][FF14]\n\n愚かな︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.410"
+  },
+  {
+   "id": "TEMP_g01.411",
+   "ptr": "0x3A22A",
+   "jp": "[FF04][FF14]\n\n身の程知らずめ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.411"
+  },
+  {
+   "id": "TEMP_g01.412",
+   "ptr": "0x3A242",
+   "jp": "[FF04][FF14]\n\n慨世の希望も︙\n消えたか",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.412"
+  },
+  {
+   "id": "TEMP_g01.413",
+   "ptr": "0x3A264",
+   "jp": "[FF04][FF14]\nその力に\nどれほどの\n意味がある",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.413"
+  },
+  {
+   "id": "TEMP_g01.414",
+   "ptr": "0x3A28C",
+   "jp": "[FF04][FF14]\n\n黄泉で師が\nまっている",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.414"
+  },
+  {
+   "id": "TEMP_g01.415",
+   "ptr": "0x3A2AC",
+   "jp": "[FF04][FF14]\n\n滅びは︙\nとまらぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.415"
+  },
+  {
+   "id": "TEMP_g01.416",
+   "ptr": "0x3A2C8",
+   "jp": "[FF04][FF14]\n新たな世界︙\n貴様が\n見る事はない",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.416"
+  },
+  {
+   "id": "TEMP_g01.417",
+   "ptr": "0x3A2F2",
+   "jp": "[FF04][FF14]\n\n滅びは︙\nとまらぬ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.417"
+  },
+  {
+   "id": "TEMP_g01.418",
+   "ptr": "0x3A30E",
+   "jp": "[FF04][FF14]\n滅びろ‼\nけがれきった\n人間よ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.418"
+  },
+  {
+   "id": "TEMP_g01.419",
+   "ptr": "0x3A336",
+   "jp": "[FF04][FF14]\n\n新しい時代の\n礎となれ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.419"
+  },
+  {
+   "id": "TEMP_g01.420",
+   "ptr": "0x3A356",
+   "jp": "[FF04][FF14]\n\n剣聖といえど\n︙無力︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.420"
+  },
+  {
+   "id": "TEMP_g01.421",
+   "ptr": "0x3A376",
+   "jp": "[FF04][FF14]\n新たな世界の\n幕開けだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.421"
+  },
+  {
+   "id": "TEMP_g01.422",
+   "ptr": "0x3A394",
+   "jp": "[FF04][FF14]\n邪魔者は︙\nこうなるのだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.422"
+  },
+  {
+   "id": "TEMP_g01.423",
+   "ptr": "0x3A3B4",
+   "jp": "[FF04][FF14]︙所詮\nデクはデク︙\n影武者にも\nならぬか︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.423"
+  },
+  {
+   "id": "TEMP_g01.424",
+   "ptr": "0x3A3E6",
+   "jp": "[FF04][FF14]なよなよした\n奴じゃき\nウチは好かん‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.424"
+  },
+  {
+   "id": "TEMP_g01.425",
+   "ptr": "0x3A412",
+   "jp": "[FF04][FF14]うわっっ‼\n不思議な術じゃき",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.425"
+  },
+  {
+   "id": "TEMP_g01.426",
+   "ptr": "0x3A434",
+   "jp": "[FF04][FF14]おまんち︱っと\n暗いきに",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.426"
+  },
+  {
+   "id": "TEMP_g01.427",
+   "ptr": "0x3A452",
+   "jp": "[FF04][FF14]好みやわぁ‼\nおつきあいして\nくれんじゃろか？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.427"
+  },
+  {
+   "id": "TEMP_g01.428",
+   "ptr": "0x3A486",
+   "jp": "[FF04][FF14]ジイちゃんに\nまけるほどウチは\n弱ないきに‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.428"
+  },
+  {
+   "id": "TEMP_g01.429",
+   "ptr": "0x3A4B8",
+   "jp": "[FF04][FF14]おまん︙︙\nいきおいだけは\n認めてやるき‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.429"
+  },
+  {
+   "id": "TEMP_g01.430",
+   "ptr": "0x3A4E8",
+   "jp": "[FF04][FF14]突きは\n嫌いじゃき‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.430"
+  },
+  {
+   "id": "TEMP_g01.431",
+   "ptr": "0x3A502",
+   "jp": "[FF04][FF14]まっこと\nおかしな奴じゃ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.431"
+  },
+  {
+   "id": "TEMP_g01.432",
+   "ptr": "0x3A522",
+   "jp": "[FF04][FF14]その酒\n頂いていくちゃ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.432"
+  },
+  {
+   "id": "TEMP_g01.433",
+   "ptr": "0x3A540",
+   "jp": "[FF04][FF14]お前\n国はどこじゃ？\nウチらと違う\n感じがするきに",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.433"
+  },
+  {
+   "id": "TEMP_g01.434",
+   "ptr": "0x3A578",
+   "jp": "[FF04][FF14]忍びじゃ‼\nまっこと\n恐ろしかぁ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.434"
+  },
+  {
+   "id": "TEMP_g01.435",
+   "ptr": "0x3A59E",
+   "jp": "[FF04][FF14]なんちゅう奴じゃ\nさすがに\nビビったきに",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.435"
+  },
+  {
+   "id": "TEMP_g01.436",
+   "ptr": "0x3A5CC",
+   "jp": "[FF04][FF14]めっ︙︙\nめちゃくちゃ\n恐かったきに",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.436"
+  },
+  {
+   "id": "TEMP_g01.437",
+   "ptr": "0x3A5F6",
+   "jp": "[FF04][FF14]この身のこなし\nほれぼれ\nしたじゃろ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.437"
+  },
+  {
+   "id": "TEMP_g01.438",
+   "ptr": "0x3A620",
+   "jp": "[FF04][FF14]強い‼\nやっぱりウチは\n強すぎるぜよ‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.438"
+  },
+  {
+   "id": "TEMP_g01.439",
+   "ptr": "0x3A64C",
+   "jp": "[FF04][FF14]あぶ︙︙\n危なかったぜよ°",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.439"
+  },
+  {
+   "id": "TEMP_g01.440",
+   "ptr": "0x3A66C",
+   "jp": "[FF04][FF14]うっ︙︙\nうまいこと\n化けちょるなぁ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.440"
+  },
+  {
+   "id": "TEMP_g01.441",
+   "ptr": "0x3A696",
+   "jp": "[FF04][FF14]いい目を\nしている︙︙︙\nそれに度胸もいい",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.441"
+  },
+  {
+   "id": "TEMP_g01.442",
+   "ptr": "0x3A6C6",
+   "jp": "[FF04][FF14]奇怪な力︙︙︙\n貴様︑\nこたびの異変に\n関わる者か？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.442"
+  },
+  {
+   "id": "TEMP_g01.443",
+   "ptr": "0x3A700",
+   "jp": "[FF04][FF14]浪人ごときに︑\n拙者を\n圧倒させる者が\nおるとは︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.443"
+  },
+  {
+   "id": "TEMP_g01.444",
+   "ptr": "0x3A73A",
+   "jp": "[FF04][FF14]異人の娘︙︙\nよい師の元で\n槍術を\n学んだようだな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.444"
+  },
+  {
+   "id": "TEMP_g01.445",
+   "ptr": "0x3A772",
+   "jp": "[FF04][FF14]邪魔だてする者は\nたとえ年寄りとて\n容赦はせぬぞ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.445"
+  },
+  {
+   "id": "TEMP_g01.446",
+   "ptr": "0x3A7A8",
+   "jp": "[FF04][FF14]子供とまで剣を\n交えるとは︙︙\n時代はいずこへ\n向かうというのか",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.446"
+  },
+  {
+   "id": "TEMP_g01.447",
+   "ptr": "0x3A7EE",
+   "jp": "[FF04][FF14]気合は認めるが\n勢いだけで\n何でも出来る\nものではないぞ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.447"
+  },
+  {
+   "id": "TEMP_g01.448",
+   "ptr": "0x3A82C",
+   "jp": "[FF04][FF14]貴様のような\n軟弱が時代を\n腐敗させるのだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.448"
+  },
+  {
+   "id": "TEMP_g01.449",
+   "ptr": "0x3A85C",
+   "jp": "[FF04][FF14]異人はおとなしく\n国へと帰れ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.449"
+  },
+  {
+   "id": "TEMP_g01.450",
+   "ptr": "0x3A87E",
+   "jp": "[FF04][FF14]忍びのごとき\n古の技など\n自然に淘汰\nされるものだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.450"
+  },
+  {
+   "id": "TEMP_g01.451",
+   "ptr": "0x3A8B6",
+   "jp": "[FF04][FF14]伝説の\n剣聖が︙︙︙\nこやつも︙︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.451"
+  },
+  {
+   "id": "TEMP_g01.452",
+   "ptr": "0x3A8E0",
+   "jp": "[FF04][FF14]近頃\n貴様のような輩が\n増えて困る",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.452"
+  },
+  {
+   "id": "TEMP_g01.453",
+   "ptr": "0x3A908",
+   "jp": "[FF04][FF14]もう満足した\nであろう°\n二度と無謀な\n勝負に出ぬ事だ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.453"
+  },
+  {
+   "id": "TEMP_g01.454",
+   "ptr": "0x3A944",
+   "jp": "[FF04][FF14]剣に迷いが\nあったか︙︙\n不覚︙︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.454"
+  },
+  {
+   "id": "TEMP_g01.455",
+   "ptr": "0x3A96E",
+   "jp": "[FF04][FF14]間者か︙︙︙\nよりによって\n拙者に\n化けるとはな",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.455"
+  },
+  {
+   "id": "TEMP_g01.456",
+   "ptr": "0x3A9A4",
+   "jp": "[FF04][FF14]隠密行動の身故︑\n御免",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.456"
+  },
+  {
+   "id": "TEMP_g01.457",
+   "ptr": "0x3A9C0",
+   "jp": "[FF04][FF14]︙︙︙︙︙︙\nさらばだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.457"
+  },
+  {
+   "id": "TEMP_g01.458",
+   "ptr": "0x3A9DC",
+   "jp": "[FF04][FF14]女︑子供を\n斬るのは\n主義ではない︙︙\n主義では︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.458"
+  },
+  {
+   "id": "TEMP_g01.459",
+   "ptr": "0x3AA16",
+   "jp": "[FF04][FF14]死に急ぐことも\n無かろうに︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.459"
+  },
+  {
+   "id": "TEMP_g01.460",
+   "ptr": "0x3AA3A",
+   "jp": "[FF04][FF14]尽忠報国︑\n志のままに︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.460"
+  },
+  {
+   "id": "TEMP_g01.461",
+   "ptr": "0x3AA5A",
+   "jp": "[FF04][FF14]剣聖の力︙︙︙\nこの程度のものか",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.461"
+  },
+  {
+   "id": "TEMP_g01.462",
+   "ptr": "0x3AA80",
+   "jp": "[FF04][FF14]その命︙︙︙\nムダではないぞ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.462"
+  },
+  {
+   "id": "TEMP_g01.463",
+   "ptr": "0x3AAA2",
+   "jp": "[FF04][FF14]拙者にはまだ\n成さねばならぬ\n事がある",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.463"
+  },
+  {
+   "id": "TEMP_g01.464",
+   "ptr": "0x3AACE",
+   "jp": "[FF04][FF14]これも\nさだめか︙︙︙\n皮肉なものだ",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.464"
+  },
+  {
+   "id": "TEMP_g01.465",
+   "ptr": "0x3AAF8",
+   "jp": "[FF04][FF14]︙︙︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.465"
+  },
+  {
+   "id": "TEMP_g01.466",
+   "ptr": "0x3AB06",
+   "jp": "[FF04][FF14]む︙︙︙‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.466"
+  },
+  {
+   "id": "TEMP_g01.467",
+   "ptr": "0x3AB16",
+   "jp": "[FF04][FF14]行け︙︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.467"
+  },
+  {
+   "id": "TEMP_g01.468",
+   "ptr": "0x3AB26",
+   "jp": "[FF04][FF14]そこを︙︙︙\nどけ︙︙︙︙‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.468"
+  },
+  {
+   "id": "TEMP_g01.469",
+   "ptr": "0x3AB48",
+   "jp": "[FF04][FF14]ワシに︙︙︙\nちかよるな︙︙‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.469"
+  },
+  {
+   "id": "TEMP_g01.470",
+   "ptr": "0x3AB6C",
+   "jp": "[FF04][FF14]お前も︙︙︙\n狂っておる︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.470"
+  },
+  {
+   "id": "TEMP_g01.471",
+   "ptr": "0x3AB8E",
+   "jp": "[FF04][FF14]ちかい︙︙︙︙\n奴︙︙︙が︙︙‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.471"
+  },
+  {
+   "id": "TEMP_g01.472",
+   "ptr": "0x3ABB4",
+   "jp": "[FF04][FF14]︙︙︙許さん‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.472"
+  },
+  {
+   "id": "TEMP_g01.473",
+   "ptr": "0x3ABC8",
+   "jp": "[FF04][FF14]ぬう︙︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.473"
+  },
+  {
+   "id": "TEMP_g01.474",
+   "ptr": "0x3ABD8",
+   "jp": "[FF04][FF14]むう︙︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.474"
+  },
+  {
+   "id": "TEMP_g01.475",
+   "ptr": "0x3ABE8",
+   "jp": "[FF04][FF14]邪魔を︙︙︙\nするな︙︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.475"
+  },
+  {
+   "id": "TEMP_g01.476",
+   "ptr": "0x3AC08",
+   "jp": "[FF04][FF14]﹁青龍﹂の︙︙︙\n力︙︙︙か",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.476"
+  },
+  {
+   "id": "TEMP_g01.477",
+   "ptr": "0x3AC2A",
+   "jp": "[FF04][FF14]むう︙︙︙？",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.477"
+  },
+  {
+   "id": "TEMP_g01.478",
+   "ptr": "0x3AC3C",
+   "jp": "[FF04][FF14]報いだ︙︙︙‼",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.478"
+  },
+  {
+   "id": "TEMP_g01.479",
+   "ptr": "0x3AC50",
+   "jp": "[FF04][FF14]︙︙︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.479"
+  },
+  {
+   "id": "TEMP_g01.480",
+   "ptr": "0x3AC5E",
+   "jp": "[FF04][FF14]奴は︙︙︙\nどこだ︙︙︙",
+   "en": "",
+   "status": "",
+   "notes": "",
+   "same_as": "TEMP.480"
+  }
+ ]
+}
