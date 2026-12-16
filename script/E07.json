@@ -27,7 +27,7 @@
    "id": "E07.002",
    "ptr": "0x655FE",
    "jp": "[FF02][FF12]　　　　こうして、地獄門をめぐる\n　　　　　　　　　闘いは終わった\n　　　　　　　　その後、数ケ月で\n　　　　　　　天変地異はおさまり\n　　　　　人々は生活を取り戻した",
-   "en": "And so the battle over Hell's Gate\ncame to an end.\nWithin a few months, the calamities\nof heaven and earth subsided,\nand people took back their lives.",
+   "en": "And so the battle over Hell's Gate\ncame to an end.\nWithin a few months, the calamities\nof heaven and earth subsided.\nAnd people took back their lives.",
    "status": "done",
    "notes": ""
   },
@@ -35,7 +35,7 @@
    "id": "E07.003",
    "ptr": "0x656AC",
    "jp": "[FF03][FF12]　　[8401][8402][8402][8402][8402][8402][8402][8403]そして、その生活の中\n\n　　　世界を救った一人の人斬りを\n\n　　　　　　　　　知る者など……\n\n　　　　　　　　いなかっただろう",
-   "en": "And as their lives went on,\n\nthat a lone killer saved the world\n\nwas a thing known......\n\nto no one, most likely.",
+   "en": "And as their lives went on...\n\nA lone killer had saved the world.\n\nYet who would know of him......?\n\nNo one, most likely.",
    "status": "done",
    "notes": ""
   },
@@ -67,7 +67,7 @@
    "id": "E07.007",
    "ptr": "0x6586E",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "To rot away together with\n\nthe great pit of my ambition...",
+   "en": "The great pit of my ambition...\n\nTo rot away together with it...",
    "status": "done",
    "notes": ""
   },

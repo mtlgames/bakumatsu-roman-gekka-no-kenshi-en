@@ -44,7 +44,7 @@
    "id": "TEMP.004",
    "ptr": "0x3B3C2",
    "jp": "[FF04][FF14]やめてくれ‼\n僕は人を\n探している\nだけなんだ‼",
-   "en": "Stop it!! I'm only\nlooking for\nsomeone!!",
+   "en": "Stop it!!\nI'm only looking\nfor someone!!",
    "status": "done",
    "notes": ""
   },
@@ -60,7 +60,7 @@
    "id": "TEMP.006",
    "ptr": "0x3B42E",
    "jp": "[FF04][FF14]\nこっちの話を\n聞こうとしない\nからだ",
-   "en": "That's because you\nwouldn't hear me\nout!",
+   "en": "That's because\nyou wouldn't\nhear me out!",
    "status": "done",
    "notes": ""
   },
@@ -84,7 +84,7 @@
    "id": "TEMP.009",
    "ptr": "0x3B4C6",
    "jp": "[FF04][FF14]\nなんて\n素早い技\nなんだ‼",
-   "en": "Such a swift\ntechnique!!",
+   "en": "What a swift\ntechnique that is!!",
    "status": "done",
    "notes": ""
   },
@@ -92,7 +92,7 @@
    "id": "TEMP.010",
    "ptr": "0x3B4E8",
    "jp": "[FF04][FF14]なんて力なんだ\nこれが\n﹁白虎﹂の力\nなのか？",
-   "en": "What power... Is\nthis the power of\n\"Byakko\"?",
+   "en": "What power...\nIs this the power\nof \"Byakko\"?",
    "status": "done",
    "notes": ""
   },
@@ -100,7 +100,7 @@
    "id": "TEMP.011",
    "ptr": "0x3B51C",
    "jp": "[FF04][FF14]\nあなたの事︙\n僕は忘れない",
-   "en": "I won't forget\nyou...",
+   "en": "I won't ever\nforget you...",
    "status": "done",
    "notes": ""
   },
@@ -124,7 +124,7 @@
    "id": "TEMP.014",
    "ptr": "0x3B59E",
    "jp": "[FF04][FF14]\nやめてくれ‼\n無益な闘いは\nしたくないんだ",
-   "en": "Stop it!! I don't\nwant a pointless\nfight!",
+   "en": "Stop it!!\nI don't want a\npointless fight!",
    "status": "done",
    "notes": ""
   },
@@ -156,7 +156,7 @@
    "id": "TEMP.018",
    "ptr": "0x3B674",
    "jp": "[FF04][FF14]\n︙さよなら︙\n︙︙兄さん︙",
-   "en": "...Goodbye...\n......Brother...",
+   "en": "...Goodbye...\n......my Brother...",
    "status": "done",
    "notes": ""
   },
@@ -172,7 +172,7 @@
    "id": "TEMP.020",
    "ptr": "0x3B6C8",
    "jp": "[FF04][FF14]\n見ましたか？\nもう子供あつかい\nしないで下さい",
-   "en": "Did you see that?\nPlease stop\ntreating me like a\nchild.",
+   "en": "Did you see that?\nPlease stop treating\nme like a child.",
    "status": "done",
    "notes": ""
   },
@@ -180,7 +180,7 @@
    "id": "TEMP.021",
    "ptr": "0x3B6FE",
    "jp": "[FF04][FF14]\n帰るんだ‼\n子供の出てくる\n世界じゃない",
-   "en": "Go home!! This is\nno world for\nchildren.",
+   "en": "Go home!!\nThis is no world\nfor children.",
    "status": "done",
    "notes": ""
   },
@@ -196,7 +196,7 @@
    "id": "TEMP.023",
    "ptr": "0x3B756",
    "jp": "[FF04][FF14]︙や\n︙やらなければ︙\n︙こっちが\nやられる︙",
-   "en": "...I-I have to...\nor else... I'll be\nthe one... who\ndies...",
+   "en": "...I-I have to...\nor else... I'll\nbe the one...\nwho dies...",
    "status": "done",
    "notes": ""
   },
@@ -212,7 +212,7 @@
    "id": "TEMP.025",
    "ptr": "0x3B7B6",
    "jp": "[FF04][FF14]\n︙殺した︙\n︙僕が\n殺したのか？",
-   "en": "...Killed...\n...Did I... kill\nhim?",
+   "en": "...Killed...\n...Did I...\nkill him?",
    "status": "done",
    "notes": ""
   },
@@ -236,7 +236,7 @@
    "id": "TEMP.028",
    "ptr": "0x3B81A",
    "jp": "[FF04][FF14]僕の技の方が\nおそかったら︙\n︙結果は\n違っていた",
-   "en": "If my technique\nhad been slower...\n...it would have\nturned out\ndifferently.",
+   "en": "If my technique\nhad been slower...\n...it would have\ngone differently.",
    "status": "done",
    "notes": ""
   },
@@ -260,7 +260,7 @@
    "id": "TEMP.031",
    "ptr": "0x3B8BE",
    "jp": "[FF04][FF14]\n何故︑お師さんを\n殺した？\n答えろ守矢ァ‼",
-   "en": "Why did you kill\nMaster? Answer me,\nMoriyaaa!!",
+   "en": "Why did you kill\nMaster?! Answer\nme, Moriyaaa!!",
    "status": "done",
    "notes": ""
   },
@@ -276,7 +276,7 @@
    "id": "TEMP.033",
    "ptr": "0x3B92A",
    "jp": "[FF04][FF14]コシが\n抜けちまったのか\nほら︑\nつかまりな‼",
-   "en": "Knees gone weak,\nhuh? Here, grab\nhold!!",
+   "en": "Knees gone weak,\nhuh? Here,\ngrab hold!!",
    "status": "done",
    "notes": ""
   },
@@ -308,7 +308,7 @@
    "id": "TEMP.037",
    "ptr": "0x3BA12",
    "jp": "[FF04][FF14]俺も人殺しだが\nお前みたいに\n無益な\n殺しはしない‼",
-   "en": "I'm a killer too,\nbut unlike you, I\ndon't kill for\nnothing!!",
+   "en": "I'm a killer too,\nbut unlike you,\nI don't kill\nwithout reason!!",
    "status": "done",
    "notes": ""
   },
@@ -356,7 +356,7 @@
    "id": "TEMP.043",
    "ptr": "0x3BB7E",
    "jp": "[FF04][FF14]\n貴様のために\n俺達は︙︙‼",
-   "en": "Because of you...\nwe......!!",
+   "en": "Because of you,\nwe were......!!",
    "status": "done",
    "notes": ""
   },
@@ -372,7 +372,7 @@
    "id": "TEMP.045",
    "ptr": "0x3BBD4",
    "jp": "[FF04][FF14]話にならないな\n素ぶりから\nやりなおして\nこい‼",
-   "en": "You're hopeless. Go\nback to practice\nswings!!",
+   "en": "You're hopeless.\nGo back to\npracticing swings!!",
    "status": "done",
    "notes": ""
   },
@@ -436,7 +436,7 @@
    "id": "TEMP.053",
    "ptr": "0x3BD78",
    "jp": "[FF04][FF14]バカヤロ︙\nだから手を\nひけって\n言ったろ",
-   "en": "Idiot... That's why\nI told you to back\noff.",
+   "en": "Idiot... That's\nwhy I told you\nto back off.",
    "status": "done",
    "notes": ""
   },
@@ -492,7 +492,7 @@
    "id": "TEMP.060",
    "ptr": "0x3BEC6",
    "jp": "[FF04][FF14]安らかに眠れ\nもう誰も\nあんたを\nおこしやしない",
-   "en": "Rest in peace. No\none will wake you\nagain.",
+   "en": "Rest in peace.\nNo one will ever\nwake you again.",
    "status": "done",
    "notes": ""
   },
@@ -524,7 +524,7 @@
    "id": "TEMP.064",
    "ptr": "0x3BF88",
    "jp": "[FF04][FF14]\nこれが\n活心一刀流の\n真の力だ",
-   "en": "This is the true\npower of Kasshin\nItto-ryu.",
+   "en": "This is the\ntrue power of\nKasshin Itto-ryu.",
    "status": "done",
    "notes": ""
   },
@@ -580,7 +580,7 @@
    "id": "TEMP.071",
    "ptr": "0x3C08E",
    "jp": "[FF04][FF14]\nこの世に\n不滅の物など\n無い︙",
-   "en": "Nothing in this\nworld lasts\nforever...",
+   "en": "Nothing in this\nworld is eternal...",
    "status": "done",
    "notes": ""
   },
@@ -604,7 +604,7 @@
    "id": "TEMP.074",
    "ptr": "0x3C10A",
    "jp": "[FF04][FF14]\nクッ︙\n敵に情けを\nかけられるとは︙",
-   "en": "Ngh... To be shown\nmercy by an\nenemy...",
+   "en": "Ngh... To be\nshown mercy by\nan enemy...",
    "status": "done",
    "notes": ""
   },
@@ -628,7 +628,7 @@
    "id": "TEMP.077",
    "ptr": "0x3C1A2",
    "jp": "[FF04][FF14]\nもうこれ以上は\n語るまい︙",
-   "en": "I will say no\nmore...",
+   "en": "I will say\nnothing more...",
    "status": "done",
    "notes": ""
   },
@@ -644,7 +644,7 @@
    "id": "TEMP.079",
    "ptr": "0x3C1EC",
    "jp": "[FF04][FF14]老師︙\nこれ以上\n邪魔するのなら\n斬ります",
-   "en": "Old master... If you\nhinder me further,\nI will cut you\ndown.",
+   "en": "Old master...\nIf you hinder me\nfurther, I will\ncut you down.",
    "status": "done",
    "notes": ""
   },
@@ -652,7 +652,7 @@
    "id": "TEMP.080",
    "ptr": "0x3C21C",
    "jp": "[FF04][FF14]\n子供をいたぶる\nシュミはない︙",
-   "en": "I have no taste for\ntormenting\nchildren...",
+   "en": "Tormenting\nchildren is not\nto my taste...",
    "status": "done",
    "notes": ""
   },
@@ -668,7 +668,7 @@
    "id": "TEMP.082",
    "ptr": "0x3C260",
    "jp": "[FF04][FF14]\n愚かな︙\n死してなお︑\n蘇るなど︙",
-   "en": "Fool... To rise\nagain even after\ndeath...",
+   "en": "Fool... To rise\nagain, even\nafter death...",
    "status": "done",
    "notes": ""
   },
@@ -676,7 +676,7 @@
    "id": "TEMP.083",
    "ptr": "0x3C28A",
    "jp": "[FF04][FF14]\nおのれの\n所業を\nくやめ︙",
-   "en": "Regret your own\ndeeds...",
+   "en": "Regret your\nown deeds...",
    "status": "done",
    "notes": ""
   },
@@ -684,7 +684,7 @@
    "id": "TEMP.084",
    "ptr": "0x3C2AC",
    "jp": "[FF04][FF14]\nこれ以上︑\nつまらぬものを\n斬らせるな‼",
-   "en": "Do not make me cut\nany more worthless\nthings!!",
+   "en": "Do not make me\ncut any more\nworthless things!!",
    "status": "done",
    "notes": ""
   },
@@ -692,7 +692,7 @@
    "id": "TEMP.085",
    "ptr": "0x3C2DC",
    "jp": "[FF04][FF14]\nさすがに\n本気を出さねば\n危なかったか︙",
-   "en": "Even I would have\nbeen in danger had\nI not gone all\nout...",
+   "en": "Even I would have\nbeen in danger,\nhad I not gone\nall out...",
    "status": "done",
    "notes": ""
   },
@@ -708,7 +708,7 @@
    "id": "TEMP.087",
    "ptr": "0x3C322",
    "jp": "[FF04][FF14]やめなさい\n二人が\n闘う事なんて\nないのよ‼",
-   "en": "Stop this now! You\ntwo have no reason\nto fight, you\nknow!!",
+   "en": "Stop this now!\nYou two have no\nreason to fight,\nyou know!!",
    "status": "done",
    "notes": ""
   },
@@ -748,7 +748,7 @@
    "id": "TEMP.092",
    "ptr": "0x3C444",
    "jp": "[FF04][FF14]\nさすが新撰組[8447]\n︙︙けど‼",
-   "en": "As expected of the\nShinsengumi!\n......But!!",
+   "en": "As expected of the\nShinsengumi!\n......But still!!",
    "status": "done",
    "notes": ""
   },
@@ -756,7 +756,7 @@
    "id": "TEMP.093",
    "ptr": "0x3C466",
    "jp": "[FF04][FF14]愛する人を\n守る闘いなど\nあなたには\n無縁の様ね‼",
-   "en": "Fighting to protect\nthe one you love is\nbeyond you, I\nsee!!",
+   "en": "Fighting to protect\nthe one you love\nis beyond you,\nI see!!",
    "status": "done",
    "notes": ""
   },
@@ -764,7 +764,7 @@
    "id": "TEMP.094",
    "ptr": "0x3C49E",
    "jp": "[FF04][FF14]所詮︑あなたは\nケンカの延長︙\n命をかけた私には\n勝てないわ",
-   "en": "In the end, you are\njust brawling...\nYou cannot beat me,\nfor I stake my\nlife.",
+   "en": "In the end, you are\njust brawling...\nYou cannot beat\nme, for I stake\nmy life.",
    "status": "done",
    "notes": ""
   },
@@ -772,7 +772,7 @@
    "id": "TEMP.095",
    "ptr": "0x3C4E0",
    "jp": "[FF04][FF14]たくさんの人を\n救いたいなら\nまず自分が\n強くなる事ね",
-   "en": "If you want to save\nmany people, first\nbecome strong\nyourself.",
+   "en": "If you want to save\nmany people, first\nyou must become\nstrong yourself.",
    "status": "done",
    "notes": ""
   },
@@ -796,7 +796,7 @@
    "id": "TEMP.098",
    "ptr": "0x3C58E",
    "jp": "[FF04][FF14]\n︙深い悲しみを\n感じる",
-   "en": "...I sense a deep\nsorrow.",
+   "en": "...I sense\na deep sorrow.",
    "status": "done",
    "notes": ""
   },
@@ -828,7 +828,7 @@
    "id": "TEMP.102",
    "ptr": "0x3C63E",
    "jp": "[FF04][FF14]外見は\n真似出来ても\nこの心までは\n真似できないわ‼",
-   "en": "You may copy my\nlooks, but you can\nnever copy my\nheart!!",
+   "en": "You may copy my\nlooks, but you\ncan never copy\nmy heart!!",
    "status": "done",
    "notes": ""
   },
@@ -860,7 +860,7 @@
    "id": "TEMP.106",
    "ptr": "0x3C6FC",
    "jp": "[FF04][FF14]人の命を\nもてあそぶ\nあなたには\n当然の報いね‼",
-   "en": "A fitting reward\nfor one who toys\nwith people's\nlives!!",
+   "en": "A fitting reward\nfor one who toys\nwith the lives\nof others!!",
    "status": "done",
    "notes": ""
   },
@@ -892,7 +892,7 @@
    "id": "TEMP.110",
    "ptr": "0x3C7C8",
    "jp": "[FF04][FF14]私の心︙\n私の命︙\n私の全てを\nこの一撃に‼",
-   "en": "My heart... my\nlife... everything I\nam, in this one\nstrike!!",
+   "en": "My heart... my\nlife... everything\nI am, in this\none strike!!",
    "status": "done",
    "notes": ""
   },
@@ -916,7 +916,7 @@
    "id": "TEMP.113",
    "ptr": "0x3C878",
    "jp": "[FF04][FF14]ほれ︑どうした？\nあやつが\n黄泉で\n泣いとるぞ‼",
-   "en": "Come on, what's\nwrong, my boy? He's\nweeping in the\nNetherworld!!",
+   "en": "Come on, what's\nwrong, my boy?\nHe's weeping in\nthe Netherworld!!",
    "status": "done",
    "notes": ""
   },
@@ -924,7 +924,7 @@
    "id": "TEMP.114",
    "ptr": "0x3C8AE",
    "jp": "[FF04][FF14]ほう︑\n目覚めたか︙\nその境地を\n忘れるでない",
-   "en": "Oho... so you've\nawakened, eh? Don't\nforget that\nfeeling.",
+   "en": "Oho... so you've\nawakened, eh?\nDon't you forget\nthat feeling.",
    "status": "done",
    "notes": ""
   },
@@ -972,7 +972,7 @@
    "id": "TEMP.120",
    "ptr": "0x3C9F2",
    "jp": "[FF04][FF14]\n地獄門の気に\n当てられたか︙\n哀れなものじゃ︙",
-   "en": "Did Hell's Gate's\nfoul air get to\nyou...? Pitiful\nthing...",
+   "en": "Did Hell's Gate's\nfoul air get to\nyou...? What a\npitiful thing...",
    "status": "done",
    "notes": ""
   },
@@ -980,7 +980,7 @@
    "id": "TEMP.121",
    "ptr": "0x3CA28",
    "jp": "[FF04][FF14]ここは\nわしらの国じゃ\nわしらが\n何とかする",
-   "en": "This is our\ncountry. We'll\nhandle it\nourselves.",
+   "en": "This here's our\ncountry. We'll deal\nwith it ourselves.",
    "status": "done",
    "notes": ""
   },
@@ -1004,7 +1004,7 @@
    "id": "TEMP.124",
    "ptr": "0x3CAC2",
    "jp": "[FF04][FF14]\n何故じゃ？\n何故地獄門を\n開けた？",
-   "en": "Why...? Why did\nyou open Hell's\nGate?",
+   "en": "Why...? Why\ndid you open\nHell's Gate?",
    "status": "done",
    "notes": ""
   },
@@ -1148,7 +1148,7 @@
    "id": "TEMP.142",
    "ptr": "0x3CE8C",
    "jp": "[FF04][FF14]ふう︑\nやっと終わった\nわい︙\n老体にはチト酷\nじゃったがな",
-   "en": "Whew, finally\nover... A bit rough\non these old bones,\nthough.",
+   "en": "Whew, it's finally\nover... A bit rough\non these old\nbones, though.",
    "status": "done",
    "notes": ""
   },
@@ -1196,7 +1196,7 @@
    "id": "TEMP.148",
    "ptr": "0x3CFF4",
    "jp": "[FF04][FF14]無理しなや\nジイちゃん‼\nコシにきてる\nみたいやで‼",
-   "en": "Don't push it,\nGramps!! Looks like\nit's gone to your\nback!!",
+   "en": "Don't push it,\nGramps!! Looks\nlike it's gone to\nyour back!!",
    "status": "done",
    "notes": ""
   },
@@ -1220,7 +1220,7 @@
    "id": "TEMP.151",
    "ptr": "0x3D090",
    "jp": "[FF04][FF14]\n明るい\nおっちゃんやな‼",
-   "en": "You're a jolly one,\nMister!!",
+   "en": "You're a real jolly\none, Mister!!",
    "status": "done",
    "notes": ""
   },
@@ -1252,7 +1252,7 @@
    "id": "TEMP.155",
    "ptr": "0x3D14A",
    "jp": "[FF04][FF14]\nどうどう︙︙\nおっとろしい\nおっちゃんや‼",
-   "en": "Whoa there, whoa...\nWhat a scary\nMister!!",
+   "en": "Whoa there, whoa...\nMister, you're\nreal scary!!",
    "status": "done",
    "notes": ""
   },
@@ -1276,7 +1276,7 @@
    "id": "TEMP.158",
    "ptr": "0x3D1D4",
    "jp": "[FF04][FF14]ウチのひき出し\nの多さ︑\nあまく見とったら\nあかんで‼",
-   "en": "Don't ya go\nunderestimating how\nmany tricks I've\ngot!!",
+   "en": "Don't ya go\nunderestimating\nhow many tricks\nI've got!!",
    "status": "done",
    "notes": ""
   },
@@ -1284,7 +1284,7 @@
    "id": "TEMP.159",
    "ptr": "0x3D210",
    "jp": "[FF04][FF14]\nなんや︑\nあっけないなぁ\n調子悪いんか？",
-   "en": "What, that's it?\nOff your game\ntoday?",
+   "en": "What, that's it?\nYa having an\noff day?",
    "status": "done",
    "notes": ""
   },
@@ -1332,7 +1332,7 @@
    "id": "TEMP.165",
    "ptr": "0x3D338",
    "jp": "[FF04][FF14][FF08]あいむそ︱り︱︙[FF06]\nありゃ？\nちがった？\n[FF08]ふぁっつぁまた？[FF06]",
-   "en": "Ai-mu so-ree...[FF06]\nHuh? Not right?\n[FF08]Watsa-matta?[FF06]",
+   "en": "Ai-mu so-ree...[FF06]\nHuh? Not right?\n[FF08]Watsa matta?[FF06]",
    "status": "done",
    "notes": ""
   },
@@ -1348,7 +1348,7 @@
    "id": "TEMP.167",
    "ptr": "0x3D3B0",
    "jp": "[FF04][FF14]そんくらい\nナメときゃ\nなおる‼\nチャッチャと\n行くで‼",
-   "en": "Just lick it and\nit'll heal!! Now\nlet's get a move\non!!",
+   "en": "Just lick it and\nit'll heal!!\nNow let's get\na move on!!",
    "status": "done",
    "notes": ""
   },
@@ -1364,7 +1364,7 @@
    "id": "TEMP.169",
    "ptr": "0x3D420",
    "jp": "[FF04][FF14]\nとことん\n楽しい\nおっちゃんやな‼",
-   "en": "You're a real\nbarrel of laughs,\nMister!!",
+   "en": "Mister, you're a\nreal barrel\nof laughs!!",
    "status": "done",
    "notes": ""
   },
@@ -1412,7 +1412,7 @@
    "id": "TEMP.175",
    "ptr": "0x3D514",
    "jp": "[FF04][FF14]まいったか‼\nこれがウチ︙\n一条あかり[FF06]の\n実力やで‼",
-   "en": "Had enough?! This\nis me... Akari\nIchijo[FF06]'s true\npower!!",
+   "en": "Had enough?! This\nis me... Akari\nIchijo[FF06]'s\ntrue power!!",
    "status": "done",
    "notes": ""
   },
@@ -1420,7 +1420,7 @@
    "id": "TEMP.176",
    "ptr": "0x3D550",
    "jp": "[FF04][FF14]\nウチの勝ちやな‼\n悪く思わん\nとってや‼",
-   "en": "I win!! Don't hold\nit against me,\n'kay!!",
+   "en": "I win!!\nDon't hold it\nagainst me, 'kay!!",
    "status": "done",
    "notes": ""
   },
@@ -1484,7 +1484,7 @@
    "id": "TEMP.184",
    "ptr": "0x3D6EE",
    "jp": "[FF04][FF14]歳のわりに\nやりおるな‼\nジイさんも\n男っちゅう事か‼",
-   "en": "Ya got moves for\nyour age!! Guess\nyou're a man too,\nGramps!!",
+   "en": "Ya got moves for\nyour age!!\nGuess you're a\nman too, Gramps!!",
    "status": "done",
    "notes": ""
   },
@@ -1492,7 +1492,7 @@
    "id": "TEMP.185",
    "ptr": "0x3D72A",
    "jp": "[FF04][FF14]スマンな︙\nこっから先は\n遊びでは\n済まんのや‼",
-   "en": "Sorry... from here\non, this ain't no\ngame!!",
+   "en": "Sorry... from\nhere on, this\nain't no game!!",
    "status": "done",
    "notes": ""
   },
@@ -1524,7 +1524,7 @@
    "id": "TEMP.189",
    "ptr": "0x3D802",
    "jp": "[FF04][FF14]キバリ過ぎや‼\nも︱ちっと\nカタの力\n抜いてみぃ‼",
-   "en": "You're overdoing\nit!! Loosen up\nthose shoulders a\nbit!!",
+   "en": "You're overdoing\nit!! Loosen up\nthose shoulders\na bit!!",
    "status": "done",
    "notes": ""
   },
@@ -1540,7 +1540,7 @@
    "id": "TEMP.191",
    "ptr": "0x3D87E",
    "jp": "[FF04][FF14]なんや訳ありの\nようやけど︑\nオドレ自身に\n負けたら\nあかんぞ‼",
-   "en": "Seems ya got your\nreasons, but don't\nlose to yourself,\npal!!",
+   "en": "Seems ya got your\nreasons, but\ndon't lose to\nyourself, pal!!",
    "status": "done",
    "notes": ""
   },
@@ -1556,7 +1556,7 @@
    "id": "TEMP.193",
    "ptr": "0x3D8E8",
    "jp": "[FF04][FF14]オドレも\n男やろうが‼\nカクゴを\n決めんかい‼",
-   "en": "You're a man too,\nain't ya!! So steel\nyourself!!",
+   "en": "You're a man too,\nain't ya!!\nSo steel yourself!!",
    "status": "done",
    "notes": ""
   },
@@ -1572,7 +1572,7 @@
    "id": "TEMP.195",
    "ptr": "0x3D95A",
    "jp": "[FF04][FF14]なんじゃそら？\nメシ前の\n運動にしても\n動きたりんぞ‼",
-   "en": "What was that? For\na warm-up before\ndinner, I barely\nmoved!!",
+   "en": "What was that?\nFor a warm-up\nbefore dinner,\nI barely moved!!",
    "status": "done",
    "notes": ""
   },
@@ -1628,7 +1628,7 @@
    "id": "TEMP.202",
    "ptr": "0x3DAD6",
    "jp": "[FF04][FF14]たとえジイさん\n相手でも︑\nやる以上は\n手は抜かへんで‼",
-   "en": "Even against an old\ngeezer, once I\nfight, I don't hold\nback!!",
+   "en": "Even against an\nold geezer, once\nI fight, I don't\nhold back!!",
    "status": "done",
    "notes": ""
   },
@@ -1692,7 +1692,7 @@
    "id": "TEMP.210",
    "ptr": "0x3DCA6",
    "jp": "[FF04][FF14]\nドグサレそうじも\nこれで終いや‼",
-   "en": "That's the end of\nthis damn rotten\ncleanup!!",
+   "en": "That's the end\nof this damn\nrotten cleanup!!",
    "status": "done",
    "notes": ""
   },
@@ -1708,7 +1708,7 @@
    "id": "TEMP.212",
    "ptr": "0x3DD10",
    "jp": "[FF04][FF14]\nアホンダラァ‼\nもっと本気\nださんかい‼",
-   "en": "Ya dumb fool!!\nGive it your all,\ndammit!!",
+   "en": "Ya dumb fool!!\nGive it your\nall, dammit!!",
    "status": "done",
    "notes": ""
   },
@@ -1756,7 +1756,7 @@
    "id": "TEMP.218",
    "ptr": "0x3DE36",
    "jp": "[FF04][FF14]立ち去れ‼\n異人の娘\n攘夷派の手の者が\n来る前にな︙",
-   "en": "Begone, foreign\ngirl!! Before the\nanti-foreign\nfaction's men\narrive...",
+   "en": "Begone, foreign\ngirl!! Before the\nanti-foreign\nfaction's men\nget here...",
    "status": "done",
    "notes": ""
   },
@@ -1764,7 +1764,7 @@
    "id": "TEMP.219",
    "ptr": "0x3DE70",
    "jp": "[FF04][FF14]かような\n老いぼれも\nこの件に関わりが\nあるのか？",
-   "en": "Is even an old man\nsuch as this\ninvolved in this\naffair?",
+   "en": "Is even an old\nman such as this\ninvolved in\nthis affair?",
    "status": "done",
    "notes": ""
   },
@@ -1772,7 +1772,7 @@
    "id": "TEMP.220",
    "ptr": "0x3DEA8",
    "jp": "[FF04][FF14]\n子供を斬る剣は\n持ち合わせて\nおらぬ",
-   "en": "I carry no sword\nfor cutting down\nchildren.",
+   "en": "I carry no sword\nfor cutting\ndown children.",
    "status": "done",
    "notes": ""
   },
@@ -1804,7 +1804,7 @@
    "id": "TEMP.224",
    "ptr": "0x3DF68",
    "jp": "[FF04][FF14]\n異国の修行僧か？\n早々に\n立ち去られよ",
-   "en": "A foreign monk in\ntraining? Leave at\nonce.",
+   "en": "A foreign monk\nin training?\nLeave at once.",
    "status": "done",
    "notes": ""
   },
@@ -1820,7 +1820,7 @@
    "id": "TEMP.226",
    "ptr": "0x3DFC2",
    "jp": "[FF04][FF14]まさか\n伝説の剣聖とは︙\n最早悠長に\n構えては\nおられぬ",
-   "en": "The legendary\nSword Saint...? I\ncan no longer\nafford to take my\ntime.",
+   "en": "The legendary\nSword Saint...?\nI can no longer\nafford to take\nmy time.",
    "status": "done",
    "notes": ""
   },
@@ -1892,7 +1892,7 @@
    "id": "TEMP.235",
    "ptr": "0x3E192",
    "jp": "[FF04][FF14]\n尽忠報国︑\n我が志\nつらぬくまで",
-   "en": "Loyalty to the end,\nservice to the\nnation. I shall\nsee my ideals\nthrough.",
+   "en": "Loyalty to the end,\nservice to the\nnation. My cause I\nshall see through.",
    "status": "done",
    "notes": ""
   },
@@ -1900,7 +1900,7 @@
    "id": "TEMP.236",
    "ptr": "0x3E1BA",
    "jp": "[FF04][FF14]\n我が友のウラミ︙\nあの世で\n償うがよい[8447]",
-   "en": "My friend's\ngrievance... Atone\nfor it in the next\nworld.",
+   "en": "My friend's\ngrievance...\nAtone for it in\nthe next world.",
    "status": "done",
    "notes": ""
   },
@@ -1932,7 +1932,7 @@
    "id": "TEMP.240",
    "ptr": "0x3E248",
    "jp": "[FF04][FF14]\nまたしても\n命びろいを\nしたか︙",
-   "en": "So you have escaped\nwith your life once\nagain...",
+   "en": "So you have\nescaped with your\nlife once again...",
    "status": "done",
    "notes": ""
   },
@@ -1940,7 +1940,7 @@
    "id": "TEMP.241",
    "ptr": "0x3E270",
    "jp": "[FF04][FF14]\n\n︙間者は粛正する",
-   "en": "......Spies are\npurged.",
+   "en": "......Spies\nare purged.",
    "status": "done",
    "notes": ""
   },
@@ -1980,7 +1980,7 @@
    "id": "TEMP.246",
    "ptr": "0x3E35C",
    "jp": "[FF04][FF14]\n︙︙あ？\nやっぱジジイだ\n︙血が少ねぇ",
-   "en": "......Huh? Just an\nold geezer after\nall... Not much\nblood.",
+   "en": "......Huh? Just an\nold geezer after\nall... Not much\nblood in him.",
    "status": "done",
    "notes": ""
   },
@@ -1988,7 +1988,7 @@
    "id": "TEMP.247",
    "ptr": "0x3E38A",
    "jp": "[FF04][FF14]\nやぁ︴っぱり☺\nガキは︙\n超弱えぇぇぇ♪",
-   "en": "Just like I\nthought, heh heh...\nkids are suuuper\nweeeak♪",
+   "en": "Just like I\nthought, heh heh...\nkids are\nsuuuper weeeak♪",
    "status": "done",
    "notes": ""
   },
@@ -1996,7 +1996,7 @@
    "id": "TEMP.248",
    "ptr": "0x3E3BA",
    "jp": "[FF04][FF14]\nウヒヒヒッッ‼\n天ぇ︴誅ぅ♪",
-   "en": "Uhihihihi!!\nHeaven's\njudgmeeent♪",
+   "en": "Uhihihihi!!\nHeaven's judgmeeent♪",
    "status": "done",
    "notes": ""
   },
@@ -2012,7 +2012,7 @@
    "id": "TEMP.250",
    "ptr": "0x3E412",
    "jp": "[FF04][FF14]︙？‼\nおめぇ確か︙\n︙︙\nいや︑誰だっけ？",
-   "en": "...?! Hey, ain't\nyou... ......\nNah, who're you\nagain?",
+   "en": "...?! Hey, ain't\nyou... ......\nNah, who're\nyou again?",
    "status": "done",
    "notes": ""
   },
@@ -2100,7 +2100,7 @@
    "id": "TEMP.261",
    "ptr": "0x3E666",
    "jp": "[FF04][FF14]\nウヒヒヒッッ‼\n天誅︑天誅︑天誅\n天ぇ︴誅ぅぅ‼♪",
-   "en": "Uhihihihi!!\nJudgment, judgment,\njudgment! Heaven's\njudgmeeent!!♪",
+   "en": "Uhihihihi!!\nJudgment, judgment,\njudgment!\nHeaven's judgmeeent♪",
    "status": "done",
    "notes": ""
   },
@@ -2108,7 +2108,7 @@
    "id": "TEMP.262",
    "ptr": "0x3E6A0",
    "jp": "[FF04][FF14]\n魔人の血︑\n魔人の血は\nゲ︑ゲロうま︴♪",
-   "en": "Demon's blood...\na demon's blood is\nd-d-deliciouuus♪",
+   "en": "Demon's blood...\na demon's blood\nis d-d-deliciouuus♪",
    "status": "done",
    "notes": ""
   },
@@ -2116,7 +2116,7 @@
    "id": "TEMP.263",
    "ptr": "0x3E6D0",
    "jp": "[FF04][FF14]\nイヒッ︙☞☺‼\nキマッてる︑\n俺キマッてる︴♪",
-   "en": "Ihih... heh heh!!\nSo sharp... I'm\nlookin' sooo\nsharp♪",
+   "en": "Ihih... heh heh!!\nSo sharp... I'm\nlookin' sooo sharp♪",
    "status": "done",
    "notes": ""
   },
@@ -2204,7 +2204,7 @@
    "id": "TEMP.274",
    "ptr": "0x3E8F2",
    "jp": "[FF04][FF14]ケンカなんだから\nパァ︴ッと\n行こうゼ\nパァ︴ッと‼",
-   "en": "It's a brawl, so\nlet's live it up!\nReally live it\nuuup!!",
+   "en": "It's a brawl, so\nlet's live it up!\nReally live\nit uuup!!",
    "status": "done",
    "notes": ""
   },
@@ -2292,7 +2292,7 @@
    "id": "TEMP.285",
    "ptr": "0x3EB34",
    "jp": "[FF04][FF14]\nカァ︴\nにえきらねぇ\nヤロウだゼ︙",
-   "en": "Kaaah...\nWhat a wishy-washy\nfella...",
+   "en": "Kaaah...\nWhat a wishy-washy\nfella you are...",
    "status": "done",
    "notes": ""
   },
@@ -2372,7 +2372,7 @@
    "id": "TEMP.295",
    "ptr": "0x3ED40",
    "jp": "[FF04][FF14]俺は殺しは\nやんない主義でね\n悪いが\n失礼するよ",
-   "en": "Killin' ain't my\nstyle. Sorry, but\nI'll be takin' my\nleave.",
+   "en": "Killin' ain't my\nstyle. Sorry, but\nI'll be takin'\nmy leave.",
    "status": "done",
    "notes": ""
   },
@@ -2428,7 +2428,7 @@
    "id": "TEMP.302",
    "ptr": "0x3EEB0",
    "jp": "[FF04][FF14]\n青き龍に護られし\n少年とは︑\nおどろきました",
-   "en": "A boy protected\nby Seiryu, the\nAzure Dragon! I am\nastonished.",
+   "en": "A boy protected\nby Seiryu, the\nAzure Dragon!\nI am astonished.",
    "status": "done",
    "notes": ""
   },
@@ -2436,7 +2436,7 @@
    "id": "TEMP.303",
    "ptr": "0x3EEE4",
    "jp": "[FF04][FF14]それほどの\n資質が\nありながら︙\n修羅と化すとは︙\n残念な事です",
-   "en": "So much talent,\nand yet... to\nbecome a fiend of\nShura... What a\npity.",
+   "en": "So much talent,\nand yet... to\nbecome a fiend\nof Shura...\nWhat a pity.",
    "status": "done",
    "notes": ""
   },
@@ -2452,7 +2452,7 @@
    "id": "TEMP.305",
    "ptr": "0x3EF64",
    "jp": "[FF04][FF14]\nご老体︙\n無理をしては\nいけません",
-   "en": "Honored elder...\nyou must not push\nyourself.",
+   "en": "Honored elder...\nyou must not\npush yourself.",
    "status": "done",
    "notes": ""
   },
@@ -2460,7 +2460,7 @@
    "id": "TEMP.306",
    "ptr": "0x3EF8E",
    "jp": "[FF04][FF14]\n陰陽道か︙\n不思議な術を\n使う子ですね",
-   "en": "Onmyodo, is it...\nWhat a mysterious\nart this child\nuses.",
+   "en": "Onmyodo, is it...\nThis child uses\na mysterious art.",
    "status": "done",
    "notes": ""
   },
@@ -2484,7 +2484,7 @@
    "id": "TEMP.309",
    "ptr": "0x3F020",
    "jp": "[FF04][FF14]\n何という邪気だ‼\n今すぐに\n改心しなさい‼",
-   "en": "What evil energy!!\nRepent this\ninstant!!",
+   "en": "What evil energy!!\nRepent right\nthis instant!!",
    "status": "done",
    "notes": ""
   },
@@ -2548,7 +2548,7 @@
    "id": "TEMP.317",
    "ptr": "0x3F1C0",
    "jp": "[FF04][FF14]\n私とした事が︙\nまだ修行が\nたりない様だ",
-   "en": "How unlike me...\nIt seems I still\nneed more\ntraining.",
+   "en": "How unlike me...\nIt seems I still\nneed more training.",
    "status": "done",
    "notes": ""
   },
@@ -2628,7 +2628,7 @@
    "id": "TEMP.327",
    "ptr": "0x3F390",
    "jp": "[FF04][FF14]\nケンカの相手を\nまちがえた様\nですね",
-   "en": "It seems you\npicked the wrong\nopponent for a\nbrawl.",
+   "en": "It seems you\npicked the wrong\nopponent for\na brawl.",
    "status": "done",
    "notes": ""
   },
@@ -2636,7 +2636,7 @@
    "id": "TEMP.328",
    "ptr": "0x3F3BC",
    "jp": "[FF04][FF14]\nあなたはもう︙\n死んでいます",
-   "en": "You are already...\ndead.",
+   "en": "You are...\nalready dead.",
    "status": "done",
    "notes": ""
   },
@@ -2644,7 +2644,7 @@
    "id": "TEMP.329",
    "ptr": "0x3F3E0",
    "jp": "[FF04][FF14]\n正義の炎に︑\nその身を\n焼かれなさい‼",
-   "en": "Let your body burn\nin the flame of\njustice!!",
+   "en": "Let your body\nburn in the flame\nof justice!!",
    "status": "done",
    "notes": ""
   },
@@ -2660,7 +2660,7 @@
    "id": "TEMP.331",
    "ptr": "0x3F43E",
    "jp": "[FF04][FF14]\n最後まで\nあきらめない事\n︙これが結果です",
-   "en": "Never giving up\nto the very end...\nThis is the\nresult.",
+   "en": "Never giving up\nto the very end...\nThis is the result.",
    "status": "done",
    "notes": ""
   },
@@ -2668,7 +2668,7 @@
    "id": "TEMP.332",
    "ptr": "0x3F470",
    "jp": "[FF04][FF14]\n見たまえ‼\nこれが本物の\n無影脚だ‼",
-   "en": "Behold!! This is\nthe true Shadowless\nKick!!",
+   "en": "Behold!! This is\nthe true\nShadowless Kick!!",
    "status": "done",
    "notes": ""
   },
@@ -2676,7 +2676,7 @@
    "id": "TEMP.333",
    "ptr": "0x3F49C",
    "jp": "[FF04][FF14]\n弱き者は斬らぬ\n︙失せよ",
-   "en": "The weak are not\nworth cutting...\nBegone.",
+   "en": "The weak are not\nworth cutting...\nAway with you.",
    "status": "done",
    "notes": ""
   },
@@ -2700,7 +2700,7 @@
    "id": "TEMP.336",
    "ptr": "0x3F4E6",
    "jp": "[FF04][FF14]\n去れ︑\n異国の娘よ",
-   "en": "Leave, foreign\ngirl.",
+   "en": "Leave,\nforeign girl.",
    "status": "done",
    "notes": ""
   },
@@ -2716,7 +2716,7 @@
    "id": "TEMP.338",
    "ptr": "0x3F534",
    "jp": "[FF04][FF14]\n\nワラシは斬らぬ",
-   "en": "No blade for\nchildren.",
+   "en": "No blade for\nmere children.",
    "status": "done",
    "notes": ""
   },
@@ -2732,7 +2732,7 @@
    "id": "TEMP.340",
    "ptr": "0x3F56A",
    "jp": "[FF04][FF14]\n武士は滅する\n運命なり",
-   "en": "Samurai are\ndestined to\nperish.",
+   "en": "The samurai are\nfated to perish.",
    "status": "done",
    "notes": ""
   },
@@ -2780,7 +2780,7 @@
    "id": "TEMP.346",
    "ptr": "0x3F622",
    "jp": "[FF04][FF14]\n黄泉の力︑\n己の力と信ずるは\n愚かなり",
-   "en": "To believe the\nNetherworld's power\nyour own... is\nfoolish.",
+   "en": "To believe the\nNetherworld's power\nyour own...\nis foolish.",
    "status": "done",
    "notes": ""
   },
@@ -2788,7 +2788,7 @@
    "id": "TEMP.347",
    "ptr": "0x3F650",
    "jp": "[FF04][FF14]\n\n弱者去るべし",
-   "en": "The weak must\nleave.",
+   "en": "The weak\nmust leave.",
    "status": "done",
    "notes": ""
   },
@@ -2796,7 +2796,7 @@
    "id": "TEMP.348",
    "ptr": "0x3F666",
    "jp": "[FF04][FF14]\n\nこれぞ忍が闘いよ",
-   "en": "Such is the\nninja's way of\nbattle.",
+   "en": "Such is the\nninja's way\nof battle.",
    "status": "done",
    "notes": ""
   },
@@ -2836,7 +2836,7 @@
    "id": "TEMP.353",
    "ptr": "0x3F6EA",
    "jp": "[FF04][FF14]\n我が流派[8447]\n最強なり",
-   "en": "My school is\nsupreme.",
+   "en": "My school\nis supreme.",
    "status": "done",
    "notes": ""
   },
@@ -2844,7 +2844,7 @@
    "id": "TEMP.354",
    "ptr": "0x3F706",
    "jp": "[FF04][FF14]\n敗者に生きる\n意味なし",
-   "en": "For the loser,\nno reason to\nlive.",
+   "en": "For the loser,\nno reason\nto live.",
    "status": "done",
    "notes": ""
   },
@@ -2940,7 +2940,7 @@
    "id": "TEMP.366",
    "ptr": "0x3F814",
    "jp": "[FF04][FF14]\n邪魔を︙\nするな︙",
-   "en": "Do not...\ninterfere...",
+   "en": "Do not...\nget in my way...",
    "status": "done",
    "notes": ""
   },
@@ -3044,7 +3044,7 @@
    "id": "TEMP.379",
    "ptr": "0x3F96C",
    "jp": "[FF04][FF14]\nそなたの剣︑\nくもっては\nおらぬか︙？",
-   "en": "Your sword...\nhas it not grown\nclouded...?",
+   "en": "Your sword...\nhas it not\ngrown clouded...?",
    "status": "done",
    "notes": ""
   },
@@ -3068,7 +3068,7 @@
    "id": "TEMP.382",
    "ptr": "0x3F9E6",
    "jp": "[FF04][FF14]\n兵法は\n剣のみにあらず\n良い闘いであった",
-   "en": "The art of war is\nmore than the\nsword. A good\nfight.",
+   "en": "The art of war is\nmore than the\nsword. That was\na good fight.",
    "status": "done",
    "notes": ""
   },
@@ -3084,7 +3084,7 @@
    "id": "TEMP.384",
    "ptr": "0x3FA44",
    "jp": "[FF04][FF14]\n心なくして\n己には勝てぬ",
-   "en": "Without heart, one\ncannot conquer\noneself.",
+   "en": "Without heart,\none cannot\nconquer oneself.",
    "status": "done",
    "notes": ""
   },
@@ -3092,7 +3092,7 @@
    "id": "TEMP.385",
    "ptr": "0x3FA64",
    "jp": "[FF04][FF14]\n己の力\n過信する事なかれ",
-   "en": "Never put too much\nfaith in your own\nstrength.",
+   "en": "Never put too\nmuch faith in\nyour own strength.",
    "status": "done",
    "notes": ""
   },
@@ -3148,7 +3148,7 @@
    "id": "TEMP.392",
    "ptr": "0x3FAFE",
    "jp": "[FF04][FF14]\nそれがしに\n勝てるものは\nおらぬのか︙",
-   "en": "Is there no one\nwho can defeat\nme...?",
+   "en": "Is there no one who\ncan defeat me...?",
    "status": "done",
    "notes": ""
   },
@@ -3172,7 +3172,7 @@
    "id": "TEMP.395",
    "ptr": "0x3FB5A",
    "jp": "[FF04][FF14]﹁青龍﹂の力か\n︙︙\nおとろえた\nものだ",
-   "en": "\"Seiryu's\" power?\n......\nHow it has\nwithered.",
+   "en": "\"Seiryu's\" power?\n......\nHow it has withered.",
    "status": "done",
    "notes": ""
   },
@@ -3180,7 +3180,7 @@
    "id": "TEMP.396",
    "ptr": "0x3FB88",
    "jp": "[FF04][FF14]\n私が憎いか︙\n貴様が人である\n証だ",
-   "en": "You hate me...?\nProof that you are\nhuman.",
+   "en": "You hate me...?\nThat is proof that\nyou are human.",
    "status": "done",
    "notes": ""
   },
@@ -3196,7 +3196,7 @@
    "id": "TEMP.398",
    "ptr": "0x3FBCA",
    "jp": "[FF04][FF14]\n\n老いたものだ︙",
-   "en": "You have grown\nold...",
+   "en": "How old you\nhave grown...",
    "status": "done",
    "notes": ""
   },
@@ -3236,7 +3236,7 @@
    "id": "TEMP.403",
    "ptr": "0x3FC6C",
    "jp": "[FF04][FF14]\n\nおのれの愚かしさ\n理解できぬか",
-   "en": "Can you not\ngrasp your own\nfolly?",
+   "en": "Can you not grasp\nyour own folly?",
    "status": "done",
    "notes": ""
   },
@@ -3252,7 +3252,7 @@
    "id": "TEMP.405",
    "ptr": "0x3FCBC",
    "jp": "[FF04][FF14]斬ることで\n生きる︙\nどこまで\n愚かなものか",
-   "en": "Living by\nkilling... How\nfoolish can one\nbe?",
+   "en": "Living by\nkilling... How\nfoolish can\none be?",
    "status": "done",
    "notes": ""
   },
@@ -3372,7 +3372,7 @@
    "id": "TEMP.420",
    "ptr": "0x3FEB2",
    "jp": "[FF04][FF14]\n\n剣聖といえど\n︙無力︙",
-   "en": "Even the Sword\nSaint is...\npowerless...",
+   "en": "Even the Sword Saint\nis... powerless...",
    "status": "done",
    "notes": ""
   },
@@ -3380,7 +3380,7 @@
    "id": "TEMP.421",
    "ptr": "0x3FED2",
    "jp": "[FF04][FF14]\n新たな世界の\n幕開けだ",
-   "en": "The dawn of a new\nworld.",
+   "en": "The dawn of\na new world.",
    "status": "done",
    "notes": ""
   },
@@ -3436,7 +3436,7 @@
    "id": "TEMP.428",
    "ptr": "0x3FFE2",
    "jp": "[FF04][FF14]ジイちゃんに\nまけるほどウチは\n弱ないきに‼",
-   "en": "I ain't so weak\nI'd lose to some\nGramps!!",
+   "en": "I ain't so weak I'd\nlose to some Gramps,\nI tell ya!!",
    "status": "done",
    "notes": ""
   },
@@ -3540,7 +3540,7 @@
    "id": "TEMP.441",
    "ptr": "0x401F2",
    "jp": "[FF04][FF14]いい目を\nしている︙︙︙\nそれに度胸もいい",
-   "en": "You have good\neyes...\nAnd good nerve\nbesides.",
+   "en": "You have good\neyes...\nAnd your nerve\nis good as well.",
    "status": "done",
    "notes": ""
   },
@@ -3548,7 +3548,7 @@
    "id": "TEMP.442",
    "ptr": "0x40222",
    "jp": "[FF04][FF14]奇怪な力︙︙︙\n貴様︑\nこたびの異変に\n関わる者か？",
-   "en": "Strange power...\nYou there, are you\ninvolved in this\ndisturbance?",
+   "en": "Strange power...\nYou there, are\nyou involved in\nthis disturbance?",
    "status": "done",
    "notes": ""
   },
@@ -3580,7 +3580,7 @@
    "id": "TEMP.446",
    "ptr": "0x40304",
    "jp": "[FF04][FF14]子供とまで剣を\n交えるとは︙︙\n時代はいずこへ\n向かうというのか",
-   "en": "To cross swords\neven with a\nchild... Where\nis this age\nheaded?",
+   "en": "To cross swords\neven with a\nchild... Where is\nthis age headed?",
    "status": "done",
    "notes": ""
   },
@@ -3628,7 +3628,7 @@
    "id": "TEMP.452",
    "ptr": "0x4043C",
    "jp": "[FF04][FF14]近頃\n貴様のような輩が\n増えて困る",
-   "en": "Of late, your kind\nhave become a\nplague.",
+   "en": "Of late, your\nkind have become\na plague.",
    "status": "done",
    "notes": ""
   },
@@ -3636,7 +3636,7 @@
    "id": "TEMP.453",
    "ptr": "0x40464",
    "jp": "[FF04][FF14]もう満足した\nであろう°\n二度と無謀な\n勝負に出ぬ事だ",
-   "en": "Surely you are\nsatisfied now.\nDo not take on\nreckless duels\nagain.",
+   "en": "Surely you are\nsatisfied now.\nDo not take on\nreckless duels\never again.",
    "status": "done",
    "notes": ""
   },
@@ -3660,7 +3660,7 @@
    "id": "TEMP.456",
    "ptr": "0x40500",
    "jp": "[FF04][FF14]隠密行動の身故︑\n御免",
-   "en": "I am on a covert\nmission. Excuse\nme.",
+   "en": "I am on a covert\nmission.\nExcuse me.",
    "status": "done",
    "notes": ""
   },
@@ -3668,7 +3668,7 @@
    "id": "TEMP.457",
    "ptr": "0x4051C",
    "jp": "[FF04][FF14]︙︙︙︙︙︙\nさらばだ",
-   "en": "..................\nFarewell.",
+   "en": "..................\nI bid you farewell.",
    "status": "done",
    "notes": ""
   },
@@ -3684,7 +3684,7 @@
    "id": "TEMP.459",
    "ptr": "0x40572",
    "jp": "[FF04][FF14]死に急ぐことも\n無かろうに︙︙",
-   "en": "There was no need\nto hasten to your\ndeath...",
+   "en": "There was no need\nto hasten to\nyour death...",
    "status": "done",
    "notes": ""
   },
@@ -3716,7 +3716,7 @@
    "id": "TEMP.463",
    "ptr": "0x405FE",
    "jp": "[FF04][FF14]拙者にはまだ\n成さねばならぬ\n事がある",
-   "en": "I still have\nthings I must\naccomplish.",
+   "en": "I still have work\nI must see done.",
    "status": "done",
    "notes": ""
   },
@@ -3812,7 +3812,7 @@
    "id": "TEMP.475",
    "ptr": "0x40744",
    "jp": "[FF04][FF14]邪魔を︙︙︙\nするな︙︙︙",
-   "en": "Do not......\ninterfere......",
+   "en": "Do not......\nget in my way......",
    "status": "done",
    "notes": ""
   },

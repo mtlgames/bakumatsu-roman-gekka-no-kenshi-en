@@ -51,7 +51,7 @@
    "id": "B00_1.005",
    "ptr": "0x10DAC",
    "jp": "[FF0D][FF11]聞きなさい、楓\n犯人はあの人じゃない\n師匠を殺したのは\n四神の一角…\n[8401]朱雀[8401]の嘉神という\n男の仕業よ",
-   "en": "Listen to me, Kaede.\nHe did not do it.\nMaster's killer was\none of the Four Gods\n...Kagami of Suzaku.\nThat man did it.",
+   "en": "Listen to me, Kaede.\nHe did not do it.\nOne of the Four Gods\nkilled Master...\n...Kagami of Suzaku.\nThat man did it.",
    "status": "done",
    "notes": ""
   },
@@ -59,7 +59,7 @@
    "id": "B00_1.006",
    "ptr": "0x10E18",
    "jp": "[FF09][FF11]…ぐっ…じゃあ\n何故兄さんは何も…",
-   "en": "...Ngh... Then why\nhas Brother said\nnothing...",
+   "en": "...Ngh... Then why\nis Brother silent...",
    "status": "done",
    "notes": ""
   },

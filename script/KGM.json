@@ -147,7 +147,7 @@
    "id": "KGM.017",
    "ptr": "0x51BD8",
    "jp": "[FF03][FF12]　　　　　　　　　　…いいだろう\n\n　　　　　　　　貴様の師と同じく\n\n[FF13]　　我が魔剣のサビとなるがいい‼",
-   "en": "...Very well.\n\nLike your master,\n\n[FF13]you shall fall to my demon blade!!",
+   "en": "...Very well.\n\nYou shall share your master's fate.\n\n[FF13]Fall to my demon blade!!",
    "status": "done",
    "notes": ""
   },
@@ -163,7 +163,7 @@
    "id": "KGM.019",
    "ptr": "0x51CB4",
    "jp": "[FF03][FF13]　　　人の言う愛など…所詮は虚ろ\n　　　　　真の救いなどありえぬ…\n\n[FF12]　　　　　　　　　　　…今ここで\n\n　　　　　　それを証明してやろう",
-   "en": "What people call love... is hollow.\nThere is no true salvation...\n\n[FF12]...Here and now,\n\nI shall prove it to you.",
+   "en": "What people call love... is hollow.\nThere is no true salvation...\n\n[FF12]...I shall prove it to you.\n\nHere and now.",
    "status": "done",
    "notes": ""
   },
@@ -195,7 +195,7 @@
    "id": "KGM.023",
    "ptr": "0x51ED8",
    "jp": "[FF03][FF12]　　　子供といえども一条の手の者\n\n　　　　我が美学にドロをぬった罪\n\n[FF13]　　　　　存分に償ってもらおう‼",
-   "en": "Child or not, you are Ichijo's own.\n\nFor sullying my aesthetics,\n\n[FF13]you shall pay in full!!",
+   "en": "Child or not, you are Ichijo's own.\n\nYou have sullied my aesthetics.\n\n[FF13]You shall pay for it in full!!",
    "status": "done",
    "notes": ""
   },
@@ -203,7 +203,7 @@
    "id": "KGM.024",
    "ptr": "0x51F48",
    "jp": "[FF03][FF12]　　　　　　　　　…貴様ごときが\n\n　　ここまで、たどり着けようとは\n\n　　　　　　だが、それも終わりだ",
-   "en": "...That the likes of you\n\ncould make it this far...\n\nBut that, too, ends here.",
+   "en": "...I am surprised.\n\nThat one such as you got this far...\n\nBut that, too, ends here.",
    "status": "done",
    "notes": ""
   },
@@ -227,7 +227,7 @@
    "id": "KGM.027",
    "ptr": "0x520B6",
    "jp": "[FF03][FF12]　　　　　だが、それもここまでだ\n\n　　　　　　本当の天誅という物を\n\n[FF13]　　　　　身を持って知るがいい‼",
-   "en": "But this is as far as you go.\n\nWhat true Heaven's judgment is,\n\n[FF13]learn it in your own flesh!!",
+   "en": "But this is as far as you go.\n\nBehold true Heaven's judgment.\n\n[FF13]Learn it in your own flesh!!",
    "status": "done",
    "notes": ""
   },
@@ -243,7 +243,7 @@
    "id": "KGM.029",
    "ptr": "0x52192",
    "jp": "[FF03][FF12]　　　　　　　　　　…いいだろう\n\n　　　　　　　　　　　　私自らが\n\n[FF13]　　　　貴様の死を演出してやろう",
-   "en": "...Very well.\n\nI myself\n\n[FF13]shall stage your death.",
+   "en": "...Very well.\n\nThis I shall see to myself.\n\n[FF13]I shall stage your death.",
    "status": "done",
    "notes": ""
   },
@@ -251,7 +251,7 @@
    "id": "KGM.030",
    "ptr": "0x52202",
    "jp": "[FF03][FF12]　　　　たかが一人の人間ごときに\n\n　　　　　　　　　　　私の美学を\n　　　　　　　邪魔されようとはな\n　　　　　…少し余興が過ぎたか…",
-   "en": "To think a mere single human\n\nwould dare to hinder\nmy aesthetics...\n...I let the diversion go too far...",
+   "en": "A mere single human...\n\nTo think one would dare to hinder\nmy aesthetics...\n...I let the diversion go too far...",
    "status": "done",
    "notes": ""
   },
@@ -307,7 +307,7 @@
    "id": "KGM.037",
    "ptr": "0x524F6",
    "jp": "[FF03][FF13]　　　　　　　　　　…いいだろう\n　　　　　　かつての同輩を持って\n[FF12]　　　　我が新しき力を味わうも…\n\n　　　　　　　　　　また、一興か",
-   "en": "...Very well.\nOn my former colleague,\n[FF12]to savor my new power...\n\nThat too could be amusing.",
+   "en": "...Very well.\nYou were once my colleague.\n[FF12]To savor my new power on you...\n\nThat too could be amusing.",
    "status": "done",
    "notes": ""
   },
@@ -339,7 +339,7 @@
    "id": "KGM.041",
    "ptr": "0x526E0",
    "jp": "[FF03][FF13]　　　　…フッ、貴様の死をもって\n\n[FF11]\n\n[FF13]　　　　この罪、償ってもらうぞ‼",
-   "en": "...Hmph. With your death\n\n[FF11]\n\n[FF13]you shall atone for this crime!!",
+   "en": "...Hmph.\n\n[FF11]\n\n[FF13]Pay for this crime with your death!!",
    "status": "done",
    "notes": ""
   }

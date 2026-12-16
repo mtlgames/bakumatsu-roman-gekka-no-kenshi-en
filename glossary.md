@@ -80,7 +80,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 尽忠報国 | Loyalty to the end, service to the nation | | Shinsengumi motto | |
 
 ## Decisions from earlier batches
-- b001: the Kagami defeat block (E00.013-017, copied in E01/E02 and later endings) ends "...that, too...... is aesthetics."; every copy uses the same English (unified 2026-12-17, `tools/samejp.py` lists identical JP with differing English: "......Foolish humanity... / I was to wipe it out, history and all...", "Yet to fall to the likes of you.", "...To live on in defeat, bearing my shame... would be too foolish.", "To rot away together with / the great pit of my ambition...").
+- b001: the Kagami defeat block (E00.013-017, copied in E01/E02 and later endings) ends "...that, too...... is aesthetics."; every copy uses the same English (unified 2026-12-17, `tools/samejp.py` lists identical JP with differing English: "......Foolish humanity... / I was to wipe it out, history and all...", "Yet to fall to the likes of you.", "...To live on in defeat, bearing my shame... would be too foolish.", "The great pit of my ambition... // To rot away together with it..." (re-broken in phase 8 so no page ends mid-sentence; all 11 copies)).
 - b001: 気の流れ -> "the energy" (no "ki").
 - b006: Shikyoh's ☞☺♨ symbols -> giggles or words ("heh heh", "hee hee"); ° dropped.
 

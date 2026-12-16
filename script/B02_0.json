@@ -67,7 +67,7 @@
    "id": "B02_0.007",
    "ptr": "0x146B8",
    "jp": "[FF09][FF11]犯人はあの人じゃない\n\n師匠を殺したのは\n四神の一角…\n[8402]朱雀[8402]の嘉神という\n男よ",
-   "en": "He did not do it.\n\nMaster's killer was\none of the Four Gods\n...a man of Suzaku\nnamed Kagami.",
+   "en": "He did not do it.\n\nOne of the Four Gods\nkilled Master...\nA man of Suzaku\nnamed Kagami.",
    "status": "done",
    "notes": ""
   },
@@ -91,7 +91,7 @@
    "id": "B02_0.010",
    "ptr": "0x1475A",
    "jp": "[FF0D][FF11]もういいよ、姉さん\n後は兄さんから聞く",
-   "en": "It's okay, Sister.\nI'll hear the rest\nfrom Brother.",
+   "en": "It's okay, Sister.\nThat's enough.\nI'll hear the rest\nfrom Brother.",
    "status": "done",
    "notes": ""
   }

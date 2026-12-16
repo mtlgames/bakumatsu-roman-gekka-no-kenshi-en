@@ -27,7 +27,7 @@
    "id": "E04.002",
    "ptr": "0x54DEE",
    "jp": "[FF03][FF12]　　　　　　　こうして今回の旅は\n　　　　　　　　　　終わったが…\n　　　あかりの活躍は明治に入り、\n\n　　　　　陰陽道が廃されてからも\n　　　　　　　　　続く事になる　",
-   "en": "And so this journey\ncame to an end...\nYet Akari's exploits would go on\n\ninto the Meiji era, even after\nOnmyodo was abolished.",
+   "en": "And so this journey\ncame to an end...\nYet Akari's exploits did not stop.\n\nThey went on into the Meiji era,\neven after Onmyodo was abolished.",
    "status": "done",
    "notes": ""
   },
@@ -91,7 +91,7 @@
    "id": "E04.010",
    "ptr": "0x55082",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "To rot away together with\n\nthe great pit of my ambition...",
+   "en": "The great pit of my ambition...\n\nTo rot away together with it...",
    "status": "done",
    "notes": ""
   },

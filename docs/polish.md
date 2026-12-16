@@ -339,6 +339,10 @@ English). Tick each `[x]` when fixed or `waived: reason`.
 - [ ] G3 に戻る = "Back to" (Back to Title / Back to Options): "Return to" is 52 px, the rect 48.
 - [ ] G3/G4 設定 = "Setup" everywhere (Game/Button/Sound Setup): "Settings" does not fit the 32-px piece.
 
+## Phase-8 tour minors (2026-12-17)
+- [ ] Pause / command-list title "Command List" (EXE record 0xB466, one piece, drawn from a fixed left x): shorter than コマンドリスト, so the round timer's digits show to its right where the Japanese covered them. Centring needs blank columns before the ink, and the battle sheet's row 0 has none free (Button Setup | Command List | Are you sure?).
+- [ ] VS name plates (G12) pulse light/dark: on the light phase our white names (outline index 3) are faint; the original's kanji also carry index-13 shading. Try stroke 13 on gfx/g12vs.tsv and compare both phases.
+
 ## Command list (G9/G5, 2026-12-17, gfx/cmdlist.tsv)
 - [ ] Move names are Hepburn readings by a translator agent, not checked against SNK's English *The Last Blade* move lists (D2): check them when a source is at hand. Session 10: the move-list sites refuse automated fetches (snk.fandom 402, GameFAQs 403, dreamcancel empty); search snippets gave Kaede's 一刀・東風 = "Ittou Tabakaze" and 晨明・疾風 = "Shinmei Hayate", so 東風 Kochi -> Tabakaze and 疾風 Shippu -> Hayate are fixed in gfx/cmdlist.tsv; the rest still needs a source (neo-arcadia.com/neoencyclopedia/last_blade_moves.pdf was not tried).
 - [ ] Prefixes dropped for space: Moriya's 活殺・ (Kassatsu) names -> "Izayoi Gekka", "Midare Setsugekka"; Akari's and Aka-Tanuki's 劾鬼・ / 天文・ names (Akari's overlay is the largest of its load group, so her list cannot grow).

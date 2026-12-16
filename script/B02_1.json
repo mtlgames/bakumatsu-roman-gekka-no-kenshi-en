@@ -51,7 +51,7 @@
    "id": "B02_1.005",
    "ptr": "0x16082",
    "jp": "[FF09][FF11]…止めてもムダね\nあなたは行ってしまう",
-   "en": "...I cannot stop\nyou, can I? You\nwill go anyway.",
+   "en": "...I cannot stop\nyou, can I?\nYou will go\nanyway.",
    "status": "done",
    "notes": ""
   },
@@ -67,7 +67,7 @@
    "id": "B02_1.007",
    "ptr": "0x160B8",
    "jp": "[FF09][FF11]だから…もうあなたの\n邪魔はしない\n……でも\nこれだけは忘れないで\nあなたの帰りを待って\nいる人がいる事を…",
-   "en": "So... I will not\nhinder you anymore.\n......But please,\nnever forget that\nsomeone is waiting\nfor you to return...",
+   "en": "So... I will not\nhinder you anymore.\n......But please,\nnever forget this...\nSomeone is waiting\nfor you to return...",
    "status": "done",
    "notes": ""
   },

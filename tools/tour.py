@@ -191,7 +191,10 @@ def cmd_view(a):
                        extra=["--script", PAGESHOT])
         scene, nth = VIEW_SCENE[t]
         addr, val, frames = sc[scene]
-        return emu(a.rom, d, frames + 2500, {"SCENE": "'%s_v%d'" % (scene, int(n)), "SCENE_FLAG": hex(addr),
+        # NOSTOP: the warp's own stop (flag + settle) came before long win quotes finished drawing; pageshot.lua
+        # ends the run once the page comes round again
+        return emu(a.rom, d, frames + 2500, {"SCENE": "'%s_v%d'" % (scene, int(n)), "NOSTOP": 1,
+                                              "SCENE_FLAG": hex(addr),
                                               "SCENE_VAL": hex(val), "PS_NTH": nth, "PS_CYCLE": 1, "PS_MAX": 8,
                                               "PS_AFTER": 2400, "PS_ID": "'%s'" % i}, extra=["--script", PAGESHOT])
     print(len(ids), "ids")

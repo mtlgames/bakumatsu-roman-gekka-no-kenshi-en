@@ -27,7 +27,7 @@
    "id": "E06.002",
    "ptr": "0x50A7C",
    "jp": "[FF03][FF12]　　　　　　　隊士[8401]次の任務です\n\n[FF13]　　　　　　　何でも、旅籠池田屋\n　　　　　　　および四国屋に\n　　　　　　　　長州藩や諸国の\n　　　　　　　　脱藩浪士が集まり\n　　　　　　　密議をこらしている\n　　　　　　　との事です",
-   "en": "Trooper: Sir, your next mission.\n\n[FF13]Word is that at the Ikedaya inn\nand at the Shikokuya,\nronin from Choshu and other\ndomains, men who fled their lords,\nare gathering\nand plotting in secret, sir.",
+   "en": "Trooper: Sir, your next mission.\n\n[FF13]Word is that at the Ikedaya inn\nand the Shikokuya, ronin gather.\nThey are from Choshu and other\ndomains, men who fled their lords.\nThey meet there, plotting\nin secret, sir.",
    "status": "done",
    "notes": ""
   },
@@ -67,7 +67,7 @@
    "id": "E06.007",
    "ptr": "0x50D44",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "To rot away together with\n\nthe great pit of my ambition...",
+   "en": "The great pit of my ambition...\n\nTo rot away together with it...",
    "status": "done",
    "notes": ""
   },

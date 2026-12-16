@@ -6,121 +6,121 @@ GAL_193_g01_C0_010400	clear	0,92,72,40	0								wipe やぶ?真
 GAL_193_g01_C0_010400	clear	0,124,72,40	0								wipe エミナオット
 GAL_193_g01_C0_010400	clear	0,156,72,40	0								wipe 剣羅秋生
 GAL_193_g01_C0_010400	clear	0,188,72,36	0								wipe 相原カズサ
-GAL_193_g01_C0_010400	text	0,0,72,18	0	Ken Yamasaka	sans-b	11	1	-	lm	0.90	山坂健
-GAL_193_g01_C0_010400	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_193_g01_C0_010400	text	0,32,72,18	0	Mae P	sans-b	11	1	-	lm		前P
-GAL_193_g01_C0_010400	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_193_g01_C0_010400	text	0,64,72,18	0	Bonsuke(?)	sans-b	11	1	-	lm		ボン助(?)
-GAL_193_g01_C0_010400	text	0,82,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_193_g01_C0_010400	text	0,96,72,18	0	Yabu Makoto	sans-b	11	1	-	lm		やぶ?真
-GAL_193_g01_C0_010400	text	0,114,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_193_g01_C0_010400	text	0,128,72,18	0	Eminaotto	sans-b	11	1	-	lm		エミナオット
-GAL_193_g01_C0_010400	text	0,146,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_193_g01_C0_010400	text	0,160,72,18	0	Akio Kenra	sans-b	11	1	-	lm		剣羅秋生
-GAL_193_g01_C0_010400	text	0,178,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_193_g01_C0_010400	text	0,192,72,32	0	Kazusa\nAihara-san	sans-b	11	1	-	lm		相原カズサ
+GAL_193_g01_C0_010400	text	0,0,72,18	0	Ken Yamasaka	sans-b	11	1	2:1	rm	0.90	山坂健
+GAL_193_g01_C0_010400	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_193_g01_C0_010400	text	0,32,72,18	0	Mae P	sans-b	11	1	2:1	rm		前P
+GAL_193_g01_C0_010400	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_193_g01_C0_010400	text	0,64,72,18	0	Ponsuke	sans-b	11	1	2:1	rm		ボン助(?)
+GAL_193_g01_C0_010400	text	0,82,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_193_g01_C0_010400	text	0,96,72,18	0	Yabuki Makoto	sans-b	11	1	2:1	rm	0.86	やぶ?真
+GAL_193_g01_C0_010400	text	0,114,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_193_g01_C0_010400	text	0,128,72,18	0	Eminaotto	sans-b	11	1	2:1	rm		エミナオット
+GAL_193_g01_C0_010400	text	0,146,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_193_g01_C0_010400	text	0,160,72,18	0	Akio Kenra	sans-b	11	1	2:1	rm		剣羅秋生
+GAL_193_g01_C0_010400	text	0,178,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_193_g01_C0_010400	text	0,192,72,32	0	Kazusa\nAihara-san	sans-b	11	1	2:1	rm		相原カズサ
 GAL_193_g01_C0_0123C0	clear	0,0,72,36	0								wipe ばな
-GAL_193_g01_C0_0123C0	text	0,0,72,18	0	Bana	sans-b	11	1	-	lm		ばな
-GAL_193_g01_C0_0123C0	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_193_g01_C0_0123C0	text	0,0,72,18	0	Bana	sans-b	11	1	2:1	rm		ばな
+GAL_193_g01_C0_0123C0	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_194_g01_C1_00FB00	clear	0,0,72,36	0								wipe ベンベン
 GAL_194_g01_C1_00FB00	clear	0,28,72,56	0								wipe 天津ふくすけ
 GAL_194_g01_C1_00FB00	clear	0,76,72,40	0								wipe 凪野紗都
 GAL_194_g01_C1_00FB00	clear	0,108,72,56	0								wipe かりん かる子
 GAL_194_g01_C1_00FB00	clear	0,156,72,40	0								wipe むくるきゅう
 GAL_194_g01_C1_00FB00	clear	0,188,72,36	0								wipe 楠間憧
-GAL_194_g01_C1_00FB00	text	0,0,72,18	0	Benben	sans-b	11	1	-	lm		ベンベン
-GAL_194_g01_C1_00FB00	text	0,15,72,17	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_194_g01_C1_00FB00	text	0,32,72,32	0	Fukusuke\nAmatsu-san	sans-b	11	1	-	lm		天津ふくすけ
-GAL_194_g01_C1_00FB00	text	0,80,72,18	0	Sato Nagino	sans-b	11	1	-	lm		凪野紗都
-GAL_194_g01_C1_00FB00	text	0,98,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_194_g01_C1_00FB00	text	0,112,72,33	0	Karin\nKaruko-san	sans-b	11	1	-	lm		かりん かる子
-GAL_194_g01_C1_00FB00	text	0,160,72,18	0	Mukurukyu	sans-b	11	1	-	lm		むくるきゅう
-GAL_194_g01_C1_00FB00	text	0,178,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_194_g01_C1_00FB00	text	0,192,72,18	0	Sho Kusuma	sans-b	11	1	-	lm		楠間憧
-GAL_194_g01_C1_00FB00	text	0,210,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_194_g01_C1_00FB00	text	0,0,72,18	0	Benben	sans-b	11	1	2:1	rm		ベンベン
+GAL_194_g01_C1_00FB00	text	0,15,72,17	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_194_g01_C1_00FB00	text	0,32,72,32	0	Fukusuke\nAmatsu-san	sans-b	11	1	2:1	rm		天津ふくすけ
+GAL_194_g01_C1_00FB00	text	0,80,72,18	0	Sato Nagino	sans-b	11	1	2:1	rm		凪野紗都
+GAL_194_g01_C1_00FB00	text	0,98,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_194_g01_C1_00FB00	text	0,112,72,33	0	Karin\nKaruko-san	sans-b	11	1	2:1	rm		かりん かる子
+GAL_194_g01_C1_00FB00	text	0,160,72,18	0	Mukurukyu	sans-b	11	1	2:1	rm		むくるきゅう
+GAL_194_g01_C1_00FB00	text	0,178,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_194_g01_C1_00FB00	text	0,192,72,18	0	Sho Kusuma	sans-b	11	1	2:1	rm		楠間憧
+GAL_194_g01_C1_00FB00	text	0,210,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_194_g01_C1_011AC0	clear	0,0,72,20	0								wipe 高津さん
 GAL_194_g01_C1_011AC0	clear	0,12,72,40	0								wipe ラブ侯女雄
 GAL_194_g01_C1_011AC0	clear	0,44,72,40	0								wipe 道場彩
-GAL_194_g01_C1_011AC0	text	0,0,72,16	0	Takatsu-san	sans-b	11	1	-	lm		高津さん
-GAL_194_g01_C1_011AC0	text	0,16,72,18	0	Rabu Kijio	sans-b	11	1	-	lm		ラブ侯女雄
-GAL_194_g01_C1_011AC0	text	0,34,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_194_g01_C1_011AC0	text	0,48,72,18	0	Aya Dojo	sans-b	11	1	-	lm		道場彩
-GAL_194_g01_C1_011AC0	text	0,66,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_194_g01_C1_011AC0	text	0,0,72,16	0	Takatsu-san	sans-b	11	1	2:1	rm		高津さん
+GAL_194_g01_C1_011AC0	text	0,16,72,18	0	Rabu Kijio	sans-b	11	1	2:1	rm		ラブ侯女雄
+GAL_194_g01_C1_011AC0	text	0,34,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_194_g01_C1_011AC0	text	0,48,72,18	0	Aya Dojo	sans-b	11	1	2:1	rm		道場彩
+GAL_194_g01_C1_011AC0	text	0,66,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_195_g01_C2_011840	clear	0,0,72,36	0								wipe きりん
 GAL_195_g01_C2_011840	clear	0,28,72,40	0								wipe 闇月優
 GAL_195_g01_C2_011840	clear	0,60,72,40	0								wipe ぬいどん☆
 GAL_195_g01_C2_011840	clear	0,92,72,40	0								wipe 絵入安
 GAL_195_g01_C2_011840	clear	0,124,72,40	0								wipe 高嶺玉水
 GAL_195_g01_C2_011840	clear	0,156,72,40	0								wipe 水無月 霊雨
-GAL_195_g01_C2_011840	text	0,0,72,18	0	Kirin	sans-b	11	1	-	lm		きりん
-GAL_195_g01_C2_011840	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_195_g01_C2_011840	text	0,32,72,18	0	Yu Yamizuki	sans-b	11	1	-	lm		闇月優
-GAL_195_g01_C2_011840	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_195_g01_C2_011840	text	0,64,72,18	0	Nuidon*	sans-b	11	1	-	lm		ぬいどん☆
-GAL_195_g01_C2_011840	text	0,82,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_195_g01_C2_011840	text	0,96,72,18	0	Eiri Yasu	sans-b	11	1	-	lm		絵入安
-GAL_195_g01_C2_011840	text	0,114,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_195_g01_C2_011840	text	0,128,72,32	0	Tamami\nTakamine-san	sans-b	11	1	-	lm	0.94	高嶺玉水
-GAL_195_g01_C2_011840	text	0,160,72,32	0	Rei\nMinazuki-san	sans-b	11	1	-	lm		水無月 霊雨
+GAL_195_g01_C2_011840	text	0,0,72,18	0	Kirin	sans-b	11	1	2:1	rm		きりん
+GAL_195_g01_C2_011840	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_195_g01_C2_011840	text	0,32,72,18	0	Yu Yamizuki	sans-b	11	1	2:1	rm		闇月優
+GAL_195_g01_C2_011840	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_195_g01_C2_011840	text	0,64,72,18	0	Nuidon*	sans-b	11	1	2:1	rm		ぬいどん☆
+GAL_195_g01_C2_011840	text	0,82,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_195_g01_C2_011840	text	0,96,72,18	0	Eiri Yasu	sans-b	11	1	2:1	rm		絵入安
+GAL_195_g01_C2_011840	text	0,114,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_195_g01_C2_011840	text	0,128,72,32	0	Tamami\nTakamine-san	sans-b	11	1	2:1	rm	0.94	高嶺玉水
+GAL_195_g01_C2_011840	text	0,160,72,32	0	Rei\nMinazuki-san	sans-b	11	1	2:1	rm		水無月 霊雨
 GAL_196_g01_C3_00FC20	clear	0,0,72,36	0								wipe タカアシン
 GAL_196_g01_C3_00FC20	clear	0,28,72,40	0								wipe 桃姫ユリ
 GAL_196_g01_C3_00FC20	clear	0,60,72,40	0								wipe 宮脇壱司
 GAL_196_g01_C3_00FC20	clear	0,92,72,40	0								wipe 伊豆海 うに
 GAL_196_g01_C3_00FC20	clear	0,124,72,40	0								wipe 桜花
-GAL_196_g01_C3_00FC20	text	0,0,72,18	0	Takaashin	sans-b	11	1	-	lm		タカアシン
-GAL_196_g01_C3_00FC20	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_196_g01_C3_00FC20	text	0,32,72,35	0	Yuri\nMomohime-san	sans-b	11	1	-	lm	0.85	桃姫ユリ
-GAL_196_g01_C3_00FC20	text	0,64,72,32	0	Ichiji\nMiyawaki-san	sans-b	11	1	-	lm	0.98	宮脇壱司
-GAL_196_g01_C3_00FC20	text	0,96,72,32	0	Uni\nIzukai-san	sans-b	11	1	-	lm		伊豆海 うに
-GAL_196_g01_C3_00FC20	text	0,128,72,18	0	Oka	sans-b	11	1	-	lm		桜花
-GAL_196_g01_C3_00FC20	text	0,146,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_196_g01_C3_00FC20	text	0,0,72,18	0	Takaashin	sans-b	11	1	2:1	rm		タカアシン
+GAL_196_g01_C3_00FC20	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_196_g01_C3_00FC20	text	0,32,72,35	0	Yuri\nMomohime-san	sans-b	11	1	2:1	rm	0.85	桃姫ユリ
+GAL_196_g01_C3_00FC20	text	0,64,72,32	0	Ichiji\nMiyawaki-san	sans-b	11	1	2:1	rm	0.98	宮脇壱司
+GAL_196_g01_C3_00FC20	text	0,96,72,32	0	Uni\nIzukai-san	sans-b	11	1	2:1	rm		伊豆海 うに
+GAL_196_g01_C3_00FC20	text	0,128,72,18	0	Oka	sans-b	11	1	2:1	rm		桜花
+GAL_196_g01_C3_00FC20	text	0,146,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_197_g01_C4_00FD40	clear	0,0,72,36	0								wipe スズキウメコ
 GAL_197_g01_C4_00FD40	clear	0,28,72,40	0								wipe いざび
-GAL_197_g01_C4_00FD40	text	0,0,72,32	0	Umeko\nSuzuki-san	sans-b	11	1	-	lm		スズキウメコ
-GAL_197_g01_C4_00FD40	text	0,32,72,18	0	Izabi	sans-b	11	1	-	lm		いざび
-GAL_197_g01_C4_00FD40	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_197_g01_C4_00FD40	text	0,0,72,32	0	Umeko\nSuzuki-san	sans-b	11	1	2:1	rm		スズキウメコ
+GAL_197_g01_C4_00FD40	text	0,32,72,18	0	Izabi	sans-b	11	1	2:1	rm		いざび
+GAL_197_g01_C4_00FD40	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_198_g01_C5_00FD40	clear	0,0,72,36	0								wipe 蒼水黄
 GAL_198_g01_C5_00FD40	clear	0,28,72,40	0								wipe 葉月歩
-GAL_198_g01_C5_00FD40	text	0,0,72,18	0	Kou Aomizu	sans-b	11	1	-	lm		蒼水黄
-GAL_198_g01_C5_00FD40	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_198_g01_C5_00FD40	text	0,32,72,18	0	Ayumu Hazuki	sans-b	11	1	-	lm	0.90	葉月歩
-GAL_198_g01_C5_00FD40	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_198_g01_C5_00FD40	text	0,0,72,18	0	Kou Aomizu	sans-b	11	1	2:1	rm		蒼水黄
+GAL_198_g01_C5_00FD40	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_198_g01_C5_00FD40	text	0,32,72,18	0	Ayumu Hazuki	sans-b	11	1	2:1	rm	0.90	葉月歩
+GAL_198_g01_C5_00FD40	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_199_g01_C6_00FB00	clear	0,0,72,36	0								wipe 蒼桑せつ
 GAL_199_g01_C6_00FB00	clear	0,28,72,40	0								wipe 服部睦蔵
 GAL_199_g01_C6_00FB00	clear	0,60,72,40	0								wipe みっちー
 GAL_199_g01_C6_00FB00	clear	0,92,72,40	0								wipe 高泉
 GAL_199_g01_C6_00FB00	clear	0,124,72,40	0								wipe TAKA
 GAL_199_g01_C6_00FB00	clear	0,156,72,40	0								wipe ポコ犬
-GAL_199_g01_C6_00FB00	text	0,0,72,18	0	Setsu Aosou	sans-b	11	1	-	lm		蒼桑せつ
-GAL_199_g01_C6_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_199_g01_C6_00FB00	text	0,32,72,32	0	Mutsuzo\nHattori-san	sans-b	11	1	-	lm		服部睦蔵
-GAL_199_g01_C6_00FB00	text	0,64,72,18	0	Micchi	sans-b	11	1	-	lm		みっちー
-GAL_199_g01_C6_00FB00	text	0,80,72,16	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_199_g01_C6_00FB00	text	0,96,72,18	0	Takaizumi	sans-b	11	1	-	lm		高泉
-GAL_199_g01_C6_00FB00	text	0,114,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_199_g01_C6_00FB00	text	0,128,72,18	0	TAKA	sans-b	11	1	-	lm		TAKA
-GAL_199_g01_C6_00FB00	text	0,146,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_199_g01_C6_00FB00	text	0,160,72,18	0	Pokoinu	sans-b	11	1	-	lm		ポコ犬
-GAL_199_g01_C6_00FB00	text	0,178,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_199_g01_C6_00FB00	text	0,0,72,18	0	Setsu Aosou	sans-b	11	1	2:1	rm		蒼桑せつ
+GAL_199_g01_C6_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_199_g01_C6_00FB00	text	0,32,72,32	0	Mutsuzo\nHattori-san	sans-b	11	1	2:1	rm		服部睦蔵
+GAL_199_g01_C6_00FB00	text	0,64,72,18	0	Micchi	sans-b	11	1	2:1	rm		みっちー
+GAL_199_g01_C6_00FB00	text	0,80,72,16	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_199_g01_C6_00FB00	text	0,96,72,18	0	Takaizumi	sans-b	11	1	2:1	rm		高泉
+GAL_199_g01_C6_00FB00	text	0,114,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_199_g01_C6_00FB00	text	0,128,72,18	0	TAKA	sans-b	11	1	2:1	rm		TAKA
+GAL_199_g01_C6_00FB00	text	0,146,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_199_g01_C6_00FB00	text	0,160,72,18	0	Pokoinu	sans-b	11	1	2:1	rm		ポコ犬
+GAL_199_g01_C6_00FB00	text	0,178,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_200_g01_C7_00FB00	clear	0,0,72,36	0								wipe がんこー
-GAL_200_g01_C7_00FB00	text	0,0,72,18	0	Ganko	sans-b	11	1	-	lm		がんこー
-GAL_200_g01_C7_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_200_g01_C7_00FB00	text	0,0,72,18	0	Ganko	sans-b	11	1	2:1	rm		がんこー
+GAL_200_g01_C7_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_201_g01_C8_00FB00	clear	0,0,72,36	0								wipe 栗尾浅子
 GAL_201_g01_C8_00FB00	clear	0,28,72,56	0								wipe 怪盗カミサイル
 GAL_201_g01_C8_00FB00	clear	0,76,72,40	0								wipe 紫園潤己
 GAL_201_g01_C8_00FB00	clear	0,108,72,40	0								wipe LILAC
 GAL_201_g01_C8_00FB00	clear	0,140,72,56	0								wipe 香月まる
 GAL_201_g01_C8_00FB00	clear	0,188,72,36	0								wipe TAKA
-GAL_201_g01_C8_00FB00	text	0,0,72,18	0	Asako Kurio	sans-b	11	1	-	lm		栗尾浅子
-GAL_201_g01_C8_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_201_g01_C8_00FB00	text	0,32,72,32	0	Phantom Thief\nKamisairu-san	sans-b	11	1	-	lm	0.89	怪盗カミサイル
-GAL_201_g01_C8_00FB00	text	0,80,72,18	0	Junki Shion	sans-b	11	1	-	lm		紫園潤己
-GAL_201_g01_C8_00FB00	text	0,97,72,15	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_201_g01_C8_00FB00	text	0,112,72,18	0	LILAC	sans-b	11	1	-	lm		LILAC
-GAL_201_g01_C8_00FB00	text	0,130,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_201_g01_C8_00FB00	text	0,144,72,32	0	Maru\nKazuki-san	sans-b	11	1	-	lm		香月まる
-GAL_201_g01_C8_00FB00	text	0,192,72,18	0	TAKA	sans-b	11	1	-	lm		TAKA
-GAL_201_g01_C8_00FB00	text	0,210,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_201_g01_C8_00FB00	text	0,0,72,18	0	Asako Kurio	sans-b	11	1	2:1	rm		栗尾浅子
+GAL_201_g01_C8_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_201_g01_C8_00FB00	text	0,32,72,32	0	Phantom Thief\nKamisairu-san	sans-b	11	1	2:1	rm	0.89	怪盗カミサイル
+GAL_201_g01_C8_00FB00	text	0,80,72,18	0	Junki Shion	sans-b	11	1	2:1	rm		紫園潤己
+GAL_201_g01_C8_00FB00	text	0,97,72,15	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_201_g01_C8_00FB00	text	0,112,72,18	0	LILAC	sans-b	11	1	2:1	rm		LILAC
+GAL_201_g01_C8_00FB00	text	0,130,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_201_g01_C8_00FB00	text	0,144,72,32	0	Maru\nKazuki-san	sans-b	11	1	2:1	rm		香月まる
+GAL_201_g01_C8_00FB00	text	0,192,72,18	0	TAKA	sans-b	11	1	2:1	rm		TAKA
+GAL_201_g01_C8_00FB00	text	0,210,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_202_g01_C9_00FB00	clear	0,0,72,36	0								wipe 砂羅月 瑞乃
 GAL_202_g01_C9_00FB00	clear	0,28,72,40	0								wipe 岡恵一
 GAL_202_g01_C9_00FB00	clear	0,60,72,24	0								wipe 高津さん
@@ -128,177 +128,177 @@ GAL_202_g01_C9_00FB00	clear	0,76,72,40	0								wipe ラブ侯女雄
 GAL_202_g01_C9_00FB00	clear	0,108,72,56	0								wipe 愛 あおい花
 GAL_202_g01_C9_00FB00	clear	0,156,72,40	0								wipe 楊光東
 GAL_202_g01_C9_00FB00	clear	0,188,72,36	0								wipe Mr'B
-GAL_202_g01_C9_00FB00	text	0,0,72,32	0	Mizuno\nSarazuki-san	sans-b	11	1	-	lm		砂羅月 瑞乃
-GAL_202_g01_C9_00FB00	text	0,32,72,18	0	Keiichi Oka	sans-b	11	1	-	lm		岡恵一
-GAL_202_g01_C9_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_202_g01_C9_00FB00	text	0,64,72,16	0	Takatsu-san	sans-b	11	1	-	lm		高津さん
-GAL_202_g01_C9_00FB00	text	0,80,72,18	0	Rabu Kijio	sans-b	11	1	-	lm		ラブ侯女雄
-GAL_202_g01_C9_00FB00	text	0,98,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_202_g01_C9_00FB00	text	0,112,72,32	0	Ai\nAoibana-san	sans-b	11	1	-	lm		愛 あおい花
-GAL_202_g01_C9_00FB00	text	0,160,72,18	0	Yo Koto	sans-b	11	1	-	lm		楊光東
-GAL_202_g01_C9_00FB00	text	0,178,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_202_g01_C9_00FB00	text	0,192,72,18	0	Mr'B	sans-b	11	1	-	lm		Mr'B
-GAL_202_g01_C9_00FB00	text	0,210,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_202_g01_C9_00FB00	text	0,0,72,32	0	Mizuno\nSarazuki-san	sans-b	11	1	2:1	rm		砂羅月 瑞乃
+GAL_202_g01_C9_00FB00	text	0,32,72,18	0	Keiichi Oka	sans-b	11	1	2:1	rm		岡恵一
+GAL_202_g01_C9_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_202_g01_C9_00FB00	text	0,64,72,16	0	Takatsu-san	sans-b	11	1	2:1	rm		高津さん
+GAL_202_g01_C9_00FB00	text	0,80,72,18	0	Rabu Kijio	sans-b	11	1	2:1	rm		ラブ侯女雄
+GAL_202_g01_C9_00FB00	text	0,98,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_202_g01_C9_00FB00	text	0,112,72,32	0	Ai\nAoibana-san	sans-b	11	1	2:1	rm		愛 あおい花
+GAL_202_g01_C9_00FB00	text	0,160,72,18	0	Yo Koto	sans-b	11	1	2:1	rm		楊光東
+GAL_202_g01_C9_00FB00	text	0,178,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_202_g01_C9_00FB00	text	0,192,72,18	0	Mr'B	sans-b	11	1	2:1	rm		Mr'B
+GAL_202_g01_C9_00FB00	text	0,210,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_202_g01_C9_011AC0	clear	0,0,72,36	0								wipe ぬいどん☆
-GAL_202_g01_C9_011AC0	text	0,0,72,18	0	Nuidon*	sans-b	11	1	-	lm		ぬいどん☆
-GAL_202_g01_C9_011AC0	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_202_g01_C9_011AC0	text	0,0,72,18	0	Nuidon*	sans-b	11	1	2:1	rm		ぬいどん☆
+GAL_202_g01_C9_011AC0	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_203_g01_CA_00FB00	clear	0,0,72,36	0								wipe 林橋野 風真
 GAL_203_g01_CA_00FB00	clear	0,28,72,40	0								wipe Hexane
-GAL_203_g01_CA_00FB00	text	0,0,72,32	0	Fuma\nHashino-san	sans-b	11	1	-	lm		林橋野 風真
-GAL_203_g01_CA_00FB00	text	0,32,72,18	0	Hexane	sans-b	11	1	-	lm		Hexane
-GAL_203_g01_CA_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_203_g01_CA_00FB00	text	0,0,72,32	0	Fuma\nHashino-san	sans-b	11	1	2:1	rm		林橋野 風真
+GAL_203_g01_CA_00FB00	text	0,32,72,18	0	Hexane	sans-b	11	1	2:1	rm		Hexane
+GAL_203_g01_CA_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_204_g01_CB_00FB00	clear	0,0,72,52	0								wipe 栢重 つばさ
 GAL_204_g01_CB_00FB00	clear	0,44,72,40	0								wipe 御堂以K
 GAL_204_g01_CB_00FB00	clear	0,76,72,40	0								wipe 千賀 絆
 GAL_204_g01_CB_00FB00	clear	0,108,72,40	0								wipe 霧島翔
 GAL_204_g01_CB_00FB00	clear	0,140,72,56	0								wipe 香月まる
 GAL_204_g01_CB_00FB00	clear	0,188,72,36	0								wipe 葉月歩
-GAL_204_g01_CB_00FB00	text	0,0,72,32	0	Tsubasa\nKayashige-san	sans-b	11	1	-	lm	0.89	栢重 つばさ
-GAL_204_g01_CB_00FB00	text	0,48,72,18	0	Mido I.K	sans-b	11	1	-	lm		御堂以K
-GAL_204_g01_CB_00FB00	text	0,66,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_204_g01_CB_00FB00	text	0,80,72,18	0	Kizuna Chiga	sans-b	11	1	-	lm	0.98	千賀 絆
-GAL_204_g01_CB_00FB00	text	0,98,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_204_g01_CB_00FB00	text	0,112,72,32	0	Sho\nKirishima-san	sans-b	11	1	-	lm	0.95	霧島翔
-GAL_204_g01_CB_00FB00	text	0,144,72,32	0	Maru\nKazuki-san	sans-b	11	1	-	lm		香月まる
-GAL_204_g01_CB_00FB00	text	0,192,72,18	0	Ayumu Hazuki	sans-b	11	1	-	lm	0.90	葉月歩
-GAL_204_g01_CB_00FB00	text	0,210,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_204_g01_CB_00FB00	text	0,0,72,32	0	Tsubasa\nKayashige-san	sans-b	11	1	2:1	rm	0.89	栢重 つばさ
+GAL_204_g01_CB_00FB00	text	0,48,72,18	0	Mido I.K	sans-b	11	1	2:1	rm		御堂以K
+GAL_204_g01_CB_00FB00	text	0,66,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_204_g01_CB_00FB00	text	0,80,72,18	0	Kizuna Chiga	sans-b	11	1	2:1	rm	0.98	千賀 絆
+GAL_204_g01_CB_00FB00	text	0,98,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_204_g01_CB_00FB00	text	0,112,72,32	0	Sho\nKirishima-san	sans-b	11	1	2:1	rm	0.95	霧島翔
+GAL_204_g01_CB_00FB00	text	0,144,72,32	0	Maru\nKazuki-san	sans-b	11	1	2:1	rm		香月まる
+GAL_204_g01_CB_00FB00	text	0,192,72,18	0	Ayumu Hazuki	sans-b	11	1	2:1	rm	0.90	葉月歩
+GAL_204_g01_CB_00FB00	text	0,210,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_204_g01_CB_011AC0	clear	0,0,72,36	0								wipe UNIMARU
 GAL_204_g01_CB_011AC0	clear	0,28,72,56	0								wipe 嘉邑 きのこ
-GAL_204_g01_CB_011AC0	text	0,0,72,18	0	UNIMARU	sans-b	11	1	-	lm		UNIMARU
-GAL_204_g01_CB_011AC0	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_204_g01_CB_011AC0	text	0,32,72,32	0	Kinoko\nKamura-san	sans-b	11	1	-	lm		嘉邑 きのこ
+GAL_204_g01_CB_011AC0	text	0,0,72,18	0	UNIMARU	sans-b	11	1	2:1	rm		UNIMARU
+GAL_204_g01_CB_011AC0	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_204_g01_CB_011AC0	text	0,32,72,32	0	Kinoko\nKamura-san	sans-b	11	1	2:1	rm		嘉邑 きのこ
 GAL_205_g01_CC_00FB00	clear	0,0,72,36	0								wipe 菅沼沙那
 GAL_205_g01_CC_00FB00	clear	0,28,72,40	0								wipe 闇月優
 GAL_205_g01_CC_00FB00	clear	0,60,72,56	0								wipe 香月まる
 GAL_205_g01_CC_00FB00	clear	0,108,72,40	0								wipe 桃姫ユリ
 GAL_205_g01_CC_00FB00	clear	0,140,72,40	0								wipe 竜神空都
-GAL_205_g01_CC_00FB00	text	0,0,72,32	0	Sana\nSuganuma-san	sans-b	11	1	-	lm	0.87	菅沼沙那
-GAL_205_g01_CC_00FB00	text	0,32,72,18	0	Yu Yamizuki	sans-b	11	1	-	lm		闇月優
-GAL_205_g01_CC_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_205_g01_CC_00FB00	text	0,64,72,32	0	Maru\nKazuki-san	sans-b	11	1	-	lm		香月まる
-GAL_205_g01_CC_00FB00	text	0,112,72,35	0	Yuri\nMomohime-san	sans-b	11	1	-	lm	0.85	桃姫ユリ
-GAL_205_g01_CC_00FB00	text	0,144,72,18	0	Kuto Ryujin	sans-b	11	1	-	lm		竜神空都
-GAL_205_g01_CC_00FB00	text	0,162,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_205_g01_CC_00FB00	text	0,0,72,32	0	Sana\nSuganuma-san	sans-b	11	1	2:1	rm	0.87	菅沼沙那
+GAL_205_g01_CC_00FB00	text	0,32,72,18	0	Yu Yamizuki	sans-b	11	1	2:1	rm		闇月優
+GAL_205_g01_CC_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_205_g01_CC_00FB00	text	0,64,72,32	0	Maru\nKazuki-san	sans-b	11	1	2:1	rm		香月まる
+GAL_205_g01_CC_00FB00	text	0,112,72,35	0	Yuri\nMomohime-san	sans-b	11	1	2:1	rm	0.85	桃姫ユリ
+GAL_205_g01_CC_00FB00	text	0,144,72,18	0	Kuto Ryujin	sans-b	11	1	2:1	rm		竜神空都
+GAL_205_g01_CC_00FB00	text	0,162,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_206_g01_CD_00FB00	clear	0,0,72,36	0								wipe 雪っち?
 GAL_206_g01_CD_00FB00	clear	0,28,72,40	0								wipe ボン助(?)
 GAL_206_g01_CD_00FB00	clear	0,60,72,40	0								wipe 京唄麻呂
 GAL_206_g01_CD_00FB00	clear	0,92,72,40	0								wipe 土前深
 GAL_206_g01_CD_00FB00	clear	0,124,72,40	0								wipe 古橋一都
 GAL_206_g01_CD_00FB00	clear	0,156,72,56	0								wipe 秋沢 つむみ
-GAL_206_g01_CD_00FB00	text	0,0,72,18	0	Yukicchi(?)	sans-b	11	1	-	lm		雪っち?
-GAL_206_g01_CD_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_206_g01_CD_00FB00	text	0,32,72,18	0	Bonsuke(?)	sans-b	11	1	-	lm		ボン助(?)
-GAL_206_g01_CD_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_206_g01_CD_00FB00	text	0,64,72,18	0	Maro Kyota	sans-b	11	1	-	lm		京唄麻呂
-GAL_206_g01_CD_00FB00	text	0,81,72,15	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_206_g01_CD_00FB00	text	0,96,72,32	0	Shin\nTsuchimae-san	sans-b	11	1	-	lm	0.86	土前深
-GAL_206_g01_CD_00FB00	text	0,128,72,32	0	Kazuto\nFuruhashi-san	sans-b	11	1	-	lm	0.90	古橋一都
-GAL_206_g01_CD_00FB00	text	0,160,72,33	0	Tsumumi\nAkizawa-san	sans-b	11	1	-	lm		秋沢 つむみ
+GAL_206_g01_CD_00FB00	text	0,0,72,18	0	Yukicchi	sans-b	11	1	2:1	rm		雪っち?
+GAL_206_g01_CD_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_206_g01_CD_00FB00	text	0,32,72,18	0	Ponsuke	sans-b	11	1	2:1	rm		ボン助(?)
+GAL_206_g01_CD_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_206_g01_CD_00FB00	text	0,64,72,18	0	Maro Kyota	sans-b	11	1	2:1	rm		京唄麻呂
+GAL_206_g01_CD_00FB00	text	0,81,72,15	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_206_g01_CD_00FB00	text	0,96,72,32	0	Shin\nTsuchimae-san	sans-b	11	1	2:1	rm	0.86	土前深
+GAL_206_g01_CD_00FB00	text	0,128,72,32	0	Kazuto\nFuruhashi-san	sans-b	11	1	2:1	rm	0.90	古橋一都
+GAL_206_g01_CD_00FB00	text	0,160,72,33	0	Tsumumi\nAkizawa-san	sans-b	11	1	2:1	rm		秋沢 つむみ
 GAL_206_g01_CD_011AC0	clear	0,0,72,36	0								wipe 木村夜里
-GAL_206_g01_CD_011AC0	text	0,0,72,18	0	Yori Kimura	sans-b	11	1	-	lm		木村夜里
-GAL_206_g01_CD_011AC0	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_206_g01_CD_011AC0	text	0,0,72,18	0	Yori Kimura	sans-b	11	1	2:1	rm		木村夜里
+GAL_206_g01_CD_011AC0	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_207_g01_CE_00FB00	clear	0,0,72,52	0								wipe 太田 小百合
 GAL_207_g01_CE_00FB00	clear	0,44,72,40	0								wipe ASO
 GAL_207_g01_CE_00FB00	clear	0,76,72,40	0								wipe 遠山絵美
 GAL_207_g01_CE_00FB00	clear	0,108,72,56	0								wipe 藤宮 彼之丞
 GAL_207_g01_CE_00FB00	clear	0,156,72,40	0								wipe 采姫桓
 GAL_207_g01_CE_00FB00	clear	0,188,72,36	0								wipe hyde
-GAL_207_g01_CE_00FB00	text	0,0,72,32	0	Sayuri\nOta-san	sans-b	11	1	-	lm		太田 小百合
-GAL_207_g01_CE_00FB00	text	0,48,72,18	0	ASO	sans-b	11	1	-	lm		ASO
-GAL_207_g01_CE_00FB00	text	0,66,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_207_g01_CE_00FB00	text	0,80,72,18	0	Emi Toyama	sans-b	11	1	-	lm		遠山絵美
-GAL_207_g01_CE_00FB00	text	0,98,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_207_g01_CE_00FB00	text	0,112,72,32	0	Konojo\nFujimiya-san	sans-b	11	1	-	lm		藤宮 彼之丞
-GAL_207_g01_CE_00FB00	text	0,160,72,18	0	Kan Saihime	sans-b	11	1	-	lm		采姫桓
-GAL_207_g01_CE_00FB00	text	0,178,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_207_g01_CE_00FB00	text	0,192,72,18	0	hyde	sans-b	11	1	-	lm		hyde
-GAL_207_g01_CE_00FB00	text	0,210,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_207_g01_CE_00FB00	text	0,0,72,32	0	Sayuri\nOta-san	sans-b	11	1	2:1	rm		太田 小百合
+GAL_207_g01_CE_00FB00	text	0,48,72,18	0	ASO	sans-b	11	1	2:1	rm		ASO
+GAL_207_g01_CE_00FB00	text	0,66,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_207_g01_CE_00FB00	text	0,80,72,18	0	Emi Toyama	sans-b	11	1	2:1	rm		遠山絵美
+GAL_207_g01_CE_00FB00	text	0,98,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_207_g01_CE_00FB00	text	0,112,72,32	0	Konojo\nFujimiya-san	sans-b	11	1	2:1	rm		藤宮 彼之丞
+GAL_207_g01_CE_00FB00	text	0,160,72,18	0	Kan Saihime	sans-b	11	1	2:1	rm		采姫桓
+GAL_207_g01_CE_00FB00	text	0,178,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_207_g01_CE_00FB00	text	0,192,72,18	0	hyde	sans-b	11	1	2:1	rm		hyde
+GAL_207_g01_CE_00FB00	text	0,210,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_207_g01_CE_011AC0	clear	0,0,72,36	0								wipe 龍舞
-GAL_207_g01_CE_011AC0	text	0,0,72,18	0	Ryumai	sans-b	11	1	-	lm		龍舞
-GAL_207_g01_CE_011AC0	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_207_g01_CE_011AC0	text	0,0,72,18	0	Ryumai	sans-b	11	1	2:1	rm		龍舞
+GAL_207_g01_CE_011AC0	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_208_g01_CF_00FB00	clear	0,0,72,36	0								wipe 玉響琴音
 GAL_208_g01_CF_00FB00	clear	0,28,72,40	0								wipe 桃姫ユリ
 GAL_208_g01_CF_00FB00	clear	0,60,72,56	0								wipe 白風 つむぎ
 GAL_208_g01_CF_00FB00	clear	0,108,72,40	0								wipe ゆりブー
 GAL_208_g01_CF_00FB00	clear	0,140,72,40	0								wipe 服部睦蔵
-GAL_208_g01_CF_00FB00	text	0,0,72,32	0	Kotone\nTamayura-san	sans-b	11	1	-	lm	0.93	玉響琴音
-GAL_208_g01_CF_00FB00	text	0,32,72,32	0	Yuri\nMomohime-san	sans-b	11	1	-	lm	0.85	桃姫ユリ
-GAL_208_g01_CF_00FB00	text	0,64,72,32	0	Tsumugi\nShirakaze-san	sans-b	11	1	-	lm	0.94	白風 つむぎ
-GAL_208_g01_CF_00FB00	text	0,112,72,18	0	Yuribuu	sans-b	11	1	-	lm		ゆりブー
-GAL_208_g01_CF_00FB00	text	0,130,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_208_g01_CF_00FB00	text	0,144,72,32	0	Mutsuzo\nHattori-san	sans-b	11	1	-	lm		服部睦蔵
+GAL_208_g01_CF_00FB00	text	0,0,72,32	0	Kotone\nTamayura-san	sans-b	11	1	2:1	rm	0.93	玉響琴音
+GAL_208_g01_CF_00FB00	text	0,32,72,32	0	Yuri\nMomohime-san	sans-b	11	1	2:1	rm	0.85	桃姫ユリ
+GAL_208_g01_CF_00FB00	text	0,64,72,32	0	Tsumugi\nShirakaze-san	sans-b	11	1	2:1	rm	0.94	白風 つむぎ
+GAL_208_g01_CF_00FB00	text	0,112,72,18	0	Yuribuu	sans-b	11	1	2:1	rm		ゆりブー
+GAL_208_g01_CF_00FB00	text	0,130,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_208_g01_CF_00FB00	text	0,144,72,32	0	Mutsuzo\nHattori-san	sans-b	11	1	2:1	rm		服部睦蔵
 GAL_209_g01_D0_00FB00	clear	0,0,72,36	0								wipe 朱進庚
 GAL_209_g01_D0_00FB00	clear	0,28,72,40	0								wipe 蒼水黄
-GAL_209_g01_D0_00FB00	text	0,0,72,18	0	Ko Shushin	sans-b	11	1	-	lm		朱進庚
-GAL_209_g01_D0_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_209_g01_D0_00FB00	text	0,32,72,18	0	Kou Aomizu	sans-b	11	1	-	lm		蒼水黄
-GAL_209_g01_D0_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_209_g01_D0_00FB00	text	0,0,72,18	0	Ko Shushin	sans-b	11	1	2:1	rm		朱進庚
+GAL_209_g01_D0_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_209_g01_D0_00FB00	text	0,32,72,18	0	Kou Aomizu	sans-b	11	1	2:1	rm		蒼水黄
+GAL_209_g01_D0_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_210_g01_D1_00FB00	clear	0,0,72,36	0								wipe 道場彩
 GAL_210_g01_D1_00FB00	clear	0,28,72,40	0								wipe 服部睦蔵
 GAL_210_g01_D1_00FB00	clear	0,60,72,40	0								wipe LILAC
 GAL_210_g01_D1_00FB00	clear	0,92,72,40	0								wipe がんこー
-GAL_210_g01_D1_00FB00	text	0,0,72,18	0	Aya Dojo	sans-b	11	1	-	lm		道場彩
-GAL_210_g01_D1_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_210_g01_D1_00FB00	text	0,32,72,32	0	Mutsuzo\nHattori-san	sans-b	11	1	-	lm		服部睦蔵
-GAL_210_g01_D1_00FB00	text	0,64,72,18	0	LILAC	sans-b	11	1	-	lm		LILAC
-GAL_210_g01_D1_00FB00	text	0,82,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_210_g01_D1_00FB00	text	0,96,72,18	0	Ganko	sans-b	11	1	-	lm		がんこー
-GAL_210_g01_D1_00FB00	text	0,114,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_210_g01_D1_00FB00	text	0,0,72,18	0	Aya Dojo	sans-b	11	1	2:1	rm		道場彩
+GAL_210_g01_D1_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_210_g01_D1_00FB00	text	0,32,72,32	0	Mutsuzo\nHattori-san	sans-b	11	1	2:1	rm		服部睦蔵
+GAL_210_g01_D1_00FB00	text	0,64,72,18	0	LILAC	sans-b	11	1	2:1	rm		LILAC
+GAL_210_g01_D1_00FB00	text	0,82,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_210_g01_D1_00FB00	text	0,96,72,18	0	Ganko	sans-b	11	1	2:1	rm		がんこー
+GAL_210_g01_D1_00FB00	text	0,114,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_211_g01_D2_00FB00	clear	0,0,72,52	0								wipe 尚林 るぎみ
 GAL_211_g01_D2_00FB00	clear	0,44,72,24	0								wipe 高津さん
 GAL_211_g01_D2_00FB00	clear	0,60,72,40	0								wipe ラブ侯女雄
 GAL_211_g01_D2_00FB00	clear	0,92,72,40	0								wipe がんこー
 GAL_211_g01_D2_00FB00	clear	0,124,72,40	0								wipe たつみ
-GAL_211_g01_D2_00FB00	text	0,0,72,33	0	Rugimi\nNaohayashi-san	sans-b	11	1	-	lm	0.82	尚林 るぎみ
-GAL_211_g01_D2_00FB00	text	0,48,72,16	0	Takatsu-san	sans-b	11	1	-	lm		高津さん
-GAL_211_g01_D2_00FB00	text	0,64,72,18	0	Rabu Kijio	sans-b	11	1	-	lm		ラブ侯女雄
-GAL_211_g01_D2_00FB00	text	0,82,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_211_g01_D2_00FB00	text	0,96,72,18	0	Ganko	sans-b	11	1	-	lm		がんこー
-GAL_211_g01_D2_00FB00	text	0,114,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_211_g01_D2_00FB00	text	0,128,72,18	0	Tatsumi	sans-b	11	1	-	lm		たつみ
-GAL_211_g01_D2_00FB00	text	0,144,72,16	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_211_g01_D2_00FB00	text	0,0,72,33	0	Rugimi\nNaohayashi-san	sans-b	11	1	2:1	rm	0.82	尚林 るぎみ
+GAL_211_g01_D2_00FB00	text	0,48,72,16	0	Takatsu-san	sans-b	11	1	2:1	rm		高津さん
+GAL_211_g01_D2_00FB00	text	0,64,72,18	0	Rabu Kijio	sans-b	11	1	2:1	rm		ラブ侯女雄
+GAL_211_g01_D2_00FB00	text	0,82,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_211_g01_D2_00FB00	text	0,96,72,18	0	Ganko	sans-b	11	1	2:1	rm		がんこー
+GAL_211_g01_D2_00FB00	text	0,114,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_211_g01_D2_00FB00	text	0,128,72,18	0	Tatsumi	sans-b	11	1	2:1	rm		たつみ
+GAL_211_g01_D2_00FB00	text	0,144,72,16	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_212_g01_D3_00FB00	clear	0,0,72,36	0								wipe 郊山涼子
 GAL_212_g01_D3_00FB00	clear	0,28,72,40	0								wipe 寒椿
 GAL_212_g01_D3_00FB00	clear	0,60,72,40	0								wipe 闇月優
 GAL_212_g01_D3_00FB00	clear	0,92,72,40	0								wipe ブタ 仙市
 GAL_212_g01_D3_00FB00	clear	0,124,72,40	0								wipe LILAC
-GAL_212_g01_D3_00FB00	text	0,0,72,32	0	Ryoko\nKuyama-san	sans-b	11	1	-	lm		郊山涼子
-GAL_212_g01_D3_00FB00	text	0,32,72,18	0	Kantsubaki	sans-b	11	1	-	lm		寒椿
-GAL_212_g01_D3_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_212_g01_D3_00FB00	text	0,64,72,18	0	Yu Yamizuki	sans-b	11	1	-	lm		闇月優
-GAL_212_g01_D3_00FB00	text	0,82,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_212_g01_D3_00FB00	text	0,96,72,32	0	Buta\nSenichi-san	sans-b	11	1	-	lm		ブタ 仙市
-GAL_212_g01_D3_00FB00	text	0,128,72,18	0	LILAC	sans-b	11	1	-	lm		LILAC
-GAL_212_g01_D3_00FB00	text	0,146,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_212_g01_D3_00FB00	text	0,0,72,32	0	Ryoko\nKuyama-san	sans-b	11	1	2:1	rm		郊山涼子
+GAL_212_g01_D3_00FB00	text	0,32,72,18	0	Kantsubaki	sans-b	11	1	2:1	rm		寒椿
+GAL_212_g01_D3_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_212_g01_D3_00FB00	text	0,64,72,18	0	Yu Yamizuki	sans-b	11	1	2:1	rm		闇月優
+GAL_212_g01_D3_00FB00	text	0,82,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_212_g01_D3_00FB00	text	0,96,72,32	0	Buta\nSenichi-san	sans-b	11	1	2:1	rm		ブタ 仙市
+GAL_212_g01_D3_00FB00	text	0,128,72,18	0	LILAC	sans-b	11	1	2:1	rm		LILAC
+GAL_212_g01_D3_00FB00	text	0,146,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_213_g01_D4_00FB00	clear	0,0,72,36	0								wipe ブロッケン
 GAL_213_g01_D4_00FB00	clear	0,28,72,56	0								wipe 白風 つむぎ
 GAL_213_g01_D4_00FB00	clear	0,76,72,40	0								wipe 片瀬くま 太郎
 GAL_213_g01_D4_00FB00	clear	0,108,72,40	0								wipe 永瀬霜女
 GAL_213_g01_D4_00FB00	clear	0,140,72,56	0								wipe かりん かる子
 GAL_213_g01_D4_00FB00	clear	0,188,72,36	0								wipe 銭谷浄士
-GAL_213_g01_D4_00FB00	text	0,0,72,18	0	Brocken	sans-b	11	1	-	lm		ブロッケン
-GAL_213_g01_D4_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_213_g01_D4_00FB00	text	0,32,72,32	0	Tsumugi\nShirakaze-san	sans-b	11	1	-	lm	0.94	白風 つむぎ
-GAL_213_g01_D4_00FB00	text	0,80,72,32	0	Kumataro\nKatase-san	sans-b	11	1	-	lm		片瀬くま 太郎
-GAL_213_g01_D4_00FB00	text	0,112,72,32	0	Shimome\nNagase-san	sans-b	11	1	-	lm		永瀬霜女
-GAL_213_g01_D4_00FB00	text	0,144,72,33	0	Karin\nKaruko-san	sans-b	11	1	-	lm		かりん かる子
-GAL_213_g01_D4_00FB00	text	0,192,72,32	0	Joji\nZenigaya-san	sans-b	11	1	-	lm	0.98	銭谷浄士
+GAL_213_g01_D4_00FB00	text	0,0,72,18	0	Brocken	sans-b	11	1	2:1	rm		ブロッケン
+GAL_213_g01_D4_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_213_g01_D4_00FB00	text	0,32,72,32	0	Tsumugi\nShirakaze-san	sans-b	11	1	2:1	rm	0.94	白風 つむぎ
+GAL_213_g01_D4_00FB00	text	0,80,72,32	0	Kumataro\nKatase-san	sans-b	11	1	2:1	rm		片瀬くま 太郎
+GAL_213_g01_D4_00FB00	text	0,112,72,32	0	Shimome\nNagase-san	sans-b	11	1	2:1	rm		永瀬霜女
+GAL_213_g01_D4_00FB00	text	0,144,72,33	0	Karin\nKaruko-san	sans-b	11	1	2:1	rm		かりん かる子
+GAL_213_g01_D4_00FB00	text	0,192,72,32	0	Joji\nZenigaya-san	sans-b	11	1	2:1	rm	0.98	銭谷浄士
 GAL_213_g01_D4_011AC0	clear	0,0,72,36	0								wipe 桃姫ユリ
-GAL_213_g01_D4_011AC0	text	0,0,72,32	0	Yuri\nMomohime-san	sans-b	11	1	-	lm	0.85	桃姫ユリ
+GAL_213_g01_D4_011AC0	text	0,0,72,32	0	Yuri\nMomohime-san	sans-b	11	1	2:1	rm	0.85	桃姫ユリ
 GAL_214_g01_D5_00FB00	clear	0,0,72,52	0								wipe 草薙 もえ流
 GAL_214_g01_D5_00FB00	clear	0,44,72,56	0								wipe 黒井 みづき
 GAL_214_g01_D5_00FB00	clear	0,92,72,40	0								wipe 大蔵
 GAL_214_g01_D5_00FB00	clear	0,124,72,56	0								wipe 怪盗カミサイル
 GAL_214_g01_D5_00FB00	clear	0,172,72,40	0								wipe 八樹楓
-GAL_214_g01_D5_00FB00	text	0,0,72,32	0	Moeru\nKusanagi-san	sans-b	11	1	-	lm	0.95	草薙 もえ流
-GAL_214_g01_D5_00FB00	text	0,48,72,32	0	Mizuki\nKuroi-san	sans-b	11	1	-	lm		黒井 みづき
-GAL_214_g01_D5_00FB00	text	0,96,72,18	0	Okura	sans-b	11	1	-	lm		大蔵
-GAL_214_g01_D5_00FB00	text	0,114,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_214_g01_D5_00FB00	text	0,128,72,32	0	Phantom Thief\nKamisairu-san	sans-b	11	1	-	lm	0.89	怪盗カミサイル
-GAL_214_g01_D5_00FB00	text	0,176,72,18	0	Kaede Yaki	sans-b	11	1	-	lm		八樹楓
-GAL_214_g01_D5_00FB00	text	0,194,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_214_g01_D5_00FB00	text	0,0,72,32	0	Moeru\nKusanagi-san	sans-b	11	1	2:1	rm	0.95	草薙 もえ流
+GAL_214_g01_D5_00FB00	text	0,48,72,32	0	Mizuki\nKuroi-san	sans-b	11	1	2:1	rm		黒井 みづき
+GAL_214_g01_D5_00FB00	text	0,96,72,18	0	Okura	sans-b	11	1	2:1	rm		大蔵
+GAL_214_g01_D5_00FB00	text	0,114,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_214_g01_D5_00FB00	text	0,128,72,32	0	Phantom Thief\nKamisairu-san	sans-b	11	1	2:1	rm	0.89	怪盗カミサイル
+GAL_214_g01_D5_00FB00	text	0,176,72,18	0	Kaede Yaki	sans-b	11	1	2:1	rm		八樹楓
+GAL_214_g01_D5_00FB00	text	0,194,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_214_g01_D5_011AC0	clear	0,0,72,36	0								wipe 相楽京庵
-GAL_214_g01_D5_011AC0	text	0,0,72,32	0	Kyoan\nSagara-san	sans-b	11	1	-	lm		相楽京庵
+GAL_214_g01_D5_011AC0	text	0,0,72,32	0	Kyoan\nSagara-san	sans-b	11	1	2:1	rm		相楽京庵
 GAL_215_g01_D6_00FB00	clear	0,0,72,36	0								wipe 高泉
 GAL_215_g01_D6_00FB00	clear	0,28,72,40	0								wipe 蒼龍広晃
 GAL_215_g01_D6_00FB00	clear	0,60,72,40	0								wipe カトリマット
@@ -306,170 +306,170 @@ GAL_215_g01_D6_00FB00	clear	0,92,72,40	0								wipe 闇夜
 GAL_215_g01_D6_00FB00	clear	0,124,72,40	0								wipe みいと
 GAL_215_g01_D6_00FB00	clear	0,156,72,40	0								wipe 風都霜
 GAL_215_g01_D6_00FB00	clear	0,188,72,36	0								wipe 保利晃
-GAL_215_g01_D6_00FB00	text	0,0,72,18	0	Takaizumi	sans-b	11	1	-	lm		高泉
-GAL_215_g01_D6_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_215_g01_D6_00FB00	text	0,32,72,32	0	Hiroaki\nSoryu-san	sans-b	11	1	-	lm		蒼龍広晃
-GAL_215_g01_D6_00FB00	text	0,64,72,18	0	Katorimatto	sans-b	11	1	-	lm		カトリマット
-GAL_215_g01_D6_00FB00	text	0,82,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_215_g01_D6_00FB00	text	0,96,72,18	0	Yamiya	sans-b	11	1	-	lm		闇夜
-GAL_215_g01_D6_00FB00	text	0,114,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_215_g01_D6_00FB00	text	0,128,72,18	0	Miito	sans-b	11	1	-	lm		みいと
-GAL_215_g01_D6_00FB00	text	0,146,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_215_g01_D6_00FB00	text	0,160,72,18	0	Futoshimo	sans-b	11	1	-	lm		風都霜
-GAL_215_g01_D6_00FB00	text	0,178,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_215_g01_D6_00FB00	text	0,192,72,18	0	Akira Hori	sans-b	11	1	-	lm		保利晃
-GAL_215_g01_D6_00FB00	text	0,210,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_215_g01_D6_00FB00	text	0,0,72,18	0	Takaizumi	sans-b	11	1	2:1	rm		高泉
+GAL_215_g01_D6_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_215_g01_D6_00FB00	text	0,32,72,32	0	Hiroaki\nSoryu-san	sans-b	11	1	2:1	rm		蒼龍広晃
+GAL_215_g01_D6_00FB00	text	0,64,72,18	0	Katorimatto	sans-b	11	1	2:1	rm		カトリマット
+GAL_215_g01_D6_00FB00	text	0,82,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_215_g01_D6_00FB00	text	0,96,72,18	0	Yamiya	sans-b	11	1	2:1	rm		闇夜
+GAL_215_g01_D6_00FB00	text	0,114,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_215_g01_D6_00FB00	text	0,128,72,18	0	Miito	sans-b	11	1	2:1	rm		みいと
+GAL_215_g01_D6_00FB00	text	0,146,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_215_g01_D6_00FB00	text	0,160,72,18	0	Futoshimo	sans-b	11	1	2:1	rm		風都霜
+GAL_215_g01_D6_00FB00	text	0,178,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_215_g01_D6_00FB00	text	0,192,72,18	0	Akira Hori	sans-b	11	1	2:1	rm		保利晃
+GAL_215_g01_D6_00FB00	text	0,210,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_216_g01_D7_00FB00	clear	0,0,72,52	0								wipe 草薙 もえ流
 GAL_216_g01_D7_00FB00	clear	0,44,72,40	0								wipe BANRI
 GAL_216_g01_D7_00FB00	clear	0,76,72,40	0								wipe 高原春雪
 GAL_216_g01_D7_00FB00	clear	0,108,72,40	0								wipe 凪野紗都
 GAL_216_g01_D7_00FB00	clear	0,140,72,56	0								wipe あおたいしょう 小西
 GAL_216_g01_D7_00FB00	clear	0,188,72,36	0								wipe 長谷部 志緒
-GAL_216_g01_D7_00FB00	text	0,0,72,32	0	Moeru\nKusanagi-san	sans-b	11	1	-	lm	0.95	草薙 もえ流
-GAL_216_g01_D7_00FB00	text	0,48,72,18	0	BANRI	sans-b	11	1	-	lm		BANRI
-GAL_216_g01_D7_00FB00	text	0,66,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_216_g01_D7_00FB00	text	0,80,72,32	0	Haruyuki\nTakahara-san	sans-b	11	1	-	lm	0.98	高原春雪
-GAL_216_g01_D7_00FB00	text	0,112,72,18	0	Sato Nagino	sans-b	11	1	-	lm		凪野紗都
-GAL_216_g01_D7_00FB00	text	0,130,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_216_g01_D7_00FB00	text	0,144,72,32	0	Aotaisho\nKonishi-san	sans-b	11	1	-	lm		あおたいしょう 小西
-GAL_216_g01_D7_00FB00	text	0,192,72,32	0	Shio\nHasebe-san	sans-b	11	1	-	lm		長谷部 志緒
+GAL_216_g01_D7_00FB00	text	0,0,72,32	0	Moeru\nKusanagi-san	sans-b	11	1	2:1	rm	0.95	草薙 もえ流
+GAL_216_g01_D7_00FB00	text	0,48,72,18	0	BANRI	sans-b	11	1	2:1	rm		BANRI
+GAL_216_g01_D7_00FB00	text	0,66,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_216_g01_D7_00FB00	text	0,80,72,32	0	Haruyuki\nTakahara-san	sans-b	11	1	2:1	rm	0.98	高原春雪
+GAL_216_g01_D7_00FB00	text	0,112,72,18	0	Sato Nagino	sans-b	11	1	2:1	rm		凪野紗都
+GAL_216_g01_D7_00FB00	text	0,130,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_216_g01_D7_00FB00	text	0,144,72,32	0	Aotaisho\nKonishi-san	sans-b	11	1	2:1	rm		あおたいしょう 小西
+GAL_216_g01_D7_00FB00	text	0,192,72,32	0	Shio\nHasebe-san	sans-b	11	1	2:1	rm		長谷部 志緒
 GAL_216_g01_D7_011AC0	clear	0,0,72,36	0								wipe 飛泉綾
-GAL_216_g01_D7_011AC0	text	0,0,72,32	0	Aya\nTobiizumi-san	sans-b	11	1	-	lm	0.92	飛泉綾
+GAL_216_g01_D7_011AC0	text	0,0,72,32	0	Aya\nTobiizumi-san	sans-b	11	1	2:1	rm	0.92	飛泉綾
 GAL_217_g01_D8_00FB00	clear	0,0,72,36	0								wipe 結麻水寿
 GAL_217_g01_D8_00FB00	clear	0,28,72,40	0								wipe 霊水
 GAL_217_g01_D8_00FB00	clear	0,60,72,40	0								wipe 毛利理
 GAL_217_g01_D8_00FB00	clear	0,92,72,56	0								wipe 桐聲 いざな
 GAL_217_g01_D8_00FB00	clear	0,140,72,40	0								wipe T. ERU
 GAL_217_g01_D8_00FB00	clear	0,172,72,40	0								wipe ぬいどん☆
-GAL_217_g01_D8_00FB00	text	0,0,72,32	0	Mizuhisa\nYuima-san	sans-b	11	1	-	lm		結麻水寿
-GAL_217_g01_D8_00FB00	text	0,32,72,18	0	Reisui	sans-b	11	1	-	lm		霊水
-GAL_217_g01_D8_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_217_g01_D8_00FB00	text	0,64,72,18	0	Satoru Mori	sans-b	11	1	-	lm		毛利理
-GAL_217_g01_D8_00FB00	text	0,82,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_217_g01_D8_00FB00	text	0,96,72,32	0	Izana\nKirigoe-san	sans-b	11	1	-	lm		桐聲 いざな
-GAL_217_g01_D8_00FB00	text	0,144,72,18	0	T. ERU	sans-b	11	1	-	lm		T. ERU
-GAL_217_g01_D8_00FB00	text	0,162,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_217_g01_D8_00FB00	text	0,176,72,18	0	Nuidon*	sans-b	11	1	-	lm		ぬいどん☆
-GAL_217_g01_D8_00FB00	text	0,194,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_217_g01_D8_00FB00	text	0,0,72,32	0	Mizuhisa\nYuima-san	sans-b	11	1	2:1	rm		結麻水寿
+GAL_217_g01_D8_00FB00	text	0,32,72,18	0	Reisui	sans-b	11	1	2:1	rm		霊水
+GAL_217_g01_D8_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_217_g01_D8_00FB00	text	0,64,72,18	0	Satoru Mori	sans-b	11	1	2:1	rm		毛利理
+GAL_217_g01_D8_00FB00	text	0,82,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_217_g01_D8_00FB00	text	0,96,72,32	0	Izana\nKirigoe-san	sans-b	11	1	2:1	rm		桐聲 いざな
+GAL_217_g01_D8_00FB00	text	0,144,72,18	0	T. ERU	sans-b	11	1	2:1	rm		T. ERU
+GAL_217_g01_D8_00FB00	text	0,162,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_217_g01_D8_00FB00	text	0,176,72,18	0	Nuidon*	sans-b	11	1	2:1	rm		ぬいどん☆
+GAL_217_g01_D8_00FB00	text	0,194,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_217_g01_D8_011AC0	clear	0,0,72,36	0								wipe カトリマット
 GAL_217_g01_D8_011AC0	clear	0,28,72,40	0								wipe さいが 氷子
-GAL_217_g01_D8_011AC0	text	0,0,72,18	0	Katorimatto	sans-b	11	1	-	lm		カトリマット
-GAL_217_g01_D8_011AC0	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_217_g01_D8_011AC0	text	0,32,72,32	0	Koriko\nSaiga-san	sans-b	11	1	-	lm		さいが 氷子
+GAL_217_g01_D8_011AC0	text	0,0,72,18	0	Katorimatto	sans-b	11	1	2:1	rm		カトリマット
+GAL_217_g01_D8_011AC0	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_217_g01_D8_011AC0	text	0,32,72,32	0	Koriko\nSaiga-san	sans-b	11	1	2:1	rm		さいが 氷子
 GAL_218_g01_D9_00FB00	clear	0,0,72,36	0								wipe 黒井M
 GAL_218_g01_D9_00FB00	clear	0,28,72,40	0								wipe 龍舞
 GAL_218_g01_D9_00FB00	clear	0,60,72,40	0								wipe 桃姫ユリ
 GAL_218_g01_D9_00FB00	clear	0,92,72,40	0								wipe 楠那音
 GAL_218_g01_D9_00FB00	clear	0,124,72,40	0								wipe 服部睦蔵
-GAL_218_g01_D9_00FB00	text	0,0,72,18	0	Kuroi M	sans-b	11	1	-	lm		黒井M
-GAL_218_g01_D9_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_218_g01_D9_00FB00	text	0,32,72,18	0	Ryumai	sans-b	11	1	-	lm		龍舞
-GAL_218_g01_D9_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_218_g01_D9_00FB00	text	0,64,72,32	0	Yuri\nMomohime-san	sans-b	11	1	-	lm	0.85	桃姫ユリ
-GAL_218_g01_D9_00FB00	text	0,96,72,18	0	Nane Kusu	sans-b	11	1	-	lm		楠那音
-GAL_218_g01_D9_00FB00	text	0,114,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_218_g01_D9_00FB00	text	0,128,72,32	0	Mutsuzo\nHattori-san	sans-b	11	1	-	lm		服部睦蔵
+GAL_218_g01_D9_00FB00	text	0,0,72,18	0	Kuroi M	sans-b	11	1	2:1	rm		黒井M
+GAL_218_g01_D9_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_218_g01_D9_00FB00	text	0,32,72,18	0	Ryumai	sans-b	11	1	2:1	rm		龍舞
+GAL_218_g01_D9_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_218_g01_D9_00FB00	text	0,64,72,32	0	Yuri\nMomohime-san	sans-b	11	1	2:1	rm	0.85	桃姫ユリ
+GAL_218_g01_D9_00FB00	text	0,96,72,18	0	Nane Kusu	sans-b	11	1	2:1	rm		楠那音
+GAL_218_g01_D9_00FB00	text	0,114,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_218_g01_D9_00FB00	text	0,128,72,32	0	Mutsuzo\nHattori-san	sans-b	11	1	2:1	rm		服部睦蔵
 GAL_219_g01_DA_00FB00	clear	0,0,72,36	0								wipe 松本季沙
 GAL_219_g01_DA_00FB00	clear	0,28,72,40	0								wipe 海音
 GAL_219_g01_DA_00FB00	clear	0,60,72,40	0								wipe 寒椿
 GAL_219_g01_DA_00FB00	clear	0,92,72,40	0								wipe Ayako.N
-GAL_219_g01_DA_00FB00	text	0,0,72,32	0	Kisa\nMatsumoto-san	sans-b	11	1	-	lm	0.84	松本季沙
-GAL_219_g01_DA_00FB00	text	0,32,72,18	0	Umine	sans-b	11	1	-	lm		海音
-GAL_219_g01_DA_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_219_g01_DA_00FB00	text	0,64,72,18	0	Kantsubaki	sans-b	11	1	-	lm		寒椿
-GAL_219_g01_DA_00FB00	text	0,82,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_219_g01_DA_00FB00	text	0,96,72,18	0	Ayako.N	sans-b	11	1	-	lm		Ayako.N
-GAL_219_g01_DA_00FB00	text	0,114,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_219_g01_DA_00FB00	text	0,0,72,32	0	Kisa\nMatsumoto-san	sans-b	11	1	2:1	rm	0.84	松本季沙
+GAL_219_g01_DA_00FB00	text	0,32,72,18	0	Umine	sans-b	11	1	2:1	rm		海音
+GAL_219_g01_DA_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_219_g01_DA_00FB00	text	0,64,72,18	0	Kantsubaki	sans-b	11	1	2:1	rm		寒椿
+GAL_219_g01_DA_00FB00	text	0,82,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_219_g01_DA_00FB00	text	0,96,72,18	0	Ayako.N	sans-b	11	1	2:1	rm		Ayako.N
+GAL_219_g01_DA_00FB00	text	0,114,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_220_g01_DB_00FB00	clear	0,0,72,36	0								wipe 葉月歩
 GAL_220_g01_DB_00FB00	clear	0,28,72,40	0								wipe Kumi
-GAL_220_g01_DB_00FB00	text	0,0,72,18	0	Ayumu Hazuki	sans-b	11	1	-	lm	0.90	葉月歩
-GAL_220_g01_DB_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_220_g01_DB_00FB00	text	0,32,72,18	0	Kumi	sans-b	11	1	-	lm		Kumi
-GAL_220_g01_DB_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_220_g01_DB_00FB00	text	0,0,72,18	0	Ayumu Hazuki	sans-b	11	1	2:1	rm	0.90	葉月歩
+GAL_220_g01_DB_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_220_g01_DB_00FB00	text	0,32,72,18	0	Kumi	sans-b	11	1	2:1	rm		Kumi
+GAL_220_g01_DB_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_221_g01_DC_00FB00	clear	0,0,72,36	0								wipe 竜神空都
 GAL_221_g01_DC_00FB00	clear	0,28,72,40	0								wipe 明田川 章子
-GAL_221_g01_DC_00FB00	text	0,0,72,18	0	Kuto Ryujin	sans-b	11	1	-	lm		竜神空都
-GAL_221_g01_DC_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_221_g01_DC_00FB00	text	0,32,72,32	0	Shoko\nAketagawa-san	sans-b	11	1	-	lm	0.86	明田川 章子
+GAL_221_g01_DC_00FB00	text	0,0,72,18	0	Kuto Ryujin	sans-b	11	1	2:1	rm		竜神空都
+GAL_221_g01_DC_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_221_g01_DC_00FB00	text	0,32,72,32	0	Shoko\nAketagawa-san	sans-b	11	1	2:1	rm	0.86	明田川 章子
 GAL_222_g01_DD_00FB00	clear	0,0,72,36	0								wipe 006
 GAL_222_g01_DD_00FB00	clear	0,28,72,40	0								wipe あるみ缶
-GAL_222_g01_DD_00FB00	text	0,0,72,18	0	006	sans-b	11	1	-	lm		006
-GAL_222_g01_DD_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_222_g01_DD_00FB00	text	0,32,72,18	0	Arumikan	sans-b	11	1	-	lm		あるみ缶
-GAL_222_g01_DD_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_222_g01_DD_00FB00	text	0,0,72,18	0	006	sans-b	11	1	2:1	rm		006
+GAL_222_g01_DD_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_222_g01_DD_00FB00	text	0,32,72,18	0	Arumikan	sans-b	11	1	2:1	rm		あるみ缶
+GAL_222_g01_DD_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_223_g01_DE_00FB00	clear	0,0,72,36	0								wipe 海羅
 GAL_223_g01_DE_00FB00	clear	0,28,72,40	0								wipe 北条真琴
 GAL_223_g01_DE_00FB00	clear	0,60,72,40	0								wipe 摩雲鈴
 GAL_223_g01_DE_00FB00	clear	0,92,72,40	0								wipe 未完成人 真吾
 GAL_223_g01_DE_00FB00	clear	0,124,72,40	0								wipe 雪・華月
-GAL_223_g01_DE_00FB00	text	0,0,72,18	0	Kaira	sans-b	11	1	-	lm		海羅
-GAL_223_g01_DE_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_223_g01_DE_00FB00	text	0,32,72,18	0	Makoto Hojo	sans-b	11	1	-	lm		北条真琴
-GAL_223_g01_DE_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_223_g01_DE_00FB00	text	0,64,72,18	0	Rin Maun	sans-b	11	1	-	lm		摩雲鈴
-GAL_223_g01_DE_00FB00	text	0,82,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_223_g01_DE_00FB00	text	0,96,72,32	0	Mikanseijin\nShingo-san	sans-b	11	1	-	lm		未完成人 真吾
-GAL_223_g01_DE_00FB00	text	0,128,72,32	0	Yuki\nHanazuki-san	sans-b	11	1	-	lm	0.97	雪・華月
+GAL_223_g01_DE_00FB00	text	0,0,72,18	0	Kaira	sans-b	11	1	2:1	rm		海羅
+GAL_223_g01_DE_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_223_g01_DE_00FB00	text	0,32,72,18	0	Makoto Hojo	sans-b	11	1	2:1	rm		北条真琴
+GAL_223_g01_DE_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_223_g01_DE_00FB00	text	0,64,72,18	0	Rin Maun	sans-b	11	1	2:1	rm		摩雲鈴
+GAL_223_g01_DE_00FB00	text	0,82,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_223_g01_DE_00FB00	text	0,96,72,32	0	Mikanseijin\nShingo-san	sans-b	11	1	2:1	rm		未完成人 真吾
+GAL_223_g01_DE_00FB00	text	0,128,72,32	0	Yuki\nHanazuki-san	sans-b	11	1	2:1	rm	0.97	雪・華月
 GAL_224_g01_DF_00FB00	clear	0,0,72,36	0								wipe 闇夜
 GAL_224_g01_DF_00FB00	clear	0,28,72,40	0								wipe 梅治マツ
 GAL_224_g01_DF_00FB00	clear	0,60,72,40	0								wipe みいと
 GAL_224_g01_DF_00FB00	clear	0,92,72,56	0								wipe 井藤 幸つな
 GAL_224_g01_DF_00FB00	clear	0,140,72,40	0								wipe Laputa
 GAL_224_g01_DF_00FB00	clear	0,172,72,40	0								wipe 須堂里奈
-GAL_224_g01_DF_00FB00	text	0,0,72,18	0	Yamiya	sans-b	11	1	-	lm		闇夜
-GAL_224_g01_DF_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_224_g01_DF_00FB00	text	0,32,72,18	0	Matsu Umeji	sans-b	11	1	-	lm		梅治マツ
-GAL_224_g01_DF_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_224_g01_DF_00FB00	text	0,64,72,18	0	Miito	sans-b	11	1	-	lm		みいと
-GAL_224_g01_DF_00FB00	text	0,82,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_224_g01_DF_00FB00	text	0,96,72,32	0	Sachitsuna\nIto-san	sans-b	11	1	-	lm		井藤 幸つな
-GAL_224_g01_DF_00FB00	text	0,144,72,18	0	Laputa	sans-b	11	1	-	lm		Laputa
-GAL_224_g01_DF_00FB00	text	0,162,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_224_g01_DF_00FB00	text	0,176,72,32	0	Rina\nSudo-san	sans-b	11	1	-	lm		須堂里奈
+GAL_224_g01_DF_00FB00	text	0,0,72,18	0	Yamiya	sans-b	11	1	2:1	rm		闇夜
+GAL_224_g01_DF_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_224_g01_DF_00FB00	text	0,32,72,18	0	Matsu Umeji	sans-b	11	1	2:1	rm		梅治マツ
+GAL_224_g01_DF_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_224_g01_DF_00FB00	text	0,64,72,18	0	Miito	sans-b	11	1	2:1	rm		みいと
+GAL_224_g01_DF_00FB00	text	0,82,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_224_g01_DF_00FB00	text	0,96,72,32	0	Sachitsuna\nIto-san	sans-b	11	1	2:1	rm		井藤 幸つな
+GAL_224_g01_DF_00FB00	text	0,144,72,18	0	Laputa	sans-b	11	1	2:1	rm		Laputa
+GAL_224_g01_DF_00FB00	text	0,162,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_224_g01_DF_00FB00	text	0,176,72,32	0	Rina\nSudo-san	sans-b	11	1	2:1	rm		須堂里奈
 GAL_225_g01_E0_00FB00	clear	0,0,72,36	0								wipe 凪野紗都
 GAL_225_g01_E0_00FB00	clear	0,28,72,40	0								wipe 氷咲真人
 GAL_225_g01_E0_00FB00	clear	0,60,72,40	0								wipe むくるきゅう
 GAL_225_g01_E0_00FB00	clear	0,92,72,40	0								wipe 道場彩
 GAL_225_g01_E0_00FB00	clear	0,124,72,40	0								wipe さいが 氷子
 GAL_225_g01_E0_00FB00	clear	0,156,72,40	0								wipe ぶよー
-GAL_225_g01_E0_00FB00	text	0,0,72,18	0	Sato Nagino	sans-b	11	1	-	lm		凪野紗都
-GAL_225_g01_E0_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_225_g01_E0_00FB00	text	0,32,72,32	0	Mahito\nHisaki-san	sans-b	11	1	-	lm		氷咲真人
-GAL_225_g01_E0_00FB00	text	0,64,72,18	0	Mukurukyu	sans-b	11	1	-	lm		むくるきゅう
-GAL_225_g01_E0_00FB00	text	0,82,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_225_g01_E0_00FB00	text	0,96,72,18	0	Aya Dojo	sans-b	11	1	-	lm		道場彩
-GAL_225_g01_E0_00FB00	text	0,114,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_225_g01_E0_00FB00	text	0,128,72,32	0	Koriko\nSaiga-san	sans-b	11	1	-	lm		さいが 氷子
-GAL_225_g01_E0_00FB00	text	0,160,72,18	0	Buyo	sans-b	11	1	-	lm		ぶよー
-GAL_225_g01_E0_00FB00	text	0,178,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_225_g01_E0_00FB00	text	0,0,72,18	0	Sato Nagino	sans-b	11	1	2:1	rm		凪野紗都
+GAL_225_g01_E0_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_225_g01_E0_00FB00	text	0,32,72,32	0	Mahito\nHisaki-san	sans-b	11	1	2:1	rm		氷咲真人
+GAL_225_g01_E0_00FB00	text	0,64,72,18	0	Mukurukyu	sans-b	11	1	2:1	rm		むくるきゅう
+GAL_225_g01_E0_00FB00	text	0,82,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_225_g01_E0_00FB00	text	0,96,72,18	0	Aya Dojo	sans-b	11	1	2:1	rm		道場彩
+GAL_225_g01_E0_00FB00	text	0,114,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_225_g01_E0_00FB00	text	0,128,72,32	0	Koriko\nSaiga-san	sans-b	11	1	2:1	rm		さいが 氷子
+GAL_225_g01_E0_00FB00	text	0,160,72,18	0	Buyo	sans-b	11	1	2:1	rm		ぶよー
+GAL_225_g01_E0_00FB00	text	0,178,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_226_g01_E1_00FB00	clear	0,0,72,36	0								wipe 守瀬翠間
 GAL_226_g01_E1_00FB00	clear	0,28,72,40	0								wipe カトリマット
 GAL_226_g01_E1_00FB00	clear	0,60,72,40	0								wipe 水無月 霊雨
 GAL_226_g01_E1_00FB00	clear	0,92,72,40	0								wipe 桃姫ユリ
 GAL_226_g01_E1_00FB00	clear	0,124,72,40	0								wipe 膝皿笑殺
-GAL_226_g01_E1_00FB00	text	0,0,72,32	0	Suima\nMorise-san	sans-b	11	1	-	lm		守瀬翠間
-GAL_226_g01_E1_00FB00	text	0,32,72,18	0	Katorimatto	sans-b	11	1	-	lm		カトリマット
-GAL_226_g01_E1_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_226_g01_E1_00FB00	text	0,64,72,32	0	Rei\nMinazuki-san	sans-b	11	1	-	lm		水無月 霊雨
-GAL_226_g01_E1_00FB00	text	0,96,72,32	0	Yuri\nMomohime-san	sans-b	11	1	-	lm	0.85	桃姫ユリ
-GAL_226_g01_E1_00FB00	text	0,128,72,32	0	Shosatsu\nHizasara-san	sans-b	11	1	-	lm		膝皿笑殺
+GAL_226_g01_E1_00FB00	text	0,0,72,32	0	Suima\nMorise-san	sans-b	11	1	2:1	rm		守瀬翠間
+GAL_226_g01_E1_00FB00	text	0,32,72,18	0	Katorimatto	sans-b	11	1	2:1	rm		カトリマット
+GAL_226_g01_E1_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_226_g01_E1_00FB00	text	0,64,72,32	0	Rei\nMinazuki-san	sans-b	11	1	2:1	rm		水無月 霊雨
+GAL_226_g01_E1_00FB00	text	0,96,72,32	0	Yuri\nMomohime-san	sans-b	11	1	2:1	rm	0.85	桃姫ユリ
+GAL_226_g01_E1_00FB00	text	0,128,72,32	0	Shosatsu\nHizasara-san	sans-b	11	1	2:1	rm		膝皿笑殺
 GAL_227_g01_E2_00FB00	clear	0,0,72,36	0								wipe キキョウ
 GAL_227_g01_E2_00FB00	clear	0,28,72,56	0								wipe 香月まる
 GAL_227_g01_E2_00FB00	clear	0,76,72,40	0								wipe White Rose
 GAL_227_g01_E2_00FB00	clear	0,108,72,40	0								wipe 宮脇壱司
 GAL_227_g01_E2_00FB00	clear	0,140,72,40	0								wipe スズキウメコ
-GAL_227_g01_E2_00FB00	text	0,0,72,18	0	Kikyo	sans-b	11	1	-	lm		キキョウ
-GAL_227_g01_E2_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_227_g01_E2_00FB00	text	0,32,72,32	0	Maru\nKazuki-san	sans-b	11	1	-	lm		香月まる
-GAL_227_g01_E2_00FB00	text	0,80,72,32	0	White\nRose-san	sans-b	11	1	-	lm		White Rose
-GAL_227_g01_E2_00FB00	text	0,112,72,32	0	Ichiji\nMiyawaki-san	sans-b	11	1	-	lm	0.98	宮脇壱司
-GAL_227_g01_E2_00FB00	text	0,144,72,32	0	Umeko\nSuzuki-san	sans-b	11	1	-	lm		スズキウメコ
+GAL_227_g01_E2_00FB00	text	0,0,72,18	0	Kikyo	sans-b	11	1	2:1	rm		キキョウ
+GAL_227_g01_E2_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_227_g01_E2_00FB00	text	0,32,72,32	0	Maru\nKazuki-san	sans-b	11	1	2:1	rm		香月まる
+GAL_227_g01_E2_00FB00	text	0,80,72,32	0	White\nRose-san	sans-b	11	1	2:1	rm		White Rose
+GAL_227_g01_E2_00FB00	text	0,112,72,32	0	Ichiji\nMiyawaki-san	sans-b	11	1	2:1	rm	0.98	宮脇壱司
+GAL_227_g01_E2_00FB00	text	0,144,72,32	0	Umeko\nSuzuki-san	sans-b	11	1	2:1	rm		スズキウメコ
 GAL_228_g01_E3_00FB00	clear	0,0,72,36	0								wipe 月華堂
 GAL_228_g01_E3_00FB00	clear	0,28,72,40	0								wipe 磯孝志
-GAL_228_g01_E3_00FB00	text	0,0,72,18	0	Getsukado	sans-b	11	1	-	lm		月華堂
-GAL_228_g01_E3_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
-GAL_228_g01_E3_00FB00	text	0,32,72,18	0	Takashi Iso	sans-b	11	1	-	lm		磯孝志
-GAL_228_g01_E3_00FB00	text	0,50,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_228_g01_E3_00FB00	text	0,0,72,18	0	Getsukado	sans-b	11	1	2:1	rm		月華堂
+GAL_228_g01_E3_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
+GAL_228_g01_E3_00FB00	text	0,32,72,18	0	Takashi Iso	sans-b	11	1	2:1	rm		磯孝志
+GAL_228_g01_E3_00FB00	text	0,50,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)
 GAL_229_g01_E4_00FB00	clear	0,0,72,36	0								wipe 軍曹
-GAL_229_g01_E4_00FB00	text	0,0,72,18	0	Gunso	sans-b	11	1	-	lm		軍曹
-GAL_229_g01_E4_00FB00	text	0,18,72,14	0	-san	sans-b	11	1	-	rm		honorific (D1)
+GAL_229_g01_E4_00FB00	text	0,0,72,18	0	Gunso	sans-b	11	1	2:1	rm		軍曹
+GAL_229_g01_E4_00FB00	text	0,18,72,14	0	-san	sans-b		1	2:1	rm		honorific (D1)

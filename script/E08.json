@@ -59,7 +59,7 @@
    "id": "E08.006",
    "ptr": "0x6000A",
    "jp": "[FF03][FF12]　　　　　　　　　　　…ところで\n\n[FF14]お前さん男かぃ？　　　男…[FF07]○[FF06]ボタン\nそれとも女かぃ？　　　女…[FF08]×[FF06]ボタン",
-   "en": "...By the way\n\n[FF14]Say, are you a man?   Man: [FF07]O[FF06] button\nOr are you a woman?  Woman: [FF08]X[FF06] button",
+   "en": "...Oh, by the way.\n\n[FF14]Say, are ya a man?  Man:[FF07]  [FF06] button\nOr a woman, eh?   Woman:[FF08]  [FF06] button",
    "status": "done",
    "notes": ""
   },
@@ -187,7 +187,7 @@
    "id": "E08.022",
    "ptr": "0x605DC",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "To rot away together with\n\nthe great pit of my ambition...",
+   "en": "The great pit of my ambition...\n\nTo rot away together with it...",
    "status": "done",
    "notes": ""
   },

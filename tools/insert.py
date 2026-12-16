@@ -165,12 +165,22 @@ class Table:
         self.sheet_first = sum(gcell.sheet_glyphs(s[1]).shape[0] for s in t["sheets"][:-1]) * 2
         self.ntiles = self.glyphs.shape[0] * 2
         self.used = set()           # tiles kept codes draw
+        self.drawn = set()          # tiles any original string draws (note_jp)
         self.alloc = {}             # char -> tile
         self.font = None
 
     def tile_bitmap(self, T):
         g = self.glyphs[T // 2]
         return g[:, (T % 2) * 8:(T % 2) * 8 + 8]
+
+    def note_jp(self, codes):
+        """Tiles the original strings draw (any string, kept or not)."""
+        for c in codes:
+            if gcell.is_glyph(c):
+                T = c - 0x400
+                self.drawn |= {T, T + 1}
+            elif c >> 8 in range(0x84, 0x8A):
+                self.drawn.add((c & 0xFFF) - 0x400)
 
     def keep(self, codes):
         for c in codes:
@@ -187,6 +197,10 @@ class Table:
             else:
                 taken = self.used | set(self.alloc.values())
                 free = [T for T in range(self.sheet_first, self.ntiles) if T not in taken and T != 0]
+                # Letters in tiles the original text never draws (e.g. E04's sheet row 0, tiles 0x00-0x1F) came
+                # out cyan where the Japanese is white (phase-8 tour; the grid's cell attribute was the same
+                # 0xD000): use tiles the original strings draw first.
+                free.sort(key=lambda T: (T not in self.drawn, T))
                 if not free:
                     raise SystemExit("%s: out of tiles (%d chars: %s)" % (
                         self.t["id"], len(self.alloc), "".join(sorted(self.alloc))))
@@ -346,6 +360,8 @@ def run(mode="en", qa=None, out_dir=EDIT, quiet=False):
             tab = Table(t, orig)
             tab.font = font
             strings = gcell.table_strings(orig, t)
+            for _, codes in strings:
+                tab.note_jp(codes)
             texts = []
             for k, s in enumerate(j["strings"]):
                 en = s["en"]

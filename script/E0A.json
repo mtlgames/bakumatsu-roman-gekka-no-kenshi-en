@@ -19,7 +19,7 @@
    "id": "E0A.001",
    "ptr": "0x67956",
    "jp": "[FF03][FF13]　　　代々受けつがれてきた忍術は\n　　　　　　　　　　　彼の孫へ…\n　　　　そして後世へ伝えられる　",
-   "en": "The ninja arts, handed down\nfor generations, passed to his\ngrandson... and on to the ages.",
+   "en": "The ninja arts handed down for\ngenerations went to his grandson...\nAnd so on, down through the ages.",
    "status": "done",
    "notes": ""
   },
@@ -67,7 +67,7 @@
    "id": "E0A.007",
    "ptr": "0x67B34",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "To rot away together with\n\nthe great pit of my ambition...",
+   "en": "The great pit of my ambition...\n\nTo rot away together with it...",
    "status": "done",
    "notes": ""
   },

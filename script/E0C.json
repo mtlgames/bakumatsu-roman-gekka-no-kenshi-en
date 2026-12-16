@@ -11,7 +11,7 @@
    "id": "E0C.000",
    "ptr": "0x4F154",
    "jp": "[FF03][FF12]　　　　　　　　　…あわれな男よ\n\n　　　　　　　　　　新たな時代…\n　　　　　そう遠い事ではあるまい\n　　　　　　黄泉の門がとじた今、\n\n　　　　死せる我が身は果てるのみ",
-   "en": "...A pitiful man.\n\nA new era...\nis not so very far off.\nThe Netherworld's Gate now closed,\n\nmy dead body can only perish.",
+   "en": "...A pitiful man.\n\nA new era...\nis not so very far off.\nThe Netherworld's Gate has closed.\n\nAnd this dead body can only perish.",
    "status": "done",
    "notes": ""
   },
@@ -51,7 +51,7 @@
    "id": "E0C.005",
    "ptr": "0x4F354",
    "jp": "[FF03][FF12]　　　　　我が野望の大穴とともに\n\n　　　　　　　　　朽ちて果てるも",
-   "en": "To rot away together with\n\nthe great pit of my ambition...",
+   "en": "The great pit of my ambition...\n\nTo rot away together with it...",
    "status": "done",
    "notes": ""
   },

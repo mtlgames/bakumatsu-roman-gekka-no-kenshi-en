@@ -23,3 +23,4 @@ G3	done	gfx/out/g3pieces,gfx/out/g3battle,gfx/out/mcmsg
 G3-kept	keep	partial keep, graphics.md "Battle word records": glyph cells of GKK_096 0x08090 (プレイヤー ゲム 弾き立屈同時 中段攻撃 オショ) and the 0xA0D4 name pieces (楓守矢.. ロケーション 設定操作説明) stay in place: no reached screen draws them (session 7, work/qa/s7/); phase 8 re-checks with jp_left.py --log
 G5	done	gfx/out/g3battle,gfx/out/g9cmdlist
 G5-kept	keep	partial keep, graphics.md "Battle word records": glyph cells of GKK_096 0x231E4 (コンティニュ リセット セレクトボタンで) stay in place: no reached screen draws them (continue, training, VS select seen in session 7); phase 8 re-checks with jp_left.py --log
+A7	done	gfx/out/biopage

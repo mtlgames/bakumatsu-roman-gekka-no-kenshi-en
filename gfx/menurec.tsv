@@ -33,17 +33,17 @@ file	offset	pieces (u,v,w per piece; count fixed by the original record)	note
 212_g04_F5.bin	0xED53	104,208,27	Mono
 212_g04_F5.bin	0xED5A	80,32,27	Save
 212_g04_F5.bin	0xED61	128,32,27	Load
-212_g04_F5.bin	0xED68	0,0,70	Options (orange title; ink 3-66, tools/inkspan.py)
-212_g04_F5.bin	0xED6F	0,120,104	Game Setup
+212_g04_F5.bin	0xED68	0,0,120	Options (orange title, centred in the original's 120-px slot: the title is drawn from a fixed left x)
+212_g04_F5.bin	0xED6F	0,120,124	Game Setup (centred in the original's 124-px slot)
 212_g04_F5.bin	0xED76	0,24,112	Button Setup
 212_g04_F5.bin	0xED7D	0,48,55 58,24,54	Sound + Setup (piece 2 = "Setup" of the Button Setup row, 5 px word gap)
-212_g04_F5.bin	0xED88	0,96,112	Memory Card
+212_g04_F5.bin	0xED88	0,96,168	Memory Card (centred in the original's 168-px slot)
 SLPM_861.18	0xB450	72,48,32 255,0,1 255,0,1	Pause (battle records: sheets GKK_096 0x08090 at page v 0, 0x231E4 at v 64; gfx/g3battle.tsv; 255,0,1 = 1-px blank filler)
 SLPM_861.18	0xB45F	0,0,71	Button Setup (pause menu; also Options > Button Setup)
 SLPM_861.18	0xB466	80,0,69	Command List (pause menu + command list title)
 SLPM_861.18	0xB46D	0,64,70	Back to Title
 SLPM_861.18	0xB474	216,64,26	Back
-SLPM_861.18	0xB47B	0,48,73 255,0,1 255,0,1 255,0,1	Really reset?
+SLPM_861.18	0xB47B	0,48,72 255,0,1 255,0,1 255,0,1	Really reset? (72: at 73 it showed Pause's first column)
 SLPM_861.18	0xB48E	108,48,20 255,0,1	Yes
 SLPM_861.18	0xB499	132,48,14 255,0,1 255,0,1	No
 SLPM_861.18	0xB4A8	166,64,50	Opponent (training: dummy action)
@@ -60,7 +60,7 @@ SLPM_861.18	0xB4FE	0,80,57	Always Max
 SLPM_861.18	0xB505	70,64,95	Change Character
 SLPM_861.18	0xB50C	160,0,74	Are you sure?
 SLPM_861.18	0xB513	64,32,57 255,0,1	Weak Slash (Options > Button Setup and the pause Button Setup)
-SLPM_861.18	0xB51E	124,32,69	Strong Slash
+SLPM_861.18	0xB51E	124,32,68	Strong Slash (68: at 69 it showed Kick's first column, phase-8 tour)
 SLPM_861.18	0xB525	192,32,24 255,0,1	Kick
 SLPM_861.18	0xB530	220,32,30	Repel
 SLPM_861.18	0xB537	112,16,42 112,192,16	Special 1 (piece 2 = the digit glyph, unchanged)
