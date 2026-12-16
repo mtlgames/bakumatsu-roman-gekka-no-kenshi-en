@@ -104,4 +104,4 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
   drop the Gaiki / Tenmon prefixes: her overlay cannot grow, see cmdlist.tsv notes). Second-level suffixes the same way (逸刀・新月・裏 = Itto: Shingetsu: Ura).
 - A prefix dropped for space is a D4 last resort: flag it in `docs/polish.md` "Command list".
 - Open before release (polish.md "Command list"): check against the official English move lists (D2); unsure
-  readings 亀笠 Kamegasa vs 亀舞 Kibu, 狂喜 / 凶飢 (both "Kyoki" now: tell them apart).
+  readings 亀笠 Kamegasa vs 亀舞 Kibu, 狂喜 / 凶飢 (same reading kyoki: glossed "Meiji Shiai: Joy" / "Meiji Shiai: Hunger" to tell them apart).

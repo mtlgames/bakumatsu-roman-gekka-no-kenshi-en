@@ -7,7 +7,7 @@ GAL_022_g01_15_0078C0	clear	204,97,15,5	1				-	-			を (tail of the Japanese col
 GAL_022_g01_15_0078C0	text	189,10,38,87	1	No fund-\nraising\non your\nown.	comic-b		15	-	cm		一、勝手に金策をいたすべからず
 GAL_022_g01_15_0078C0	text	151,90,45,54	1	...So\nno loans\nwithout\nasking.	comic-b		15	-	cm		…つまり勝手に金を借りるなということだ
 GAL_022_g01_15_0078C0	text	13,48,50,73	1	Whoever\nbreaks\nthis must\ncommit\nseppuku...	comic-b		15	-	cm		これに背いた者は切腹……
-GAL_022_g01_15_0078C0	text	0,224,94,16	0	Katori Matto-san	sans-b		4	-	lm		カトリマットさん (author strip)
+GAL_022_g01_15_0078C0	text	0,224,94,16	0	Katorimatto-san	sans-b		4	-	lm		カトリマットさん (author strip)
 GAL_022_g01_15_00F100	text	193,13,32,52	1	By the\nway...	comic-b		15	-	cm		ちなみに……
 GAL_022_g01_15_00F100	text	16,56,42,90	1	I'm\ntotally\nbroke.	comic-b		15	-	cm		無一文なんです。
 GAL_022_g01_15_013C40	text	110,24,34,44	1	Sure!\nMy\ntreat!	comic-b		15	-	cm		イイよおごるよ
@@ -55,7 +55,7 @@ GAL_027_g01_1A_00F100	text	190,13,34,58	1	What\nabout\nhim?	comic-b		15	-	cm		�
 GAL_027_g01_1A_013C40	text	198,15,26,62	1	Then\nthat\none?	comic-b		15	-	cm		じゃあれ
 GAL_027_g01_1A_013C40	text	133,16,52,66	1	He's a\nwomanizer!!	comic-b		15	-	cm		スケコマシやな!! (hand-lettered えぇっ on the art left)
 GAL_028_g01_1B_000000	clear	76,13,56,15	1				-	-			星/シ (tops of the columns)
-GAL_028_g01_1B_000000	text	72,28,60,81	1	What is it\nthat's so\nthrilling\nabout the\nturning of\nthe stars...?	comic-b		15	-	cm		星のめぐりのシビレるのって何だろうか… (thought bubble)
+GAL_028_g01_1B_000000	text	72,28,60,81	1	What is it\nthat's so\ntingly\nabout the\nturning of\nthe stars...?	comic-b		15	-	cm		星のめぐりのシビレるのって何だろうか… (thought bubble)
 GAL_028_g01_1B_000000	text	20,13,26,53	1	Bzzt\nBzzt	impact		15	-	cm		ビリビリ (sfx on plain white; the オう scribble below is left)
 GAL_028_g01_1B_000000	text	0,224,200,16	0	The Truth	sans-b		4	-	lm		真実 (title strip)
 GAL_028_g01_1B_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; kanji unsure) (tiny hand-lettered ヤッ! and camera sfx left)
@@ -115,13 +115,13 @@ GAL_033_g01_20_013C40	text	92,62,42,50	1	Yeah.\nA lot of\nthings...	comic-b		15	
 GAL_034_g01_21_000000	text	172,13,54,62	1	Wait, wait!\nYou just\ncaught...?	comic-b		15	-	cm		待て待て 今、釣っ…?
 GAL_034_g01_21_000000	text	30,84,22,44	1	Mmm	comic-b		15	-	cm		むうう
 GAL_034_g01_21_000000	text	0,224,200,16	0	Fateful Encounter, Universe	sans-b		4	-	lm		めぐり逢い、宇宙 (title strip)
-GAL_034_g01_21_0078C0	text	187,40,40,102	1	It's\na big\none!!	comic-b		15	-	cm		大物じゃあっっ
+GAL_034_g01_21_0078C0	text	187,40,40,102	1	It's\na big\n'un!!	comic-b		15	-	cm		大物じゃあっっ
 GAL_034_g01_21_0078C0	text	0,224,100,16	0	Kosou-san	sans-b		4	-	lm		紅霜さん (author strip; reading of 紅霜 unsure)
 GAL_034_g01_21_00F100	text	152,100,18,36	1	Oh?!	comic-b		15	-	cm		おお?!
 GAL_034_g01_21_013C40	clear	122,68,22,29	1				-	-			(123) circled number
 GAL_034_g01_21_013C40	text	36,13,106,78	1	That was Genbu no\nOkina (123)'s first\nmeeting with Kaede.	comic-b		15	-	cm		玄武の翁(123)楓との出会いであった。
 GAL_035_g01_22_000000	clear	196,23,14,12	1				-	-			…ちぃ (top of the column)
-GAL_035_g01_22_000000	text	153,34,59,66	1	...Ah.\nThe cherry\nblossoms\nare starting\nto fall.	comic-b		15	-	cm		…ちぃ 桜が散りはじめたぜい
+GAL_035_g01_22_000000	text	153,34,59,66	1	...Tch.\nThe cherry\nblossoms\nare startin'\nto fall.	comic-b		15	-	cm		…ちぃ 桜が散りはじめたぜい
 GAL_035_g01_22_000000	text	0,224,200,16	0	Whose Fault?	sans-b		4	-	lm		誰の所為 (title strip)
 GAL_035_g01_22_0078C0	text	0,224,100,16	0	Miito-san	sans-b		4	-	lm		みいとさん (author strip)
 GAL_035_g01_22_00F100	text	178,32,42,76	1	There are\nno strong\nones left!	comic-b		15	-	cm		強者がおらーん
@@ -147,7 +147,7 @@ GAL_037_g01_24_00F100	text	18,16,40,126	15	...so I got\nticked off...	comic-b		0
 GAL_037_g01_24_013C40	text	80,22,36,118	1	Straight!	comic-b		15	-	cm		ストレート (tiny script on the left panel left)
 GAL_038_g01_25_000000	text	170,20,54,112	1	My hobby\nis collecting\nbells!!	comic-b		15	-	cm		うちの趣味は鈴あつめや!!
 GAL_038_g01_25_000000	text	0,224,200,16	0	Culture Shock!!	sans-b		4	-	lm		かるちゃーしょっく!! (title strip)
-GAL_038_g01_25_0078C0	text	190,20,36,100	1	Look\nat these\n13!	comic-b		15	-	cm		みてみい十三
+GAL_038_g01_25_0078C0	text	190,20,36,100	1	Look\nat this,\nJuzoh!	comic-b		15	-	cm		みてみい十三
 GAL_038_g01_25_0078C0	text	16,20,50,120	1	This is\nmy\ncollection!!	comic-b		15	-	cm		うちのこれくしょんや!! (hand-lettered sfx チッン and tiny scribbles left)
 GAL_038_g01_25_0078C0	text	0,224,100,16	0	Yu Yamizuki-san	sans-b		4	-	lm		闇月優さん (author strip; first kanji unclear, reading unsure)
 GAL_038_g01_25_013C40	text	16,18,34,112	1	That's\nno bell!!	comic-b		15	-	cm		鈴なんかそれ!!

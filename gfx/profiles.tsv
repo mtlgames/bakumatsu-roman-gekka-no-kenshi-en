@@ -49,7 +49,7 @@ GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n                   16 kan (60 kg)
 GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
 GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n                   Katana "Tsuki no Katsura"	sans-b	11	3	-	lt		profile value
 GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n                   Kassatsu Chito-ryu	sans-b	11	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n                   Kassatsu Itto-ryu	sans-b	11	3	-	lt		profile value
 GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
 GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Adoptive father: Gaisei (deceased)\n                   Adoptive sister: Yuki\n                   Adoptive brother: Kaede	sans-b	11	3	-	lt		profile value
 GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
@@ -83,7 +83,7 @@ GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n                   13 kan (49 kg)
 GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
 GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n                   Long spear "Botan"	sans-b	11	3	-	lt		profile value
 GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n                   Kasshin spear art	sans-b	11	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n                   Kasshin long spear art	sans-b	11	3	-	lt		profile value
 GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
 GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Adoptive father: Gaisei (deceased)\n                   Adoptive brother: Moriya Minakata\n                   Adoptive brother: Kaede	sans-b	11	3	-	lt		profile value
 GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
@@ -99,7 +99,7 @@ GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n         
 GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
 GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Snow crystal	sans-b	11	3	-	lt		profile value
 GAL_232_g01_E7_00F160	clear	0,0,256,256	0								wipe story page
-GAL_232_g01_E7_00F160	text	0,0,256,256	-	Orphaned young by a disaster, Yuki was\ntaken in by the same master as Kaede and\nMoriya, and the two welcomed her warmly.\nSelf-conscious about looking so different from\nthem, Yuki trusted and admired the pair, and\ntook up the sword. Weaker in the arm than\nKaede or Moriya, she learned the spear from\ntheir master, and made up for her lack of\nstrength with reach and willpower. They\nhoned their skills together; at times she was\nthe big sister of the group, at others simply a\nyoung woman, and those days were pure\nhappiness to her. Then, when Yuki was 13,\nthe incident occurred and the three were torn\napart. Five years on... Yuki takes up her\nmaster's spear and sets out after the two, to\nstop Kaede, to save Moriya, whom she holds\ndear, and to learn the truth of that day.	sans	12	3	-	lt		story, 18 lines
+GAL_232_g01_E7_00F160	text	0,0,256,256	-	Orphaned young by a disaster, Yuki was\ntaken in by the same master as Kaede and\nMoriya, and the two welcomed her warmly.\nSelf-conscious about looking so different from\nthem, Yuki trusted and admired the pair, and\ntook up the sword. Weaker in the arm than\nKaede or Moriya, she learned the spear from\ntheir master, and made up for her lack of\nstrength with reach and centrifugal force. They\nhoned their skills together; at times she was\nthe big sister of the group, at others simply a\nyoung woman, and those days were pure\nhappiness to her. Then, when Yuki was 13,\nthe incident occurred and the three were torn\napart. Five years on... Yuki takes up her\nmaster's spear and sets out after the two, to\nstop Kaede, to save Moriya, whom she holds\ndear, and to learn the truth of that day.	sans	12	3	-	lt		story, 18 lines
 GAL_232_g01_E7_0171A0	clear	0,0,128,96	0								story fits the main page; tail blank
 GAL_233_g01_E8_000000	clear	16,2,113,19	3								wipe 玄武の翁 (black plate, as the original single-glyph banners)
 GAL_233_g01_E8_000000	text	18,3,108,18	-	Genbu no Okina	sans-b	14	1	3:1	cm	0.93	玄武の翁 (glossary)
@@ -133,7 +133,7 @@ GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                 
 GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
 GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Fishing rod and creel	sans-b	11	3	-	lt		profile value
 GAL_233_g01_E8_00F160	clear	0,0,256,256	0								wipe story page
-GAL_233_g01_E8_00F160	text	0,0,256,256	-	Awakening to the ultimate secret, the\n"Buddha-Discarding Blade", he perfected\nShinshin-ryu. Admired for his heart and skill,\nhe became the guardian god Genbu and\ntrained the men who would take up that\nimportant post, all the while indulging his love\nof fishing. Five years ago a boy named Kaede\ncame running to him. Okina taught him all his\nswordsmanship and raised him. Kaede's\nprogress was astonishing; before long he\ncould land a point on his master. One day,\nKaede resolved on something and left Okina's\nside without a word. But the old man had\nnoticed. "Well, well. I'd best see that boy off,\nlest he head the wrong way. And it's about\ntime I settled matters myself." Taking up his\ncreel and rod, Okina slowly followed after\nKaede.	sans	12	3	-	lt		story, 18 lines
+GAL_233_g01_E8_00F160	text	0,0,256,256	-	Awakening to the ultimate secret, the\n"Buddha-Discarding Blade", he perfected\nShinshin-ryu. Admired for his heart and skill,\nhe became the guardian god Genbu and\ntrained the men who would take up that\nimportant post, all the while indulging his love\nof fishing. Five years ago a boy named Kaede\ncame running to him. Okina taught him all his\nswordsmanship and raised him. Kaede's\nprogress was astonishing; before long he\ncould land a point on his master. One day,\nKaede resolved on something and left Okina's\nside without a word. But the old man had\nnoticed. "Well, well. I'd best watch over the boy,\nlest he head the wrong way. And it's about\ntime I settled matters myself." Taking up his\ncreel and rod, Okina slowly followed after\nKaede.	sans	12	3	-	lt		story, 18 lines
 GAL_233_g01_E8_0171A0	clear	0,0,128,96	0								story fits the main page; tail blank
 GAL_234_g01_E9_000000	clear	22,2,99,19	3								wipe 一条あかり (black plate, as the original single-glyph banners)
 GAL_234_g01_E9_000000	text	18,3,108,18	-	Akari Ichijo	sans-b	14	1	3:1	cm		一条あかり (glossary)
@@ -167,7 +167,7 @@ GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n         
 GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
 GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Ofuda and gohei, ribbon	sans-b	11	3	-	lt		profile value
 GAL_234_g01_E9_00F160	clear	0,0,256,256	0								wipe story page
-GAL_234_g01_E9_00F160	text	0,0,256,256	-	The Ichijo family serves as a sort of\nobserver-guardian. One day, Akari's father\nsensed a disturbance at Hell's Gate. Called to\nhis room, Akari was ordered to investigate.\n"Really? All right, leave it to me!" Her father\nstressed that she was only to investigate, but\nAkari's mind had already leapt ahead to a\nplan for taking down the mastermind.	sans	12	3	-	lt		story, 8 lines
+GAL_234_g01_E9_00F160	text	0,0,256,256	-	The Ichijo family serves as observers\nto the guardians. One day, Akari's father\nsensed a disturbance at Hell's Gate. Called to\nhis room, Akari was ordered to investigate.\n"Really? All right, leave it to me!" Her father\nstressed that she was only to investigate, but\nAkari's mind had already leapt ahead to a\nplan for taking down the mastermind.	sans	12	3	-	lt		story, 8 lines
 GAL_235_g01_EA_000000	clear	18,3,109,18	3								wipe 神崎十三 (black plate, as the original single-glyph banners)
 GAL_235_g01_EA_000000	text	18,3,108,18	-	Juzoh Kanzaki	sans-b	14	1	3:1	cm		神崎十三 (glossary)
 GAL_235_g01_EA_007120	clear	0,0,256,256	0								wipe stat sheet
@@ -266,7 +266,7 @@ GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n               
 GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
 GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Darkness, rain,\n                   a huge weapon	sans-b	11	3	-	lt		profile value
 GAL_237_g01_EC_00F160	clear	0,0,256,256	0								wipe story page
-GAL_237_g01_EC_00F160	text	0,0,256,256	-	The influence of "Hell's Gate" had plunged the\nage into chaos once more. The thrill of risking\none's life... Cutting down ordinary men could\ngive him that much, but to Shikyoh this was\nthe perfect chance for a far greater thrill. "More\nof them... stronger ones... I want to cut them\ndown...!" Shikyoh's heart was screaming. Just\nthen, a mysterious man spoke to him.\n"Legendary slayer... I will let you cut down as\nmany as you please...." With that, the man\nvanished into the darkness. Shikyoh only\ngrinned.	sans	12	3	-	lt		story, 12 lines
+GAL_237_g01_EC_00F160	text	0,0,256,256	-	The influence of "Hell's Gate" had plunged the\nage into chaos once more. The thrill of risking\none's life... Cutting down ordinary men could\ngive him only so much, but to Shikyoh this was\nthe perfect chance for a far greater thrill. "More\nof them... stronger ones... I want to cut them\ndown...!" Shikyoh's heart was screaming. Just\nthen, a mysterious man spoke to him.\n"Legendary slayer... I will let you cut down as\nmany as you please...." With that, the man\nvanished into the darkness. Shikyoh only\ngrinned.	sans	12	3	-	lt		story, 12 lines
 GAL_238_g01_ED_000000	clear	28,3,88,18	3								wipe 天野漂 (black plate, as the original single-glyph banners)
 GAL_238_g01_ED_000000	text	18,3,108,18	-	Hyo Amano	sans-b	14	1	3:1	cm		天野漂 (glossary)
 GAL_238_g01_ED_007120	clear	0,0,256,256	0								wipe stat sheet
@@ -431,7 +431,7 @@ GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n             
 GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
 GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Sanskrit characters, two\n                   swords	sans-b	11	3	-	lt		profile value
 GAL_242_g01_F1_00F160	clear	0,0,256,256	0								wipe story page
-GAL_242_g01_F1_00F160	text	0,0,256,256	-	Even after death, Musashi's soul wandered in\nthe darkness. "If the world is at war, there will\nbe none to oppose my swordsmanship... What\na pity..." Then a voice rang out from the depths\nof the darkness. "That wish... I will grant it." At\nthat instant, Musashi was wrapped in a\ndazzling light. Little by little, light returned to\nhis eyes and strength to his body. "The living\nworld," Musashi muttered, and began to drag\nhis still-incomplete body forward.	sans	12	3	-	lt		story, 10 lines
+GAL_242_g01_F1_00F160	text	0,0,256,256	-	Even after death, Musashi's soul wandered in\nthe darkness. "Were the world at war, none\ncould match my swordsmanship... What\na pity..." Then a voice rang out from the depths\nof the darkness. "That wish... I will grant it." At\nthat instant, Musashi was wrapped in a\ndazzling light. Little by little, light returned to\nhis eyes and strength to his body. "The living\nworld," Musashi muttered, and began to drag\nhis still-incomplete body forward.	sans	12	3	-	lt		story, 10 lines
 GAL_243_g01_F2_000000	clear	15,2,114,19	3								wipe 嘉神慎之介 (black plate, as the original single-glyph banners)
 GAL_243_g01_F2_000000	text	18,3,108,18	-	Shinnosuke Kagami	sans-b	14	1	3:1	cm	0.76	嘉神慎之介 (glossary)
 GAL_243_g01_F2_007120	clear	0,0,256,256	0								wipe stat sheet

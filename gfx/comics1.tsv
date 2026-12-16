@@ -148,7 +148,7 @@ GAL_013_g01_0C_000000	text	145,12,82,69	-	You there, is it\ntrue that you\ncan c
 GAL_013_g01_0C_0078C0	text	0,224,96,16	0	Haruka Ei-san	sans-b		4	-	lm		author strip: 詠はるかさん
 GAL_013_g01_0C_0078C0	clear	24,24,18,89	4		comic-b		1	-	cm		ようかい？ (clear)
 GAL_013_g01_0C_0078C0	clear	50,25,19,54	4		comic-b		1	-	cm		なんか (clear)
-GAL_013_g01_0C_0078C0	text	20,12,53,101	-	Yokai...\nor what?	comic-b		1	-	cm		なんか ようかい？ (pun on なんか用かい, "need something?")
+GAL_013_g01_0C_0078C0	text	20,12,53,101	-	Yokai?\nWhaddya\nwant?	comic-b		1	-	cm		なんか ようかい？ (pun on なんか用かい, "need something?")
 GAL_013_g01_0C_013C40	clear	22,15,16,47	4		comic-b		15	-	cm		いいっ (clear)
 GAL_013_g01_0C_013C40	clear	41,13,18,51	4		comic-b		15	-	cm		言わんで (clear)
 GAL_013_g01_0C_013C40	clear	62,15,16,33	4		comic-b		15	-	cm		２回 (clear)

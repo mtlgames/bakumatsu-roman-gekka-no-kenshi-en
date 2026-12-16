@@ -54,6 +54,14 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - A strip of garbled glyphs at the top left, on black, for a frame or two while a cutscene loads after the
   two-line win screen: the original does the same (the old text box redrawn with the next scene's font).
 - PLEASE WAIT banners and "Press Start" style lettering in English are redrawn graphics, not bugs.
+- VS screen name plates slide in, flash white and then settle (dark plate, white name, dark outline). A plate that
+  is blank, pale or white in one tile is mid-flash, and the EN and JP runs reach the flash a few frames apart: judge
+  the settled plate (white English reading top to bottom). Only a plate that never shows a name is an `issue`.
+- Training pause menu, continue screen and 4-koma tiles have small text: check them on the zoomed crops
+  (`--passes 2`) before calling them unreadable.
+- Ending / cutscene subtitles: white English letters with a dark-blue edge (the JP glyphs have a grey edge), so
+  they look pale cyan at sheet scale. Known and logged in polish.md: `ok` unless a line is hard to read.
+- Four Gods orbs keep their 玄 / 龍 / 虎 / 朱 crests, as in the original (D21).
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:

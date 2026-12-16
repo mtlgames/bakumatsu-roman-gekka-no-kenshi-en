@@ -1264,9 +1264,9 @@ GAL_047_g01_2E_00F100	clear	28,69,32,2	1	-							cleared JP 自分かて13のく
 GAL_047_g01_2E_00F100	clear	29,71,28,2	1	-							cleared JP 自分かて13のくせに
 GAL_047_g01_2E_00F100	clear	31,73,24,2	1	-							cleared JP 自分かて13のくせに
 GAL_047_g01_2E_00F100	text	21,25,47,10	-	Look who's	sans-b	8	15	-	cm		自分かて13のくせに
-GAL_047_g01_2E_00F100	text	21,35,48,10	-	talking, a	sans-b	8	15	-	cm		自分かて13のくせに
-GAL_047_g01_2E_00F100	text	21,45,46,10	-	13-year-	sans-b	8	15	-	cm		自分かて13のくせに
-GAL_047_g01_2E_00F100	text	25,52,37,13	-	old!	sans-b	8	15	-	cm		自分かて13のくせに
+GAL_047_g01_2E_00F100	text	21,35,48,10	-	talking,	sans-b	8	15	-	cm		自分かて13のくせに
+GAL_047_g01_2E_00F100	text	21,45,46,10	-	"Thirteen"	sans-b	8	15	-	cm		自分かて13のくせに
+GAL_047_g01_2E_00F100	text	25,52,37,13	-	Juzoh!	sans-b	8	15	-	cm		自分かて13のくせに
 GAL_047_g01_2E_00F100	clear	74,16,32,2	1	-							cleared JP 少しは節約…
 GAL_047_g01_2E_00F100	clear	74,18,34,2	1	-							cleared JP 少しは節約…
 GAL_047_g01_2E_00F100	clear	73,20,36,2	1	-							cleared JP 少しは節約…
@@ -3744,8 +3744,8 @@ GAL_058_g01_39_0078C0	clear	160,94,66,2	1	-							cleared JP そこや! 十三!!
 GAL_058_g01_39_0078C0	clear	160,96,66,2	1	-							cleared JP そこや! 十三!! そのスキに突っ込むんや!! (open paper)
 GAL_058_g01_39_0078C0	clear	160,98,66,2	1	-							cleared JP そこや! 十三!! そのスキに突っ込むんや!! (open paper)
 GAL_058_g01_39_0078C0	text	161,40,64,11	-	Now, Juzoh!!	sans-b	9	15	-	cm		そこや! 十三!! そのスキに突っ込むんや!! (open paper)
-GAL_058_g01_39_0078C0	text	161,48,64,15	-	Strike while	sans-b	9	15	-	cm		そこや! 十三!! そのスキに突っ込むんや!! (open paper)
-GAL_058_g01_39_0078C0	text	161,62,64,11	-	he's open!!	sans-b	9	15	-	cm		そこや! 十三!! そのスキに突っ込むんや!! (open paper)
+GAL_058_g01_39_0078C0	text	161,48,64,15	-	Let him	sans-b	9	15	-	cm		そこや! 十三!! そのスキに突っ込むんや!! (open paper)
+GAL_058_g01_39_0078C0	text	161,62,64,11	-	have it!!	sans-b	9	15	-	cm		そこや! 十三!! そのスキに突っ込むんや!! (open paper)
 GAL_058_g01_39_00F100	clear	186,17,38,2	1	-							cleared JP なに言うてんねん
 GAL_058_g01_39_00F100	clear	184,19,42,2	1	-							cleared JP なに言うてんねん
 GAL_058_g01_39_00F100	clear	183,21,44,2	1	-							cleared JP なに言うてんねん
@@ -3839,10 +3839,10 @@ GAL_058_g01_39_013C40	clear	175,78,53,2	1	-							cleared JP そのツッコミ�
 GAL_058_g01_39_013C40	clear	175,80,53,2	1	-							cleared JP そのツッコミやないわーッ!! (Akari)
 GAL_058_g01_39_013C40	clear	175,82,53,2	1	-							cleared JP そのツッコミやないわーッ!! (Akari)
 GAL_058_g01_39_013C40	clear	175,84,53,2	1	-							cleared JP そのツッコミやないわーッ!! (Akari)
-GAL_058_g01_39_013C40	text	176,28,51,11	-	That's not	sans-b	9	15	-	cm		そのツッコミやないわーッ!! (Akari)
-GAL_058_g01_39_013C40	text	176,39,51,11	-	the kind of	sans-b	9	15	-	cm		そのツッコミやないわーッ!! (Akari)
-GAL_058_g01_39_013C40	text	176,50,51,11	-	retort I	sans-b	9	15	-	cm		そのツッコミやないわーッ!! (Akari)
-GAL_058_g01_39_013C40	text	176,61,51,11	-	meant!!	sans-b	9	15	-	cm		そのツッコミやないわーッ!! (Akari)
+GAL_058_g01_39_013C40	text	176,28,51,11	-	Not THAT	sans-b	9	15	-	cm		そのツッコミやないわーッ!! (Akari)
+GAL_058_g01_39_013C40	text	176,39,51,11	-	kind of	sans-b	9	15	-	cm		そのツッコミやないわーッ!! (Akari)
+GAL_058_g01_39_013C40	text	176,50,51,11	-	"let him	sans-b	9	15	-	cm		そのツッコミやないわーッ!! (Akari)
+GAL_058_g01_39_013C40	text	176,61,51,11	-	have it"!!	sans-b	9	15	-	cm		そのツッコミやないわーッ!! (Akari)
 GAL_059_g01_3A_000000	text	0,222,238,20	0	Could It Be... Seppuku Material?	sans-b	14	4	-	lm		もしかして、切腹モノ？ (title strip)
 GAL_059_g01_3A_0078C0	text	0,222,238,20	0	Mayama Takumi-san	sans-b	14	4	-	lm		真山巧さん (author strip; reading unsure)
 GAL_059_g01_3A_000000	clear	52,24,36,2	1	-							cleared JP あ (balloon)
@@ -4048,11 +4048,11 @@ GAL_060_g01_3B_0078C0	clear	49,82,43,2	1	-							cleared JP ボスキャラ前�
 GAL_060_g01_3B_0078C0	clear	49,84,43,2	1	-							cleared JP ボスキャラ前に因縁キャラとの対決かい!?
 GAL_060_g01_3B_0078C0	clear	49,86,43,2	1	-							cleared JP ボスキャラ前に因縁キャラとの対決かい!?
 GAL_060_g01_3B_0078C0	clear	49,88,43,2	1	-							cleared JP ボスキャラ前に因縁キャラとの対決かい!?
-GAL_060_g01_3B_0078C0	text	50,27,41,10	-	A boss	sans-b	8	15	-	cm		ボスキャラ前に因縁キャラとの対決かい!?
-GAL_060_g01_3B_0078C0	text	50,37,41,10	-	battle with	sans-b	8	15	-	cm		ボスキャラ前に因縁キャラとの対決かい!?
-GAL_060_g01_3B_0078C0	text	50,47,41,10	-	a rival	sans-b	8	15	-	cm		ボスキャラ前に因縁キャラとの対決かい!?
-GAL_060_g01_3B_0078C0	text	50,57,41,10	-	from the	sans-b	8	15	-	cm		ボスキャラ前に因縁キャラとの対決かい!?
-GAL_060_g01_3B_0078C0	text	50,67,41,10	-	past!?	sans-b	8	15	-	cm		ボスキャラ前に因縁キャラとの対決かい!?
+GAL_060_g01_3B_0078C0	text	50,27,41,10	-	A rival	sans-b	8	15	-	cm		ボスキャラ前に因縁キャラとの対決かい!?
+GAL_060_g01_3B_0078C0	text	50,37,41,10	-	from the	sans-b	8	15	-	cm		ボスキャラ前に因縁キャラとの対決かい!?
+GAL_060_g01_3B_0078C0	text	50,47,41,10	-	past, just	sans-b	8	15	-	cm		ボスキャラ前に因縁キャラとの対決かい!?
+GAL_060_g01_3B_0078C0	text	50,57,41,10	-	before the	sans-b	8	15	-	cm		ボスキャラ前に因縁キャラとの対決かい!?
+GAL_060_g01_3B_0078C0	text	50,67,41,10	-	boss!?	sans-b	8	15	-	cm		ボスキャラ前に因縁キャラとの対決かい!?
 GAL_060_g01_3B_0078C0	clear	182,16,46,2	1	-							cleared JP おっ!! いいね いいねぇ
 GAL_060_g01_3B_0078C0	clear	182,18,46,2	1	-							cleared JP おっ!! いいね いいねぇ
 GAL_060_g01_3B_0078C0	clear	182,20,46,2	1	-							cleared JP おっ!! いいね いいねぇ

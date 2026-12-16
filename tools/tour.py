@@ -29,6 +29,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -207,8 +208,17 @@ def sheet(srcs, out, extra=()):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     for old in glob.glob(os.path.join(os.path.dirname(out), "sheet*.png")):
         os.remove(old)
+    tmp = None
+    if sum(len(s) + 1 for s in srcs) > 20000:
+        # Windows caps a command line at 32767 chars (TEMP's viewer pages run past it): pass one dir of copies
+        tmp = tempfile.mkdtemp(prefix="tour_sheet_")
+        for k, s in enumerate(srcs):
+            shutil.copy(s, os.path.join(tmp, "f%06d.png" % k))
+        srcs = [tmp]
     subprocess.call([sys.executable, "-X", "utf8", SHEET, *srcs, "--cols", "3", "--max", "9", "--div", "1",
                      "--out", out, *extra], cwd=ROOT, stdout=subprocess.DEVNULL)
+    if tmp:
+        shutil.rmtree(tmp)
 
 
 def last_ok(log):

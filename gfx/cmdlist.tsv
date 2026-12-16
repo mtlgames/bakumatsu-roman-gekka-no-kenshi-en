@@ -71,8 +71,8 @@ list	index	jp	en	note
 007_g00_07_87944	09	（空中）	(air)	note （空中） = done in the air
 007_g00_07_87944	10	無慈悲刺し	Mujihi Sashi	-
 007_g00_07_87944	11	（接近）	(close)	-
-007_g00_07_87944	12	迷児死哀・狂喜	Meiji Shiai: Kyoki	狂喜 and 凶飢 (row 14) are a pun, both read kyoki
-007_g00_07_87944	14	迷児死哀・凶飢	Meiji Shiai: Kyoki	same reading as row 12; the two differ only by button count
+007_g00_07_87944	12	迷児死哀・狂喜	Meiji Shiai: Joy	狂喜 and 凶飢 (row 14) are a pun, both read kyoki: glossed (joy / hunger) to tell them apart
+007_g00_07_87944	14	迷児死哀・凶飢	Meiji Shiai: Hunger	same reading as row 12; the two differ only by button count
 008_g00_08_857DC	00	雀刺し	Suzume Sashi	Amano (shogi-themed names)
 008_g00_08_857DC	02	九手詰め	Kyute Zume	-
 008_g00_08_857DC	03	連打	mash	note □連打 = press the button repeatedly; the button box stays before it
