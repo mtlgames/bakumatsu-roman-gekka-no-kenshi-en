@@ -340,7 +340,7 @@ English). Tick each `[x]` when fixed or `waived: reason`.
 - [ ] G3/G4 設定 = "Setup" everywhere (Game/Button/Sound Setup): "Settings" does not fit the 32-px piece.
 
 ## Command list (G9/G5, 2026-12-17, gfx/cmdlist.tsv)
-- [ ] Move names are Hepburn readings by a translator agent, not checked against SNK's English *The Last Blade* move lists (D2): check them when a source is at hand.
+- [ ] Move names are Hepburn readings by a translator agent, not checked against SNK's English *The Last Blade* move lists (D2): check them when a source is at hand. Session 10: the move-list sites refuse automated fetches (snk.fandom 402, GameFAQs 403, dreamcancel empty); search snippets gave Kaede's 一刀・東風 = "Ittou Tabakaze" and 晨明・疾風 = "Shinmei Hayate", so 東風 Kochi -> Tabakaze and 疾風 Shippu -> Hayate are fixed in gfx/cmdlist.tsv; the rest still needs a source (neo-arcadia.com/neoencyclopedia/last_blade_moves.pdf was not tried).
 - [ ] Prefixes dropped for space: Moriya's 活殺・ (Kassatsu) names -> "Izayoi Gekka", "Midare Setsugekka"; Akari's and Aka-Tanuki's 劾鬼・ / 天文・ names (Akari's overlay is the largest of its load group, so her list cannot grow).
 - [ ] Unsure readings: Kaede 疾風 Shippu (or Hayate), 嵐討 Ranto, 晨明 Shinmei; Okina 亀笠 Kamegasa vs 亀舞 Kibu (same kanji, two readings); Akari 劾鬼 Gaiki; Shikyoh 斬肉大鋏, 迷児死哀, 狂喜 / 凶飢 both "Kyoki"; final-boss Kagami 黄泉への罠 "Yomi e no Wana" (glossary avoids "Yomi" for 黄泉; kept as a romanized move name).
 - [ ] **E08.003** - JP: Amano stops short when he notices the player: "Oops, I nearly forgot." - Problem: "can't forget this!" sounds like he is reaching for an object. The next line (E08.004) is him inviting the player to drink, so what he nearly forgot is the player, or his manners.

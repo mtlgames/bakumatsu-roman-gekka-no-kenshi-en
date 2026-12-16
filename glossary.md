@@ -95,7 +95,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 
 ## Move names (command lists G9, `gfx/cmdlist.tsv`)
 - Romanized, not translated (D2: the official *Last Blade* move lists romanize them too): Hepburn, no macrons, long
-  vowels dropped (東風 Kochi, 嵐討 Ranto), particles kept as words (黄泉への罠 = Yomi e no Wana).
+  vowels dropped (東風 Tabakaze and 疾風 Hayate as the official lists read them, 嵐討 Ranto), particles kept as words (黄泉への罠 = Yomi e no Wana).
 - Exception to the Places table: inside a move name 黄泉 = Yomi (the romanization of the name); in dialogue it stays
   "the Netherworld" (Avoid: Yomi).
 - Shared prefix, then ": " (one cell budget: names are at most 9 cells): 一刀 / 逸刀 = Itto, 活心 = Kasshin,
@@ -104,4 +104,4 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
   drop the Gaiki / Tenmon prefixes: her overlay cannot grow, see cmdlist.tsv notes). Second-level suffixes the same way (逸刀・新月・裏 = Itto: Shingetsu: Ura).
 - A prefix dropped for space is a D4 last resort: flag it in `docs/polish.md` "Command list".
 - Open before release (polish.md "Command list"): check against the official English move lists (D2); unsure
-  readings 疾風 Shippu/Hayate, 亀笠 Kamegasa vs 亀舞 Kibu, 狂喜 / 凶飢 (both "Kyoki" now: tell them apart).
+  readings 亀笠 Kamegasa vs 亀舞 Kibu, 狂喜 / 凶飢 (both "Kyoki" now: tell them apart).

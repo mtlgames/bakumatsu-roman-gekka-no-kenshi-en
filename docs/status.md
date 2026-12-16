@@ -13,6 +13,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   "Battle word records" session-7 note; the gallery comics in game, never seen yet; Round 2-5 / Final Battle / Time
   Up / Draw / Clash! / Finish! via VS mode + `tools/lua/roundpoke.lua`), and `docs/polish.md` (~300 Minors) before
   release.
+- **Session 10 (2026-12-17, phase 8 in progress):** `tools/tour.py` (flow = every scenes.tsv scene; story = each
+  character's whole story with no stage jump, `tools/lua/pageshot.lua` shooting every text page and logging string
+  ids; view = string viewer per unshown id, B tables via the story run that reached them; sheets; cover ->
+  work/qa/cover + textcover.py), `tools/phase8_check.py` (the phase check: qa_gate + cover), `docs/visual-qa-brief.md`.
+  EN + JP flow/story tours done; view run in progress. Round 1 (264 sheets, vqa.py claude): 63 issues in
+  `work/qa/p8/issues1.tsv`. Fixed so far (not yet built): G10 loading seal -> THE LAST BLADE (D19,
+  `tools/gfx_loadseal.py`), move names 東風 Tabakaze / 疾風 Hayate. To do from round 1: Character Biographies
+  viewer buttons 再停戻語終 + JP logo there (missed survey rows), Command List / Options headers off-centre,
+  story_08 choice prompt icons over "Man"/"Woman", VS opponent name plates (missing on story_06_rival, pale
+  elsewhere), story_09_kgm missing subtitle, subtitle colour (cyan vs white), pages ending mid-sentence (B dialogue,
+  endings), one-word last lines (TEMP), fan-illustration handwritten JP, story_00_kgm "she" (Kaede is male). Then
+  re-sheet story pages zoomed (reviewers could not read 1x), rebuild, re-tour, round 2.
 - **Session 9 (2026-12-17) did:** phase-6 review fixes (`.harness/reviews/...-phase6.md`): chapter 05 story pass
   re-run on the regenerated chapter (ok), `tools/phase6_check.py` now fails on a stale chapter; 力 / 技 style
   emblems redrawn as P / S in all three places (D18; graphics.md "Style emblems", `tools/gfx_styleemblem.py`,
@@ -189,6 +201,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     rather keep the Japanese 月華の剣士 logo (that would replace D5's logo clause).
   - 力 / 技 style emblems are now the letters P / S (D18, per D5) on player select and in the battle HUD. Say if
     you'd rather keep the kanji.
+  - Loading screen (D19): the 幕末浪漫 seal behind "Bakumatsu Roman" is now a "THE LAST BLADE" stamp. Say if you'd
+    rather keep the seal.
   - Comics (D17): painted sound effects stay Japanese inside the art (no English glosses); every one is listed in
     `gfx/comics_left.tsv`. Ask if you want small glosses added.
   - The PCSX-Redux GUI keyboard check was not done by hand in this unattended run; headless input works

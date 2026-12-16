@@ -1,14 +1,14 @@
 list	index	jp	en	note
-000_g00_00_90344	00	一刀・東風	Itto: Kochi	Kaede (normal)
-000_g00_00_90344	02	一刀・疾風	Itto: Shippu	-
+000_g00_00_90344	00	一刀・東風	Itto: Tabakaze	Kaede (normal)
+000_g00_00_90344	02	一刀・疾風	Itto: Hayate	-
 000_g00_00_90344	04	一刀・空牙	Itto: Kuga	-
 000_g00_00_90344	06	一刀・連刃斬	Itto: Renjinzan	-
 000_g00_00_90344	08	一刀・嵐討	Itto: Ranto	-
 000_g00_00_90344	09	（接近）	(close)	note （接近） = only when standing next to the opponent
 000_g00_00_90344	10	活心・伏龍	Kasshin: Fukuryu	-
 000_g00_00_90344	12	活心・亢龍	Kasshin: Koryu	-
-000_g00_00_90A9C	00	一刀・東風	Itto: Kochi	Kaede (awakened)
-000_g00_00_90A9C	02	晨明・疾風	Shinmei: Shippu	-
+000_g00_00_90A9C	00	一刀・東風	Itto: Tabakaze	Kaede (awakened)
+000_g00_00_90A9C	02	晨明・疾風	Shinmei: Hayate	-
 000_g00_00_90A9C	04	晨明・空牙	Shinmei: Kuga	-
 000_g00_00_90A9C	06	晨明・連刃斬	Shinmei: Renjinzan	-
 000_g00_00_90A9C	08	晨明・嵐討	Shinmei: Ranto	-
