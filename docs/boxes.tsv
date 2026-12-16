@@ -1,0 +1,13 @@
+# Width gate (tools/boxes_check.py -> the skill's boxes.py). One row per text group = the box a string's header
+# code opens (EXE handlers patched by tools/insert.py EXE_PATCH; docs/re/text.md "Boxes"). Cells are 8 px
+# half-width cells; English is fixed 8 px per character, JP glyphs take 2 cells. line_max = the cells the box's
+# grid holds per line, measured from a full-width marker or stress line (shot) in a cold-boot run of the build.
+# Shots: work/qa/shots/boxes/ (tools/measure_boxes.py, marker build + work/qa/marker). Pages: 2 lines (FF01-FF03,
+# FF09, FF0D) or 6 lines (FF04); \n\n ends a page early, as the JP does.
+#group	wrap	line_max	shot	note
+FF01	stored	36	work/qa/shots/boxes/ff01.png	MSD after-fight lines, top of a black screen, x 16-304 px, centred by the encoder; measured (marker MSD_g01.000)
+FF02	stored	36	work/qa/shots/boxes/ff02.png	ending narration (E07, E08), middle of the screen, centred; measured with a 36-cell stress line in the KGM viewer slot (same EXE box code)
+FF03	stored	36	work/qa/shots/boxes/ff03.png	KGM cutscene subtitles and ending lines, bottom, centred; measured (marker KGM.014, story_00 ending)
+FF04	stored	20	work/qa/shots/boxes/ff04.png	win quotes (TEMP), horizontal after the EXE patch: 20 cells x 6 lines, right panel x 152-312 px, left-aligned; measured (marker TEMP.002) + torture line work/qa/shots/boxes/torture.png
+FF09	stored	20	work/qa/shots/boxes/ff09.png	story-battle dialogue, one speaker (B00-B0B), left-aligned, at cell 13,7 or 5,19 by a side flag (x 104 or 40 px); measured in the KGM viewer slot (same EXE box code); in-battle scene not yet reached (status.md)
+FF0D	stored	20	work/qa/shots/boxes/ff0d.png	story-battle dialogue, other speaker, left-aligned, the opposite corner to FF09; measured in the KGM viewer slot; in-battle scene not yet reached

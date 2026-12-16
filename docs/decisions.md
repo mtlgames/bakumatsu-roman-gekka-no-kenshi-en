@@ -15,3 +15,5 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D7 | 2026-12-16 | Existing saves, memory cards, savestates | user supplies, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-16 | Review agent for independent reviews | this agent, codex, opencode | `claude` (set by the harness prompt; wins over any other setting here). |
 | D9 | 2026-12-16 | Git identity | ask, preset | Already set by the owner's new-game script; do not change it. |
+| D10 | 2026-12-17 | English font and boxes (pre-approved, D6) | 16-px cells (20 chars/line); digraph tiles; 8-px half-width cells; VWF | 8-px half-width cells: the engine already draws single 8x16 tiles (codes with bit 0x8000), so no code change and 40 chars/screen line; VWF would need a renderer rewrite for little gain. Text boxes FF01-FF03 widened 32 -> 36 cells (EXE immediates, D4 engine work first). |
+| D11 | 2026-12-17 | Vertical win quotes (TEMP) | keep vertical; horizontal in the same panel | Horizontal: English cannot read vertically. The FF04 box handler now lays out 20 cells x 6 lines in the quote panel. |

@@ -118,6 +118,11 @@ def build(out_dir, stem, edit_dirs=()):
         ovl.pack(str(DISC / "tree" / arc), dirs, str(out_dir / arc))
         overrides[arc + ".BIN"] = arc + ".BIN"
         overrides[arc + ".IDX"] = arc + ".IDX"
+    for d in edit_dirs:
+        exe_edit = Path(d) / "SLPM_861.18"
+        if exe_edit.is_file():
+            overrides["SLPM_861.18"] = Path(os.path.relpath(exe_edit, out_dir)).as_posix()
+            break
     layout(out_dir, overrides)
     image, cue = out_dir / "image.bin", out_dir / "image.cue"
     run([exe("mkpsxiso"), "-y", "-o", str(image), "-c", str(cue), str(out_dir / "layout.xml")],
@@ -157,12 +162,18 @@ def identity():
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true", help="unedited repack; exit 1 unless byte-identical")
+    ap.add_argument("--marker", action="store_true", help="marker build: every string -> its id + filler")
+    ap.add_argument("--qa", action="append", default=[], help="ID=text: override one string (stress lines)")
     a = ap.parse_args()
     if a.identity:
         ok = identity()
         print("identity build: " + ("identical" if ok else "FAILED"))
         return 0 if ok else 1
-    t1, t2 = build(ROOT / "build", "gekka_en")
+    import insert
+    unpack()
+    qa = dict(q.split("=", 1) for q in a.qa)
+    insert.run("marker" if a.marker else "en", {k: v.replace("\\n", "\n") for k, v in qa.items()})
+    t1, t2 = build(ROOT / "build", "gekka_en", [insert.EDIT])
     print(f"{t1.relative_to(ROOT)} {sha1(t1)}")
     print(f"{t2.relative_to(ROOT)} {sha1(t2)}")
     print(f"{(ROOT / 'build' / 'gekka_en.cue').relative_to(ROOT)}")

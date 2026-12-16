@@ -2,9 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build (phase 4 extract passed 2026-12-17: `tools/extract.py check`). Last
-  build: `build/gekka_en.bin` 4593b5f8... = the dump (no edits yet), smoke ok.
+- **Phase:** 6. Translate (phase 5 engine spike + marker build passed 2026-12-17: `tools/boxes_check.py`). Last
+  build: `python -X utf8 tools/build.py --marker` (every string = its id + filler), smoke ok.
 - **Done:**
+  - Phase 5 (`docs/re/text.md` "Interpreter", "Boxes", "Insertion"): the EXE text interpreter (0x80037E84) fills
+    8-px cells; codes with bit 0x8000 draw one 8x16 tile, so English = one tile per letter, 40 per screen line,
+    no renderer change (D10). Font `fonts/en8x16.txt` (drawn here, MIT) + `tools/enfont.py` (outline).
+    `tools/insert.py` (run by `tools/build.py`; `--marker`, `--qa ID=text`): per table, tiles for the English
+    characters go into its own sheet; tables rebuilt in place or appended + lui/addiu repointed; sheet cut when an
+    overlay would pass its group's RAM limit (B02). EXE patch (immediates, checked): win quotes (FF04) horizontal
+    20 x 6 in the quote panel (D11); FF01-FF03 boxes 32 -> 36 cells. Width gate `tools/boxes_check.py` ->
+    `work/text.tsv` + `docs/boxes.tsv` (6 groups, shots in `work/qa/shots/boxes/`, stress builds
+    `tools/measure_boxes.py`), torture line ok (`torture.png`). `tests/test_insert.py`. The string viewer in
+    `warp.lua` now reads table addresses from the overlays' lui/addiu, so it follows relocated tables.
   - Phase 4 extract (`docs/re/text.md`): `tools/gcell.py` (tables, glyph sheets, codec), `tools/extract.py`
     (dump/check/glyphs), `script/<table>.json` (40 tables, 1273 strings; ids `<table>.<NNN>`, `jp` decoded,
     `en` empty; g01 copies carry `same_as`). Glyph lookup fixed: per 16-px sheet row, 16 glyphs in layer 0 then 16
@@ -27,13 +37,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     ending (E00-E0B); hidden endings E0C-E1B via the ending table; Kaede's results and "The End"; the 4-koma
     loading comic. String viewer: scene `<scene>_v<N>` (KGM, TEMP, MSD rows in scenes.tsv). Save editor
     `tools/debug/save.py` (XOR checksum; `save_layout.md`). States + proof shots: `work/states/`.
-- **Next (phase 5, engine spike + marker build):** decide the English glyph source per scene (each table draws
-  from its own sheet: build an English sheet per table from the codes the English uses, 2 layers x 16 per row;
-  TEMP can use the shared font's Latin A-Z/0-9 or its own sheet; 16-px cells = 20 chars/line, so look at a
-  narrower cell or VWF), write the insert path (re-encode `script/` -> `gcell.build_table` -> patched entry in an
-  edit dir `build/edit/GKK/NNN_gGG_II.bin` -> `build.build()`; mind each overlay's RAM limit, `disc.md`), then the
-  marker build (`[id]` in every box) and the width gate (`boxes.py`). Check whether TEMP win quotes are vertical.
-  Trace the CLST command-list move-name strings (format unknown, `text.md` "Coverage").
+- **Next (phase 6, translate):** set up `tools/batches.py` (skill asset) over `script/*.json` with the box
+  budgets of `docs/boxes.tsv` (FF01-FF03 36 cells, centred by the encoder: no leading spaces; FF04 20 x 6;
+  FF09/FF0D 20 x 2 per page), the glossary (names per D2), translator dispatches, reviewer and story passes.
+  Translator rules: keep `[FFxx]` codes mid-string where the JP has them (timing, colour), mirror the JP page
+  breaks (2 lines per page except win quotes), ASCII plus … — ♪ only (`fonts/en8x16.txt`). The graphics-text
+  redraws of `docs/re/graphics.md` also belong to phase 6. Still open from phase 5: trace the CLST command-list
+  move names (format unknown, `text.md` "Coverage"); reach the B00-B0B dialogues in battle (FF09/FF0D measured in
+  the KGM viewer slot only; per-stage script e.g. B03 0x800D8724, pairs of fighters).
 - **Debug-tool gaps to close by phase 8** (not in the done-when list; add scenes when needed): character profile
   pages in キャラクター列伝 (GAL_230-243: the warp reaches the 列伝 intro and one art page only), the illustration
   viewer's full-size view, which 4-koma the loading screen picks (61 comics), locked extras (アートギャラリー,

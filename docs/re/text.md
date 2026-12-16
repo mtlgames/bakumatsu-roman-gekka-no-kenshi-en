@@ -77,9 +77,46 @@ What the check does not cover:
   traces the draw (watch the command-list screen, `cmdlist_00` state).
 - Text drawn as graphics: `graphics.md`.
 
-## English plan notes (for phase 5)
+## Interpreter and half-width cells - verified (phase 5: EXE disassembly + marker build in the emulator)
 
-Each scene ships its own glyph sheet, so English needs a new sheet per scene (Latin font cells, 2 layers) and
-re-encoded strings; offsets are relative, so strings can change length as long as the overlay stays under its RAM
-limit (`disc.md`). 16 px fixed cells give 20 chars per 320 px line: a narrower cell or VWF is the engine question.
-The shared font's Latin glyphs may already draw A-Z/0-9 (guess).
+Text task: `0x80037C98(slot, index)` starts it; the string is `table[0x80064814[slot]] + offset[index]` (overlays
+store their table and sheet addresses into `0x80064814[]` / `0x80064820[]`, with one lui/addiu pair each).
+The interpreter at **EXE 0x80037E84** lays codes into a cell grid at `$s6+0x14EC` (u16 header `h | w << 8`, then
+w x h cells, cleared to 0x14, at most 256 cells), and `0x8002EFAC` copies the grid into a 40-column screen
+tilemap of **8-px cells** (rows 8 px; each cell draws an 8x16 tile) at the box position.
+
+- A glyph code c (no bit 0x8000) fills **two** cells, c and c + 1: the left and right halves of glyph (c-0x400)/2.
+- A code with bit 0x8000 fills **one** cell with tile `(c & 0xFFF) - 0x400`: 0x8400 = left half of glyph 0
+  (blank in every scene sheet, not in TEMP's shared font), 8401-8405 = punctuation and the long-dash pieces.
+- So tile T of the glyph list (half T % 2 of glyph T // 2) is code `0x8000 | (0x400 + T)`: English draws
+  **one 8x16 tile per letter**, 40 per screen line, with no engine change. `tools/insert.py` does this.
+- FFxx: FF00 new line, FFFF end, FF01-FF04/FF09/FF0D open a box (below), FF06/FF07/FF08 colour (attribute
+  0xD000/0xC000/0xE000 OR'd into each cell), FF10-FF14 page time 60/90/120/180/300 frames, FF15/FF16 start a task
+  (effect). New line: next line = line start + the box's line step; after N lines a page ends (wait, clear).
+
+## Boxes - verified (handlers at 0x80038038-0x800381A8; values after the `insert.py` EXE patch)
+
+| Code | Used by | Grid w x h (cells) | Line step | Lines/page | Position (cell x, row y) | English |
+|---|---|---|---|---|---|---|
+| FF01 | MSD | 36 x 5 (was 32) | 3 rows | 2 | 2,3 (was 4,3): top | centred by the encoder |
+| FF02 | E07, E08 | 36 x 5 | 3 rows | 2 | 2,15: middle | centred |
+| FF03 | endings, KGM, MSB, MSR | 36 x 5 | 3 rows | 2 | 2,23: bottom | centred |
+| FF04 | TEMP win quotes | 20 x 12 (was 16 x 16 vertical) | 2 rows | 6 (was 5 columns) | 19,8 or 3,8 by side flag `$s6+0x4492` | left |
+| FF09 / FF0D | B00-B0B story battles | 20 x 5 | 2 rows | 2 | 13,7 or 5,19 by side flag `$s6+0x42D3` (FF0D the other way round) | left |
+
+The original FF04 was the only vertical box (flag `$s7+0x16A`, column step -3 cells); the patch turns it into a
+horizontal grid in the same panel. Box widths are the width gate's budgets (`docs/boxes.tsv`).
+
+## Insertion (`tools/insert.py`, run by `tools/build.py`)
+
+Per table: the characters the English uses get tiles of `fonts/en8x16.txt` (`tools/enfont.py`: strokes + 1-px
+outline) written into the table's own (last) sheet over tiles no kept JP code uses; the table is rebuilt in place
+when it fits, else appended to the overlay and its lui/addiu repointed. Overlays may not outgrow the largest entry
+of their load group: groups sit back to back in RAM (g04 0x8009E0C8, g03, g02, g00, g01 up to 0x801FCF90). No
+overlay references memory past its file end (`tools/ovlrefs.py`: 0 refs for every text overlay), so appending is
+safe. When appending would pass the limit (B02 in the marker build), the sheet after the table is cut to the glyph
+rows in use and moved down, and the table grows into the freed bytes. The overlay index is read from disc (no copy
+in the EXE), so entry sizes may change.
+
+Still unreached in-game: the B00-B0B dialogues (started by a per-stage script in each B?? overlay, e.g. B03
+0x800D8724 shows strings 0-3; they pair specific fighters: B03 and B0B are the same scene from both sides).

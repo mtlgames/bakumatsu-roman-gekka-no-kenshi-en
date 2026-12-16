@@ -33,20 +33,28 @@ local GRID = { [0] = {0, 0}, [2] = {0, 1}, [5] = {0, 2}, [4] = {0, 3}, [8] = {0,
 
 -- String viewer (--var VIEW=N [--var VIEW_TAB=2]): while an overlay with a string table is resident, every slot of
 -- its offset table points at string N, so whatever line the scene shows next is N, drawn by the game's own box.
--- Table file offsets per overlay id (docs/re/text.md); RAM address = group base + file offset.
+-- Per overlay id: the file offset of the addiu that builds each table's address (the lui is the word before it;
+-- docs/re/text.md "Insertion"). The build may move a table, never this code, so the address is read from the
+-- instruction pair at run time.
 local TABLES = {
-  [0x49] = {"g00", 0x15204}, [0xAD] = {"g01", 0x15204},            -- MSD
-  [0x4B] = {"g00", 0x3AB68}, [0xAF] = {"g01", 0x3500C},            -- TEMP
-  [0x7D] = {"g00", 0xC744}, [0x7F] = {"g00", 0x2E500}, [0x7C] = {"g00", 0x51788},  -- MSB MSR KGM
-  [0x80] = {"g00", 0x72444}, [0x81] = {"g00", 0x60614}, [0x82] = {"g00", 0x58390}, [0x83] = {"g00", 0x5BC04},
-  [0x84] = {"g00", 0x54CAC}, [0x85] = {"g00", 0x554C4}, [0x86] = {"g00", 0x50A08}, [0x87] = {"g00", 0x6556C},
-  [0x88] = {"g00", 0x5FD30}, [0x89] = {"g00", 0x6861C}, [0x8A] = {"g00", 0x677F4}, [0x8B] = {"g00", 0x53DBC},
-  [0x8C] = {"g00", 0x4F138}, [0x8D] = {"g00", 0x54CD0}, [0x8E] = {"g00", 0x392B0}, [0x8F] = {"g00", 0xD71C},
-  [0x90] = {"g00", 0x568F8}, [0x91] = {"g00", 0x2A4F4}, [0x92] = {"g00", 0x31C98},          -- E00..E1B
-  [0x1A] = {"g02", 0xFB2C, 0x10CE0}, [0x1B] = {"g02", 0x12384, 0x13D94}, [0x1C] = {"g02", 0x145A8, 0x15FC8},
-  [0x1D] = {"g02", 0x1580C}, [0x1E] = {"g02", 0x11098, 0x12224}, [0x1F] = {"g02", 0xD948},
-  [0x20] = {"g02", 0x11548}, [0x21] = {"g02", 0xCC34, 0xDD24}, [0x25] = {"g02", 0x13F40},  -- B00..B07, B0B
+  [0x49] = {"g00", 0xAC}, [0xAD] = {"g01", 0xAC},                  -- MSD
+  [0x4B] = {"g00", 0x110}, [0xAF] = {"g01", 0xD4},                 -- TEMP
+  [0x7D] = {"g00", 0x70}, [0x7F] = {"g00", 0xC0}, [0x7C] = {"g00", 0x6D8},  -- MSB MSR KGM
+  [0x80] = {"g00", 0x14C}, [0x81] = {"g00", 0x138}, [0x82] = {"g00", 0xFC}, [0x83] = {"g00", 0x14C},
+  [0x84] = {"g00", 0xFC}, [0x85] = {"g00", 0xFC}, [0x86] = {"g00", 0xFC}, [0x87] = {"g00", 0x188},
+  [0x88] = {"g00", 0x188}, [0x89] = {"g00", 0x138}, [0x8A] = {"g00", 0x138}, [0x8B] = {"g00", 0xFC},
+  [0x8C] = {"g00", 0xFC}, [0x8D] = {"g00", 0x14C}, [0x8E] = {"g00", 0xC0}, [0x8F] = {"g00", 0xC0},
+  [0x90] = {"g00", 0xFC}, [0x91] = {"g00", 0xC0}, [0x92] = {"g00", 0xC0},          -- E00..E1B
+  [0x1A] = {"g02", 0xD4, 0xFC}, [0x1B] = {"g02", 0xD4, 0xFC}, [0x1C] = {"g02", 0xD4, 0xFC},
+  [0x1D] = {"g02", 0xD4}, [0x1E] = {"g02", 0xD4, 0xFC}, [0x1F] = {"g02", 0xD4},
+  [0x20] = {"g02", 0xD4}, [0x21] = {"g02", 0xD4, 0xFC}, [0x25] = {"g02", 0xD4},  -- B00..B07, B0B
 }
+local function table_addr(g, lo_off)
+  local lui = peek32(BASE[g] + lo_off - 4) % 0x10000
+  local lo = peek32(BASE[g] + lo_off) % 0x10000
+  if lo >= 0x8000 then lo = lo - 0x10000 end
+  return lui * 0x10000 + lo
+end
 local function poke32(a, v)
   a = a % 0x200000
   for i = 0, 3 do m[a + i] = math.floor(v / 256 ^ i) % 256 end
@@ -59,7 +67,7 @@ local function view_strings()
     -- only the scene's own overlay (its flag value, or --var VIEW_ID): rewriting other tables on the way (MSD, the
     -- stage overlays) derailed the story path
     if t and t[1] == g and id == (VIEW_ID or SCENE_VAL) then
-      local tab = BASE[g] + t[1 + (VIEW_TAB or 1)]
+      local tab = table_addr(g, t[1 + (VIEW_TAB or 1)])
       local v = viewed[tab]  -- {count, offset of string VIEW}, read once from the pristine table
       if not v or peek32(tab) == v[1] * 4 then  -- first sight, or the overlay was reloaded
         local n = peek32(tab) / 4
