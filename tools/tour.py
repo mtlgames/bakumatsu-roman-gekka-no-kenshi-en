@@ -16,7 +16,8 @@ story: each selectable character's whole story with no stage jump (warp scene st
 view:  the string viewer (warp scene <scene>_v<N>) for strings the story runs did not show: one cold boot per id,
        its pages shot by pageshot.lua (PS_CYCLE). Run dirs OUT/_run/view/<id>.
 sheets: OUT/<kind>/<name>/sheet*.png from the run dirs (flow: frames, --changed 0.02; story and view: pages),
-       3 columns, full frames at 1x (vqa.py zooms them). JP twins: run the same on the original into
+       2 columns of 6 frames at 1x: under 900 px wide, so vqa.py zooms them 2x (3-column 1x sheets came back
+       "unreadable at sheet scale"). JP twins: run the same on the original into
        work/qa/tour_jp (vqa.py --jp pairs same-id sheets).
 cover: TEMP_g01 / MSD_g01 count with their g00 twin (byte-identical strings, `same_as` in script/).
 A run is skipped with --resume when its dir has a final.png newer than the ROM.
@@ -215,7 +216,7 @@ def sheet(srcs, out, extra=()):
         for k, s in enumerate(srcs):
             shutil.copy(s, os.path.join(tmp, "f%06d.png" % k))
         srcs = [tmp]
-    subprocess.call([sys.executable, "-X", "utf8", SHEET, *srcs, "--cols", "3", "--max", "9", "--div", "1",
+    subprocess.call([sys.executable, "-X", "utf8", SHEET, *srcs, "--cols", "2", "--max", "6", "--div", "1",
                      "--out", out, *extra], cwd=ROOT, stdout=subprocess.DEVNULL)
     if tmp:
         shutil.rmtree(tmp)

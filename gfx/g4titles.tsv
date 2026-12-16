@@ -1,7 +1,7 @@
 png	op	rect	clear	text	font	size	fill	stroke	align	xscale	note
 GKK_096_g00_7F_01B1A0	text	0,0,120,24	0	Options	sans-b	17	3	2:1	cm		オプション (212 record 0xED68)
 GKK_096_g00_7F_01B1A0	text	0,24,256,24	0	Button Setup	sans-b	17	3	2:1	lm		ボタン設定 (record 0xED76); "Setup" is also piece 2 of サウンド設定 (0xED7D)
-GKK_096_g00_7F_01B1A0	text	0,48,256,24	0	Sound	sans-b	17	3	2:1	lm		ゲームサウンド row; サウンド = piece 1 of サウンド設定
+GKK_096_g00_7F_01B1A0	text	19,48,237,24	0	Sound	sans-b	17	3	2:1	lm		ゲームサウンド row; サウンド = piece 1 of サウンド設定 (drawn from x 19: the record's piece 0,48,74 starts with 19 blank columns, so "Sound Setup" centres like サウンド設定)
 GKK_096_g00_7F_01B1A0	text	0,72,256,24	0	Demo Viewer	sans-b	17	3	2:1	lm		デモ鑑賞 (no record in 212)
 GKK_096_g00_7F_01B1A0	text	0,96,168,24	0	Memory Card	sans-b	17	3	2:1	cm		メモリーカード (record 0xED88)
 GKK_096_g00_7F_01B1A0	text	0,120,124,24	0	Game Setup	sans-b	17	3	2:1	cm		ゲーム設定 (record 0xED6F)

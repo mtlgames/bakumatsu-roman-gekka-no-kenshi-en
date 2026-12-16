@@ -61,6 +61,16 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   (`--passes 2`) before calling them unreadable.
 - Ending / cutscene subtitles: white English letters with a dark-blue edge (the JP glyphs have a grey edge), so
   they look pale cyan at sheet scale. Known and logged in polish.md: `ok` unless a line is hard to read.
+- Command-list screens: the "Command List" title sits left of the original's centre, against the VS emblem. Known:
+  the same piece is a left-aligned pause-menu item (polish.md). `ok` unless it is clipped or overlapped.
+- Fan illustrations (Extras > Fan Illustrations!): hand-lettered Japanese drawn into the pictures (character names,
+  月華の剣士, signatures) stays as artwork (D23); the white English artist credits under them are ours.
+- The story save prompt "STAGE 10 / KAGAMI / DATA SAVE OK? / YES / NO" is the original's own English lettering, in
+  the original's place (it overlaps the fighter sprite there too).
+- Character Biographies: the name banner has a black plate behind the English name, as the original has behind 楓.
+- A red line in the original ("I... live again...") is red in English too; check colours on the zoomed crop.
+- Known and logged (polish.md, D24): the combo counter's 連 in "2連!" on the fight HUD; the pause menu's "Pause"
+  label about one character left of centre. `ok` for these alone.
 - Four Gods orbs keep their 玄 / 龍 / 虎 / 朱 crests, as in the original (D21).
 
 ## Verdicts

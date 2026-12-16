@@ -36,7 +36,7 @@ file	offset	pieces (u,v,w per piece; count fixed by the original record)	note
 212_g04_F5.bin	0xED68	0,0,120	Options (orange title, centred in the original's 120-px slot: the title is drawn from a fixed left x)
 212_g04_F5.bin	0xED6F	0,120,124	Game Setup (centred in the original's 124-px slot)
 212_g04_F5.bin	0xED76	0,24,112	Button Setup
-212_g04_F5.bin	0xED7D	0,48,55 58,24,54	Sound + Setup (piece 2 = "Setup" of the Button Setup row, 5 px word gap)
+212_g04_F5.bin	0xED7D	0,48,74 58,24,54	Sound + Setup (piece 1 has 19 blank columns before "Sound" so the title centres; piece 2 = "Setup" of the Button Setup row, 5 px word gap)
 212_g04_F5.bin	0xED88	0,96,168	Memory Card (centred in the original's 168-px slot)
 SLPM_861.18	0xB450	72,48,32 255,0,1 255,0,1	Pause (battle records: sheets GKK_096 0x08090 at page v 0, 0x231E4 at v 64; gfx/g3battle.tsv; 255,0,1 = 1-px blank filler)
 SLPM_861.18	0xB45F	0,0,71	Button Setup (pause menu; also Options > Button Setup)

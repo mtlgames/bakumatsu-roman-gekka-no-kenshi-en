@@ -1,7 +1,7 @@
 png	op	rect	clear	text	fill	outline	align	note
 GKK_096_g00_7F_008090	clear	0,0,256,16	0	-	2	3	l	row 0 (セッしてよろしいですか？はえ): only EXE records use it, all moved
 GKK_096_g00_7F_008090	text	0,0,80,16	-	Button Setup	2	3	l	ボタン設定 (EXE rec 0xB45F)
-GKK_096_g00_7F_008090	text	80,0,80,16	-	Command List	2	3	l	コマンドリスト (EXE rec 0xB466, also the command list title)
+GKK_096_g00_7F_008090	text	80,0,80,16	-	Command List	2	3	l	コマンドリスト (EXE rec 0xB466, also the command list title; left-aligned: the same piece is a pause-menu item, so blank columns before the ink would indent it there)
 GKK_096_g00_7F_008090	text	160,0,80,16	-	Are you sure?	2	3	l	よろしいですか？ (EXE rec 0xB50C); 240-255 stays blank: the 1-px filler pieces use u 255
 GKK_096_g00_7F_008090	text	112,16,48,16	0	Special	2	3	l	必殺技 in place (EXE recs 0xB537-0xB59A: Special 1-10)
 GKK_096_g00_7F_008090	clear	64,32,192,16	0	-	2	3	l	row 2 弱強斬り蹴弾きボタン設定 (records only); 中段攻撃 at 0-63 stays (code-built, user unknown)
