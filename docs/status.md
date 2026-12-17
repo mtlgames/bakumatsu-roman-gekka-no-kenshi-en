@@ -2,9 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (phase 8 passed in session 11: `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`
-  exits 0, 443 sheets ok on the current build; `tools/phase8_check.py` exits 0 incl. text coverage 1271/1273,
-  2 waived). Run `python -X utf8 tools/release.py --version 1.0`; it ends at `release/Gekka_no_Kenshi_EN_v1.0.zip`.
+- **Phase:** 9. Release passed (session 11): `python -X utf8 tools/release.py --version 1.0 --force` exits 0, all
+  gates green, audit "no original data found"; `release/Gekka_no_Kenshi_EN_v1.0.zip` (xdelta 1.3 MB against the
+  Redump Track 1 .bin + README) is built and verified. Nothing is published: that is the owner's step. Phase 8
+  passed earlier this session (443 sheets ok, text coverage 1271/1273 with 2 waived, story pass 12/12).
 - **Session 11 (2026-12-17, phases 8-9):** polish pass (D25): the 626 Minors in `docs/polish.md` split into 6
   translator chunks (`work/tl/pol_N.*`, dispatch `work/tl/polish-dispatch.md`), 130 strings fixed, the rest waived
   with a reason each; the story re-review's 148 Minors in a second round (29 strings, E00.011 Important fixed);
@@ -17,7 +18,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   win-quote lines over weapon art, cutscene-load strip on the white flash, viewer pages that caught Now Loading).
   Hand verdicts with evidence: `work/qa/verdicts/manual_r4.tsv`, story `work/qa/story/verdicts/*.tsv`.
   `tools/release.py` (from the skill template: xdelta on Track 1, Shift-JIS `jp_left.py` scan, `tour.py cover`,
-  `boxes_check.py`; D27), `docs/patch-readme.md` (zip README), README status table. D25-D27.
+  `boxes_check.py`; D27), `docs/patch-readme.md` (zip README), README status table. D25-D27. Release audit
+  (D28): `docs/jp_kept.txt` lists the 32 Shift-JIS-looking binary runs the original has too; the skill's
+  `patchaudit.py` drifted off 2352-byte sectors after each 16 MiB read (false "verbatim" hits; `tools/patchaudit_aligned.py`
+  runs it with a whole-sector read size); `XDELTA_FLAGS` `-C 32,2,...` copies the last 13 fill sectors from the player's dump.
 - **Session 10 (2026-12-17, phase 8):** `tools/tour.py` (flow = every scenes.tsv scene; story = each
   character's whole story with no stage jump, `tools/lua/pageshot.lua` shooting every text page and logging string
   ids; view = string viewer per unshown id, B tables via the story run that reached them; sheets; cover ->
@@ -214,6 +218,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (selfcheck). Redump hash not cross-checked online.
   - Publishing: the release zip is built and verified in `release/`, but nothing is published. `gh release
     create` is yours to run.
+  - Skill bug (D28): the skill's `patchaudit.py` reads 16 MiB chunks, not whole 2352-byte sectors, so on PS1
+    discs it reports false "verbatim" hits. This repo works around it (`tools/patchaudit_aligned.py`); the fix
+    (`CHUNK - CHUNK % bs` per read) belongs upstream in translate-retro-game.
   - Deferred wording (D25): 227 Minor wording preferences from the third and fourth story reviews are ticked
     "deferred to v1.1" in `docs/polish.md` (sections "Story review 3/4"). Skim them if you want some in 1.0.
   - Move names (command lists): readings are Hepburn by a translator agent. Only Kaede's Tabakaze / Hayate were

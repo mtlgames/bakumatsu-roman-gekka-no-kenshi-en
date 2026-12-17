@@ -22,7 +22,9 @@ ZIP_README = "docs/patch-readme.md"  # the README that goes in the zip (filled i
                               # {PATCHED} in it become the version and the original's and the build's size, CRC32, SHA-1
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
                               # "xdelta3" also finds fetch_emu.py's tools/xdelta3/xdelta3-<version>.exe
-MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py); raise it only for content the
+XDELTA_FLAGS = ["-C", "32,2,4,8,2,36,70"]  # finer source checksum (step 2): the default step left 13 redrawn
+                              # GALOVLCD sectors as ADDs that equal mostly-fill sectors of the original (D28)
+MAX_CARRY_MB = 16            # what a patch may carry of its own (patchaudit.py); raise it only for content the
                               # translation made, with the owner's ruling in docs/decisions.md
 # Command lists run from the repo root; "{scripts}" becomes the skill's scripts/ folder. None = not filled in yet
 # (fails); [] = this game has no such step (skipped, and said so).
@@ -130,7 +132,8 @@ def make_patch(scripts, orig, built, out):
     if kind == "bps":
         cmd = PY + [f"{scripts}/bps.py", "make", str(orig), str(built), str(out)]
     else:  # -B: by default xdelta only matches within 64 MB, and a disc patch came out 994 MB instead of 8 MB
-        cmd = [xdelta(), "-f", "-e", "-9", "-B", str(max(orig.stat().st_size, 1 << 20)), "-s", str(orig), str(built), str(out)]
+        cmd = [xdelta(), "-f", "-e", "-9", "-B", str(max(orig.stat().st_size, 1 << 20)), *XDELTA_FLAGS,
+               "-s", str(orig), str(built), str(out)]
     return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
 
 
@@ -150,7 +153,8 @@ def reapply(scripts, orig, built, patch):
 
 def audit(scripts, orig, built, patch):
     """patchaudit.py: no original data in the patch, verbatim or moved and re-encrypted; no plain PSP EBOOT."""
-    cmd = PY + [f"{scripts}/patchaudit.py", str(ROOT / orig), str(patch), "--built", str(ROOT / built),
+    # tools/patchaudit_aligned.py: the skill's audit, read in whole 2352-byte sectors (D28)
+    cmd = PY + [str(ROOT / "tools/patchaudit_aligned.py"), str(scripts), str(ROOT / orig), str(patch), "--built", str(ROOT / built),
                 "--max-carry", str(MAX_CARRY_MB)] + (["--xdelta", xdelta()] if patch.suffix == ".xdelta" else [])
     return subprocess.run(cmd, cwd=ROOT).returncode and "the patch carries original data (patchaudit.py above)"
 
