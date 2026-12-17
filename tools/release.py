@@ -32,8 +32,8 @@ STEPS = {
     "smoke": PY + ["{scripts}/emu.py", "build/gekka_en.cue", "--out", "work/qa/release-smoke", "--route",
                    "tools/routes/boot.txt", "--smoke"],
     # the text uses the game's own glyph cells (tools/gcell.py), so a table scan has nothing to find; the Shift-JIS
-    # scan covers the EXE and files, and lists only binary noise that the original has too
-    "jp_left": PY + ["{scripts}/jp_left.py", BUILT, "--orig", ORIGINAL, "--sjis"],
+    # scan covers the EXE and files; its 32 hits are binary data the original has too (docs/jp_kept.txt)
+    "jp_left": PY + ["{scripts}/jp_left.py", BUILT, "--orig", ORIGINAL, "--sjis", "--known", "docs/jp_kept.txt"],
     "textcover": PY + ["tools/tour.py", "cover"],  # textcover.py over the ids the tour logged, docs/text_unshown.tsv
     "boxes": PY + ["tools/boxes_check.py"],
     "debug_off": [],    # no debug tool is compiled in: the debug tooling is Lua RAM pokes (tools/debug/warp.lua)

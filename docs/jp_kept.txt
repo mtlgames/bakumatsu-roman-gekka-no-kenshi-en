@@ -1,0 +1,35 @@
+# jp_left.py --sjis --known: Shift-JIS-looking runs in build/gekka_en.bin that are not text (tools/release.py).
+# The game's text uses its own glyph cells (tools/gcell.py); every run below is 8-12 bytes of data, identical
+# in the original Track 1.
+0x051C23  binary data in Track 1, not text: 8B run decodes to nonsense kanji (チ奥チ厭); unchanged from the original
+0x063526  binary data in Track 1, not text: 8B run decodes to nonsense kanji (肚洋蛍ゲ); unchanged from the original
+0x073C3E  binary data in Track 1, not text: 8B run decodes to nonsense kanji (みみみひ); unchanged from the original
+0x08C489  binary data in Track 1, not text: 12B run decodes to nonsense kanji (ププププネジ); unchanged from the original
+0x159A46  binary data in Track 1, not text: 8B run decodes to nonsense kanji (婁徹よ抬); unchanged from the original
+0x1873D4  binary data in Track 1, not text: 8B run decodes to nonsense kanji (鎰汐萸ミ); unchanged from the original
+0x18B97B  binary data in Track 1, not text: 8B run decodes to nonsense kanji (フ活鎌は); unchanged from the original
+0x253EEA  binary data in Track 1, not text: 8B run decodes to nonsense kanji (ネプププ); unchanged from the original
+0x2B9BC3  binary data in Track 1, not text: 8B run decodes to nonsense kanji (巣旡み録); unchanged from the original
+0x2C57F9  binary data in Track 1, not text: 8B run decodes to nonsense kanji (釉堙蒐ン); unchanged from the original
+0x2E5011  binary data in Track 1, not text: 8B run decodes to nonsense kanji (衞岼ペ薊); unchanged from the original
+0x302FFC  binary data in Track 1, not text: 8B run decodes to nonsense kanji (秦熾煤ヨ); unchanged from the original
+0x35E2C2  binary data in Track 1, not text: 8B run decodes to nonsense kanji (ョ嫩夜鱸); unchanged from the original
+0x371E9D  binary data in Track 1, not text: 8B run decodes to nonsense kanji (幃の學虧); unchanged from the original
+0x3A49E5  binary data in Track 1, not text: 8B run decodes to nonsense kanji (ッ断ッ艶); unchanged from the original
+0x439EBB  binary data in Track 1, not text: 8B run decodes to nonsense kanji (ょ剰奔疵); unchanged from the original
+0x45E976  binary data in Track 1, not text: 8B run decodes to nonsense kanji (ネネナ鑪); unchanged from the original
+0x5816E6  binary data in Track 1, not text: 8B run decodes to nonsense kanji (ペ痼蔽ペ); unchanged from the original
+0x59BB0D  binary data in Track 1, not text: 8B run decodes to nonsense kanji (謡鬯る謡); unchanged from the original
+0x59C093  binary data in Track 1, not text: 8B run decodes to nonsense kanji (謡鬯る謡); unchanged from the original
+0x5D252F  binary data in Track 1, not text: 8B run decodes to nonsense kanji (過ツ弃售); unchanged from the original
+0x5DA4D2  binary data in Track 1, not text: 8B run decodes to nonsense kanji (タ忻轢鰐); unchanged from the original
+0x5F0E6B  binary data in Track 1, not text: 8B run decodes to nonsense kanji (ム鉤翅潼); unchanged from the original
+0x62B4A0  binary data in Track 1, not text: 8B run decodes to nonsense kanji (は歹孅痰); unchanged from the original
+0x631216  binary data in Track 1, not text: 8B run decodes to nonsense kanji (ポ抻泣チ); unchanged from the original
+0x689906  binary data in Track 1, not text: 8B run decodes to nonsense kanji (統タ隨致); unchanged from the original
+0x696871  binary data in Track 1, not text: 8B run decodes to nonsense kanji (澎蜊メ肩); unchanged from the original
+0x69C2D9  binary data in Track 1, not text: 8B run decodes to nonsense kanji (幣遽翕ロ); unchanged from the original
+0x6B0B3F  binary data in Track 1, not text: 8B run decodes to nonsense kanji (閲税ム錫); unchanged from the original
+0x6C0EBE  binary data in Track 1, not text: 8B run decodes to nonsense kanji (獣双ォ宸); unchanged from the original
+0x6C337B  binary data in Track 1, not text: 8B run decodes to nonsense kanji (よ墟婿噺); unchanged from the original
+0x6DF5E3  binary data in Track 1, not text: 8B run decodes to nonsense kanji (災簔に哢); unchanged from the original
