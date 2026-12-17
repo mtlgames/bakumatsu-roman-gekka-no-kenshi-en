@@ -211,8 +211,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Check in game: E08.006 (○/× prompts written as O/X, aligned with spaces in a centred box), E0B.003 (JP その晃を
   read as a typo for 骸), E07.000 (Shikyoh's ☞♀♪ read as "a woman?!").
 - **Waiting on the user** (none blocking; defaults in place):
-  - Title logo (D29, your ruling): now the official *The Last Blade* logo on the title and the biography page.
-    The release zip in `release/` predates it: rebuild it with `tools/release.py` before publishing.
+  - Published (D30): release v1.0 is on GitHub, on the repo that stays **private**
+    (https://github.com/mtlgames/bakumatsu-roman-gekka-no-kenshi-en/releases/tag/v1.0). Going public is your call.
   - 力 / 技 style emblems are now the letters P / S (D18, per D5) on player select and in the battle HUD. Say if
     you'd rather keep the kanji.
   - Loading screen (D19): the 幕末浪漫 seal behind "Bakumatsu Roman" is now a "THE LAST BLADE" stamp. Say if you'd
@@ -221,8 +221,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `gfx/comics_left.tsv`. Ask if you want small glosses added.
   - The PCSX-Redux GUI keyboard check was not done by hand in this unattended run; headless input works
     (selfcheck). Redump hash not cross-checked online.
-  - Publishing: the release zip is built and verified in `release/`, but nothing is published. `gh release
-    create` is yours to run.
   - Skill bug (D28): the skill's `patchaudit.py` reads 16 MiB chunks, not whole 2352-byte sectors, so on PS1
     discs it reports false "verbatim" hits. This repo works around it (`tools/patchaudit_aligned.py`); the fix
     (`CHUNK - CHUNK % bs` per read) belongs upstream in translate-retro-game.
