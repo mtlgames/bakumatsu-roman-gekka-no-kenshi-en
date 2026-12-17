@@ -13,6 +13,7 @@ ORIGINAL files and the repo's sources, independently of the writers:
   menurec    every gfx/menurec.tsv record: its u,v,w piece bytes
   mcmsg      the fragment table and the message descriptors of 210_g03_F3, and the pointer lists they point to
   cmdlist    every command list of a translated character (the list bytes) and the overlay word that points at it
+  subs       the EXE header's entry point and size, and the hooked calls (tools/subs.py HOOKS)
   any file   bytes past the original end (tables and lists appended; insert.py / cmdlist.py hold the load-group
              limit)
 
@@ -36,6 +37,7 @@ import gtile  # noqa: E402
 import insert  # noqa: E402
 import mcmsg  # noqa: E402
 import romdiff  # noqa: E402
+import subs  # noqa: E402
 import tim  # noqa: E402
 import titlelogo  # noqa: E402
 
@@ -153,6 +155,10 @@ def allowed():
             add(rel, off + 2, end, "cmdlist list %X" % off)
             p = ptrs.get((cp, off), ptrs.get((stem, off)))
             add(rel, p, p + 4, "cmdlist pointer")
+    # subs: EXE header words and the hooked calls (the engine itself is appended)
+    for rel, parts in subs.spans().items():
+        for a, b, why in parts:
+            add(rel, a, b, why)
     return out
 
 

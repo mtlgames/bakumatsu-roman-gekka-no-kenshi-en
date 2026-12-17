@@ -1,0 +1,358 @@
+clip	start	end	who	note	jp	en
+# Biography movies: Akari and Juzoh comment on each fighter. JP is transcribed by ear (docs/re/voice.md): no text of it exists on the disc.
+KAEDE	6.5	9.4	Juzoh		この坊主が主人公の楓じゃ。	This kid here's our hero, Kaede.
+KAEDE	9.5	13.1	Akari		うちとしてはもうちょっと修行して強くなったら、	Now, if he'd train a bit more\nand toughen up...
+KAEDE	13.1	16.6	Akari		お付き合いしたってもええって感じかな。	I just might agree to go out with him!
+KAEDE	17.3	19.6	Juzoh		こいつなんか悩みまくりやで。	The kid does nothing but fret.
+KAEDE	19.7	23.3	Juzoh		え？おなごと付き合うとる暇なんてあらへんのちゃうか。	Him? Bet he's got no time for girls.
+KAEDE	23.8	28.5	Akari		うちらみたいにもうちょっといい加減に生きてたらええのに。	He ought to slack off a little more,\nlike the two of us!
+KAEDE	28.7	30.7	Akari		って自分で言ってどないすんねん。	Hey, what am I saying about myself?!
+KAEDE	30.8	33.2	Juzoh		うまい一人ボケやな、お嬢。	Nice one-woman act, Missy.
+KAEDE	34.6	38.4	Juzoh		いや、んなことはどうでもええねん。今は楓の話や。	Never mind that, though.\nWe're talking about Kaede here.
+KAEDE	38.6	42.8	Juzoh		でな、この坊主、実はとんでもないくせもんなんやで。	See, this kid's actually\none heck of a handful.
+KAEDE	43.4	48.1	Juzoh		ほーら見てみい。髪の毛光ったら人間変わりよるんじゃ。	Here, take a look! When his hair\nlights up, he's a whole other person.
+KAEDE	48.2	53.4	Juzoh		それまで煮え切らん坊主や思っとったら、今度は生意気ときたもんじゃ。	One minute he's all wishy-washy,\nthe next he's a cocky little brat.
+KAEDE	53.6	55.6	Juzoh		厄介なやっちゃでほんま。	What a pain, I tell ya.
+KAEDE	55.7	59.6	Akari		でも不思議やな。なんで金髪になるんやろ？	It's a mystery, though.\nWhy does his hair turn blond?
+KAEDE	59.7	61.1	Juzoh		わからへん。	Beats me.
+KAEDE	61.2	64.4	Akari		うちもああいうのないんかいなぁ。	I wish I could do something like that!
+KAEDE	64.5	66.9	Akari		かっこええやん、異人さんみたいで。	It's so cool! Just like a foreigner.
+KAEDE	67.0	68.8	Juzoh		似合わんからやめとき。	Wouldn't suit ya. Forget it.
+KAEDE	68.8	70.1	Akari	over a slap; the words are a guess	じゃかあしい！	Oh, shut it!
+KAEDE	70.1	72.0	Juzoh		ぶってから言うな！	Say that BEFORE you hit me!
+AKARI	5.3	8.9	Akari		一条家のホープ言うたら、うちのことや。	The great hope of the Ichijo family?\nThat'd be me!
+AKARI	9.0	12.3	Akari		なんか困ったことがあったら、うちに任しとけ。	If you're ever in trouble,\njust leave it to me!
+AKARI	12.4	14.6	Akari		即解決間違いなし。	Solved on the spot, guaranteed!
+AKARI	14.7	18.9	Juzoh		おう、言うでほんま。用心棒しとるほうの身にもなってほしいもんや。	Big talk! Spare a thought\nfor your poor bodyguard, will ya?
+AKARI	19.0	23.4	Juzoh		わしに言わしたら、こいつはわがままでへそまがりの妹っちゅうとこやな。	If ya ask me, she's like a spoiled,\ncontrary little sister.
+AKARI	23.5	24.9	Akari		えへん！えへん！	Ahem! AHEM!
+AKARI	27.4	29.0	Akari		なんか言うたか？	Did ya say something?
+AKARI	30.5	33.1	Juzoh	mostly stammering	べべべ…な、何も…あははは。	N-n-nope! N-nothing! Ahaha!
+AKARI	33.2	38.7	Juzoh		あ、あ、それよりあれやろ、お嬢は妖怪を使うた技が得意なんやな。	A-anyway! Missy here's real good\nat moves that use spirits, right?
+AKARI	38.7	42.8	Akari		せや！なんたって日本一の大陰陽師なんやからな。	That's right! After all, I'm the\ngreatest onmyoji in all Japan!
+AKARI	42.8	46.9	Akari		うちを怒らせたら、十三にもドバーッと百鬼夜行食らわせるで！	Make me mad, Juzoh, and I'll hit ya\nwith a whole Hyakki Yako!
+AKARI	47.0	49.6	Juzoh		案外、根に持つやっちゃな。	She really holds a grudge, huh?
+AMANO	7.6	10.2	Akari		漂のおっちゃんはええ人やで。	Mister Hyo's a great guy!
+AMANO	10.3	14.5	Akari		特に気前よくおごってくれるのがええわ。	Best part is,\nhe's always happy to treat us!
+AMANO	14.7	16.9	Juzoh		妙に気の合う旦那やな。	Funny how well me and him get on.
+AMANO	17.0	19.8	Juzoh		でも一緒に酒飲むんだけは勘弁や。	But I'll pass on drinking with him.
+AMANO	19.9	23.4	Juzoh		わしは下戸じゃちゅうてんのに無理やり飲ますからな。	I can't hold my liquor,\nbut he makes me drink anyway.
+AMANO	23.4	28.0	Akari		それと、レディーの前で赤ふん丸出しはやめてほしいわ。	And I wish he'd quit flashing his\nred loincloth in front of a lady!
+AMANO	28.0	31.0	Juzoh		お嬢のこと、レディーとは思てへんのちゃうか？	Maybe he doesn't think\nof ya as a lady, Missy.
+AMANO	31.1	35.2	Akari		せや！それだけはどうしても許されへんで！	That's it! That's the one thing\nI just can't forgive!
+AMANO	35.4	41.2	Akari		そりゃ、漂のおっちゃんがいつも遊んでるお姉ちゃんたちにはかなわんかもしれんけど、	Sure, maybe I'm no match for the\nladies he's always running around with...
+AMANO	41.3	45.0	Akari		うちかて結構イケてるやんか！なあ！	but I'm pretty cute myself! Right?!
+AMANO	47.2	48.7	Akari		十三！	Juzoh!
+AMANO	50.5	52.8	Akari		そこでなんで黙んねん！	Why'd ya go quiet there?!
+AMANO	53.5	55.4	Juzoh		はは、はは…	Ha, haha...
+AMANO	55.9	58.2	Juzoh		さあ、次行ってみよう！	Right! On to the next one!
+JUZOH	6.0	7.9	Juzoh		わしのことかいな。	Oh, it's about me?
+JUZOH	8.3	11.2	Juzoh		まあ言わんでもみんな知っとるやろ。	No need. Everybody\nalready knows me.
+JUZOH	11.3	12.2	Juzoh		以上。	That's all.
+JUZOH	12.2	15.4	Akari		おい、こら。ちゃんと自己紹介せい。	Hey, you! Introduce yourself properly!
+JUZOH	15.5	18.3	Akari		自分、そないに有名やったんかい。	Since when are ya that famous?
+JUZOH	18.4	22.2	Akari		エングリッシュで言うと、そないにメジャーやったんかい。	Or, in Engrish:\nsince when are ya that "major"?
+JUZOH	22.3	24.9	Juzoh		いちいちエングリッシュで言わんでもええがな。	Ya don't have to say it all\nover again in Engrish.
+JUZOH	25.0	28.6	Juzoh		わかった、わかった。ほな、説明したるわい。	All right, all right.\nI'll tell ya about me, then.
+JUZOH	28.9	34.1	Juzoh		わしは十三！食い歩きが趣味で、なんでも美味しくいただくで！	I'm Juzoh! My hobby's eating\nmy way around. I'll eat anything!
+JUZOH	34.2	37.5	Juzoh		ちなみに丼飯なら十杯は軽い！	Ten bowls of rice? No sweat!
+JUZOH	40.3	41.5	Akari		それだけ？	That's it?
+JUZOH	42.0	43.6	Juzoh		うん！これだけじゃい！	Yep! That's it!
+JUZOH	43.7	47.0	Akari		かぁ！そんなんだから図体ばかりでかくなるんや！	Agh! No wonder the only thing\nthat grows is your body!
+JUZOH	47.1	50.9	Akari		うちがおらんとなんもでけへんし、ほんまに困るわ！	Ya can't do a thing without me.\nWhat a nuisance!
+JUZOH	51.0	53.6	Juzoh		えらい言われようだなぁ。	Ouch. That's a bit harsh...
+KAGAMI	5.1	9.6	Akari		このコートのおっちゃん、異人さんみたいでおしゃれやな。	The mister in the coat's so stylish!\nJust like a foreigner!
+KAGAMI	9.9	13.1	Akari		これからの時代、みんなこうでなきゃあかん。	In the coming age,\neverybody's got to dress like this!
+KAGAMI	13.1	17.2	Juzoh		冗談やない。キザで透かしとるだけやないか。	Give me a break. He's just\na stuck-up show-off.
+KAGAMI	17.4	21.8	Juzoh		きっと家ではしょっちゅう鏡ばっか見とんのちゃうか。	I bet he spends all day at home\nlooking in the mirror.
+KAGAMI	24.1	26.5	Juzoh		わからんかったか？今のシャレ。	Didn't ya get it? My joke just now?
+KAGAMI	28.9	34.2	Akari		え、えーと、もしかして、	U-umm... Do ya mean, by any chance...
+KAGAMI	34.2	38.4	Akari		嘉神と、鏡？	"Kagami," and... "kagami,"\nthe word for mirror?
+KAGAMI	38.5	43.3	Juzoh		ああ、そや、最高やろ！夕べ寝んと考えたんやからな。	Yeah, that's it! Brilliant, right?!\nI was up all night thinking of it!
+KAGAMI	43.4	46.0	Juzoh		鏡だけに、嘉神！	A kagami... for Kagami!
+KAGAMI	46.1	52.6	Akari		ああ、最低。ただの親父や、こいつ。	Ugh, the worst. This one's just\nan old man with old-man jokes.
+KAGAMI	52.8	56.5	Juzoh		ウワハハハハ！	Wahahahaha!
+LEE	6.2	9.9	Akari		やっぱりあの髪型に目いってしまうわ。	My eyes always go\nstraight to that hairdo.
+LEE	10.0	12.9	Akari		何べん見てもおもろいな。	It's funny every time I see it!
+LEE	13.3	15.3	Juzoh		弁髪っちゅうらしいで。	It's called a queue, I hear.
+LEE	15.4	19.1	Juzoh		わしかてさすがにあの髪型だけは真似でけへん。	Even I couldn't pull off\na hairstyle like that.
+LEE	19.2	22.6	Akari		あれを振り回して武器代わりにせえへんかな。	Ya think he swings it\naround as a weapon?
+LEE	22.7	25.0	Juzoh		いや、それはまぬけやろ。	Nah, that'd just look dumb.
+LEE	25.0	26.4	Akari		そうかな。	Ya think so?
+LEE	26.5	32.0	Akari		頭をぶんぶん振って、そうすると髪の毛の先が、こう！	He'd whip his head around, and then\nthe tip of his hair would go... like this!
+LEE	37.8	41.6	Akari		わは、すごい！おもろすぎや！	Wahaha, wow! That's too funny!
+LEE	42.5	47.0	Juzoh		わ、笑うな、あかんで笑うたら。真面目なお人なんやからな。	D-don't laugh! Ya mustn't laugh!\nHe's a serious man, y'know.
+LEE	48.1	51.2	Akari		そういう十三も笑っとるやないか！	You're laughing too, Juzoh!
+MORIYA	5.6	9.6	Akari		この人が守矢さんや！ちょっとかっこええやろ！	This here's Moriya-san!\nPretty handsome, ain't he?
+MORIYA	9.7	12.7	Juzoh		わし、この兄ちゃんと勝負するの嫌なんじゃ。	I hate fighting this guy.
+MORIYA	12.9	16.7	Juzoh		なんか遠くの方から刀伸びてくるんやで。やりづらいがな。	His sword comes at ya\nfrom miles off. It's a real pain!
+MORIYA	16.8	19.4	Akari		十三、こないだボロ負けしとったもんな。	He thrashed ya the other day,\ndidn't he, Juzoh?
+MORIYA	19.7	24.3	Juzoh		負けたわな…えっと、腹減っとったせいじゃい！	I lost, all right... Uh, b-but\nonly because I was hungry!
+MORIYA	24.4	25.5	Akari		ほぉー。	Ohhh?
+MORIYA	25.5	27.0	Juzoh		なんやその目は！	What's with that look?!
+MORIYA	27.0	28.9	Akari		ま、そういうことにしといたる。	Fine, we'll say that's why.
+MORIYA	29.0	34.1	Akari		とにかくな、やっぱ守矢さんは強くてかっこええねん！	Anyway, Moriya-san's strong\nand he's handsome!
+MORIYA	34.2	39.9	Juzoh		憧れても無駄やと思うけどな。この兄ちゃん、お子ちゃまは相手にせえへんと思うで。	No use pining for him, though. I don't\nthink he's got any time for little kids.
+MORIYA	40.3	43.8	Akari		ふん！覚えてろ、十三！	Hmph! You'll pay for that, Juzoh!
+MUSASHI	4.4	8.6	Akari		しっかし、えらい人が復活したもんやな！	Still, what a big shot\nto come back to life!
+MUSASHI	9.1	13.3	Akari		昔、剣聖と呼ばれたごっついお侍さんらしいで！	They say he was a mighty samurai,\nonce known as the Sword Saint!
+MUSASHI	13.5	17.8	Juzoh		はぁ？わしにとっちゃ、そこらへんの鬼と変わらん！	Hah! To me he's no different\nfrom any old ogre!
+MUSASHI	17.9	21.6	Akari		せやけどな、うち魔人ちゅうのは初めて見たわ。	Y'know, though, I've never\nseen a demon before.
+MUSASHI	21.7	24.8	Akari		物の怪の類はなんぼでも見てるけど。	I've seen all kinds of spirits, sure.
+MUSASHI	24.9	27.4	Juzoh		魔人でもなんでもかかってこいや！	Demon or whatever, bring it on!
+MUSASHI	27.5	32.3	Juzoh		少なくとも、力と男前では負けへんで！	If it's strength or good looks,\nI ain't losing to him!
+MUSASHI	32.5	37.4	Akari		ちょう待ち！力はともかく、その後は聞き捨てならんな！	Hold it! Strength, maybe, but I can't\nlet that other part slide!
+MUSASHI	37.5	38.7	Juzoh		どういう意味やねん！	What's that mean?!
+MUSASHI	38.7	40.6	Akari		そういう意味やねん！	Exactly what it sounds like!
+OKINA	3.5	6.8	Akari		亀じいちゃんや！亀じいちゃん！	It's Turtle Gramps! Turtle Gramps!
+OKINA	6.9	8.8	Juzoh		玄武の翁かぁ。	Genbu no Okina, huh?
+OKINA	8.9	13.7	Juzoh		わしなぁ、この爺さんとどっかで会ったような気すんねん。	Y'know, I get the feeling I've met\nthis old man somewhere before.
+OKINA	13.8	17.7	Juzoh		どこやったかなぁ？どこやったかなぁ？	Where was it? Now where was it...
+OKINA	17.8	21.1	Akari		うちはなぁ、この亀さんとも仲良しなんやで！	I'm good friends\nwith his turtle, too!
+OKINA	21.2	27.1	Akari		特に玄武がかっこええ！うちんとこ、こうへんやろか！なぁ、十三。	Genbu's the coolest! I wish he'd come\nlive with me! Right, Juzoh?
+OKINA	27.2	32.3	Juzoh		あれ？なんか急に頭ん中、鮎の塩焼きのことでいっぱいになってもうたが。	Huh? All of a sudden, I can't think of\nanything but salt-grilled sweetfish.
+OKINA	33.7	35.9	Juzoh		よだれまで出てきよったで。	Now I'm even drooling.
+OKINA	35.9	38.3	Akari		こら、十三、聞いとんのか？	Hey, Juzoh! Are ya listening?
+OKINA	38.4	40.9	Juzoh		あ、思い出せん！なんで鮎？	Agh, I can't remember!\nWhy sweetfish?
+OKINA	40.9	42.8	Akari		それはこっちが聞きたい！	That's what I want to know!
+OKINA	42.8	45.8	Juzoh		あかん、あかん！もう限界や！	It's no good! I'm at my limit!
+OKINA	45.9	49.4	Juzoh		頭つこうたら、ますます腹が減ってきよったで！	All this thinking's made me\neven hungrier!
+OKINA	49.6	51.5	Akari		えっ、ちょっとどこ行くねん！	Hey! Where are ya going?!
+OKINA	51.5	54.3	Juzoh		鮎や鮎！鮎の塩焼き食うてくる！	Sweetfish! I'm off to eat\nsalt-grilled sweetfish!
+OKINA	54.3	57.4	Akari		アホー！これ終わってからにせい！	You dummy! Wait till we're done here!
+SHIGEN	3.9	7.2	Akari		この白髪おやじが白虎の示源や。	The white-haired old guy's\nShigen of Byakko.
+SHIGEN	7.3	13.1	Akari		白虎言うたらあれやな、十三。生姜とネギのせて醤油かけて。	Byakko, huh? Y'know, Juzoh, ya top it\nwith ginger and scallions, soy sauce...
+SHIGEN	13.1	14.3	Juzoh	pun: Byakko / hiyayakko	そりゃ冷奴や。	That's "hiyayakko" tofu!
+SHIGEN	14.3	19.0	Akari		ああ、わかった！おかめとペアになってて、口こう、とんがらして。	Oh, I got it! It's the pair to the Okame\nmask, with its lips puckered up...
+SHIGEN	19.0	19.9	Juzoh	pun: Byakko / hyottoko, the comic mask	そりゃひょっとこ。	That's "Hyottoko"!
+SHIGEN	19.9	22.4	Akari		海ん中おって、口とんがらして。	It lives in the sea,\nwith its mouth puckered up...
+SHIGEN	22.4	25.4	Juzoh	pun: Byakko / tako	そりゃタコや。あんた「こ」しか合うてへんやんけ。	That's "tako," an octopus!\nOnly the "ko" even matches!
+SHIGEN	25.5	29.3	Akari		だったら、うちの必殺技！これは、百鬼夜行！	Then how 'bout my special move?\nThis one's... "Hyakki Yako"!
+SHIGEN	29.4	31.1	Juzoh		もういい加減にしなさい！	That's quite enough!
+SHIGEN	31.3	33.9	Akari	both bow out, the stock ending of a manzai act	どうも失礼しました！	Thank you, you've been great!
+SHIKYOH	6.5	8.9	Akari		往来を騒がす人斬りやな。	He's the killer who's been\nterrorizing the streets.
+SHIKYOH	9.0	12.5	Juzoh		わしはこういう陰険な奴は大嫌いじゃ。	I can't stand sneaky types like him.
+SHIKYOH	12.6	18.2	Akari		そんなに暗いタイプには見えへんけどな。いつも笑ってるし。	He doesn't look that gloomy to me.\nHe's always laughing.
+SHIKYOH	18.3	21.9	Juzoh		笑いすぎや。だいたいわしの顔見てなんで笑うねん。	He laughs too much! And why's he\nlaugh when he sees my face?
+SHIKYOH	22.0	24.9	Akari		いや、そりゃしょうないんとちゃうか。	Well, can ya really blame him?
+SHIKYOH	25.0	29.5	Akari		あ、うちかて時々、フフフ、吹き出しそうになるもんな。	Even I almost burst out... heehee...\nlaughing sometimes!
+SHIKYOH	29.6	31.3	Juzoh		どういう意味じゃ！	What's that supposed to mean?!
+SHIKYOH	31.4	35.2	Akari		うわぁ！だから金棒で突っ込むのはやめ！	Waaah! I told ya, no comebacks\nwith the iron club!
+WASIZUKA	6.6	8.9	Akari		新撰組のおっちゃんや。	It's the Shinsengumi mister!
+WASIZUKA	9.3	14.1	Juzoh		こいつ、いっつもムスーとしとるし、ほんまお堅いやっちゃで。	He's always got that sour face on.\nWhat a stiff!
+WASIZUKA	14.2	17.7	Juzoh		しかもわしとため年やのに、ごっつおっさんくさいで。	He's my age, too,\nbut he acts like such an old man!
+WASIZUKA	17.7	22.2	Akari		でもな、でもな、真面目やからからかうとおもろいで！	But y'know, y'know, he's so serious,\nhe's real fun to tease!
+WASIZUKA	22.3	27.8	Juzoh		お嬢！ややこしなるから、こいつら新撰組にちょっかい出すのやめてくれ！	Missy! Quit messing with the\nShinsengumi! It only makes trouble!
+WASIZUKA	27.9	30.1	Juzoh		謝んのはいっつもわしやん。	I'm always the one apologizing!
+WASIZUKA	30.1	33.9	Akari		謝らんで、ガツーンと言ったらええやないか！	Don't apologize!\nGive 'em a piece of your mind!
+WASIZUKA	33.9	35.6	Juzoh		子供の喧嘩とちゃうねん！	This ain't a kids' squabble!
+WASIZUKA	35.7	38.9	Juzoh		しかもこいつらのしつこさは筋金入りやで！	And these guys never,\never let a thing go!
+WASIZUKA	39.2	40.8	Akari		それはそやな。	Well, that's true.
+WASIZUKA	40.8	43.3	Akari		ほんまに面倒な連中や。	They really are a bother.
+WASIZUKA	43.4	45.4	Juzoh		やれやれ。	Good grief.
+YUKI	6.5	10.4	Akari		このお姉ちゃんが雪姉ちゃん。異人さんやで。	This lady's Big Sis Yuki!\nShe's a foreigner!
+YUKI	10.5	15.2	Juzoh		わし、異国の姉ちゃん見たんは初めてやったからびっくりしたもんやで。	I'd never seen a foreign girl before.\nGave me quite a shock!
+YUKI	15.3	16.9	Juzoh		髪の毛キンキラしとるし。	And that sparkly gold hair!
+YUKI	17.0	21.3	Akari		うちなんかもな、はじめはちょっと緊張したんやけど、	Me, I was a little nervous\naround her at first, but...
+YUKI	21.4	26.7	Akari		雪姉ちゃんのエングリッシュわかりやすいし、すぐに仲良うなったわ。	Yuki's Engrish is easy to follow,\nso we made friends in no time!
+YUKI	26.7	27.8	Juzoh		エングリッシュ？	Engrish?
+YUKI	27.8	29.4	Akari		せや、すごいやろ。	Yep! Impressive, huh?
+YUKI	29.5	33.7	Akari		まあ、うちぐらいとまでは言えへんけど、十三も勉強したらええで。	Ya won't get as good as me,\nbut you should study too, Juzoh!
+YUKI	33.8	40.2	Juzoh		いや、あのー、キンキラ姉ちゃんは最初からいつも日本語喋っとるような気がすんねんけど…	Uh, hang on... I'm pretty sure Goldie's\nbeen speaking Japanese from the start...
+YUKI	40.3	43.8	Akari	mock English, spoken in English	This is a pen! I am a girl!	Disu izu a pen! Ai amu a gaaru!
+YUKI	44.0	47.8	Juzoh		あかんわ、こら。全然人物紹介なっとらへん。	This is hopeless.\nWe ain't introducing her at all!
+YUKI	48.0	54.0	Juzoh		えーっと、とにかく、この姉ちゃんは兄弟のことでいろいろ苦労しとるみたいや。	Umm, anyway, seems this lady's been\nthrough a lot over her brothers.
+YUKI	54.1	57.7	Akari		ごっつい不幸やで、そんなん。いつか幸せになれるとええな。	That's so sad! I hope\nshe finds happiness someday.
+YUKI	57.7	60.0	Akari	mock English	アイアムハッピー！	Ai amu happii!
+ZANTETSU	3.7	5.0	Juzoh		忍者か。	A ninja, huh?
+ZANTETSU	5.1	8.6	Juzoh		わしはな、こそこそしとる奴は好かん。	I don't like guys who sneak around.
+ZANTETSU	8.7	11.3	Juzoh		男やったら正々堂々と勝負やで。	A real man fights fair and square!
+ZANTETSU	11.3	14.7	Akari		こそこそしとんのは忍びやからしゃあないやんか。	He's a ninja! Of course\nhe sneaks around!
+ZANTETSU	16.0	19.5	Akari		でもな、このおっちゃん、なんや最強を目指しとるらしいけど、	But ya know, they say he's\nout to be the strongest.
+ZANTETSU	19.5	23.5	Akari		この世の中、上も下も切りないんとちゃうの？	Ain't there always somebody above ya,\nand somebody below?
+ZANTETSU	23.6	27.0	Juzoh		お、お嬢にしてはまともな意見やな。	Ooh, that's pretty sensible,\ncoming from you, Missy.
+ZANTETSU	27.0	27.9	Akari		なんやそれ。	Meaning what?
+ZANTETSU	27.9	30.0	Juzoh		でもまぁ、お嬢の言うとおりや！	But hey, you're right, Missy!
+ZANTETSU	30.1	34.5	Juzoh		例えば、大食いやったらわしが最強じゃ！	Take eating contests:\nthere, I'm the strongest!
+ZANTETSU	34.8	37.6	Akari		そんなもん全然自慢にならへんわ！	That ain't anything to brag about!
+# xa43: on entering the Character Biographies. xa44: on leaving them.
+xa43	1.7	5.0	Akari	mock English	ハロー！アイアム一条あかりや！	Haro! Ai amu Akari Ichijo!
+xa43	5.1	7.0	Juzoh		十三じゃい！	And I'm Juzoh!
+xa43	7.3	9.0	Akari		二人合わせて！	Put us together and we're...
+xa43	9.1	12.5	Akari		一条あかりとどうにもならん居候や！	Akari Ichijo\nand her hopeless freeloader!
+xa43	12.6	15.6	Juzoh		いやーえろうすんまへんな。いつもお世話になってます。	Aw, so sorry to be a bother!\nThanks for all ya do for me!
+xa43	15.7	17.6	Juzoh		ってなんでやねん！	...Hey, why am I the freeloader?!
+xa43	19.3	22.9	Akari		あ、あ、あぶねー！こ、こら十三！	Th-th-that was close!\nH-hey, Juzoh!
+xa43	23.0	26.3	Akari		ツッコミにそのバカでかい金棒使うのはやめや！	Quit using that stupid giant\niron club for your comebacks!
+xa43	26.3	28.9	Juzoh		ははは！冗談や冗談！	Hahaha! Just kidding, just kidding!
+xa43	28.9	31.0	Akari		冗談で済むかいな。	Ya can't just call it a joke!
+xa43	31.1	36.5	Akari		言っとくけど、うちはこの月華の剣士のプリティなヒロインやで。	I'll have ya know, I'm the pretty\nheroine of The Last Blade!
+xa43	36.7	39.1	Akari		もっとジェントルに扱わんかい。	Treat me more "gentle"!
+xa43	39.2	42.9	Akari		ちなみに、ジェントルというのはエングリッシュでな…	By the way, "gentle" is Engrish for...
+xa43	43.0	45.7	Juzoh		そろそろ人物紹介の時間やな。	Looks like it's time\nfor the introductions.
+xa43	45.7	47.4	Akari		うちの話を聞け！	Listen when I'm talking!
+xa43	47.5	51.6	Juzoh		そんなこと言われたかて、お嬢がエングリッシュの話を始めると長いがな。	But once ya start on about Engrish,\nyou never stop, Missy.
+xa43	51.7	54.2	Juzoh		それだけでこのコーナー終わってまう。	It'd eat up this whole segment!
+xa43	54.3	57.2	Juzoh		ほらほら、もうそんなにぶーたれんと。	There, there. Quit your pouting.
+xa43	57.7	61.0	Juzoh		ほんじゃ、まあ、タイトルコールに行くで。	All right then,\nlet's do the title call!
+xa43	61.1	65.2	Akari		ちなみに、タイトルコールというんは、エングリッシュでな…	By the way, "title call"\nis Engrish for...
+xa43	65.2	67.4	Juzoh		もうええっちゅうんじゃ！	I said that's enough!
+xa43	67.5	71.5	Akari	both	月華の剣士、キャラクター列伝！	The Last Blade:\nCharacter Biographies!
+xa44	0.2	1.9	Juzoh		お、もうええんかい？	Oh, had enough already?
+xa44	2.0	4.6	Juzoh		ほな、ここで終わらせてもらうわ。	Then we'll call it a day here.
+xa44	4.8	7.4	Juzoh		ほな、さいなら。	So long, folks!
+# xa31: before the boss scene. xa38: prologue narration; no caller of it was found (docs/re/voice.md).
+xa31	0	2.4	Kagami		全ては終わり、	All things end...
+xa31	2.6	5.6	Kagami		そして始まる。	and so, they begin.
+xa38	5.6	7.8	Narrator		太古の昔より、	Since ancient times...
+xa38	7.9	16.3	Narrator		生者の世界、現世と、死者の世界、常世とを繋ぎし境界。	A threshold has joined the world of the\nliving and the Netherworld of the dead.
+xa38	16.6	19.0	Narrator		地獄門。	Hell's Gate.
+xa38	20.0	21.6	Narrator		玄武、	Genbu.
+xa38	22.0	23.6	Narrator		白虎、	Byakko.
+xa38	24.0	25.8	Narrator		朱雀、	Suzaku.
+xa38	26.2	28.4	Narrator		青龍。	Seiryu.
+xa38	31.3	36.2	Narrator		長き歴史の陰で、その境界は	In the shadow of the long ages,\nthat threshold has been guarded
+xa38	36.4	43.5	Narrator		四神と呼ばれし守護神たちにより守られ続けてきた。	by the guardian deities\nknown as the Four Gods.
+xa38	44.1	48.5	Narrator		そして、時は幕末。	And now, the shogunate\nnears its end.
+# Battle voices: spoken lines only. Cries, and move names (the command lists romanize them, so they read as they sound), have no rows.
+V000	19+20		Kaede		やるしかないのか？	Do we really have to fight?
+V000	23		Kaede		何も言うことはないのか、兄さん！	Have you nothing to say, Brother?!
+V000	28		Kaede		落ち着け。	Calm down...
+V000	36+37		Kaede		僕の本気、見せてやる！	I'll show you I'm serious!
+V000	38		Kaede		これでよかったのか…	Was this really right...?
+V000	58		Kaede	awakened	ざまあねえな。	Heh. Pathetic.
+V000	59		Kaede	awakened	もう終わりか？	Done already?
+V000	60		Kaede	awakened	俺を起こしたてめえを呪いな。	Curse yourself for waking me.
+V001	19		Moriya		どうやら死にたいらしいな。	It seems you wish to die.
+V001	23		Moriya		師匠…	Master...
+V001	24+25		Moriya		この、私が…	That I... of all people...
+V001	27		Moriya		師匠…	Master...
+V001	29		Moriya		器が知れるぞ。	You reveal how little you are.
+V001	32		Moriya		器が知れたな。	Now I see how little you are.
+V001	33		Moriya		死ねる貴様は幸せだ。	You are fortunate to be able to die.
+V001	34		Moriya		己の器を知れ。	Know your own measure.
+V001	41		Moriya		見えまい。	You cannot see it.
+V001	46		Moriya		月夜にあがけ。	Struggle beneath the moon.
+V002	19		Okina		さてさて。	Well now, well now...
+V002	21		Okina		なんと！	Good gracious!
+V002	22+23		Okina		この、わしが…	Me, of all people...
+V002	24		Okina		ちょっと待った！	Now hold on a moment!
+V002	25		Okina		まだまだ未熟なようじゃの。	Still a bit green, I see, eh?
+V002	28		Okina		くわばら、くわばら。	Heaven help us, heaven help us.
+V002	29		Okina		よしよし。	There, there.
+V002	36		Okina		大物じゃ！	It's a big one!
+V002	37+38		Okina		玄武の力、見るがよい！	Behold the power of Genbu!
+V002	39		Okina		奥の手じゃ！	Here's my trump card!
+V003	19+20		Yuki		最初から全力で来ることね。	Give it your all, right from the start.
+V003	21		Yuki		待っていたわ。	I have been waiting for you.
+V003	22+23		Yuki		あなたの本気、見届けさせて。	Let me see how serious you are.
+V003	26		Yuki		こんなところで…	Not in a place like this...
+V003	28		Yuki		さっさと来なさい。	Come on, hurry it up.
+V003	29		Yuki		それで私に勝つつもり？	You mean to beat me with that?
+V003	30		Yuki		負けるもんですか！	I will not lose!
+V003	34+35		Yuki		これに耐えられて？	Can you withstand this?
+V003	36+37		Yuki		私のすべてを、この技に！	Everything I have, in this one strike!
+V004	9		Akari		泣いても許さへんで！	Crying won't save ya!
+V004	13		Akari		負けてもうたやんか！	Aw, now I've gone and lost!
+V004	14		Akari		感じ悪いなぁ！	How rude!
+V004	15		Akari		やられたー！	Ya got meee!
+V004	16		Akari		あんたとろいなぁ。	Boy, are you slow.
+V004	17		Akari		え？もう終わりかいな。	Huh? Over already?
+V004	18		Akari		弱ぁー。	So weeeak.
+V004	19		Akari		よっしゃ！	All right!!
+V004	21		Akari		何言うてんねん！	What are ya on about?!
+V004	25		Akari		出番や！	My turn!
+V004	29		Akari		いくでー！	Here I go!
+V004	44		Akari		ま、ま、待ってくれー！	W-w-wait a second!
+V014	9		Aka-Tanuki	Akari's own recording	泣いても許さへんで！	Crying won't save ya!
+V014	13		Aka-Tanuki		負けてしもうたぜよ…	Darn, I went and lost...
+V014	14		Aka-Tanuki		感じ悪いじゃねぇ！	That's real rude, that is!
+V014	15		Aka-Tanuki	Akari's own recording	やられたー！	Ya got meee!
+V014	16		Aka-Tanuki	Akari's own recording	あんたとろいなぁ。	Boy, are you slow.
+V014	17		Aka-Tanuki		もう終わりかえ。	Over already?
+V014	18		Aka-Tanuki		弱いじゃねぇ！	You sure are weak!
+V014	19		Aka-Tanuki	Akari's own recording	よっしゃ！	All right!!
+V014	24		Aka-Tanuki	Akari's own recording	いくでー！	Here I go!
+V014	36		Aka-Tanuki	Akari's own recording	ま、ま、待ってくれー！	W-w-wait a second!
+V014	46		Aka-Tanuki		こりゃもういかんわ。	Well, this is hopeless.
+V005	20		Juzoh		よっしゃ、やるかー！	All right, let's do this!
+V005	21		Juzoh		やれやれ。	Good grief.
+V005	22		Juzoh		ほんまにやんのか？！	Ya really want to do this?!
+V005	23		Juzoh		くそがー！	Dammit!
+V005	24		Juzoh		くっそったれがー！	Damn it aaall!
+V005	25		Juzoh		しもたー！	Aw, crap!
+V005	26		Juzoh		はぁー、もうちゃっちゃとかかってこんかい！	Hahh... Just hurry up and come at me!
+V005	28		Juzoh		今日はこれぐらいにしといたる。	I'll let ya off with that for today.
+V005	31		Juzoh		やれやれやれ。	Good griiief.
+V005	34		Juzoh		いくでー！	Here I come!
+V005	37		Juzoh		こいつで昇天じゃ！	This'll send ya to heaven!
+V006	19		Washizuka		我が行く手を阻む者は容赦せぬ！	I shall show no mercy\nto any who bar my path!
+V006	20		Washizuka		くっ、貴様！	Ngh... You!
+V006	22		Washizuka		おのれ！	Curse you!
+V006	23		Washizuka		おのれぇぇー！	Curse youuu!
+V006	26		Washizuka		まだ終わってはおらぬぞ！	It is not over yet!
+V006	27		Washizuka		我が志、貫くまで！	I shall see my purpose through!
+V006	28		Washizuka		全ては忠義のため。突き進むのみ。	All is for loyalty.\nI shall only press onward.
+V016	19		Kojiroh		零番隊組長、真田小次郎。いざ参る。	Kojiroh Sanada, Captain of\nthe Zeroth Unit. Have at you.
+V016	20		Kojiroh		局中法度、知らぬわけではあるまい。	Surely you know\nthe Shinsengumi Code.
+V016	21		Kojiroh		なに？！	What?!
+V016	24		Kojiroh		無念…	How bitter...
+V016	26		Kojiroh		これ以上は容赦せぬぞ。	I shall hold back no longer.
+V016	27		Kojiroh		許せ。全てはお上のため。	Forgive me.\nIt is all for the shogunate.
+V016	28		Kojiroh		局を脱すること、すなわち死なり。	To desert the corps is death.
+V016	40		Kojiroh		さらばだ。	Farewell.
+V007	23		Shikyoh		気持ちいぃー！	Feels so goooood!
+V008	9		Amano		へへ、いい夢見られるぜ。	Heh heh, sweet dreams await, pal.
+V008	10		Amano		手加減なしだぜ。	I ain't holding back.
+V008	14		Amano		回ったかい？	Has it kicked in yet?
+V008	16		Amano		あららら…	Uh-oh...
+V008	17		Amano		はぁー、見てらんねえな。	Hahh, this is hard to watch.
+V008	19		Amano		いい夢見なよ。	Sweet dreams.
+V008	22		Amano		いい感じだろ。	Feels pretty good, eh?
+V008	25		Amano		行くぜ！	Here I come!
+V008	27		Amano		眠ってなー！	Nighty-night!
+V008	33		Amano		とっときな！	Keep the change!
+V008	34		Amano		ごめんよ。	Pardon me, pal.
+V008	36+37		Amano		ガツンと、食らいな！	Here's a good stiff one!
+V008	40+41		Amano		こいつで、落ちやがれー！	This'll put ya down!
+V009	19		Lee		全力で行きます！	I will fight with all my strength!
+V009	25		Lee		修行不足か…	Was my training lacking...?
+V009	30		Lee		これが正義の力です。	This is the power of justice.
+V009	31+32		Lee		あなたには、見えない！	You cannot see it!
+V009	40		Lee		無駄です！	It is useless!
+V00A	19		Zantetsu		主の力、いかほどか。	How great is your strength?
+V00A	20		Zantetsu		我が流派の贄となるべし。	Become a sacrifice to my school.
+V00A	23		Zantetsu		敗者は死するのみ。	The loser can only die.
+V00A	24		Zantetsu		弱者に用はなし。	I have no use for the weak.
+V00A	25		Zantetsu		笑止なり。	Laughable.
+V00A	26		Zantetsu		所詮、敗者よ。	A loser, after all.
+V00B	20+21		Shigen	the puppet loads this bank too	そこを、どけ！	Out of... my way!
+V00B	23		Shigen		許さん！	Unforgivable!
+V00C	20		Musashi		参れ。	Come.
+V00C	23		Musashi		見事だ。	Splendid.
+V00C	24		Musashi		いかがした。	What is the matter?
+V00C	25		Musashi		その程度か。	Is that all?
+V00C	26		Musashi		たわいない。	Child's play.
+V00C	28		Musashi		さらば。	Farewell.
+V00C	38		Musashi		覚悟せよ！	Prepare yourself!
+V00D	16+17		Kagami		せめてこの手で、葬ってやろう。	At least I shall bury you\nwith my own hands.
+V00D	18+19		Kagami		邪悪なるものに、未来はない。	The wicked have no future.
+V00D	22		Kagami		何だと？	What...?
+V00D	25		Kagami		甘い。	Naive.
+V00D	26		Kagami		愚か。	Fool.
+V00D	27		Kagami		手ぬるいな。	Too soft.
+V00D	29		Kagami		全ては終わり、	All things end...
+V00D	30		Kagami		そして始まる。	and so, they begin.
+V00D	34		Kagami		そこだ！	There!
+V00D	35		Kagami		無駄だ！	Futile!
+V00D	36		Kagami		燃え尽きろ！	Burn to nothing!
+V00D	37		Kagami		滅びよ！	Perish!
+V00D	38		Kagami		灰となれ！	Turn to ash!
+V00D	39		Kagami		汚れきった人間よ！	Humanity, foul to the core!
+V00D	40		Kagami		塵となれ！	Turn to dust!
+V00D	41		Kagami		エゴの塊よ！	Nothing but a mass of ego!
+# Character select: the fighter's answer when chosen.
+VPSE	2		Yuki		さっさと来なさい。	Come on, hurry it up.
+VPSE	3		Akari		よっしゃ！	All right!!
+VPSE	6		Moriya		月夜にあがけ。	Struggle beneath the moon.
+VPSE	7		Okina		さてさて。	Well now, well now...

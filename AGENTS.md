@@ -5,6 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/gekka_en.bin + .cue (checks the dump against `rom.sha1` first)
 - Insert:   build.py runs `tools/insert.py` (script/ `en` -> build/edit; `--marker` id+filler build, `--qa ID=text` stress lines); width gate `python -X utf8 tools/boxes_check.py` (budgets `docs/boxes.tsv`)
+- Voices:   `python -X utf8 tools/subs.py check|preview OUT.png` (subtitles of the spoken lines: `script/voice.tsv`; engine `asm/subs.asm`, `docs/re/voice.md`)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint + width gate; the pre-commit hook runs this). `tools/romcheck.py`: no build step writes outside its ranges (build.py runs it too)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/gekka_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title screen; on the original: `rom/Bakumatsu Roman - Gekka no Kenshi (Japan).cue`)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/gekka_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames <budget> --sheet` (scenes and frame budgets: `tools/debug/scenes.tsv`, from `tools/debug/gen_scenes.py`; `<scene>_v<N>` = string viewer on string N; never ask the user to play to a scene)

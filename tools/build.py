@@ -177,6 +177,8 @@ def make_edit(edit, mode="en", qa=None):
     cmdlist.apply(str(edit))  # command-list strings re-pointed at the English cells (gfx/cmdlist.tsv)
     import titlelogo
     titlelogo.apply(str(edit))  # G1 title logo: the official English logo (gfx/out/titlelogo, gfx/titlelogo_cells.tsv)
+    import subs
+    subs.apply(str(edit))  # voice subtitles: engine in the EXE, cues from script/voice.tsv; last, it grows the EXE
 
 
 def main():

@@ -6,6 +6,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   gates green, audit "no original data found"; `release/Gekka_no_Kenshi_EN_v1.0.zip` (xdelta 1.3 MB against the
   Redump Track 1 .bin + README) is built and verified. Nothing is published: that is the owner's step. Phase 8
   passed earlier this session (443 sheets ok, text coverage 1271/1273 with 2 waived, story pass 12/12).
+- **Session 13 (2026-12-18):** the user asked for the voice lines in English with a subtitle engine (D31, D32). Done:
+  `script/voice.tsv` (352 lines: 14 biography movies, XA tracks 31/38/43/44, battle and select voices), engine
+  `asm/subs.asm` + `tools/subs.py` (a build step), notes `docs/re/voice.md`. Reviewed by one reviewer agent (4 Important,
+  fixed or declined with a reason). Seen in game, no foreign write into the engine's RAM: all 12 story routes to the boss,
+  Musashi / Kagami / Aka-Tanuki / Kojiroh forced in (`tools/lua/forcechar.lua`), the Kaede, Okina and Washizuka movies
+  to the end. `check.py`, romcheck and the boot smoke test pass. **In the build, not in release v1.0.**
+  Before a v1.1 release: watch the other 11 movies, have a Japanese speaker check the transcript (it was made by
+  ear), re-run the phase 8 tour on this build, then `release.py --version 1.1`.
+  - **Open bug (also in v1.0):** the style emblem still shows 力 (white on red) when the gauge is at Max; seen at
+    `work/qa/v/story_03_rival/sub_015931.png`. D18 redrew only the normal one. 技 probably has the same variant.
 - **Session 12 (2026-12-17):** the user asked for the official logo (D29): title (G1) and biography page (A7) now
   show SNK's English *The Last Blade* logo (`gfx/src/the_last_blade_logo.png`). The title logo's two cell lists in
   212_g04_F5 are now rewritten too (graphics.md "Title logo"; `gfx/titlelogo_cells.tsv`, romcheck covers them).
