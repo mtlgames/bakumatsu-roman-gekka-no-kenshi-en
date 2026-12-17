@@ -4,10 +4,10 @@
                                            #    + work/qa/p8/biopage_cmp.png (before | after)
 
 Logo (GAL_248 0x13480, 8 bpp, 160x240): the panel's left half is rows 0-119, its right half rows 120-239 (cols 0-79
-each). The 幕末浪漫 plate and the 月華の剣士 brush lettering are masked by colour (red / white / near-black) inside
-the lettering box, inpainted from the gold panel around them, then THE LAST BLADE is lettered in the title logo's
-style (tools/titlelogo.py lettering(), D16) with a small BAKUMATSU ROMAN plate, and every pixel is mapped to the
-nearest colour of the TIM's own CLUT.
+each). The 幕末浪漫 plate, the 月華の剣士 brush lettering and the crescent are masked by colour (red / white / near-black /
+blue) inside the lettering box, inpainted from the gold panel around them, then the official "The Last Blade" logo
+(tools/titlelogo.py official(), D29) is laid over them, and every pixel is mapped to the nearest colour of the TIM's
+own CLUT.
 Buttons (GAL_248 0x7C60, 4 bpp): five brush kanji, twice (row 1 the highlight sprites on black, row 2 baked into the
 page background). Indices 4-7 are the kanji, 2-3 the glow cross behind them: the kanji pixels are cleared (to 0 on
 row 1, to the background's dark teal on row 2) and media symbols drawn in the kanji's colours: 再 play, 停 stop,
@@ -19,11 +19,11 @@ import sys
 
 import cv2
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(os.path.join(ROOT, "tools"))
-from titlelogo import FONT, lettering  # noqa: E402
+from titlelogo import official  # noqa: E402
 
 OUT = os.path.join(ROOT, "gfx", "out", "biopage")
 LOGO = "GAL_248_g01_F7_013480"
@@ -48,26 +48,15 @@ def logo():
     red = (r > 140) & (g < 100) & (b < 100)
     white = (r > 215) & (g > 215) & (b > 200)
     dark = (r < 70) & (g < 60) & (b < 50)
+    moon = (b > 110) & (b + 30 > r)  # the crescent and its blue-white shading (the gold panel has little blue)
     box = np.zeros(r.shape, bool)
     box[8:112, 4:156] = True
-    mask = (red | white | dark) & box
+    mask = (red | white | dark | moon) & box
     mask = cv2.dilate(mask.astype(np.uint8) * 255, np.ones((3, 3), np.uint8))
     clean = cv2.inpaint(panel[:, :, ::-1].copy(), mask, 4, cv2.INPAINT_TELEA)[:, :, ::-1]
     base = Image.fromarray(clean).convert("RGBA")
-    size = base.size
-    t1 = lettering(size, "THE LAST", (22, 34, 138, 64), FONT, ((255, 248, 224), (232, 200, 120)), 2, (40, 16, 8),
-                   (2, 2, (64, 32, 16)))
-    t2 = lettering(size, "BLADE", (18, 66, 142, 104), FONT, ((255, 248, 224), (232, 200, 120)), 2, (40, 16, 8),
-                   (2, 2, (64, 32, 16)))
-    base.alpha_composite(t1)
-    base.alpha_composite(t2)
-    # the BAKUMATSU ROMAN plate: dark red bar with cream letters, where 幕末浪漫 was
-    d = ImageDraw.Draw(base)
-    f = ImageFont.truetype(os.path.join(ROOT, "fonts", "LiberationSans-Bold.ttf"), 10)
-    l, t, rr, bb = f.getbbox("BAKUMATSU ROMAN")
-    x0 = 80 - (rr - l) // 2
-    d.rectangle((x0 - 4, 14, x0 + (rr - l) + 3, 29), fill=(120, 24, 16, 255), outline=(40, 16, 8, 255))
-    d.text((x0 - l, 22 - (bb + t) // 2), "BAKUMATSU ROMAN", font=f, fill=(255, 240, 200, 255))
+    lg = official(98)  # the official logo inside the panel's frame (D29)
+    base.alpha_composite(lg, (80 - lg.width // 2, 11))
     new = np.array(base.convert("RGB")).astype(int)
     # nearest CLUT colour
     used = pal[:256].astype(int)

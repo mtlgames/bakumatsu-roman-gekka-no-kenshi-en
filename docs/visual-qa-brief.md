@@ -50,7 +50,8 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   (D17); a few handwritten words are kept as gags or signatures (listed in gfx/comics_left.tsv). Any other
   Japanese word in a comic balloon or caption is an `issue`.
 - Fight sheets: fighters, sparks and stage art change from frame to frame; judge only text, HUD lettering and boxes.
-- The title logo is our English "THE LAST BLADE" lettering (D16); the style emblems are P / S (D18).
+- The title logo and the biography-page logo are the official English *The Last Blade* logo (D29: moon, leaf, navy
+  shadow on the title, whose palettes have no purple); the style emblems are P / S (D18).
 - A strip of garbled glyphs at the top left, on black or on the white flash before Kagami's cutscene, for a frame
   or two while a cutscene loads after the two-line win screen: the original does the same (the old text box
   redrawn with the next scene's font; checked on story_04_kgm in both runs).

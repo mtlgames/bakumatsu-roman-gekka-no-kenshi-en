@@ -6,6 +6,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   gates green, audit "no original data found"; `release/Gekka_no_Kenshi_EN_v1.0.zip` (xdelta 1.3 MB against the
   Redump Track 1 .bin + README) is built and verified. Nothing is published: that is the owner's step. Phase 8
   passed earlier this session (443 sheets ok, text coverage 1271/1273 with 2 waived, story pass 12/12).
+- **Session 12 (2026-12-17):** the user asked for the official logo (D29): title (G1) and biography page (A7) now
+  show SNK's English *The Last Blade* logo (`gfx/src/the_last_blade_logo.png`). The title logo's two cell lists in
+  212_g04_F5 are now rewritten too (graphics.md "Title logo"; `gfx/titlelogo_cells.tsv`, romcheck covers them).
+  Seen in game: `work/qa/shots/g1_title_en.png`, `g1_title_menu_en.png`, `a7_biopage_en.png`. QA gate waived for
+  this build (only those two files changed); release v1.0 zip rebuilt and verified, still unpublished.
 - **Session 11 (2026-12-17, phases 8-9):** polish pass (D25): the 626 Minors in `docs/polish.md` split into 6
   translator chunks (`work/tl/pol_N.*`, dispatch `work/tl/polish-dispatch.md`), 130 strings fixed, the rest waived
   with a reason each; the story re-review's 148 Minors in a second round (29 strings, E00.011 Important fixed);
@@ -206,8 +211,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Check in game: E08.006 (○/× prompts written as O/X, aligned with spaces in a centred box), E0B.003 (JP その晃を
   read as a typo for 骸), E07.000 (Shikyoh's ☞♀♪ read as "a woman?!").
 - **Waiting on the user** (none blocking; defaults in place):
-  - Title logo (D16): now our own "THE LAST BLADE" lettering with a "BAKUMATSU ROMAN" plate, per D5. Say if you'd
-    rather keep the Japanese 月華の剣士 logo (that would replace D5's logo clause).
+  - Title logo (D29, your ruling): now the official *The Last Blade* logo on the title and the biography page.
+    The release zip in `release/` predates it: rebuild it with `tools/release.py` before publishing.
   - 力 / 技 style emblems are now the letters P / S (D18, per D5) on player select and in the battle HUD. Say if
     you'd rather keep the kanji.
   - Loading screen (D19): the 幕末浪漫 seal behind "Bakumatsu Roman" is now a "THE LAST BLADE" stamp. Say if you'd

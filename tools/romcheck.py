@@ -9,7 +9,7 @@ ORIGINAL files and the repo's sources, independently of the writers:
   gfx        every redrawn TIM in gfx/out (<ARC>_<stem>_<offset>.png): that TIM's pixel block
   gtile      every TS_ image (gfx/gtiles.tsv): its tile set's entry table and payloads up to the last payload
              (repack never moves the last one), in the overlay and its copies; grid records: the record bytes
-  titlelogo  212_g04_F5 set 0x3174, as gtile
+  titlelogo  212_g04_F5 set 0x3174, as gtile; the logo's plate and grid cell lists (titlelogo.list_spans)
   menurec    every gfx/menurec.tsv record: its u,v,w piece bytes
   mcmsg      the fragment table and the message descriptors of 210_g03_F3, and the pointer lists they point to
   cmdlist    every command list of a translated character (the list bytes) and the overlay word that points at it
@@ -119,6 +119,8 @@ def allowed():
     rel = "GKK/" + titlelogo.FILE
     a, b = set_span(orig(rel), titlelogo.SET)
     add(rel, a, b, "titlelogo set")
+    for off, n in titlelogo.list_spans():
+        add(rel, off, off + n, "titlelogo cell list")
     # menurec: piece bytes
     tsv = os.path.join(ROOT, "gfx", "menurec.tsv")
     for ln, line in enumerate(open(tsv, encoding="utf-8").read().splitlines(), 1):

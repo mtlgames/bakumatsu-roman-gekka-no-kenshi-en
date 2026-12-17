@@ -1,6 +1,7 @@
-"""tools/titlelogo.py (G1 title logo): the build step writes the committed page into the title's tile set, every
-logo tile decodes back to the page, tiles outside the logo page and bytes outside the set stay as they were, and the
-flipped blank-cell quads read tile row 15 bottom-up."""
+"""tools/titlelogo.py (G1 title logo): the build step writes the committed page into the title's tile set and the
+committed cells into the two cell lists, every logo tile decodes back to the page, tiles outside the logo page and
+bytes outside the set and the lists stay as they were, each cell has its own tile, and the original's flipped
+quads read tile row 15 bottom-up."""
 import os
 import sys
 import tempfile
@@ -31,7 +32,17 @@ class TestApply(unittest.TestCase):
             out = open(os.path.join(d, "GKK", titlelogo.FILE), "rb").read()
         self.assertEqual(n, 16 * titlelogo.COLS)
         self.assertEqual(len(out), len(orig))
-        self.assertEqual(out[:titlelogo.SET], orig[:titlelogo.SET])
+        spans = titlelogo.list_spans()
+        changed = [i for i in range(titlelogo.SET) if out[i] != orig[i]]
+        self.assertTrue(all(any(o <= i < o + k for o, k in spans) for i in changed), "bytes outside the cell lists")
+        cells = titlelogo.load_cells()
+        for name, (off, k) in zip(("plate", "grid"), spans):
+            lb = titlelogo.list_bytes(cells, name)
+            self.assertLessEqual(len(lb), k)
+            self.assertEqual(out[off:off + len(lb)], lb)
+        for _, col, row, u, v, cy in cells:  # own tiles, inside the page, not the wrapping row 15
+            self.assertTrue(u < 16 * titlelogo.COLS and v % 16 == 0 and v < 240, (col, row, u, v))
+        self.assertEqual(len({(u, v) for _, _, _, u, v, _ in cells}), len(cells))
         pg = np.array(Image.open(titlelogo.PAGE))
         got = titlelogo.page_from_set(out)
         self.assertTrue((got == pg).all())

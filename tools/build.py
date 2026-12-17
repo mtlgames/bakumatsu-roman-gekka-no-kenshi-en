@@ -176,7 +176,7 @@ def make_edit(edit, mode="en", qa=None):
     import cmdlist
     cmdlist.apply(str(edit))  # command-list strings re-pointed at the English cells (gfx/cmdlist.tsv)
     import titlelogo
-    titlelogo.apply(str(edit))  # G1 title logo in English (gfx/out/titlelogo, gfx/titlelogo_quads.tsv)
+    titlelogo.apply(str(edit))  # G1 title logo: the official English logo (gfx/out/titlelogo, gfx/titlelogo_cells.tsv)
 
 
 def main():

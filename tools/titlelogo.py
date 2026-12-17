@@ -1,36 +1,48 @@
-"""titlelogo.py: the G1 title logo in English (D5): "Bakumatsu Roman" plate + "The Last Blade" lettering, drawn in
-screen space and written back into the title's texture page (docs/re/graphics.md "Title logo").
+"""titlelogo.py: the G1 title logo in English (D29): the official "The Last Blade" logo (gfx/src, the western
+release's logo art), scaled into the title's logo cells and written back into the title's texture page and the
+overlay's two cell lists (docs/re/graphics.md "Title logo").
 
-    python -X utf8 tools/titlelogo.py draw     # -> gfx/out/titlelogo/LOGO_page768.png (+ work/logo/en_cmp.png)
-    build step: titlelogo.apply(edit)           # page PNG -> tiles 843.. of 212_g04_F5 set 0x3174, repacked in place
+    python -X utf8 tools/titlelogo.py draw     # -> gfx/out/titlelogo/LOGO_page768.png + gfx/titlelogo_cells.tsv
+                                               #    (+ work/logo/en_cmp.png: the original | English, as the quads show)
+    build step: titlelogo.apply(edit)           # page PNG -> tiles 843.. of 212_g04_F5 set 0x3174, repacked in place;
+                                               #    cells -> the plate list (cells from 0x1B1C) and the grid list (0x2434)
 
-The title draws the logo as 16x16 / 16x32 quads from texture page 768,0 (4bpp), one CLUT per logo row (a vertical
-gradient: the same index is a different red / shadow colour on each row). `gfx/titlelogo_quads.tsv` lists every quad
-(screen rect, page uv, CLUT row) and the CLUTs. `draw` renders the English logo as RGBA in screen space, then for each
-quad pixel writes the nearest colour of that quad's CLUT (transparent -> index 0) into the page. Six quads (the
-game's blank cells, listed with v = 239) are drawn flipped vertically: they show tile row 15 of their column, page
-rows 255 (top) down to 240 (seen in a VRAM dump of the English title: their top row showed page row 255).
-Page pixels no quad shows keep their original value. `apply` cuts the page into tiles 843 + 16*column + row and
-repacks the tile set (gtile.repack: fails if the set would grow).
+The title draws the logo from two cell lists in 212_g04_F5 (8-byte header, then 8-byte cells, ff ff ff ff ends the
+list): the plate list (8 cells of 16x32 at screen x 96 + 16*col, y 16) and the grid list (16x16 cells at x 32 +
+16*col, y 42 + 16*row; 16 x 6, up to 83 cells). A cell is [order, col (| 0x80: drawn flipped vertically), row,
+size (0 16x16, 1 16x32), u, v, CLUT row - 315, 0]: texture page 768,0 (4bpp), CLUT x 32, rows 485-491 (a5-ab).
+`draw` puts the logo (LOGO_TOP..LOGO_BOTTOM, centred) in screen space, keeps every cell with an opaque pixel, gives
+each its own page tiles (column-major, row 15 of a page column skipped: a 16-px cell from v 0xF0 would wrap) and the
+CLUT row that draws its pixels nearest, writes the indices into the page and the cells to gfx/titlelogo_cells.tsv.
+Only the page tiles the original logo used are reused; those no cell needs are cleared to 0 (they compress to
+almost nothing); the rest of the page (column 6 rows 3-15: the TM mark and other art) is kept. `apply` cuts the page into tiles
+843 + 16*column + row, repacks the tile set (gtile.repack: fails if the set would grow) and rewrites both lists in
+place (gfx/titlelogo_quads.tsv keeps the original quads and the 7 CLUTs).
 """
 import os
 import sys
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.append(str(ROOT / "tools"))
 import gtile  # noqa: E402
 
 QUADS = ROOT / "gfx" / "titlelogo_quads.tsv"
+CELLS = ROOT / "gfx" / "titlelogo_cells.tsv"
+SRC = ROOT / "gfx" / "src" / "the_last_blade_logo.png"
 PAGE = ROOT / "gfx" / "out" / "titlelogo" / "LOGO_page768.png"  # LOGO_: gfx.apply skips it
 FILE = "212_g04_F5.bin"
 SET = 0x3174
 FIRST = 843  # tile at page (0, 0); tile 843 + 16*col + row covers page pixels (16*col.., 16*row..)
-COLS = 7  # page columns the logo quads use (u < 112)
-FONT = ROOT / "fonts" / "Anton-Regular.ttf"
+COLS = 7  # page columns the logo cells may use (u < 112)
+LOGO_TOP, LOGO_BOTTOM = 16, 112  # the title menu's first item starts at y 113
+# cell lists in 212_g04_F5: (offset of the first cell, max cells, screen x0, y0, cell w, h, size byte)
+PLATE = (0x1B1C, 8, 96, 16, 16, 32, 1)
+GRID = (0x2434, 83, 32, 42, 16, 16, 0)
+CLUT0 = 485  # CLUT byte a5 = row 485
 
 
 def rgb(w):
@@ -66,65 +78,18 @@ def page_from_set(buf):
     return pg
 
 
-def lettering(size, text, box, font, fill, outline, edge, shadow, shear=0.0):
-    """RGBA layer: text stretched into box (x0, y0, x1, y1), fill colour, red outline of `outline` px, a 1-px dark
-    edge round that and a drop shadow (dx, dy, colour)."""
-    f = ImageFont.truetype(str(font), 200)
-    l, t, r, b = f.getbbox(text)
-    m = Image.new("L", (r - l + 20, b - t + 20), 0)
-    ImageDraw.Draw(m).text((10 - l, 10 - t), text, font=f, fill=255)
-    m = m.crop(m.getbbox())
-    if shear:
-        w, h = m.size
-        m = m.transform((w + int(shear * h), h), Image.AFFINE, (1, shear, -shear * h, 0, 1, 0), Image.BICUBIC)
-    x0, y0, x1, y1 = box
-    m = m.resize((x1 - x0, y1 - y0), Image.LANCZOS).point(lambda v: 255 if v >= 110 else 0)
-    core = Image.new("L", size, 0)
-    core.paste(m, (x0, y0))
-    red = core.filter(ImageFilter.MaxFilter(2 * outline + 1))
-    dark = red.filter(ImageFilter.MaxFilter(3))
-    out = Image.new("RGBA", size, (0, 0, 0, 0))
-    dx, dy, sc = shadow
-    sh = Image.new("L", size, 0)
-    sh.paste(dark, (dx, dy))
-    out.paste(Image.new("RGBA", size, sc + (255,)), (0, 0), sh)
-    out.paste(Image.new("RGBA", size, edge + (255,)), (0, 0), dark)
-    out.paste(Image.new("RGBA", size, (232, 0, 0, 255)), (0, 0), red)
-    # fill: cream, with a light top and a warmer bottom like the original brush strokes
-    a = np.array(core)
-    ys = np.nonzero(a.any(axis=1))[0]
-    g = Image.new("RGBA", size, (0, 0, 0, 0))
-    ga = np.array(g)
-    for y in range(ys.min(), ys.max() + 1):
-        k = (y - ys.min()) / max(1, ys.max() - ys.min())
-        ga[y, :] = (int(fill[0][0] + (fill[1][0] - fill[0][0]) * k), int(fill[0][1] + (fill[1][1] - fill[0][1]) * k),
-                    int(fill[0][2] + (fill[1][2] - fill[0][2]) * k), 255)
-    out.paste(Image.fromarray(ga), (0, 0), core)
-    return out
+def official(height):
+    """The official logo, RGBA, scaled to `height` px (aspect kept)."""
+    src = Image.open(SRC).convert("RGBA")
+    src = src.crop(src.getbbox())
+    return src.resize((round(src.width * height / src.height), height), Image.LANCZOS)
 
 
 def design():
-    """The English logo, RGBA 320x240 (screen space)."""
-    size = (320, 240)
-    im = Image.new("RGBA", size, (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    # "Bakumatsu Roman" plate where the four 幕末浪漫 plates were (quads x 96-224, y 16-48, CLUT 491)
-    d.rectangle((99, 19, 220, 44), fill=rgb(0x0421))
-    d.rectangle((100, 20, 219, 43), fill=rgb(0x3B3A))
-    d.rectangle((101, 21, 218, 42), outline=rgb(0x2610))
-    f = ImageFont.truetype(str(FONT), 200)
-    t = "BAKUMATSU ROMAN"
-    l, tp, r, b = f.getbbox(t)
-    m = Image.new("L", (r - l + 20, b - tp + 20), 0)
-    ImageDraw.Draw(m).text((10 - l, 10 - tp), t, font=f, fill=255)
-    m = m.crop(m.getbbox()).resize((108, 14), Image.LANCZOS).point(lambda v: 255 if v >= 100 else 0)
-    im.paste(Image.new("RGBA", m.size, rgb(0x14E5) + (255,)), (106, 25), m)
-    cream = ((255, 250, 225), (240, 210, 150))
-    # "THE" small, top left (row y 42 quads exist from x 48 to 144)
-    im.alpha_composite(lettering(size, "THE", (55, 45, 89, 58), FONT, cream, 1, (8, 8, 8), (2, 2, (0, 0, 120)), 0.15))
-    # "LAST BLADE" big, inside the full rows y 58-122, x 48-272 (row y 122 and the TM mark stay clear)
-    im.alpha_composite(lettering(size, "LAST BLADE", (54, 62, 263, 107), FONT, cream, 2, (8, 8, 8),
-                                 (3, 3, (0, 0, 170)), 0.15))
+    """The English logo, RGBA 320x240 (screen space): the official logo, centred, LOGO_TOP..LOGO_BOTTOM."""
+    lg = official(LOGO_BOTTOM - LOGO_TOP)
+    im = Image.new("RGBA", (320, 240), (0, 0, 0, 0))
+    im.paste(lg, (160 - lg.width // 2, LOGO_TOP))
     return im
 
 
@@ -146,19 +111,71 @@ def texel(v, dy):
     return v + 16 - dy if v % 16 == 15 else v + dy
 
 
-def paint(page, quads, cluts, im):
-    """Write the RGBA screen image into the page: each page pixel a quad shows gets the index whose colours, under
-    every quad (and CLUT) that shows it, are nearest to what those screen pixels want (transparent -> 0)."""
-    a = np.array(im)
-    want = {}
+def fit(blk, cluts):
+    """(CLUT row, index block) that draws the RGBA block nearest."""
+    best = None
+    for cy, pal in sorted(cluts.items()):
+        idx = np.zeros(blk.shape[:2], np.uint8)
+        tot = 0
+        for y in range(blk.shape[0]):
+            for x in range(blk.shape[1]):
+                cs = [cost(blk[y, x], pal, i) for i in range(16)]
+                idx[y, x] = int(np.argmin(cs))
+                tot += min(cs)
+        if best is None or tot < best[0]:
+            best = (tot, cy, idx)
+    return best[1], best[2]
+
+
+def logo_tiles(quads):
+    """Page tiles (col, row) the original logo quads draw from (the rest of the page holds other art: the TM mark)."""
+    out = set()
     for x, y, w, h, u, v, cy in quads:
-        for dy in range(h):
-            for dx in range(w):
-                want.setdefault((texel(v, dy), u + dx), []).append((a[y + dy, x + dx], cluts[cy]))
-    pg = page.copy()
-    for (pv, pu), ws in want.items():
-        pg[pv, pu] = min(range(16), key=lambda i: sum(cost(px, pal, i) for px, pal in ws))
-    return pg
+        v0 = v + 1 if v % 16 == 15 else v
+        out.update((u // 16, v0 // 16 + k) for k in range(h // 16))
+    return out
+
+
+def layout(im, cluts, quads, jp_page):
+    """Cells of the English logo: [(list, col, row, u, v, clut row)], and the page: the original logo's tiles
+    reused (cleared to 0 where no cell needs them), every other tile kept."""
+    a = np.array(im)
+    own = logo_tiles(quads)
+    page = jp_page.copy()
+    for c, r in own:
+        page[16 * r:16 * r + 16, 16 * c:16 * c + 16] = 0
+    free = sorted((c, r) for c, r in own if r < 15)  # column-major; row 15 skipped
+    cells = []
+    for name, (off, cap, x0, y0, w, h, size) in (("plate", PLATE), ("grid", GRID)):
+        n = 0
+        for col in range(256 // w if name == "grid" else cap):
+            for row in range(6 if name == "grid" else 1):
+                x, y = x0 + w * col, y0 + h * row
+                blk = a[y:y + h, x:x + w]
+                if not (blk[..., 3] >= 128).any():
+                    continue
+                n += 1
+                if n > cap:
+                    raise SystemExit(f"titlelogo: the {name} list holds {cap} cells")
+                if h == 32:  # two tiles of one page column
+                    c, r = next((c, r) for c, r in free if r < 14 and (c, r + 1) in free)
+                    free.remove((c, r + 1))
+                else:
+                    c, r = free[0]
+                free.remove((c, r))
+                cy, idx = fit(blk, cluts)
+                page[16 * r:16 * r + h, 16 * c:16 * c + w] = idx
+                cells.append((name, col, row, 16 * c, 16 * r, cy))
+    return cells, page
+
+
+def cell_quads(cells):
+    """The quads the cells draw: (x, y, w, h, u, v, clut row), as gfx/titlelogo_quads.tsv lists them."""
+    out = []
+    for name, col, row, u, v, cy in cells:
+        off, cap, x0, y0, w, h, size = PLATE if name == "plate" else GRID
+        out.append((x0 + w * col, y0 + h * row, w, h, u, v, cy))
+    return out
 
 
 def screen(page, quads, cluts, bg=None):
@@ -174,35 +191,58 @@ def screen(page, quads, cluts, bg=None):
     return Image.fromarray(a)
 
 
+def load_cells():
+    cells = []
+    for ln in CELLS.read_text(encoding="utf-8").splitlines():
+        c = ln.split("\t")
+        if not ln.strip() or ln.startswith("#") or c[0] == "list":
+            continue
+        cells.append((c[0],) + tuple(int(v) for v in c[1:]))
+    return cells
+
+
 def draw():
     quads, cluts = load_quads()
-    page = page_from_set(src_buf())
-    want = design()
-    en = paint(page, quads, cluts, want)
-    a = np.array(want)
-    miss = []
-    for x, y, w, h, u, v, cy in quads:
-        for dy in range(h):
-            for dx in range(w):
-                if (a[y + dy, x + dx, 3] >= 128) != bool(en[texel(v, dy), u + dx]):
-                    miss.append((x + dx, y + dy))
-    print(f"{len(miss)} screen pixels drawn opaque/transparent against the design: {miss[:12]}")
+    jp_page = page_from_set(src_buf())
+    cells, page = layout(design(), cluts, quads, jp_page)
     PAGE.parent.mkdir(parents=True, exist_ok=True)
-    p = Image.fromarray(en, "P")
+    p = Image.fromarray(page, "P")
     p.putpalette(sum(([17 * i] * 3 for i in range(16)), []))
     p.save(PAGE)
+    lines = ["# G1 title logo cells (tools/titlelogo.py draw, D29): list (plate: 16x32 at x 96 + 16*col, y 16; grid:"
+             " 16x16 at x 32 + 16*col, y 42 + 16*row), page u v of the cell's tiles, CLUT row (x 32)",
+             "list\tcol\trow\tu\tv\tclut"]
+    lines += ["\t".join(str(v) for v in c) for c in cells]
+    CELLS.write_text("\n".join(lines) + "\n", encoding="utf-8")
     os.makedirs(ROOT / "work" / "logo", exist_ok=True)
-    jp = screen(page, quads, cluts)
-    new = screen(en, quads, cluts)
+    jp = screen(jp_page, quads, cluts)
+    new = screen(page, cell_quads(cells), cluts)
     cmp = Image.new("RGB", (640, 150))
     cmp.paste(jp.crop((0, 0, 320, 150)), (0, 0))
     cmp.paste(new.crop((0, 0, 320, 150)), (320, 0))
     cmp.resize((1280, 300), Image.NEAREST).save(ROOT / "work" / "logo" / "en_cmp.png")
-    print(PAGE, ROOT / "work" / "logo" / "en_cmp.png")
+    print(f"{sum(c[0] == 'plate' for c in cells)} plate cells, {sum(c[0] == 'grid' for c in cells)} grid cells")
+    print(PAGE, CELLS, ROOT / "work" / "logo" / "en_cmp.png")
+
+
+def list_bytes(cells, name):
+    """The cell list bytes (cells + ff ff ff ff) for one list, in the game's order (column-major)."""
+    off, cap, x0, y0, w, h, size = PLATE if name == "plate" else GRID
+    out = bytearray()
+    for _, col, row, u, v, cy in sorted((c for c in cells if c[0] == name), key=lambda c: (c[1], c[2])):
+        order = 1 if name == "plate" else 6 - row
+        out += bytes((order, col, row, size, u, v, cy - CLUT0 + 0xA5, 0))
+    return bytes(out) + b"\xff" * 4
+
+
+def list_spans():
+    """(offset, length) of the two original lists' cells + terminator, for romcheck."""
+    return [(PLATE[0], 8 * PLATE[1] + 4), (GRID[0], 8 * GRID[1] + 4)]
 
 
 def apply(edit):
-    """Build step: tiles of gfx/out/titlelogo/page768.png into 212_g04_F5's set 0x3174, repacked in place."""
+    """Build step: tiles of gfx/out/titlelogo/LOGO_page768.png into 212_g04_F5's set 0x3174, repacked in place,
+    and the cells of gfx/titlelogo_cells.tsv into the plate and grid lists."""
     if not PAGE.is_file():
         return 0
     buf = src_buf(edit)
@@ -215,10 +255,18 @@ def apply(edit):
             t = pg[16 * r:16 * r + 16, 16 * c:16 * c + 16]
             tiles[FIRST + 16 * c + r] = bytes(int(t[y, 2 * k]) | int(t[y, 2 * k + 1]) << 4
                                               for y in range(16) for k in range(8))
-    out = gtile.repack(buf, SET, tiles)
+    out = bytearray(gtile.repack(buf, SET, tiles))
     for i, t in tiles.items():
         if gtile.decode_tile(bytes(out), SET, i) != t:
             raise SystemExit(f"titlelogo: tile {i} does not decode back")
+    cells = load_cells()
+    orig = src_buf()
+    for name, (off, cap, *_rest) in (("plate", PLATE), ("grid", GRID)):
+        end = orig.index(b"\xff" * 4, off)
+        if (end - off) // 8 != cap:
+            raise SystemExit(f"titlelogo: the original {name} list at {off:X} has {(end - off) // 8} cells, not {cap}")
+        lb = list_bytes(cells, name)
+        out[off:off + len(lb)] = lb
     dst = Path(edit) / "GKK" / FILE
     dst.parent.mkdir(parents=True, exist_ok=True)
     dst.write_bytes(bytes(out))
