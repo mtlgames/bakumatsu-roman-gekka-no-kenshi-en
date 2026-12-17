@@ -2,18 +2,23 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator - not started (phase 7 passed in session 9: `python -X utf8 tools/check.py`
-  exits 0: tests incl. `tests/test_romcheck.py`, `batches.py lint`, `boxes_check.py`). Last build:
-  `python -X utf8 tools/build.py`, Track 1 sha1 01baf7a646e209f50edf8087b06eec713b83ff0f, smoke ok.
-- **Next (phase 8):** first the two review Minors the phase-6 review wants before the tours, so fixes are redrawn
-  once: a reviewer pass over the English inside the graphics (profiles A5: the JP is only in the images, transcribe
-  it into pairs first; comics; credits; cmdlist), and the move names checked against the official English move
-  lists (D2; glossary "Move names", polish.md "Command list"). Keep each reviewer report under `work/review/` (and
-  its verdict summary in polish.md). Then the QA tours (watch for the G3/G5 leftover glyph cells, graphics.md
-  "Battle word records" session-7 note; the gallery comics in game, never seen yet; Round 2-5 / Final Battle / Time
-  Up / Draw / Clash! / Finish! via VS mode + `tools/lua/roundpoke.lua`), and `docs/polish.md` (~300 Minors) before
-  release.
-- **Session 10 (2026-12-17, phase 8 in progress):** `tools/tour.py` (flow = every scenes.tsv scene; story = each
+- **Phase:** 9. Release (phase 8 passed in session 11: `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`
+  exits 0, 443 sheets ok on the current build; `tools/phase8_check.py` exits 0 incl. text coverage 1271/1273,
+  2 waived). Run `python -X utf8 tools/release.py --version 1.0`; it ends at `release/Gekka_no_Kenshi_EN_v1.0.zip`.
+- **Session 11 (2026-12-17, phases 8-9):** polish pass (D25): the 626 Minors in `docs/polish.md` split into 6
+  translator chunks (`work/tl/pol_N.*`, dispatch `work/tl/polish-dispatch.md`), 130 strings fixed, the rest waived
+  with a reason each; the story re-review's 148 Minors in a second round (29 strings, E00.011 Important fixed);
+  the third and fourth reviews' Minors (145 + 82) ticked as deferred to v1.1. Story pass 12/12 ok. Full re-tour
+  (446 sheets, 2-column) plus scoped re-tours of the scenes that showed each later change (flow logs carry no ids,
+  so every ending/kgm/winquote/rival flow scene was re-toured with them); visual QA rounds 3-4 (`vqa.py claude
+  --passes 2`): fixed the stray ゲ before "Sound Setup" (g4titles clear op), "Makoto Yabuki" credit (order, fit),
+  page breaks (Kagami's shared block on one page in all 11 copies, E0C.000, E0D.002, E14.003), TEMP.175/320 and
+  B00_0.005 reflows; false alarms checked at full size and added to `docs/visual-qa-brief.md` (red subtitle words,
+  win-quote lines over weapon art, cutscene-load strip on the white flash, viewer pages that caught Now Loading).
+  Hand verdicts with evidence: `work/qa/verdicts/manual_r4.tsv`, story `work/qa/story/verdicts/*.tsv`.
+  `tools/release.py` (from the skill template: xdelta on Track 1, Shift-JIS `jp_left.py` scan, `tour.py cover`,
+  `boxes_check.py`; D27), `docs/patch-readme.md` (zip README), README status table. D25-D27.
+- **Session 10 (2026-12-17, phase 8):** `tools/tour.py` (flow = every scenes.tsv scene; story = each
   character's whole story with no stage jump, `tools/lua/pageshot.lua` shooting every text page and logging string
   ids; view = string viewer per unshown id, B tables via the story run that reached them; sheets; cover ->
   work/qa/cover + textcover.py), `tools/phase8_check.py` (the phase check: qa_gate + cover), `docs/visual-qa-brief.md`.
@@ -207,3 +212,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `gfx/comics_left.tsv`. Ask if you want small glosses added.
   - The PCSX-Redux GUI keyboard check was not done by hand in this unattended run; headless input works
     (selfcheck). Redump hash not cross-checked online.
+  - Publishing: the release zip is built and verified in `release/`, but nothing is published. `gh release
+    create` is yours to run.
+  - Deferred wording (D25): 227 Minor wording preferences from the third and fourth story reviews are ticked
+    "deferred to v1.1" in `docs/polish.md` (sections "Story review 3/4"). Skim them if you want some in 1.0.
+  - Move names (command lists): readings are Hepburn by a translator agent. Only Kaede's Tabakaze / Hayate were
+    checked against a source; the move-list sites refuse automated fetches (polish.md "Command list").
+  - Rare fan-name readings in the illustration credits (蒼桑せつ, 永瀬霜女, 風都霜, やぶ?真 "Makoto Yabuki",
+    ボン助 "Ponsuke") are guesses.
+  - Known and kept for this release: combo counter 連 (D24), the "Command List" title left of centre (D22), the
+    pause menu's "Pause" label about one character left. Each needs more RE of the HUD sheet or the records.
+  - Win quotes: on some portraits, lines 3-4 start over the weapon art at the panel's left edge (readable, outlined).
+    Moving the text box needs the win-quote layout RE'd.
+  - No agent playtest was run on the release candidate. The QA tours cover every story, ending, menu and string,
+    but not free play.

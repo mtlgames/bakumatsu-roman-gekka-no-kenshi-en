@@ -54,7 +54,7 @@
       "phase": 8,
       "name": "QA in the emulator",
       "check": "python -X utf8 \"$SKILL/scripts/qa_gate.py\" check work/qa/manifest.tsv work/qa/verdicts",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 9,
