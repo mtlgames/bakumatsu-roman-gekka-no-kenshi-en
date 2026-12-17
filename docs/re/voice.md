@@ -7,6 +7,9 @@ proofreading) and the English; `tools/subs.py` builds it into the game with the 
 - See the text without the game: `python -X utf8 tools/subs.py preview OUT.png [CLIP...]`.
 - Watch it in the game: `tools/lua/subcheck.lua` (cues shown, foreign writes into the engine's RAM, stack depth) and
   `tools/lua/soundlog.lua` (sound ids and XA tracks by frame).
+- Biography movies: from the `extras_retsuden` warp (savestate), the select is a 5-wide grid of 12 portraits; the
+  cursor byte is 0x80075E20 (= movie number). Musashi (12) and Kagami (13) are not on the grid:
+  `tools/lua/biocursor.lua --var BIO=12` sets the cursor before the confirm press.
 
 ## Where the voices are
 

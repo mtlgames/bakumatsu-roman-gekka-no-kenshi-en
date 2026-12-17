@@ -10,10 +10,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `script/voice.tsv` (352 lines: 14 biography movies, XA tracks 31/38/43/44, battle and select voices), engine
   `asm/subs.asm` + `tools/subs.py` (a build step), notes `docs/re/voice.md`. Reviewed by one reviewer agent (4 Important,
   fixed or declined with a reason). Seen in game, no foreign write into the engine's RAM: all 12 story routes to the boss,
-  Musashi / Kagami / Aka-Tanuki / Kojiroh forced in (`tools/lua/forcechar.lua`), the Kaede, Okina and Washizuka movies
-  to the end. `check.py`, romcheck and the boot smoke test pass. **In the build, not in release v1.0.**
-  Before a v1.1 release: watch the other 11 movies, have a Japanese speaker check the transcript (it was made by
-  ear), re-run the phase 8 tour on this build, then `release.py --version 1.1`.
+  Musashi / Kagami / Aka-Tanuki / Kojiroh forced in (`tools/lua/forcechar.lua`). Biography subtitles moved under the
+  name plate with no box (D33, 415 cues now); all 14 biography movies then watched to the end on that build
+  (`work/voice/mv_all.sh`; Musashi and Kagami, hidden on the select, via `tools/lua/biocursor.lua`): every cue shown,
+  page clean after, nothing over the plate. `check.py`, romcheck and the boot smoke test pass. **In the build, not in
+  release v1.0.** Before a v1.1 release: have a Japanese speaker check the transcript (it was made by ear), reword the
+  split biography lines that break mid-phrase, re-run the phase 8 tour on this build, then `release.py --version 1.1`.
   - **Open bug (also in v1.0):** the style emblem still shows 力 (white on red) when the gauge is at Max; seen at
     `work/qa/v/story_03_rival/sub_015931.png`. D18 redrew only the normal one. 技 probably has the same variant.
 - **Session 12 (2026-12-17):** the user asked for the official logo (D29): title (G1) and biography page (A7) now
