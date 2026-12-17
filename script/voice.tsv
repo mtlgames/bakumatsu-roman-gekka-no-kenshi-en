@@ -1,179 +1,242 @@
 clip	start	end	who	note	jp	en
 # Biography movies: Akari and Juzoh comment on each fighter. JP is transcribed by ear (docs/re/voice.md): no text of it exists on the disc.
 KAEDE	6.5	9.4	Juzoh		この坊主が主人公の楓じゃ。	This kid here's our hero, Kaede.
-KAEDE	9.5	13.1	Akari		うちとしてはもうちょっと修行して強くなったら、	Now, if he'd train a bit more\nand toughen up...
+KAEDE	9.5	13.1	Akari		うちとしてはもうちょっと修行して強くなったら、	Now, if he'd train a bit more and toughen up...
 KAEDE	13.1	16.6	Akari		お付き合いしたってもええって感じかな。	I just might agree to go out with him!
 KAEDE	17.3	19.6	Juzoh		こいつなんか悩みまくりやで。	The kid does nothing but fret.
 KAEDE	19.7	23.3	Juzoh		え？おなごと付き合うとる暇なんてあらへんのちゃうか。	Him? Bet he's got no time for girls.
-KAEDE	23.8	28.5	Akari		うちらみたいにもうちょっといい加減に生きてたらええのに。	He ought to slack off a little more,\nlike the two of us!
+KAEDE	23.8	26.9	Akari		うちらみたいにもうちょっといい加減に生きてたらええのに。	He ought to slack off a little more,
+KAEDE	26.9	28.5	Akari	continues the line above		like the two of us!
 KAEDE	28.7	30.7	Akari		って自分で言ってどないすんねん。	Hey, what am I saying about myself?!
 KAEDE	30.8	33.2	Juzoh		うまい一人ボケやな、お嬢。	Nice one-woman act, Missy.
-KAEDE	34.6	38.4	Juzoh		いや、んなことはどうでもええねん。今は楓の話や。	Never mind that, though.\nWe're talking about Kaede here.
-KAEDE	38.6	42.8	Juzoh		でな、この坊主、実はとんでもないくせもんなんやで。	See, this kid's actually\none heck of a handful.
-KAEDE	43.4	48.1	Juzoh		ほーら見てみい。髪の毛光ったら人間変わりよるんじゃ。	Here, take a look! When his hair\nlights up, he's a whole other person.
-KAEDE	48.2	53.4	Juzoh		それまで煮え切らん坊主や思っとったら、今度は生意気ときたもんじゃ。	One minute he's all wishy-washy,\nthe next he's a cocky little brat.
+KAEDE	34.6	36.3	Juzoh		いや、んなことはどうでもええねん。今は楓の話や。	Never mind that, though.
+KAEDE	36.3	38.4	Juzoh	continues the line above		We're talking about Kaede here.
+KAEDE	38.6	42.8	Juzoh		でな、この坊主、実はとんでもないくせもんなんやで。	See, this kid's actually one heck of a handful.
+KAEDE	43.4	45.6	Juzoh		ほーら見てみい。髪の毛光ったら人間変わりよるんじゃ。	Here, take a look! When his hair
+KAEDE	45.6	48.1	Juzoh	continues the line above		lights up, he's a whole other person.
+KAEDE	48.2	50.7	Juzoh		それまで煮え切らん坊主や思っとったら、今度は生意気ときたもんじゃ。	One minute he's all wishy-washy,
+KAEDE	50.7	53.4	Juzoh	continues the line above		the next he's a cocky little brat.
 KAEDE	53.6	55.6	Juzoh		厄介なやっちゃでほんま。	What a pain, I tell ya.
-KAEDE	55.7	59.6	Akari		でも不思議やな。なんで金髪になるんやろ？	It's a mystery, though.\nWhy does his hair turn blond?
+KAEDE	55.7	57.4	Akari		でも不思議やな。なんで金髪になるんやろ？	It's a mystery, though.
+KAEDE	57.4	59.6	Akari	continues the line above		Why does his hair turn blond?
 KAEDE	59.7	61.1	Juzoh		わからへん。	Beats me.
 KAEDE	61.2	64.4	Akari		うちもああいうのないんかいなぁ。	I wish I could do something like that!
 KAEDE	64.5	66.9	Akari		かっこええやん、異人さんみたいで。	It's so cool! Just like a foreigner.
 KAEDE	67.0	68.8	Juzoh		似合わんからやめとき。	Wouldn't suit ya. Forget it.
 KAEDE	68.8	70.1	Akari	over a slap; the words are a guess	じゃかあしい！	Oh, shut it!
 KAEDE	70.1	72.0	Juzoh		ぶってから言うな！	Say that BEFORE you hit me!
-AKARI	5.3	8.9	Akari		一条家のホープ言うたら、うちのことや。	The great hope of the Ichijo family?\nThat'd be me!
-AKARI	9.0	12.3	Akari		なんか困ったことがあったら、うちに任しとけ。	If you're ever in trouble,\njust leave it to me!
+AKARI	5.3	7.9	Akari		一条家のホープ言うたら、うちのことや。	The great hope of the Ichijo family?
+AKARI	7.9	8.9	Akari	continues the line above		That'd be me!
+AKARI	9.0	12.3	Akari		なんか困ったことがあったら、うちに任しとけ。	If you're ever in trouble, just leave it to me!
 AKARI	12.4	14.6	Akari		即解決間違いなし。	Solved on the spot, guaranteed!
-AKARI	14.7	18.9	Juzoh		おう、言うでほんま。用心棒しとるほうの身にもなってほしいもんや。	Big talk! Spare a thought\nfor your poor bodyguard, will ya?
-AKARI	19.0	23.4	Juzoh		わしに言わしたら、こいつはわがままでへそまがりの妹っちゅうとこやな。	If ya ask me, she's like a spoiled,\ncontrary little sister.
+AKARI	14.7	16.5	Juzoh		おう、言うでほんま。用心棒しとるほうの身にもなってほしいもんや。	Big talk! Spare a thought
+AKARI	16.5	18.9	Juzoh	continues the line above		for your poor bodyguard, will ya?
+AKARI	19.0	21.7	Juzoh		わしに言わしたら、こいつはわがままでへそまがりの妹っちゅうとこやな。	If ya ask me, she's like a spoiled,
+AKARI	21.7	23.4	Juzoh	continues the line above		contrary little sister.
 AKARI	23.5	24.9	Akari		えへん！えへん！	Ahem! AHEM!
 AKARI	27.4	29.0	Akari		なんか言うたか？	Did ya say something?
 AKARI	30.5	33.1	Juzoh	mostly stammering	べべべ…な、何も…あははは。	N-n-nope! N-nothing! Ahaha!
-AKARI	33.2	38.7	Juzoh		あ、あ、それよりあれやろ、お嬢は妖怪を使うた技が得意なんやな。	A-anyway! Missy here's real good\nat moves that use spirits, right?
-AKARI	38.7	42.8	Akari		せや！なんたって日本一の大陰陽師なんやからな。	That's right! After all, I'm the\ngreatest onmyoji in all Japan!
-AKARI	42.8	46.9	Akari		うちを怒らせたら、十三にもドバーッと百鬼夜行食らわせるで！	Make me mad, Juzoh, and I'll hit ya\nwith a whole Hyakki Yako!
+AKARI	33.2	35.9	Juzoh		あ、あ、それよりあれやろ、お嬢は妖怪を使うた技が得意なんやな。	A-anyway! Missy here's real good
+AKARI	35.9	38.7	Juzoh	continues the line above		at moves that use spirits, right?
+AKARI	38.7	40.8	Akari		せや！なんたって日本一の大陰陽師なんやからな。	That's right! After all, I'm the
+AKARI	40.8	42.8	Akari	continues the line above		greatest onmyoji in all Japan!
+AKARI	42.8	45.2	Akari		うちを怒らせたら、十三にもドバーッと百鬼夜行食らわせるで！	Make me mad, Juzoh, and I'll hit ya
+AKARI	45.2	46.9	Akari	continues the line above		with a whole Hyakki Yako!
 AKARI	47.0	49.6	Juzoh		案外、根に持つやっちゃな。	She really holds a grudge, huh?
 AMANO	7.6	10.2	Akari		漂のおっちゃんはええ人やで。	Mister Hyo's a great guy!
-AMANO	10.3	14.5	Akari		特に気前よくおごってくれるのがええわ。	Best part is,\nhe's always happy to treat us!
+AMANO	10.3	14.5	Akari		特に気前よくおごってくれるのがええわ。	Best part is, he's always happy to treat us!
 AMANO	14.7	16.9	Juzoh		妙に気の合う旦那やな。	Funny how well me and him get on.
 AMANO	17.0	19.8	Juzoh		でも一緒に酒飲むんだけは勘弁や。	But I'll pass on drinking with him.
-AMANO	19.9	23.4	Juzoh		わしは下戸じゃちゅうてんのに無理やり飲ますからな。	I can't hold my liquor,\nbut he makes me drink anyway.
-AMANO	23.4	28.0	Akari		それと、レディーの前で赤ふん丸出しはやめてほしいわ。	And I wish he'd quit flashing his\nred loincloth in front of a lady!
-AMANO	28.0	31.0	Juzoh		お嬢のこと、レディーとは思てへんのちゃうか？	Maybe he doesn't think\nof ya as a lady, Missy.
-AMANO	31.1	35.2	Akari		せや！それだけはどうしても許されへんで！	That's it! That's the one thing\nI just can't forgive!
-AMANO	35.4	41.2	Akari		そりゃ、漂のおっちゃんがいつも遊んでるお姉ちゃんたちにはかなわんかもしれんけど、	Sure, maybe I'm no match for the\nladies he's always running around with...
+AMANO	19.9	21.4	Juzoh		わしは下戸じゃちゅうてんのに無理やり飲ますからな。	I can't hold my liquor,
+AMANO	21.4	23.4	Juzoh	continues the line above		but he makes me drink anyway.
+AMANO	23.4	25.7	Akari		それと、レディーの前で赤ふん丸出しはやめてほしいわ。	And I wish he'd quit flashing his
+AMANO	25.7	28.0	Akari	continues the line above		red loincloth in front of a lady!
+AMANO	28.0	31.0	Juzoh		お嬢のこと、レディーとは思てへんのちゃうか？	Maybe he doesn't think of ya as a lady, Missy.
+AMANO	31.1	33.5	Akari		せや！それだけはどうしても許されへんで！	That's it! That's the one thing
+AMANO	33.5	35.2	Akari	continues the line above		I just can't forgive!
+AMANO	35.4	37.9	Akari		そりゃ、漂のおっちゃんがいつも遊んでるお姉ちゃんたちにはかなわんかもしれんけど、	Sure, maybe I'm no match for the
+AMANO	37.9	41.2	Akari	continues the line above		ladies he's always running around with...
 AMANO	41.3	45.0	Akari		うちかて結構イケてるやんか！なあ！	but I'm pretty cute myself! Right?!
 AMANO	47.2	48.7	Akari		十三！	Juzoh!
 AMANO	50.5	52.8	Akari		そこでなんで黙んねん！	Why'd ya go quiet there?!
 AMANO	53.5	55.4	Juzoh		はは、はは…	Ha, haha...
 AMANO	55.9	58.2	Juzoh		さあ、次行ってみよう！	Right! On to the next one!
 JUZOH	6.0	7.9	Juzoh		わしのことかいな。	Oh, it's about me?
-JUZOH	8.3	11.2	Juzoh		まあ言わんでもみんな知っとるやろ。	No need. Everybody\nalready knows me.
+JUZOH	8.3	11.2	Juzoh		まあ言わんでもみんな知っとるやろ。	No need. Everybody already knows me.
 JUZOH	11.3	12.2	Juzoh		以上。	That's all.
 JUZOH	12.2	15.4	Akari		おい、こら。ちゃんと自己紹介せい。	Hey, you! Introduce yourself properly!
 JUZOH	15.5	18.3	Akari		自分、そないに有名やったんかい。	Since when are ya that famous?
-JUZOH	18.4	22.2	Akari		エングリッシュで言うと、そないにメジャーやったんかい。	Or, in Engrish:\nsince when are ya that "major"?
-JUZOH	22.3	24.9	Juzoh		いちいちエングリッシュで言わんでもええがな。	Ya don't have to say it all\nover again in Engrish.
-JUZOH	25.0	28.6	Juzoh		わかった、わかった。ほな、説明したるわい。	All right, all right.\nI'll tell ya about me, then.
-JUZOH	28.9	34.1	Juzoh		わしは十三！食い歩きが趣味で、なんでも美味しくいただくで！	I'm Juzoh! My hobby's eating\nmy way around. I'll eat anything!
+JUZOH	18.4	22.2	Akari		エングリッシュで言うと、そないにメジャーやったんかい。	Or, in Engrish: since when are ya that "major"?
+JUZOH	22.3	23.7	Juzoh		いちいちエングリッシュで言わんでもええがな。	Ya don't have to say it all
+JUZOH	23.7	24.9	Juzoh	continues the line above		over again in Engrish.
+JUZOH	25.0	28.6	Juzoh		わかった、わかった。ほな、説明したるわい。	All right, all right. I'll tell ya about me, then.
+JUZOH	28.9	31.3	Juzoh		わしは十三！食い歩きが趣味で、なんでも美味しくいただくで！	I'm Juzoh! My hobby's eating
+JUZOH	31.3	34.1	Juzoh	continues the line above		my way around. I'll eat anything!
 JUZOH	34.2	37.5	Juzoh		ちなみに丼飯なら十杯は軽い！	Ten bowls of rice? No sweat!
 JUZOH	40.3	41.5	Akari		それだけ？	That's it?
 JUZOH	42.0	43.6	Juzoh		うん！これだけじゃい！	Yep! That's it!
-JUZOH	43.7	47.0	Akari		かぁ！そんなんだから図体ばかりでかくなるんや！	Agh! No wonder the only thing\nthat grows is your body!
-JUZOH	47.1	50.9	Akari		うちがおらんとなんもでけへんし、ほんまに困るわ！	Ya can't do a thing without me.\nWhat a nuisance!
+JUZOH	43.7	45.5	Akari		かぁ！そんなんだから図体ばかりでかくなるんや！	Agh! No wonder the only thing
+JUZOH	45.5	47.0	Akari	continues the line above		that grows is your body!
+JUZOH	47.1	49.6	Akari		うちがおらんとなんもでけへんし、ほんまに困るわ！	Ya can't do a thing without me.
+JUZOH	49.6	50.9	Akari	continues the line above		What a nuisance!
 JUZOH	51.0	53.6	Juzoh		えらい言われようだなぁ。	Ouch. That's a bit harsh...
-KAGAMI	5.1	9.6	Akari		このコートのおっちゃん、異人さんみたいでおしゃれやな。	The mister in the coat's so stylish!\nJust like a foreigner!
-KAGAMI	9.9	13.1	Akari		これからの時代、みんなこうでなきゃあかん。	In the coming age,\neverybody's got to dress like this!
-KAGAMI	13.1	17.2	Juzoh		冗談やない。キザで透かしとるだけやないか。	Give me a break. He's just\na stuck-up show-off.
-KAGAMI	17.4	21.8	Juzoh		きっと家ではしょっちゅう鏡ばっか見とんのちゃうか。	I bet he spends all day at home\nlooking in the mirror.
+KAGAMI	5.1	7.9	Akari		このコートのおっちゃん、異人さんみたいでおしゃれやな。	The mister in the coat's so stylish!
+KAGAMI	7.9	9.6	Akari	continues the line above		Just like a foreigner!
+KAGAMI	9.9	11.0	Akari		これからの時代、みんなこうでなきゃあかん。	In the coming age,
+KAGAMI	11.0	13.1	Akari	continues the line above		everybody's got to dress like this!
+KAGAMI	13.1	17.2	Juzoh		冗談やない。キザで透かしとるだけやないか。	Give me a break. He's just a stuck-up show-off.
+KAGAMI	17.4	20.0	Juzoh		きっと家ではしょっちゅう鏡ばっか見とんのちゃうか。	I bet he spends all day at home
+KAGAMI	20.0	21.8	Juzoh	continues the line above		looking in the mirror.
 KAGAMI	24.1	26.5	Juzoh		わからんかったか？今のシャレ。	Didn't ya get it? My joke just now?
 KAGAMI	28.9	34.2	Akari		え、えーと、もしかして、	U-umm... Do ya mean, by any chance...
-KAGAMI	34.2	38.4	Akari		嘉神と、鏡？	"Kagami," and... "kagami,"\nthe word for mirror?
-KAGAMI	38.5	43.3	Juzoh		ああ、そや、最高やろ！夕べ寝んと考えたんやからな。	Yeah, that's it! Brilliant, right?!\nI was up all night thinking of it!
+KAGAMI	34.2	38.4	Akari		嘉神と、鏡？	"Kagami," and... "kagami," the word for mirror?
+KAGAMI	38.5	40.9	Juzoh		ああ、そや、最高やろ！夕べ寝んと考えたんやからな。	Yeah, that's it! Brilliant, right?!
+KAGAMI	40.9	43.3	Juzoh	continues the line above		I was up all night thinking of it!
 KAGAMI	43.4	46.0	Juzoh		鏡だけに、嘉神！	A kagami... for Kagami!
-KAGAMI	46.1	52.6	Akari		ああ、最低。ただの親父や、こいつ。	Ugh, the worst. This one's just\nan old man with old-man jokes.
+KAGAMI	46.1	49.4	Akari		ああ、最低。ただの親父や、こいつ。	Ugh, the worst. This one's just
+KAGAMI	49.4	52.6	Akari	continues the line above		an old man with old-man jokes.
 KAGAMI	52.8	56.5	Juzoh		ウワハハハハ！	Wahahahaha!
-LEE	6.2	9.9	Akari		やっぱりあの髪型に目いってしまうわ。	My eyes always go\nstraight to that hairdo.
+LEE	6.2	9.9	Akari		やっぱりあの髪型に目いってしまうわ。	My eyes always go straight to that hairdo.
 LEE	10.0	12.9	Akari		何べん見てもおもろいな。	It's funny every time I see it!
 LEE	13.3	15.3	Juzoh		弁髪っちゅうらしいで。	It's called a queue, I hear.
-LEE	15.4	19.1	Juzoh		わしかてさすがにあの髪型だけは真似でけへん。	Even I couldn't pull off\na hairstyle like that.
-LEE	19.2	22.6	Akari		あれを振り回して武器代わりにせえへんかな。	Ya think he swings it\naround as a weapon?
+LEE	15.4	19.1	Juzoh		わしかてさすがにあの髪型だけは真似でけへん。	Even I couldn't pull off a hairstyle like that.
+LEE	19.2	22.6	Akari		あれを振り回して武器代わりにせえへんかな。	Ya think he swings it around as a weapon?
 LEE	22.7	25.0	Juzoh		いや、それはまぬけやろ。	Nah, that'd just look dumb.
 LEE	25.0	26.4	Akari		そうかな。	Ya think so?
-LEE	26.5	32.0	Akari		頭をぶんぶん振って、そうすると髪の毛の先が、こう！	He'd whip his head around, and then\nthe tip of his hair would go... like this!
+LEE	26.5	29.0	Akari		頭をぶんぶん振って、そうすると髪の毛の先が、こう！	He'd whip his head around, and then
+LEE	29.0	32.0	Akari	continues the line above		the tip of his hair would go... like this!
 LEE	37.8	41.6	Akari		わは、すごい！おもろすぎや！	Wahaha, wow! That's too funny!
-LEE	42.5	47.0	Juzoh		わ、笑うな、あかんで笑うたら。真面目なお人なんやからな。	D-don't laugh! Ya mustn't laugh!\nHe's a serious man, y'know.
+LEE	42.5	44.9	Juzoh		わ、笑うな、あかんで笑うたら。真面目なお人なんやからな。	D-don't laugh! Ya mustn't laugh!
+LEE	44.9	47.0	Juzoh	continues the line above		He's a serious man, y'know.
 LEE	48.1	51.2	Akari		そういう十三も笑っとるやないか！	You're laughing too, Juzoh!
-MORIYA	5.6	9.6	Akari		この人が守矢さんや！ちょっとかっこええやろ！	This here's Moriya-san!\nPretty handsome, ain't he?
+MORIYA	5.6	7.5	Akari		この人が守矢さんや！ちょっとかっこええやろ！	This here's Moriya-san!
+MORIYA	7.5	9.6	Akari	continues the line above		Pretty handsome, ain't he?
 MORIYA	9.7	12.7	Juzoh		わし、この兄ちゃんと勝負するの嫌なんじゃ。	I hate fighting this guy.
-MORIYA	12.9	16.7	Juzoh		なんか遠くの方から刀伸びてくるんやで。やりづらいがな。	His sword comes at ya\nfrom miles off. It's a real pain!
-MORIYA	16.8	19.4	Akari		十三、こないだボロ負けしとったもんな。	He thrashed ya the other day,\ndidn't he, Juzoh?
-MORIYA	19.7	24.3	Juzoh		負けたわな…えっと、腹減っとったせいじゃい！	I lost, all right... Uh, b-but\nonly because I was hungry!
+MORIYA	12.9	14.4	Juzoh		なんか遠くの方から刀伸びてくるんやで。やりづらいがな。	His sword comes at ya
+MORIYA	14.4	16.7	Juzoh	continues the line above		from miles off. It's a real pain!
+MORIYA	16.8	18.4	Akari		十三、こないだボロ負けしとったもんな。	He thrashed ya the other day,
+MORIYA	18.4	19.4	Akari	continues the line above		didn't he, Juzoh?
+MORIYA	19.7	22.2	Juzoh		負けたわな…えっと、腹減っとったせいじゃい！	I lost, all right... Uh, b-but
+MORIYA	22.2	24.3	Juzoh	continues the line above		only because I was hungry!
 MORIYA	24.4	25.5	Akari		ほぉー。	Ohhh?
 MORIYA	25.5	27.0	Juzoh		なんやその目は！	What's with that look?!
 MORIYA	27.0	28.9	Akari		ま、そういうことにしといたる。	Fine, we'll say that's why.
-MORIYA	29.0	34.1	Akari		とにかくな、やっぱ守矢さんは強くてかっこええねん！	Anyway, Moriya-san's strong\nand he's handsome!
-MORIYA	34.2	39.9	Juzoh		憧れても無駄やと思うけどな。この兄ちゃん、お子ちゃまは相手にせえへんと思うで。	No use pining for him, though. I don't\nthink he's got any time for little kids.
+MORIYA	29.0	34.1	Akari		とにかくな、やっぱ守矢さんは強くてかっこええねん！	Anyway, Moriya-san's strong and he's handsome!
+MORIYA	34.2	37.0	Juzoh		憧れても無駄やと思うけどな。この兄ちゃん、お子ちゃまは相手にせえへんと思うで。	No use pining for him, though. I don't
+MORIYA	37.0	39.9	Juzoh	continues the line above		think he's got any time for little kids.
 MORIYA	40.3	43.8	Akari		ふん！覚えてろ、十三！	Hmph! You'll pay for that, Juzoh!
-MUSASHI	4.4	8.6	Akari		しっかし、えらい人が復活したもんやな！	Still, what a big shot\nto come back to life!
-MUSASHI	9.1	13.3	Akari		昔、剣聖と呼ばれたごっついお侍さんらしいで！	They say he was a mighty samurai,\nonce known as the Sword Saint!
-MUSASHI	13.5	17.8	Juzoh		はぁ？わしにとっちゃ、そこらへんの鬼と変わらん！	Hah! To me he's no different\nfrom any old ogre!
-MUSASHI	17.9	21.6	Akari		せやけどな、うち魔人ちゅうのは初めて見たわ。	Y'know, though, I've never\nseen a demon before.
+MUSASHI	4.4	8.6	Akari		しっかし、えらい人が復活したもんやな！	Still, what a big shot to come back to life!
+MUSASHI	9.1	11.3	Akari		昔、剣聖と呼ばれたごっついお侍さんらしいで！	They say he was a mighty samurai,
+MUSASHI	11.3	13.3	Akari	continues the line above		once known as the Sword Saint!
+MUSASHI	13.5	17.8	Juzoh		はぁ？わしにとっちゃ、そこらへんの鬼と変わらん！	Hah! To me he's no different from any old ogre!
+MUSASHI	17.9	21.6	Akari		せやけどな、うち魔人ちゅうのは初めて見たわ。	Y'know, though, I've never seen a demon before.
 MUSASHI	21.7	24.8	Akari		物の怪の類はなんぼでも見てるけど。	I've seen all kinds of spirits, sure.
 MUSASHI	24.9	27.4	Juzoh		魔人でもなんでもかかってこいや！	Demon or whatever, bring it on!
-MUSASHI	27.5	32.3	Juzoh		少なくとも、力と男前では負けへんで！	If it's strength or good looks,\nI ain't losing to him!
-MUSASHI	32.5	37.4	Akari		ちょう待ち！力はともかく、その後は聞き捨てならんな！	Hold it! Strength, maybe, but I can't\nlet that other part slide!
+MUSASHI	27.5	30.3	Juzoh		少なくとも、力と男前では負けへんで！	If it's strength or good looks,
+MUSASHI	30.3	32.3	Juzoh	continues the line above		I ain't losing to him!
+MUSASHI	32.5	35.4	Akari		ちょう待ち！力はともかく、その後は聞き捨てならんな！	Hold it! Strength, maybe, but I can't
+MUSASHI	35.4	37.4	Akari	continues the line above		let that other part slide!
 MUSASHI	37.5	38.7	Juzoh		どういう意味やねん！	What's that mean?!
 MUSASHI	38.7	40.6	Akari		そういう意味やねん！	Exactly what it sounds like!
 OKINA	3.5	6.8	Akari		亀じいちゃんや！亀じいちゃん！	It's Turtle Gramps! Turtle Gramps!
 OKINA	6.9	8.8	Juzoh		玄武の翁かぁ。	Genbu no Okina, huh?
-OKINA	8.9	13.7	Juzoh		わしなぁ、この爺さんとどっかで会ったような気すんねん。	Y'know, I get the feeling I've met\nthis old man somewhere before.
+OKINA	8.9	11.4	Juzoh		わしなぁ、この爺さんとどっかで会ったような気すんねん。	Y'know, I get the feeling I've met
+OKINA	11.4	13.7	Juzoh	continues the line above		this old man somewhere before.
 OKINA	13.8	17.7	Juzoh		どこやったかなぁ？どこやったかなぁ？	Where was it? Now where was it...
-OKINA	17.8	21.1	Akari		うちはなぁ、この亀さんとも仲良しなんやで！	I'm good friends\nwith his turtle, too!
-OKINA	21.2	27.1	Akari		特に玄武がかっこええ！うちんとこ、こうへんやろか！なぁ、十三。	Genbu's the coolest! I wish he'd come\nlive with me! Right, Juzoh?
-OKINA	27.2	32.3	Juzoh		あれ？なんか急に頭ん中、鮎の塩焼きのことでいっぱいになってもうたが。	Huh? All of a sudden, I can't think of\nanything but salt-grilled sweetfish.
+OKINA	17.8	21.1	Akari		うちはなぁ、この亀さんとも仲良しなんやで！	I'm good friends with his turtle, too!
+OKINA	21.2	24.6	Akari		特に玄武がかっこええ！うちんとこ、こうへんやろか！なぁ、十三。	Genbu's the coolest! I wish he'd come
+OKINA	24.6	27.1	Akari	continues the line above		live with me! Right, Juzoh?
+OKINA	27.2	29.8	Juzoh		あれ？なんか急に頭ん中、鮎の塩焼きのことでいっぱいになってもうたが。	Huh? All of a sudden, I can't think of
+OKINA	29.8	32.3	Juzoh	continues the line above		anything but salt-grilled sweetfish.
 OKINA	33.7	35.9	Juzoh		よだれまで出てきよったで。	Now I'm even drooling.
 OKINA	35.9	38.3	Akari		こら、十三、聞いとんのか？	Hey, Juzoh! Are ya listening?
-OKINA	38.4	40.9	Juzoh		あ、思い出せん！なんで鮎？	Agh, I can't remember!\nWhy sweetfish?
+OKINA	38.4	40.9	Juzoh		あ、思い出せん！なんで鮎？	Agh, I can't remember! Why sweetfish?
 OKINA	40.9	42.8	Akari		それはこっちが聞きたい！	That's what I want to know!
 OKINA	42.8	45.8	Juzoh		あかん、あかん！もう限界や！	It's no good! I'm at my limit!
-OKINA	45.9	49.4	Juzoh		頭つこうたら、ますます腹が減ってきよったで！	All this thinking's made me\neven hungrier!
+OKINA	45.9	49.4	Juzoh		頭つこうたら、ますます腹が減ってきよったで！	All this thinking's made me even hungrier!
 OKINA	49.6	51.5	Akari		えっ、ちょっとどこ行くねん！	Hey! Where are ya going?!
-OKINA	51.5	54.3	Juzoh		鮎や鮎！鮎の塩焼き食うてくる！	Sweetfish! I'm off to eat\nsalt-grilled sweetfish!
+OKINA	51.5	53.0	Juzoh		鮎や鮎！鮎の塩焼き食うてくる！	Sweetfish! I'm off to eat
+OKINA	53.0	54.3	Juzoh	continues the line above		salt-grilled sweetfish!
 OKINA	54.3	57.4	Akari		アホー！これ終わってからにせい！	You dummy! Wait till we're done here!
-SHIGEN	3.9	7.2	Akari		この白髪おやじが白虎の示源や。	The white-haired old guy's\nShigen of Byakko.
-SHIGEN	7.3	13.1	Akari		白虎言うたらあれやな、十三。生姜とネギのせて醤油かけて。	Byakko, huh? Y'know, Juzoh, ya top it\nwith ginger and scallions, soy sauce...
+SHIGEN	3.9	7.2	Akari		この白髪おやじが白虎の示源や。	The white-haired old guy's Shigen of Byakko.
+SHIGEN	7.3	10.1	Akari		白虎言うたらあれやな、十三。生姜とネギのせて醤油かけて。	Byakko, huh? Y'know, Juzoh, ya top it
+SHIGEN	10.1	13.1	Akari	continues the line above		with ginger and scallions, soy sauce...
 SHIGEN	13.1	14.3	Juzoh	pun: Byakko / hiyayakko	そりゃ冷奴や。	That's "hiyayakko" tofu!
-SHIGEN	14.3	19.0	Akari		ああ、わかった！おかめとペアになってて、口こう、とんがらして。	Oh, I got it! It's the pair to the Okame\nmask, with its lips puckered up...
+SHIGEN	14.3	16.8	Akari		ああ、わかった！おかめとペアになってて、口こう、とんがらして。	Oh, I got it! It's the pair to the Okame
+SHIGEN	16.8	19.0	Akari	continues the line above		mask, with its lips puckered up...
 SHIGEN	19.0	19.9	Juzoh	pun: Byakko / hyottoko, the comic mask	そりゃひょっとこ。	That's "Hyottoko"!
-SHIGEN	19.9	22.4	Akari		海ん中おって、口とんがらして。	It lives in the sea,\nwith its mouth puckered up...
-SHIGEN	22.4	25.4	Juzoh	pun: Byakko / tako	そりゃタコや。あんた「こ」しか合うてへんやんけ。	That's "tako," an octopus!\nOnly the "ko" even matches!
-SHIGEN	25.5	29.3	Akari		だったら、うちの必殺技！これは、百鬼夜行！	Then how 'bout my special move?\nThis one's... "Hyakki Yako"!
+SHIGEN	19.9	20.9	Akari		海ん中おって、口とんがらして。	It lives in the sea,
+SHIGEN	20.9	22.4	Akari	continues the line above		with its mouth puckered up...
+SHIGEN	22.4	23.9	Juzoh	pun: Byakko / tako	そりゃタコや。あんた「こ」しか合うてへんやんけ。	That's "tako," an octopus!
+SHIGEN	23.9	25.4	Juzoh	continues the line above		Only the "ko" even matches!
+SHIGEN	25.5	27.5	Akari		だったら、うちの必殺技！これは、百鬼夜行！	Then how 'bout my special move?
+SHIGEN	27.5	29.3	Akari	continues the line above		This one's... "Hyakki Yako"!
 SHIGEN	29.4	31.1	Juzoh		もういい加減にしなさい！	That's quite enough!
 SHIGEN	31.3	33.9	Akari	both bow out, the stock ending of a manzai act	どうも失礼しました！	Thank you, you've been great!
-SHIKYOH	6.5	8.9	Akari		往来を騒がす人斬りやな。	He's the killer who's been\nterrorizing the streets.
+SHIKYOH	6.5	7.7	Akari		往来を騒がす人斬りやな。	He's the killer who's been
+SHIKYOH	7.7	8.9	Akari	continues the line above		terrorizing the streets.
 SHIKYOH	9.0	12.5	Juzoh		わしはこういう陰険な奴は大嫌いじゃ。	I can't stand sneaky types like him.
-SHIKYOH	12.6	18.2	Akari		そんなに暗いタイプには見えへんけどな。いつも笑ってるし。	He doesn't look that gloomy to me.\nHe's always laughing.
-SHIKYOH	18.3	21.9	Juzoh		笑いすぎや。だいたいわしの顔見てなんで笑うねん。	He laughs too much! And why's he\nlaugh when he sees my face?
+SHIKYOH	12.6	16.1	Akari		そんなに暗いタイプには見えへんけどな。いつも笑ってるし。	He doesn't look that gloomy to me.
+SHIKYOH	16.1	18.2	Akari	continues the line above		He's always laughing.
+SHIKYOH	18.3	20.3	Juzoh		笑いすぎや。だいたいわしの顔見てなんで笑うねん。	He laughs too much! And why's he
+SHIKYOH	20.3	21.9	Juzoh	continues the line above		laugh when he sees my face?
 SHIKYOH	22.0	24.9	Akari		いや、そりゃしょうないんとちゃうか。	Well, can ya really blame him?
-SHIKYOH	25.0	29.5	Akari		あ、うちかて時々、フフフ、吹き出しそうになるもんな。	Even I almost burst out... heehee...\nlaughing sometimes!
+SHIKYOH	25.0	27.9	Akari		あ、うちかて時々、フフフ、吹き出しそうになるもんな。	Even I almost burst out... heehee...
+SHIKYOH	27.9	29.5	Akari	continues the line above		laughing sometimes!
 SHIKYOH	29.6	31.3	Juzoh		どういう意味じゃ！	What's that supposed to mean?!
-SHIKYOH	31.4	35.2	Akari		うわぁ！だから金棒で突っ込むのはやめ！	Waaah! I told ya, no comebacks\nwith the iron club!
+SHIKYOH	31.4	33.7	Akari		うわぁ！だから金棒で突っ込むのはやめ！	Waaah! I told ya, no comebacks
+SHIKYOH	33.7	35.2	Akari	continues the line above		with the iron club!
 WASIZUKA	6.6	8.9	Akari		新撰組のおっちゃんや。	It's the Shinsengumi mister!
-WASIZUKA	9.3	14.1	Juzoh		こいつ、いっつもムスーとしとるし、ほんまお堅いやっちゃで。	He's always got that sour face on.\nWhat a stiff!
-WASIZUKA	14.2	17.7	Juzoh		しかもわしとため年やのに、ごっつおっさんくさいで。	He's my age, too,\nbut he acts like such an old man!
-WASIZUKA	17.7	22.2	Akari		でもな、でもな、真面目やからからかうとおもろいで！	But y'know, y'know, he's so serious,\nhe's real fun to tease!
-WASIZUKA	22.3	27.8	Juzoh		お嬢！ややこしなるから、こいつら新撰組にちょっかい出すのやめてくれ！	Missy! Quit messing with the\nShinsengumi! It only makes trouble!
+WASIZUKA	9.3	12.8	Juzoh		こいつ、いっつもムスーとしとるし、ほんまお堅いやっちゃで。	He's always got that sour face on.
+WASIZUKA	12.8	14.1	Juzoh	continues the line above		What a stiff!
+WASIZUKA	14.2	15.4	Juzoh		しかもわしとため年やのに、ごっつおっさんくさいで。	He's my age, too,
+WASIZUKA	15.4	17.7	Juzoh	continues the line above		but he acts like such an old man!
+WASIZUKA	17.7	20.4	Akari		でもな、でもな、真面目やからからかうとおもろいで！	But y'know, y'know, he's so serious,
+WASIZUKA	20.4	22.2	Akari	continues the line above		he's real fun to tease!
+WASIZUKA	22.3	24.7	Juzoh		お嬢！ややこしなるから、こいつら新撰組にちょっかい出すのやめてくれ！	Missy! Quit messing with the
+WASIZUKA	24.7	27.8	Juzoh	continues the line above		Shinsengumi! It only makes trouble!
 WASIZUKA	27.9	30.1	Juzoh		謝んのはいっつもわしやん。	I'm always the one apologizing!
-WASIZUKA	30.1	33.9	Akari		謝らんで、ガツーンと言ったらええやないか！	Don't apologize!\nGive 'em a piece of your mind!
+WASIZUKA	30.1	33.9	Akari		謝らんで、ガツーンと言ったらええやないか！	Don't apologize! Give 'em a piece of your mind!
 WASIZUKA	33.9	35.6	Juzoh		子供の喧嘩とちゃうねん！	This ain't a kids' squabble!
-WASIZUKA	35.7	38.9	Juzoh		しかもこいつらのしつこさは筋金入りやで！	And these guys never,\never let a thing go!
+WASIZUKA	35.7	38.9	Juzoh		しかもこいつらのしつこさは筋金入りやで！	And these guys never, ever let a thing go!
 WASIZUKA	39.2	40.8	Akari		それはそやな。	Well, that's true.
 WASIZUKA	40.8	43.3	Akari		ほんまに面倒な連中や。	They really are a bother.
 WASIZUKA	43.4	45.4	Juzoh		やれやれ。	Good grief.
-YUKI	6.5	10.4	Akari		このお姉ちゃんが雪姉ちゃん。異人さんやで。	This lady's Big Sis Yuki!\nShe's a foreigner!
-YUKI	10.5	15.2	Juzoh		わし、異国の姉ちゃん見たんは初めてやったからびっくりしたもんやで。	I'd never seen a foreign girl before.\nGave me quite a shock!
+YUKI	6.5	10.4	Akari		このお姉ちゃんが雪姉ちゃん。異人さんやで。	This lady's Big Sis Yuki! She's a foreigner!
+YUKI	10.5	13.4	Juzoh		わし、異国の姉ちゃん見たんは初めてやったからびっくりしたもんやで。	I'd never seen a foreign girl before.
+YUKI	13.4	15.2	Juzoh	continues the line above		Gave me quite a shock!
 YUKI	15.3	16.9	Juzoh		髪の毛キンキラしとるし。	And that sparkly gold hair!
-YUKI	17.0	21.3	Akari		うちなんかもな、はじめはちょっと緊張したんやけど、	Me, I was a little nervous\naround her at first, but...
-YUKI	21.4	26.7	Akari		雪姉ちゃんのエングリッシュわかりやすいし、すぐに仲良うなったわ。	Yuki's Engrish is easy to follow,\nso we made friends in no time!
+YUKI	17.0	19.1	Akari		うちなんかもな、はじめはちょっと緊張したんやけど、	Me, I was a little nervous
+YUKI	19.1	21.3	Akari	continues the line above		around her at first, but...
+YUKI	21.4	24.2	Akari		雪姉ちゃんのエングリッシュわかりやすいし、すぐに仲良うなったわ。	Yuki's Engrish is easy to follow,
+YUKI	24.2	26.7	Akari	continues the line above		so we made friends in no time!
 YUKI	26.7	27.8	Juzoh		エングリッシュ？	Engrish?
 YUKI	27.8	29.4	Akari		せや、すごいやろ。	Yep! Impressive, huh?
-YUKI	29.5	33.7	Akari		まあ、うちぐらいとまでは言えへんけど、十三も勉強したらええで。	Ya won't get as good as me,\nbut you should study too, Juzoh!
-YUKI	33.8	40.2	Juzoh		いや、あのー、キンキラ姉ちゃんは最初からいつも日本語喋っとるような気がすんねんけど…	Uh, hang on... I'm pretty sure Goldie's\nbeen speaking Japanese from the start...
+YUKI	29.5	31.4	Akari		まあ、うちぐらいとまでは言えへんけど、十三も勉強したらええで。	Ya won't get as good as me,
+YUKI	31.4	33.7	Akari	continues the line above		but you should study too, Juzoh!
+YUKI	33.8	37.0	Juzoh		いや、あのー、キンキラ姉ちゃんは最初からいつも日本語喋っとるような気がすんねんけど…	Uh, hang on... I'm pretty sure Goldie's
+YUKI	37.0	40.2	Juzoh	continues the line above		been speaking Japanese from the start...
 YUKI	40.3	43.8	Akari	mock English, spoken in English	This is a pen! I am a girl!	Disu izu a pen! Ai amu a gaaru!
-YUKI	44.0	47.8	Juzoh		あかんわ、こら。全然人物紹介なっとらへん。	This is hopeless.\nWe ain't introducing her at all!
-YUKI	48.0	54.0	Juzoh		えーっと、とにかく、この姉ちゃんは兄弟のことでいろいろ苦労しとるみたいや。	Umm, anyway, seems this lady's been\nthrough a lot over her brothers.
-YUKI	54.1	57.7	Akari		ごっつい不幸やで、そんなん。いつか幸せになれるとええな。	That's so sad! I hope\nshe finds happiness someday.
+YUKI	44.0	45.3	Juzoh		あかんわ、こら。全然人物紹介なっとらへん。	This is hopeless.
+YUKI	45.3	47.8	Juzoh	continues the line above		We ain't introducing her at all!
+YUKI	48.0	51.1	Juzoh		えーっと、とにかく、この姉ちゃんは兄弟のことでいろいろ苦労しとるみたいや。	Umm, anyway, seems this lady's been
+YUKI	51.1	54.0	Juzoh	continues the line above		through a lot over her brothers.
+YUKI	54.1	55.6	Akari		ごっつい不幸やで、そんなん。いつか幸せになれるとええな。	That's so sad! I hope
+YUKI	55.6	57.7	Akari	continues the line above		she finds happiness someday.
 YUKI	57.7	60.0	Akari	mock English	アイアムハッピー！	Ai amu happii!
 ZANTETSU	3.7	5.0	Juzoh		忍者か。	A ninja, huh?
 ZANTETSU	5.1	8.6	Juzoh		わしはな、こそこそしとる奴は好かん。	I don't like guys who sneak around.
 ZANTETSU	8.7	11.3	Juzoh		男やったら正々堂々と勝負やで。	A real man fights fair and square!
-ZANTETSU	11.3	14.7	Akari		こそこそしとんのは忍びやからしゃあないやんか。	He's a ninja! Of course\nhe sneaks around!
-ZANTETSU	16.0	19.5	Akari		でもな、このおっちゃん、なんや最強を目指しとるらしいけど、	But ya know, they say he's\nout to be the strongest.
-ZANTETSU	19.5	23.5	Akari		この世の中、上も下も切りないんとちゃうの？	Ain't there always somebody above ya,\nand somebody below?
-ZANTETSU	23.6	27.0	Juzoh		お、お嬢にしてはまともな意見やな。	Ooh, that's pretty sensible,\ncoming from you, Missy.
+ZANTETSU	11.3	14.7	Akari		こそこそしとんのは忍びやからしゃあないやんか。	He's a ninja! Of course he sneaks around!
+ZANTETSU	16.0	17.8	Akari		でもな、このおっちゃん、なんや最強を目指しとるらしいけど、	But ya know, they say he's
+ZANTETSU	17.8	19.5	Akari	continues the line above		out to be the strongest.
+ZANTETSU	19.5	22.1	Akari		この世の中、上も下も切りないんとちゃうの？	Ain't there always somebody above ya,
+ZANTETSU	22.1	23.5	Akari	continues the line above		and somebody below?
+ZANTETSU	23.6	25.5	Juzoh		お、お嬢にしてはまともな意見やな。	Ooh, that's pretty sensible,
+ZANTETSU	25.5	27.0	Juzoh	continues the line above		coming from you, Missy.
 ZANTETSU	27.0	27.9	Akari		なんやそれ。	Meaning what?
 ZANTETSU	27.9	30.0	Juzoh		でもまぁ、お嬢の言うとおりや！	But hey, you're right, Missy!
-ZANTETSU	30.1	34.5	Juzoh		例えば、大食いやったらわしが最強じゃ！	Take eating contests:\nthere, I'm the strongest!
+ZANTETSU	30.1	34.5	Juzoh		例えば、大食いやったらわしが最強じゃ！	Take eating contests: there, I'm the strongest!
 ZANTETSU	34.8	37.6	Akari		そんなもん全然自慢にならへんわ！	That ain't anything to brag about!
 # xa43: on entering the Character Biographies. xa44: on leaving them.
 xa43	1.7	5.0	Akari	mock English	ハロー！アイアム一条あかりや！	Haro! Ai amu Akari Ichijo!

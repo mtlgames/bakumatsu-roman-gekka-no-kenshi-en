@@ -44,6 +44,7 @@ BORROWED = {0x10: 4, 0x11: 6}
 HZ = 15                                 # cue clock: the movies' frame rate
 WIDTH, LINES = 254, 2                   # pixels a line (a 256-pixel texture), lines a cue
 BATTLE_WIDTH = 214                      # between the two style emblems
+BIO_MOVIES = 14                         # movies 0-13 play on the biography page (asm/subs.asm)
 MAX_CPS = 22                            # characters a second before the check complains
 FIRST, SPECIAL = 0x1E, {"—": 0x1E, "♪": 0x1F, "…": 0x7F}
 COLOURS = {"Akari": 1, "Narrator": 2}
@@ -170,6 +171,7 @@ def keys_of(cue, banks, played):
 def problems(cues):
     """(errors, warnings)"""
     glyphs, names = font(), set(movie_ids().values())
+    page = {name for n, name in movie_ids().items() if n < BIO_MOVIES}
     banks, played = bank_samples(), playable()
     err, warn = [], []
     last = {}
@@ -208,6 +210,8 @@ def problems(cues):
         lines = c.en.split("\n")
         if len(lines) > LINES:
             err.append(f"{at}: {len(lines)} lines")
+        if c.clip in page and len(lines) > 1:
+            err.append(f"{at}: the biography page has room for one line, under the name plate")
         fit = BATTLE_WIDTH if is_bank(c.clip) else WIDTH
         for line in lines:
             if width(line, glyphs) > fit:

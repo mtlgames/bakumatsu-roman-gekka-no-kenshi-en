@@ -59,7 +59,8 @@ showed lines nobody spoke, and gave Okina Yuki's lines, because it trusted the f
 - Text is drawn into VRAM 576-639, 256-288 (4-bit, palette on row 288) and shown as sprites linked behind the last
   entry of the ordering table, so nothing covers it.
 - The biography page paints its background once. The first movie frame copies the strip under the text to VRAM 384,296
-  and a black bar covers it while the movie runs; the strip is put back when the movie ends or is skipped.
+  and puts it back every frame before the text (no box: D33), and once more when the movie ends or is skipped. The
+  strip is one line under the name plate (BIO_BOTTOM), which the page draws over anything placed on it.
 - Limits (checked by `subs.py check`): 2 lines, 254 px a line, 214 px in battle (between the style emblems), 22
   characters a second.
 

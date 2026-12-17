@@ -77,11 +77,13 @@ Under       equ 56              ; frames the strip under the text must still be 
 VARS_SIZE   equ 60
 
 ; The biography page paints its background once and the character's name over our text: while a movie plays there, a
-; black bar covers that strip. It is copied to free VRAM before the first frame and put back after the last.
+; strip under the text is copied to free VRAM before the first frame and put back every frame (plain text, no box:
+; the skill's subtitle rule) and once more after the last.
 BIO_MOVIES  equ 14              ; movies 0-13 play on that page
 BOTTOM      equ 221             ; y under the last line; the screen's row 0 is y 16
-STRIP_H     equ (2 * ROWS + 4)
-STRIP_Y     equ (BOTTOM + 2 - 16 - STRIP_H)
+BIO_BOTTOM  equ 237             ; on the page: one line under the name plate (screen rows 203-223 are free)
+STRIP_H     equ (ROWS + 4)
+STRIP_Y     equ (BIO_BOTTOM + 2 - 16 - STRIP_H)
 SAVE_XY     equ (384 | (296 << 16))     ; empty while MOVI is loaded
 
 .create "resident.bin", RESIDENT
@@ -380,17 +382,24 @@ tick:
     sw      t1, 16(v0)
     j       @@line
     nop
-@@bar:                          ; black, over everything the page draws
+@@bar:                          ; the saved page strip, over everything the page draws: wipes the last frame's text
     jal     PacketAlloc
-    li      a0, 16
-    li      t0, 0x60000000
-    sw      t0, 4(v0)
-    li      t0, (STRIP_Y + 16) << 16
-    sw      t0, 8(v0)
-    li      t0, 320 | (STRIP_H << 16)
-    sw      t0, 12(v0)
+    li      a0, 20
+    lui     t0, hi(FrameBuf)
+    lw      t0, lo(FrameBuf)(t0)
+    lui     t1, 0x8000          ; copy VRAM to VRAM
+    sw      t1, 4(v0)
+    li      t1, SAVE_XY
+    sw      t1, 8(v0)
+    lhu     t1, 2(t0)           ; this buffer's top row
+    nop
+    addiu   t1, t1, STRIP_Y
+    sll     t1, t1, 16
+    sw      t1, 12(v0)
+    li      t1, 320 | (STRIP_H << 16)
+    sw      t1, 16(v0)
     jal     append
-    lui     a1, 0x0300
+    lui     a1, 0x0400
 
 @@line:
     lbu     t0, Lines(s0)
@@ -419,6 +428,15 @@ tick:
     la      t6, bottoms
     addu    t6, t6, t5
     lbu     t6, 0(t6)
+    li      t0, SRC_MOVIE
+    bne     t5, t0, @@not_page
+    lbu     t0, Under(s0)       ; set while a biography movie plays on its page
+    nop
+    beqz    t0, @@bottom
+    nop
+    j       @@bottom
+    li      t6, BIO_BOTTOM
+@@not_page:
     li      t0, SRC_SOUND
     bne     t5, t0, @@bottom
     lui     t0, hi(BankSlots + 2)
@@ -430,14 +448,7 @@ tick:
 @@bottom:
     li      t1, 160
     subu    t1, t1, t3          ; x: centred
-    addiu   t4, t4, -1
     subu    t6, t6, t7
-    bnez    t4, @@placed
-    li      t4, SRC_MOVIE
-    bne     t5, t4, @@placed
-    nop
-    addiu   t6, t6, -8          ; one line: the middle of the bar
-@@placed:
     sll     t6, t6, 16
     or      t1, t1, t6
     sw      t1, 12(v0)
