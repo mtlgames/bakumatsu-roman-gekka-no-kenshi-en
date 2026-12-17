@@ -27,7 +27,7 @@
    "id": "E0D.002",
    "ptr": "0x54D88",
    "jp": "[FF03][FF12]　　　新たな時代の幕を上げよう…",
-   "en": "let the curtain rise on a new era...",
+   "en": "Let the curtain rise on a new era...",
    "status": "done",
    "notes": ""
   },
@@ -51,7 +51,7 @@
    "id": "E0D.005",
    "ptr": "0x54E46",
    "jp": "[FF03][FF11]　　　　　　　　　　　……だが‼\n\n[FF12]　　　　　　　このまま敗北の中で\n　　　　　　生きハジをさらすは…\n　　　　　　　　　　あまりに愚か",
-   "en": "......But!!\n\n[FF12]To live on in defeat,\nbearing my shame...\nwould be too foolish.",
+   "en": "......But!!\n\n[FF12]To live on in defeat, bearing my\nshame... would be too foolish.",
    "status": "done",
    "notes": ""
   },
