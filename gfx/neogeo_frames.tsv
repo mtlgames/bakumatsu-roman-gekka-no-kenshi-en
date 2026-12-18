@@ -1,0 +1,10 @@
+file	offset	frame	dx	dy	note
+213_g04_F6	0x18e28	0x214	-10	-31	start1: was -49,-23; arcade English frame 0x216 -10,-31, image shifted 0,0
+213_g04_F6	0x18e30	0x215	-57	-31	start2: was -47,-23; arcade English frame 0x217 -57,-31, image shifted 0,0
+213_g04_F6	0x18e48	0x218	-11	-31	final1: was -50,-23; arcade English frame 0x21a -11,-31, image shifted 0,0
+213_g04_F6	0x18e50	0x219	-57	-31	final2: was -44,-23; arcade English frame 0x21b -57,-31, image shifted 0,0
+213_g04_F6	0x18e68	0x21c	-79	-29	zan: was -55,-47; arcade English frame 0x21f -79,-32, image shifted 0,-3
+213_g04_F6	0x18e70	0x21d	-90	-30	ketsu: was -55,-47; arcade English frame 0x220 -95,-32, image shifted -5,-2
+213_g04_F6	0x18f08	0x230	-39	-24	timeup: was -56,-15; arcade English frame 0x238 -39,-24, image shifted 0,0
+213_g04_F6	0x18f10	0x231	-32	-25	draw: was -47,-15; arcade English frame 0x239 -32,-25, image shifted 0,0
+213_g04_F6	0x18f58	0x23a	-31	-24	perfect: was -64,-15; arcade English frame 0x23b -31,-24, image shifted 0,0

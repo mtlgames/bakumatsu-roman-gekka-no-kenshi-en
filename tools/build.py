@@ -169,6 +169,8 @@ def make_edit(edit, mode="en", qa=None):
     gfx.apply(gfx.SRC, str(edit))  # redrawn graphics text (gfx/out/*/*.png) over the text build's files
     import gtile
     gtile.apply(str(edit))  # redrawn tile-set images (gfx/out/*/TS_*.png, gfx/gtiles.tsv): PSEL style panel..
+    import gfx_neogeo
+    gfx_neogeo.apply(str(edit))  # draw offsets of the arcade's English battle calls (gfx/neogeo_frames.tsv, D34)
     import menurec
     menurec.apply(str(edit))  # word-piece records re-pointed at the English pieces (gfx/menurec.tsv)
     import mcmsg

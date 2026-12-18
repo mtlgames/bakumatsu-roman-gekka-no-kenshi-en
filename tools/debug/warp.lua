@@ -103,13 +103,15 @@ local function add(s, ...)
   for _, x in ipairs({...}) do s[#s + 1] = x end
   return s
 end
-local function pick(s, id)  -- move the player-select cursor to character id and confirm (style: default)
+local function pick(s, id)  -- move the player-select cursor to character id and confirm (style: Power, or
+  -- Speed with --var "PSTYLE='speed'")
   local g = GRID[id]
   add(s, {"ovl", "g04", 0x08}, {"wait", 480})
   if g[1] == 1 then add(s, {"press", "down"}) end
   for _ = 1, g[2] do add(s, {"press", "right"}) end
-  return add(s, {"press", "circle"}, {"wait", 600}, {"press", "circle"}, {"wait", 120}, {"press", "circle"},
-    {"wait", 120}, {"press", "circle"})
+  add(s, {"press", "circle"}, {"wait", 600})
+  if PSTYLE == "speed" then add(s, {"press", "right"}, {"wait", 30}) end
+  return add(s, {"press", "circle"}, {"wait", 120}, {"press", "circle"}, {"wait", 120}, {"press", "circle"})
 end
 
 local SCENES = {

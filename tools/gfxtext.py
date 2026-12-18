@@ -16,7 +16,8 @@ gfx/GROUP.tsv, tab-separated, a header line, then one row per operation, applied
         `textv` (like text, turned 90 degrees clockwise: reads top to bottom; rect is the upright box),
         `smear` (text = sx[:i,j]: each row of the rect takes its own pixel at column sx, to rebuild a gradient;
         a pixel of index i or j takes the row above's instead),
-        `copyimg` (text = OTHER:sx,sy: the rect from image OTHER of the same group, built by an earlier row).
+        `copyimg` (text = OTHER:sx,sy: the rect from image OTHER of the same group, built by an earlier row),
+        `src` (text = FILE:sx,sy: the rect from gfx/src/FILE, an indexed PNG on the same palette: official art).
 - png may also be a tile-set image `TS_<file>_<set>_<label>` (gfx/gtiles.tsv, tools/gtile.py; built by gtile.apply).
 - rect: x,y,w,h in TIM pixels.  clear: palette index to fill first, or `-` (draw over what is there).
 - text: `\\n` = line break.  font: a typeset.py style (sans, sans-b, serif, serif-b, comic, comic-b, impact) or a
@@ -195,6 +196,13 @@ def build(group, only=None):
                 if other not in done:
                     raise SystemExit(f"line {r['line']}: copyimg from {other}, not built before this row")
                 idx[y:y + h, x:x + w] = np.array(Image.open(op))[sy:sy + h, sx:sx + w]
+            elif r["op"] == "src":  # text = FILE:sx,sy: the rect from gfx/src/FILE, an indexed PNG on this palette
+                fn, _, pos = r["text"].partition(":")
+                sx, sy = (int(v) for v in pos.split(","))
+                im = Image.open(os.path.join(ROOT, "gfx", "src", fn))
+                if im.mode != "P":
+                    raise SystemExit(f"line {r['line']}: gfx/src/{fn} is not an indexed PNG")
+                idx[y:y + h, x:x + w] = np.array(im)[sy:sy + h, sx:sx + w]
             elif r["op"] == "textv":
                 draw_textv(idx, r)
             elif r["op"] == "smear":  # text = sx[:i,j..]: each row takes its pixel at column sx (skip i, j: row above)

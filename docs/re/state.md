@@ -8,6 +8,7 @@ Addresses are PS1 RAM (0x80000000 = byte 0 of main RAM) on the original disc. Us
 |---|---|---|---|
 | 0x80071890 | struct | the game's global block: code keeps its address in `$s6` | verified (register log at the loader) |
 | 0x80072618 / 0x8007261C | u32 | P1 / P2 fighter struct pointers (0 outside fights) | verified (dumps in a fight) |
+| fighter +0x140 / +0x14D | u16 / u8 | HP (`tools/lua/roundpoke.lua`) / power gauge, the bar's length in px, 64 = full = Max (`tools/lua/gaugepoke.lua`) | verified (pokes: KO; gauge 64 -> Max badge and bar) |
 | fighter + 0x140 | u16 | HP, 0x100 = full; writing 0 to P2 ends the round as a KO win for P1 | verified (`work/kotest.lua` runs; GameShark code `C3072618 0001 91000140 0100` agrees) |
 | 0x80072B7A | u16 | round timer, BCD-looking (0x60 = 60) | verified (dumps 6600/7200/7800 read 60/56/49 on screen) |
 | 0x80072632 (`$s6`+0xDA2) | u16 | story stage counter: 0 at the first fight, +1 per win (code at 0x8003CC0C) | verified (4 dumps 0,1,2,3) |

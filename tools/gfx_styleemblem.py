@@ -2,13 +2,14 @@
 
 Three places draw them (docs/re/graphics.md "Style emblems"):
 1. player select, big emblem above the POWER / SPEED caption: grid records 67C99 / 67CA3 of the PSEL tile set
-   0x67E48 (gfx/gtiles.tsv TS_019_g00_13_67E48_epower / _espeed), 48x48. The kanji and the gold diamond behind it
-   are replaced by a gold diamond and the letter in the same diagonal gradient; the caption is kept as drawn.
+   0x67E48 (gfx/gtiles.tsv TS_019_g00_13_67E48_epower / _espeed), 48x48. Now the arcade's own Power / Speed
+   badges (D34, tools/gfx_neogeo.py); `--psel` still draws the old P / S letters (gold diamond, diagonal gradient).
 2. player select, small emblem left of the style description: gfx/g8style.tsv rows (gfxtext.py), not here.
 3. battle HUD, beside each power gauge: a 32x32 badge drawn as 8x8 sprites from the INIT sheet GKK_096 0x4C
    (VRAM page 960,256, CLUT 0,452 for P1 / 0,454 for P2). Cell (u, v) lists below come from primsat.py on battle
    RAM dumps; the badge's top row (cells 8,104 and 16,104) is shared by both emblems and holds only the badge rim,
-   so it is left alone. Rows 8-31 are rebuilt: the octagonal rim, the badge fill and the letter.
+   so it is left alone. Rows 8-31 are rebuilt: the octagonal rim, the badge fill and the letter. Now the arcade's
+   fix-layer Power / Speed badges, Max-gauge forms included (D34, tools/gfx_neogeo.py); `--hud` still draws P / S.
 
     python -X utf8 tools/gfx_styleemblem.py      # -> gfx/out/g8emblem/*.png (+ work/gfx/g8emblem/*.cmp.png)
 
@@ -142,11 +143,15 @@ def finish(name, jp, en, pal, rects):
 
 def main():
     good = True
-    for name, ch, cx, rev in (("TS_019_g00_13_67E48_epower", "P", 16, False),
-                              ("TS_019_g00_13_67E48_espeed", "S", 21, True)):
-        jp, en, pal = psel(name, ch, cx, rev)
-        good &= finish(name, jp, en, pal, ["0,0,48,48"])
-    good &= finish(HUD_TIM, *hud())
+    if "--psel" in sys.argv:  # superseded by the arcade's Power / Speed badges (D34, tools/gfx_neogeo.py)
+        for name, ch, cx, rev in (("TS_019_g00_13_67E48_epower", "P", 16, False),
+                                  ("TS_019_g00_13_67E48_espeed", "S", 21, True)):
+            jp, en, pal = psel(name, ch, cx, rev)
+            good &= finish(name, jp, en, pal, ["0,0,48,48"])
+    if "--hud" in sys.argv:  # superseded by the arcade's fix-layer Power / Speed badges (D34, tools/gfx_neogeo.py)
+        good &= finish(HUD_TIM, *hud())
+    if not {"--psel", "--hud"} & set(sys.argv):
+        print("gfx_styleemblem: superseded by tools/gfx_neogeo.py (D34); --psel / --hud draw the old P / S letters")
     return 0 if good else 1
 
 

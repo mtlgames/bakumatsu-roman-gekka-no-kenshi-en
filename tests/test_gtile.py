@@ -69,6 +69,25 @@ class TestGtile(unittest.TestCase):
             self.assertEqual(g2["slots"], [st + 1 + k // 3 if f else 0 for k, f in enumerate(filled)])
             self.assertEqual(len(nb), len(self.buf))
 
+    def test_grid_resize(self):
+        # `grid:<rec>@CxR` (D34): a mode-1 record rewritten to another size within its own mask bytes
+        lay = "grid:67D57@4x4+5,6"
+        self.assertEqual(gtile.grid_dims(lay), (4, 4))
+        self.assertEqual(gtile.grid_off(lay), (0x67D57, [5, 6]))
+        self.assertIsNone(gtile.grid_dims("grid:67D57+5"))
+        cl, size = gtile.cells(lay, self.buf)  # the original has no 4x4 tiles yet: all slots blank
+        self.assertEqual(size, (64, 64))
+        self.assertEqual(cl[5], (16, 16, 0, False))
+        filled = [k in (1, 2, 5) for k in range(16)]
+        nb = gtile.grid_write_seq(self.buf, 0x67D57, filled, [200, 201, 202], (4, 4))
+        g = gtile.grid_parse(nb, 0x67D57)
+        self.assertEqual((g["cols"], g["rows"]), (4, 4))
+        self.assertEqual([s for s in g["slots"] if s], [200, 201, 202])
+        self.assertEqual(gtile.cells(lay, nb)[0][1], (0, 16, 200, False))
+        self.assertEqual(nb[0x67D57 + 3:0x67D57 + 5], self.buf[0x67D57 + 3:0x67D57 + 5])
+        with self.assertRaises(ValueError):  # 5x5 = 25 bits: more than the 3 mask bytes of a 3x6 record
+            gtile.grid_write_seq(self.buf, 0x67D57, [False] * 25, [], (5, 5))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -363,8 +363,11 @@ def cells(layout, buf=None):
     kind, lst = layout.split(":")
     if kind == "grid":
         g = grid_parse(buf, grid_off(layout)[0])
-        return ([(16 * (k // g["rows"]), 16 * (k % g["rows"]), t, False) for k, t in enumerate(g["slots"])],
-                (16 * g["cols"], 16 * g["rows"]))
+        cols, rows = grid_dims(layout) or (g["cols"], g["rows"])
+        # a record resized by `@CxR` (grid_dims) has no tiles yet in the original buf: its slots read blank there
+        slots = g["slots"] if (cols, rows) == (g["cols"], g["rows"]) else [0] * (cols * rows)
+        return ([(16 * (k // rows), 16 * (k % rows), t, False) for k, t in enumerate(slots)],
+                (16 * cols, 16 * rows))
     if kind == "strips":
         # strips:<first>x<count>@<y>,.. : one 16-px column per item, `count` consecutive tiles from tile `first`,
         # starting `y` px down (a multiple of 16); the image is as tall as the longest column, the rest blank
@@ -402,6 +405,8 @@ def image(name):
     layout, clut, _ = specs()[name]
     stem, base = where(name)
     buf = open(os.path.join(OVL, stem + ".bin"), "rb").read()
+    if layout.startswith("grid:"):  # the original: the record's own size, not a `@CxR` resize
+        layout = "grid:" + layout.split(":")[1].split("@")[0].split("+")[0]
     cl, (w, h) = cells(layout, buf)
     idx = np.zeros((h, w), np.uint8)
     for x, y, t, flip in cl:
@@ -415,10 +420,21 @@ def image(name):
 
 
 def grid_off(layout):
-    """`grid:<record hex>[+<spare tile>,..]` -> (record offset, [spare tiles]). Spare tiles are ones no record
-    uses (e.g. a set's striped filler tile) that this record's jumps (mode 2) may take."""
+    """`grid:<record hex>[@<cols>x<rows>][+<spare tile>,..]` -> (record offset, [spare tiles]). Spare tiles are
+    ones no record uses (e.g. a set's striped filler tile) that this record's jumps (mode 2) may take, or (mode 1)
+    tiles of other redrawn records that extend this record's run (they must border it)."""
     rec, _, extra = layout.split(":")[1].partition("+")
-    return int(rec, 16), [int(v) for v in extra.split(",") if v]
+    return int(rec.split("@")[0], 16), [int(v) for v in extra.split(",") if v]
+
+
+def grid_dims(layout):
+    """(cols, rows) of a `grid:<record>@<cols>x<rows>` layout: the build rewrites the record to that size (mode 1
+    only, its slot bits must fit the record's own mask bytes); None without `@`."""
+    rec = layout.split(":")[1].partition("+")[0]
+    if "@" not in rec:
+        return None
+    c, r = rec.split("@")[1].split("x")
+    return int(c), int(r)
 
 
 def grid_alloc(sp, stem, base, buf, jobs):
@@ -444,7 +460,10 @@ def grid_alloc(sp, stem, base, buf, jobs):
     for off, want in jobs:
         g = grid_parse(buf, off)
         k = len(want)
-        pool = sorted({t for t in g["slots"] if t and use[t] <= redrawn} - taken)
+        pool = {t for t in g["slots"] if t and use[t] <= redrawn}
+        if g["mode"] == 1:  # spares from other redrawn records (or unused) lengthen the run
+            pool |= {t for t in extras.get(off, []) if use.get(t, set()) <= redrawn}
+        pool = sorted(pool - taken)
         runs = [pool[i:i + k] for i in range(len(pool) - k + 1) if pool[i + k - 1] - pool[i] == k - 1]
         reuse = None
         if g["mode"] == 2 and k:  # identical tiles already placed first (shared words: "Round" of Round 1..5)
@@ -496,12 +515,19 @@ def grid_alloc(sp, stem, base, buf, jobs):
     return out
 
 
-def grid_write_seq(buf, off, filled, seq):
+def grid_write_seq(buf, off, filled, seq, dims=None):
     """Rewrite a grid record: filled slots (bool per slot, column-major) take tiles seq (one per filled slot),
     the rest blank. Mode 1: seq must be one run (start = seq[0] - 1). Mode 2: 01 codes along a run, 10 + a jump
-    list entry where it breaks (the list keeps its length; unused entries stay)."""
+    list entry where it breaks (the list keeps its length; unused entries stay). dims (cols, rows): resize the
+    record first (mode 1; the new slot bits must fit its mask bytes)."""
     g = grid_parse(buf, off)
     buf = bytearray(buf)
+    if dims and tuple(dims) != (g["cols"], g["rows"]):
+        if g["mode"] != 1 or (dims[0] * dims[1] + 7) // 8 > (g["cols"] * g["rows"] + 7) // 8:
+            raise ValueError(f"grid {off:#x}: can't resize {g['cols']}x{g['rows']} mode {g['mode']} to "
+                             f"{dims[0]}x{dims[1]}")
+        buf[off + 1], buf[off + 2] = dims
+        g = grid_parse(bytes(buf), off)
     p, n = g["data"], g["cols"] * g["rows"]
     start = (seq[0] - 1) if seq else g["start"]
     struct.pack_into("<H", buf, p, start)
@@ -553,6 +579,7 @@ def apply(edit, src=None):
     new = {}  # (stem, base) -> {tile: bytes}
     recs = {}  # stem -> [(record offset, filled slots, first tile)]: grid records to rewrite
     grids = {}  # (stem, base) -> [(record offset, image, cells)]
+    dims = {}  # record offset -> (cols, rows) for records resized by `@CxR`
     orig = {}
     for p in pngs:
         name = os.path.basename(p)[:-4]
@@ -570,6 +597,8 @@ def apply(edit, src=None):
         tiles = new.setdefault((stem, base), {})
         if sp[name][0].startswith("grid:"):
             grids.setdefault((stem, base), []).append((grid_off(sp[name][0])[0], a, cl))
+            if grid_dims(sp[name][0]):
+                dims[grid_off(sp[name][0])[0]] = grid_dims(sp[name][0])
             continue
         for x, y, t, flip in cl:
             rows = a[y:y + 16, x:x + 16].tolist()
@@ -596,7 +625,7 @@ def apply(edit, src=None):
         for off, _, _ in jobs:
             for t, data in zip(seqs[off], want[off]):
                 tiles[t] = data
-            recs.setdefault(stem, []).append((off, filled[off], seqs[off]))
+            recs.setdefault(stem, []).append((off, filled[off], seqs[off], dims.get(off)))
     files = {}
     for (stem, base), tiles in new.items():
         for cp in COPIES.get(stem, [stem]):
@@ -612,8 +641,8 @@ def apply(edit, src=None):
             if cp not in files:
                 path = os.path.join(edit, "GKK", cp + ".bin")
                 files[cp] = open(path if os.path.exists(path) else os.path.join(OVL, cp + ".bin"), "rb").read()
-            for off, filled, seq in rs:
-                files[cp] = grid_write_seq(files[cp], off, filled, seq)
+            for off, filled, seq, dm in rs:
+                files[cp] = grid_write_seq(files[cp], off, filled, seq, dm)
     for p in pngs:  # self-check: every image decodes back from every copy, in modes the game uses
         name = os.path.basename(p)[:-4]
         lay = sp[name][0]

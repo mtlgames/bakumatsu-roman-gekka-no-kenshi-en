@@ -33,6 +33,7 @@ sys.path.append(os.path.join(ROOT, "tools"))
 import cmdlist  # noqa: E402
 import gcell  # noqa: E402
 import gfx  # noqa: E402
+import gfx_neogeo  # noqa: E402
 import gtile  # noqa: E402
 import insert  # noqa: E402
 import mcmsg  # noqa: E402
@@ -118,6 +119,8 @@ def allowed():
             if lay.startswith("grid:"):
                 a, b = grid_span(orig(rel), gtile.grid_off(lay)[0])
                 add(rel, a, b, "gtile grid " + name)
+    for fn, off, _, _, _ in gfx_neogeo.frames():  # frame-table dx, dy of the arcade's English battle calls
+        add("GKK/%s.bin" % fn, off + 2, off + 6, "gfx_neogeo frame offset")
     rel = "GKK/" + titlelogo.FILE
     a, b = set_span(orig(rel), titlelogo.SET)
     add(rel, a, b, "titlelogo set")
