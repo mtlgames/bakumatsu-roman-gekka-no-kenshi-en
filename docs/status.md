@@ -19,6 +19,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   VS banners, and the "Choose Style" header (the arcade's "Ability Select" is a tile too wide). The player-select
   badges overlap so the dimmed back one's last letter peeks out: the arcade's own offsets do the same.
   **In the build, not in release v1.0.** Before v1.1, re-tour the battle and player-select scenes on this build.
+  Then the user asked for a faithful English patch for the Neo Geo version itself (D35): `neogeo/` (README there).
+  All 670 arcade messages with text have our English (4 are empty). 571 come as they are from the PS1 script (the
+  arcade's Japanese is the PS1's). 99 are by hand: 15 arcade-only lines, plus 84 condensed by two translator
+  agents to fit the arcade boxes. In MAME (BIOS supplied by the user) the boxes are left-aligned and show 2 lines a
+  page; text wraps at 32 characters, or 20 in the story-battle bubbles. Win quotes get one page.
+  A reviewer passed 95 of the 99 hand rows; the other 4 are fixed (165's colour code, 500, 507, 645). Seen in game:
+  How to Play slots (`neogeo/preview.sh`, all box types), real win screens (`lua/winquote.lua`), a 30000-frame
+  play-through of our build. The spill regions were never read with bank 2 mapped in 30000 frames of the original.
+  `neogeo/ngtext.py patch` -> `release/neogeo/lastblad_en_p2.ips` (verified by applying; not published).
+  Not covered in game yet: endings and story-battle dialogue on a real route (shown only in the preview slots).
+  The attract narration is art, Japanese in SNK's release too: out of scope.
 - **Session 13 (2026-12-18):** the user asked for the voice lines in English with a subtitle engine (D31, D32). Done:
   `script/voice.tsv` (352 lines: 14 biography movies, XA tracks 31/38/43/44, battle and select voices), engine
   `asm/subs.asm` + `tools/subs.py` (a build step), notes `docs/re/voice.md`. Reviewed by one reviewer agent (4 Important,

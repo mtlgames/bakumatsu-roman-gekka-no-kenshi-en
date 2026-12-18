@@ -28,3 +28,6 @@ tools/*/
 *.sstate
 *.ppst
 evidence/private/
+# MAME runtime state (neogeo/ QA)
+cfg/
+nvram/
