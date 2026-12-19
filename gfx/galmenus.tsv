@@ -1,4 +1,6 @@
 png	op	rect	clear	text	font	size	fill	stroke	align	xscale	note
+GAL_001_g01_00_000000	clear	0,66,240,46	0		sans-b		2	-	cm		name rows 1-2 cleared whole first: the 1-px gaps between the name rects kept JP pixels that the menu's cells show as dots (release tour)
+GAL_001_g01_00_000000	clear	0,112,200,24	0		sans-b		2	-	cm		name row 3 (the red plates start at x 210)
 GAL_001_g01_00_000000	text	0,67,24,20	0	Kaede	sans-b		2	-	cm	0.62	楓 [0,67,24,20]
 GAL_001_g01_00_000000	text	25,67,46,20	0	Moriya	sans-b		2	3:1	cm	0.7	守矢 [25,67,46,20]
 GAL_001_g01_00_000000	text	72,67,24,20	0	Yuki	sans-b		2	-	cm	0.62	雪 [72,67,24,20]
@@ -14,8 +16,8 @@ GAL_001_g01_00_000000	text	0,114,47,20	0	Shigen	sans-b		2	3:1	cm	0.7	示源 [0,1
 GAL_001_g01_00_000000	text	49,114,47,20	0	Musashi	sans-b		2	3:1	cm	0.7	武蔵 [49,114,47,20]
 GAL_001_g01_00_000000	text	96,114,47,21	0	Kagami	sans-b		2	3:1	cm	0.7	嘉神 [96,114,47,21]
 GAL_001_g01_00_000000	text	145,114,47,20	0	Bonus	sans-b		2	3:1	cm	0.7	特典 [145,114,47,20]
-GAL_001_g01_00_000000	text	131,140,74,25	0	Art	sans-b		2	3:1	cm		アート [131,140,74,25]
-GAL_001_g01_00_000000	text	129,172,123,28	0	Gallery	sans-b		2	3:1	cm		ギャラリー [129,172,123,28]
+GAL_001_g01_00_000000	text	131,140,74,25	0	Art	sans-b		2	3:1	rm		アート [131,140,74,25] (right-aligned: the menu draws ギャラリー to its right, release tour)
+GAL_001_g01_00_000000	text	129,172,123,28	0	Gallery	sans-b		2	3:1	lm		ギャラリー [129,172,123,28] (left-aligned, next to Art)
 GAL_249_g01_F8_000000	text	1,3,23,18	0	Kaede	sans-b		3	-	cm	0.62	楓 [1,3,23,18]
 GAL_249_g01_F8_000000	text	27,3,43,19	0	Moriya	sans-b		3	4:1	cm	0.7	守矢 [27,3,43,19]
 GAL_249_g01_F8_000000	text	73,4,22,17	0	Yuki	sans-b		3	-	cm	0.62	雪 [73,4,22,17]

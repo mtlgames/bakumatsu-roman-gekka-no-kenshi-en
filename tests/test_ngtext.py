@@ -45,17 +45,6 @@ class TestLayout(unittest.TestCase):
         self.assertEqual(ngtext.pages(t), ngtext.pages(jp))
 
 
-class TestIps(unittest.TestCase):
-    def test_round_trip(self):
-        old = bytes(range(256)) * 300
-        new = bytearray(old)
-        new[10:20] = b"x" * 10
-        new[23:30] = b"y" * 7  # 3 equal bytes between: bridged
-        new[70000:70001] = b"z"
-        new[-1:] = b"!"
-        self.assertEqual(ngtext.apply_ips(old, ngtext.ips(old, bytes(new))), bytes(new))
-
-
 class TestScript(unittest.TestCase):
     def test_every_line_fits(self):
         rows = ngtext.read_script()

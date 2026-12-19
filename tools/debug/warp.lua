@@ -103,6 +103,16 @@ local function add(s, ...)
   for _, x in ipairs({...}) do s[#s + 1] = x end
   return s
 end
+local function unlocked()  -- the extras menu, every item unlocked (save block poked to 0xFF at the title menu)
+  local s = add({}, BOOT[1], BOOT[2], BOOT[3], BOOT[4], BOOT[5])
+  for i = 0, 0x7E do s[#s + 1] = {"poke", 0x800718E8 + i, 0xFF} end
+  for _ = 1, 5 do s[#s + 1] = {"press", "down"} end
+  return add(s, {"press", "circle"}, {"wait", 400})
+end
+local function rights(s, n)  -- s + n x (Right, wait): the next comic in the 4-koma viewer
+  for _ = 1, n do s[#s + 1] = {"press", "right"}; s[#s + 1] = {"wait", 60} end
+  return s
+end
 local function pick(s, id)  -- move the player-select cursor to character id and confirm (style: Power, or
   -- Speed with --var "PSTYLE='speed'")
   local g = GRID[id]
@@ -124,6 +134,19 @@ local SCENES = {
   opt_memcard = add(menu(4), {"wait", 300}, {"press", "down"}, {"press", "down"}, {"press", "down"},
                     {"press", "circle"}, {"wait", 300}),
   extras      = add(menu(5), {"wait", 400}),
+  -- extras with everything unlocked: every byte of the save block (RAM 0x800718E8..+0x7E) set to 0xFF at the title
+  -- menu (the real unlock byte is not mapped yet) adds アートギャラリー and 4コマ漫画鑑賞. extras_all: that menu;
+  -- extras_comics: the 4-koma viewer's page of comic 1 (+ --var "COMIC=n" presses Right n times: comic n+1 of 61);
+  -- extras_comics_zoom: its first panel at full size (Circle). Screen byte 0x80071BCD: 10 / 12 / 14.
+  extras_all  = unlocked(),
+  extras_comics = rights(add(unlocked(), {"press", "down"}, {"press", "down"}, {"press", "down"},
+                    {"press", "circle"}, {"wait", 400}), COMIC or 0),
+  extras_comics_zoom = add(unlocked(), {"press", "down"}, {"press", "down"}, {"press", "down"}, {"press", "circle"},
+                    {"wait", 400}, {"press", "circle"}, {"wait", 400}),
+  -- アートギャラリー (also locked on a fresh card): its menu, then its first item
+  extras_gallery = add(unlocked(), {"press", "down"}, {"press", "circle"}, {"wait", 400}),
+  extras_gallery_view = add(unlocked(), {"press", "down"}, {"press", "circle"}, {"wait", 400}, {"press", "circle"},
+                    {"wait", 400}),
   extras_retsuden = add(menu(5), {"wait", 400}, {"press", "circle"}, {"wait", 400}),
   extras_illust   = add(menu(5), {"wait", 400}, {"press", "down"}, {"press", "circle"}, {"wait", 400}),
   story_psel  = add(menu(0), {"ovl", "g04", 0x08}, {"wait", 480}),
@@ -197,12 +220,13 @@ local PART = {
   winquote = { nth = 2, settle = 300 },  -- TEMP after the first win (no stage jump): the win quote
   win      = { nth = 1, settle = 100 },  -- MSD after the first win (two lines on black)
   kgm      = { nth = 1, settle = 1200 }, -- Kagami cutscene after the first win (subtitles)
-  rival    = { nth = 2, settle = 330 },  -- TEMP again, before the rival fight
+  rival    = { nth = 2, settle = 450 },  -- TEMP again, before the rival fight (330 ended before Kagami's plate)
   ending   = { nth = 1, settle = 520 },  -- the ending's opening (subtitles; E0F/E10 run under 900 frames)
   continue = { nth = 2, settle = 300 },  -- TEMP after the continue screen (VCNT) of a lost fight
   results  = { nth = 3, settle = 300 },  -- TEMP a third time, after the credits: portrait and score
   theend   = { nth = 3, settle = 2000 }, -- the same TEMP load, ~2000 frames on: "The End"
-  comic    = { nth = 1, settle = 25 },   -- the "TIMS" loader is resident only ~45 frames; the comic stays longer
+  comic    = { nth = 1, settle = 120 },  -- the "TIMS" loader is resident only ~45 frames; the comic stays longer
+                                         -- (25 stopped ~7 frames before the comic on the subtitle build)
 }
 local part = PART[NAME:match("_(%a+)$") or ""] or NAME:match("^ending_") and PART.ending or {}
 local nth, settle = part.nth or 1, SETTLE or part.settle or 60

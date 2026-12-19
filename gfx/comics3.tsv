@@ -1,7 +1,7 @@
 png	op	rect	clear	text	font	size	fill	stroke	align	xscale	note
 GAL_042_g01_29_000000	text	0,222,238,20	0	A Long Journey	sans-b	14	4	-	lm		長い旅 (title strip)
 GAL_042_g01_29_000000	text	13,14,80,130	1	Five years\nsince Brother\nleft... I bet\nhe's changed...	sans-b	10	15	-	cm		兄さんがいなくなって五年か… 兄さん変わっちゃたろーな… (Kaede, open-paper narration)
-GAL_042_g01_29_0078C0	text	0,222,238,20	0	Shito Michi-san	sans-b	14	4	-	lm		紫藤道さん (author strip; reading unsure)
+GAL_042_g01_29_0078C0	text	0,222,238,20	0	Shito Michi-san	sans-b	14	4	-	lm	0.92	紫藤道さん (author strip; reading unsure)
 GAL_042_g01_29_0078C0	text	118,14,108,128	1	Five years since\nI left the temple.\nKaede and the others\nmust have changed...	sans-b	10	15	-	cm		寺を出て五年か 楓達も変わったことだろう…… (Moriya)
 GAL_042_g01_29_013C40	clear	103,9,10,4	1	-							leftover JP stroke top of left balloon
 GAL_042_g01_29_013C40	clear	124,48,8,6	1	-							leftover JP stroke
@@ -66,7 +66,7 @@ GAL_042_g01_29_013C40	text	186,27,44,10	-	Kaede was	sans-b	8	15	-	cm		人違い�
 GAL_042_g01_29_013C40	text	186,37,42,10	-	more of a	sans-b	8	15	-	cm		人違いだな 楓はもっとガキっぽい (balloon)
 GAL_042_g01_29_013C40	text	199,47,15,10	-	kid.	sans-b	8	15	-	cm		人違いだな 楓はもっとガキっぽい (balloon)
 GAL_043_g01_2A_000000	text	0,222,238,20	0	Washizuka's Resolve	sans-b	14	4	-	lm		わしづかの決意 (title strip)
-GAL_043_g01_2A_0078C0	text	0,222,238,20	0	Shito Michi-san	sans-b	14	4	-	lm		紫藤道さん (author strip; reading unsure)
+GAL_043_g01_2A_0078C0	text	0,222,238,20	0	Shito Michi-san	sans-b	14	4	-	lm	0.92	紫藤道さん (author strip; reading unsure)
 GAL_043_g01_2A_00F100	text	170,12,58,100	3	D-d-die?!\nYou can't\nbe serious!!	sans-b	9	15	-	cm		しっ死ぬ!! じょーだんじゃないぞ!! (Washizuka, open paper)
 GAL_043_g01_2A_000000	clear	43,13,53,2	1	-							cleared JP はっ おまかせ下さい!! (Washizuka)
 GAL_043_g01_2A_000000	clear	41,15,56,2	1	-							cleared JP はっ おまかせ下さい!! (Washizuka)
@@ -346,7 +346,7 @@ GAL_043_g01_2A_013C40	text	15,53,41,11	-	shall get	sans-b	9	15	-	cm		何人た�
 GAL_043_g01_2A_013C40	text	15,64,34,11	-	in my	sans-b	9	15	-	cm		何人たりとも私のじゃまはさせん!! (Washizuka)
 GAL_043_g01_2A_013C40	text	16,75,33,11	-	way!!	sans-b	9	15	-	cm		何人たりとも私のじゃまはさせん!! (Washizuka)
 GAL_044_g01_2B_000000	text	0,222,238,20	0	Hell's Gate~	sans-b	14	4	-	lm		じごく門〜 (title strip)
-GAL_044_g01_2B_0078C0	text	0,222,238,20	0	Shito Michi-san	sans-b	14	4	-	lm		紫藤道さん (author strip; reading unsure)
+GAL_044_g01_2B_0078C0	text	0,222,238,20	0	Shito Michi-san	sans-b	14	4	-	lm	0.92	紫藤道さん (author strip; reading unsure)
 GAL_044_g01_2B_0078C0	clear	160,12,68,10	1	-							leftover JP glyph tops at the panel edge
 GAL_044_g01_2B_00F100	text	149,12,79,130	1	It's Hell's Gate,\nso it's in hell!!\nSo if I knew\nwhere hell is...	sans-b	9	15	-	cm		じごく門だから じごくにあるのだ!! だからじごくがどこにあるのか分かれば…… (Washizuka, open paper)
 GAL_044_g01_2B_013C40	text	13,60,17,88	1	Back\nto\nstart	sans-b	8	15	-	cm	0.8	ふりだしにもどる (sugoroku box, condensed to fit the box)
@@ -1592,7 +1592,7 @@ GAL_048_g01_2F_013C40	clear	109,63,15,2	1	-							cleared JP サンキュー (na
 GAL_048_g01_2F_013C40	clear	110,65,12,2	1	-							cleared JP サンキュー (narrow balloon, condensed)
 GAL_048_g01_2F_013C40	text	111,35,15,11	-	Thx!	sans-b	8	15	-	cm	0.75	サンキュー (narrow balloon, condensed)
 GAL_049_g01_30_000000	text	0,222,238,20	0	Super Fortune Slip	sans-b	14	4	-	lm		すーぱーおみくじ (title strip)
-GAL_049_g01_30_0078C0	text	0,222,238,20	0	Yanagiha Koyomi-san	sans-b	14	4	-	lm		柳羽暦さん (author strip; reading unsure)
+GAL_049_g01_30_0078C0	text	0,222,238,20	0	Yanagiha Koyomi-san	sans-b	14	4	-	lm	0.66	柳羽暦さん (author strip; reading unsure)
 GAL_049_g01_30_00F100	text	104,92,36,26	1	Bad\nluck	sans-b	9	15	-	cm		凶 (written on the fortune slip, art at an angle; drawn straight)
 GAL_049_g01_30_000000	clear	182,18,46,2	1	-							cleared JP さーさー うちの特製「すーぱーおみくじ」買ってみたってー!! (Akari)
 GAL_049_g01_30_000000	clear	180,20,48,2	1	-							cleared JP さーさー うちの特製「すーぱーおみくじ」買ってみたってー!! (Akari)
@@ -1786,7 +1786,7 @@ GAL_049_g01_30_013C40	clear	65,97,22,2	1	-							cleared JP まいど おおき�
 GAL_049_g01_30_013C40	text	61,50,36,10	-	Thanks a	sans-b	8	15	-	cm		まいど おおきにっ!! (Akari)
 GAL_049_g01_30_013C40	text	61,60,33,11	-	bunch!!	sans-b	8	15	-	cm		まいど おおきにっ!! (Akari)
 GAL_050_g01_31_000000	text	0,222,238,20	0	Super Fortune Slip 2	sans-b	14	4	-	lm		すーぱーおみくじ2 (title strip)
-GAL_050_g01_31_0078C0	text	0,222,238,20	0	Yanagiha Koyomi-san	sans-b	14	4	-	lm		柳羽暦さん (author strip; reading unsure)
+GAL_050_g01_31_0078C0	text	0,222,238,20	0	Yanagiha Koyomi-san	sans-b	14	4	-	lm	0.66	柳羽暦さん (author strip; reading unsure)
 GAL_050_g01_31_000000	text	13,18,25,80	1	Hey!!\nNot\nanother\nweird\none?	sans-b	8	15	-	cm	0.8	オイッ!! また 変なのじゃ ないのか? (Amano, balloon cut by the panel edge)
 GAL_050_g01_31_0078C0	text	175,14,53,112	1	Look, see?\nIt's a plain\nold fortune\nslip, right?	sans-b	9	15	-	cm		ほれ、みてみー フツーのおみくじやろ? (Akari, open paper)
 GAL_050_g01_31_00F100	text	108,88,34,32	1	Great\nluck	sans-b	9	15	-	cm		大吉 (written on the fortune slip, rotated in the art; drawn straight)
@@ -1858,7 +1858,7 @@ GAL_050_g01_31_0078C0	clear	33,79,19,3	1	-							cleared JP たしかに…。
 GAL_050_g01_31_0078C0	text	33,46,27,11	-	Well,	sans-b	8	15	-	cm		たしかに…。
 GAL_050_g01_31_0078C0	text	31,56,26,10	-	true...	sans-b	8	15	-	cm		たしかに…。
 GAL_051_g01_32_000000	text	0,222,238,20	0	Youth Is Wonderful	sans-b	14	4	-	lm		若いってスバラシイ (title strip)
-GAL_051_g01_32_0078C0	text	0,222,238,20	0	Yanagiha Koyomi-san	sans-b	14	4	-	lm		柳羽暦さん (author strip; reading unsure)
+GAL_051_g01_32_0078C0	text	0,222,238,20	0	Yanagiha Koyomi-san	sans-b	14	4	-	lm	0.66	柳羽暦さん (author strip; reading unsure)
 GAL_051_g01_32_000000	text	49,82,24,44	1	Bro-\nther!!	sans-b	8	15	-	cm	0.7	兄さん!! (Kaede, spiky balloon)
 GAL_051_g01_32_000000	text	136,24,26,42	1	Sis-\nter!!	sans-b	8	15	-	cm	0.7	姉さん!! (Kaede, spiky balloon)
 GAL_051_g01_32_0078C0	text	196,13,31,130	15	I'll\ntake\nit all\nin!!	sans-b	9	1	-	cm		すべてを受け入れてやるぜ!! (awakened Kaede; white lettering over art, redrawn as a black caption strip)
@@ -2010,7 +2010,7 @@ GAL_051_g01_32_00F100	text	10,43,26,11	-	Hey!	sans-b	8	15	-	cm		な!! ちょっ�
 GAL_051_g01_32_00F100	text	10,54,36,11	-	Wait a	sans-b	8	15	-	cm		な!! ちょっと おいっっっ (Kaede)
 GAL_051_g01_32_00F100	text	8,64,37,10	-	sec!!	sans-b	8	15	-	cm		な!! ちょっと おいっっっ (Kaede)
 GAL_052_g01_33_000000	text	0,222,238,20	0	Westernized, But......	sans-b	14	4	-	lm		西洋かぶれでも……。 (title strip)
-GAL_052_g01_33_0078C0	text	0,222,238,20	0	Yanagiha Koyomi-san	sans-b	14	4	-	lm		柳羽暦さん (author strip; reading unsure)
+GAL_052_g01_33_0078C0	text	0,222,238,20	0	Yanagiha Koyomi-san	sans-b	14	4	-	lm	0.66	柳羽暦さん (author strip; reading unsure)
 GAL_052_g01_33_000000	clear	84,56,18,46	1	-							leftover JP column (この) outside the ring
 GAL_052_g01_33_000000	clear	15,53,15,16	1	-							leftover JP glyph (仇) at the ring edge
 GAL_052_g01_33_000000	clear	60,38,14,5	1	-							leftover JP strokes at the ring edge
@@ -2061,7 +2061,7 @@ GAL_052_g01_33_000000	text	15,75,87,11	-	inside this	sans-b	9	15	-	cm		洋館の
 GAL_052_g01_33_000000	text	15,86,84,11	-	Western	sans-b	9	15	-	cm		洋館の中に我が師の仇が!! (Moriya)
 GAL_052_g01_33_000000	text	19,97,74,11	-	mansion!!	sans-b	9	15	-	cm		洋館の中に我が師の仇が!! (Moriya)
 GAL_053_g01_34_000000	text	0,222,238,20	0	Selfish Moriyan	sans-b	14	4	-	lm		わがままもりやん (title strip)
-GAL_053_g01_34_0078C0	text	0,222,238,20	0	Narita Buraian-san	sans-b	14	4	-	lm		成田無頼庵さん (author strip; reading unsure)
+GAL_053_g01_34_0078C0	text	0,222,238,20	0	Narita Buraian-san	sans-b	14	4	-	lm	0.79	成田無頼庵さん (author strip; reading unsure)
 GAL_053_g01_34_00F100	text	14,16,76,32	1	WAAAH	impact		15	-	cm		びーー (crying sfx on plain white)
 GAL_053_g01_34_000000	clear	67,13,79,2	1	-							cleared JP あなたは昔からそう 何でも一人で抱えこんでしまうのね (Yuki)
 GAL_053_g01_34_000000	clear	65,15,83,2	1	-							cleared JP あなたは昔からそう 何でも一人で抱えこんでしまうのね (Yuki)
@@ -2432,7 +2432,7 @@ GAL_053_g01_34_013C40	text	93,50,34,10	-	remem-	sans-b	8	15	-	cm	0.95	いじめ�
 GAL_053_g01_34_013C40	text	93,60,34,10	-	bers it,	sans-b	8	15	-	cm	0.95	いじめられた側は覚えてるものよ… (Yuki, narration on open paper)
 GAL_053_g01_34_013C40	text	93,70,34,10	-	y'know...	sans-b	8	15	-	cm	0.95	いじめられた側は覚えてるものよ… (Yuki, narration on open paper)
 GAL_054_g01_35_000000	text	0,222,238,20	0	Bouncy Conversation	sans-b	14	4	-	lm		弾む会話 (title strip)
-GAL_054_g01_35_0078C0	text	0,222,238,20	0	Narita Buraian-san	sans-b	14	4	-	lm		成田無頼庵さん (author strip; reading unsure)
+GAL_054_g01_35_0078C0	text	0,222,238,20	0	Narita Buraian-san	sans-b	14	4	-	lm	0.79	成田無頼庵さん (author strip; reading unsure)
 GAL_054_g01_35_013C40	text	172,17,15,24	1	Hm\n...	sans-b	8	15	-	cm	1	ぬ… (tiny balloon, stacked lines)
 GAL_054_g01_35_013C40	text	107,17,15,24	1	Mm\n...	sans-b	8	15	-	cm	1	む… (tiny balloon, stacked lines)
 GAL_054_g01_35_013C40	text	147,17,15,34	1	Wo\nho\n!!	sans-b	8	15	-	cm	1	ウヒョ!! (Shikyoh, tiny balloon, stacked lines)
@@ -2785,7 +2785,7 @@ GAL_054_g01_35_013C40	text	15,34,42,10	-	They're	sans-b	8	15	-	cm		会話が…�
 GAL_054_g01_35_013C40	text	15,44,42,10	-	actually	sans-b	8	15	-	cm		会話が…成立している!? (open paper)
 GAL_054_g01_35_013C40	text	15,54,42,10	-	talking!?	sans-b	8	15	-	cm		会話が…成立している!? (open paper)
 GAL_055_g01_36_000000	text	0,222,238,20	0	Rage On, Shigen!	sans-b	14	4	-	lm		怒れ!示現 (title strip)
-GAL_055_g01_36_0078C0	text	0,222,238,20	0	Narita Buraian-san	sans-b	14	4	-	lm		成田無頼庵さん (author strip; reading unsure)
+GAL_055_g01_36_0078C0	text	0,222,238,20	0	Narita Buraian-san	sans-b	14	4	-	lm	0.79	成田無頼庵さん (author strip; reading unsure)
 GAL_055_g01_36_000000	clear	14,13,36,2	1	-							cleared JP 憎しみのため鬼となるか…… 
 GAL_055_g01_36_000000	clear	14,15,36,2	1	-							cleared JP 憎しみのため鬼となるか…… 
 GAL_055_g01_36_000000	clear	14,17,36,2	1	-							cleared JP 憎しみのため鬼となるか…… 
@@ -3006,7 +3006,7 @@ GAL_055_g01_36_013C40	text	187,42,40,10	-	fault do	sans-b	8	15	-	cm		誰の…�
 GAL_055_g01_36_013C40	text	187,52,40,10	-	you think	sans-b	8	15	-	cm		誰の…せいだと… 思っている…!! (open paper)
 GAL_055_g01_36_013C40	text	187,62,40,10	-	it is...!!	sans-b	8	15	-	cm		誰の…せいだと… 思っている…!! (open paper)
 GAL_056_g01_37_000000	text	0,222,238,20	0	Aesthetics	sans-b	14	4	-	lm		美学 (title strip)
-GAL_056_g01_37_0078C0	text	0,222,238,20	0	Narita Buraian-san	sans-b	14	4	-	lm		成田無頼庵さん (author strip; reading unsure)
+GAL_056_g01_37_0078C0	text	0,222,238,20	0	Narita Buraian-san	sans-b	14	4	-	lm	0.79	成田無頼庵さん (author strip; reading unsure)
 GAL_056_g01_37_000000	clear	160,16,66,2	1	-							cleared JP う〜ん 今日もい〜い 天気だねぇ〜! (open paper)
 GAL_056_g01_37_000000	clear	160,18,66,2	1	-							cleared JP う〜ん 今日もい〜い 天気だねぇ〜! (open paper)
 GAL_056_g01_37_000000	clear	160,20,66,2	1	-							cleared JP う〜ん 今日もい〜い 天気だねぇ〜! (open paper)
@@ -3386,7 +3386,7 @@ GAL_056_g01_37_013C40	text	52,20,34,10	-	I... I	sans-b	8	15	-	cm		ワ…… ワ�
 GAL_056_g01_37_013C40	text	52,30,34,10	-	was such	sans-b	8	15	-	cm		ワ…… ワシがアホやった… (Juzoh)
 GAL_056_g01_37_013C40	text	52,40,34,10	-	a fool...	sans-b	8	15	-	cm		ワ…… ワシがアホやった… (Juzoh)
 GAL_057_g01_38_000000	text	0,222,238,20	0	Person of Destiny	sans-b	14	4	-	lm		運命のひと (title strip)
-GAL_057_g01_38_0078C0	text	0,222,238,20	0	Mayama Takumi-san	sans-b	14	4	-	lm		真山巧さん (author strip; reading unsure)
+GAL_057_g01_38_0078C0	text	0,222,238,20	0	Mayama Takumi-san	sans-b	14	4	-	lm	0.71	真山巧さん (author strip; reading unsure)
 GAL_057_g01_38_000000	clear	199,25,17,2	1	-							cleared JP 楓 (caption box)
 GAL_057_g01_38_000000	clear	199,27,17,2	1	-							cleared JP 楓 (caption box)
 GAL_057_g01_38_000000	clear	199,29,17,2	1	-							cleared JP 楓 (caption box)
@@ -3603,8 +3603,8 @@ GAL_057_g01_38_013C40	text	17,27,42,10	-	that hair-	sans-b	8	14	-	cm	0.95	そぉ
 GAL_057_g01_38_013C40	text	17,37,42,10	-	style(?)...	sans-b	8	14	-	cm	0.95	そぉねぇ あの髪形(?)じゃあ ねぇ…… (Yuki)
 GAL_057_g01_38_013C40	text	17,47,42,10	-	can you	sans-b	8	14	-	cm	0.95	そぉねぇ あの髪形(?)じゃあ ねぇ…… (Yuki)
 GAL_057_g01_38_013C40	text	17,57,42,10	-	blame us?	sans-b	8	14	-	cm	0.95	そぉねぇ あの髪形(?)じゃあ ねぇ…… (Yuki)
-GAL_058_g01_39_000000	text	0,222,238,20	0	Fiery Youth ~Kansai Spirit 1863~	sans-b	14	4	-	lm		弾けろ青春〜関西魂1863〜 (title strip)
-GAL_058_g01_39_0078C0	text	0,222,238,20	0	Mayama Takumi-san	sans-b	14	4	-	lm		真山巧さん (author strip; reading unsure)
+GAL_058_g01_39_000000	text	0,222,238,20	0	Fiery Youth ~Kansai Spirit 1863~	sans-b	14	4	-	lm	0.89	弾けろ青春〜関西魂1863〜 (title strip)
+GAL_058_g01_39_0078C0	text	0,222,238,20	0	Mayama Takumi-san	sans-b	14	4	-	lm	0.71	真山巧さん (author strip; reading unsure)
 GAL_058_g01_39_000000	clear	198,12,30,2	1	-							cleared JP どりやあ!! (Juzoh, shout on open paper)
 GAL_058_g01_39_000000	clear	198,14,30,2	1	-							cleared JP どりやあ!! (Juzoh, shout on open paper)
 GAL_058_g01_39_000000	clear	198,16,30,2	1	-							cleared JP どりやあ!! (Juzoh, shout on open paper)
@@ -3843,8 +3843,8 @@ GAL_058_g01_39_013C40	text	176,28,51,11	-	Not THAT	sans-b	9	15	-	cm		そのツ�
 GAL_058_g01_39_013C40	text	176,39,51,11	-	kind of	sans-b	9	15	-	cm		そのツッコミやないわーッ!! (Akari)
 GAL_058_g01_39_013C40	text	176,50,51,11	-	"let him	sans-b	9	15	-	cm		そのツッコミやないわーッ!! (Akari)
 GAL_058_g01_39_013C40	text	176,61,51,11	-	have it"!!	sans-b	9	15	-	cm		そのツッコミやないわーッ!! (Akari)
-GAL_059_g01_3A_000000	text	0,222,238,20	0	Could It Be... Seppuku Material?	sans-b	14	4	-	lm		もしかして、切腹モノ？ (title strip)
-GAL_059_g01_3A_0078C0	text	0,222,238,20	0	Mayama Takumi-san	sans-b	14	4	-	lm		真山巧さん (author strip; reading unsure)
+GAL_059_g01_3A_000000	text	0,222,238,20	0	Could It Be... Seppuku Material?	sans-b	14	4	-	lm	0.89	もしかして、切腹モノ？ (title strip)
+GAL_059_g01_3A_0078C0	text	0,222,238,20	0	Mayama Takumi-san	sans-b	14	4	-	lm	0.71	真山巧さん (author strip; reading unsure)
 GAL_059_g01_3A_000000	clear	52,24,36,2	1	-							cleared JP あ (balloon)
 GAL_059_g01_3A_000000	clear	52,26,36,2	1	-							cleared JP あ (balloon)
 GAL_059_g01_3A_000000	clear	52,28,36,2	1	-							cleared JP あ (balloon)
@@ -3971,7 +3971,7 @@ GAL_059_g01_3A_00F100	clear	18,100,38,2	1	-							cleared JP …かたじけな�
 GAL_059_g01_3A_00F100	text	19,75,36,10	-	...Much	sans-b	8	15	-	cm	0.95	…かたじけない
 GAL_059_g01_3A_00F100	text	19,85,36,10	-	obliged.	sans-b	8	15	-	cm	0.95	…かたじけない
 GAL_060_g01_3B_000000	text	0,222,238,20	0	Bakumatsu Game of Life	sans-b	14	4	-	lm		幕末人生ゲーム (title strip)
-GAL_060_g01_3B_0078C0	text	0,222,238,20	0	Mayama Takumi-san	sans-b	14	4	-	lm		真山巧さん (author strip; reading unsure)
+GAL_060_g01_3B_0078C0	text	0,222,238,20	0	Mayama Takumi-san	sans-b	14	4	-	lm	0.71	真山巧さん (author strip; reading unsure)
 GAL_060_g01_3B_000000	clear	12,18,42,2	1	-							cleared JP 紫鏡め… 必ず討ってくれる
 GAL_060_g01_3B_000000	clear	12,20,42,2	1	-							cleared JP 紫鏡め… 必ず討ってくれる
 GAL_060_g01_3B_000000	clear	12,22,42,2	1	-							cleared JP 紫鏡め… 必ず討ってくれる

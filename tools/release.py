@@ -41,6 +41,17 @@ STEPS = {
     "debug_off": [],    # no debug tool is compiled in: the debug tooling is Lua RAM pokes (tools/debug/warp.lua)
     "finalize": [],
 }
+# Extra patches in the same zip (D36: the Neo Geo version's, D35). Each: the command that makes it (and checks it by
+# re-applying), then the patch, the original and the patched file it is audited against, the folder in the zip and a
+# README for that folder ({VERSION}, {BASE}, {PATCHED} filled from this extra's own files).
+EXTRAS = [{
+    "make": PY + ["neogeo/ngtext.py", "patch"],
+    "patch": "release/neogeo/lastblad_234-p2_en.xdelta",
+    "orig": "build/neogeo/234-p2.orig.sp2",
+    "built": "build/neogeo/234-p2.sp2",
+    "folder": "NeoGeo",
+    "readme": "neogeo/patch-readme.md",
+}]
 # ---- end of CONFIG ----
 
 
@@ -159,24 +170,37 @@ def audit(scripts, orig, built, patch):
     return subprocess.run(cmd, cwd=ROOT).returncode and "the patch carries original data (patchaudit.py above)"
 
 
-def make_zip(patches, zpath, version):
-    """The README goes in with {VERSION}, {BASE} and {PATCHED} (size, CRC32, SHA-1; one line per disc) filled in:
-    hand-typed values went stale (tybo's README gave the 4 MiB patched ROM as 2,097,152 bytes for three releases)."""
+def fill(readme, version, pairs):
+    """readme's text with {VERSION}, {BASE} and {PATCHED} (size, CRC32, SHA-1; one line per (original, patched)
+    pair) filled in: hand-typed values went stale (tybo's README gave the 4 MiB patched ROM as 2,097,152 bytes for
+    three releases)."""
     def ids(i):
-        many = len(images()) > 1
+        many = len(pairs) > 1
         return "\n".join((f"{Path(p[i]).name}: " if many else "") + "{:,} bytes, CRC32 {}, SHA-1 {}".format(*sums(p[i]))
-                         for p in images())
-    text = (ROOT / ZIP_README).read_text(encoding="utf-8")
+                         for p in pairs)
+    text = (ROOT / readme).read_text(encoding="utf-8")
     text = text.replace("{VERSION}", version).replace("{BASE}", ids(0)).replace("{PATCHED}", ids(1))
     # gloria's {BASE_SHA1} shipped raw; yggdra's own release.py filled @PATCH@ tokens, which would ship raw here
     if left := sorted(set(re.findall(r"\{[A-Z][A-Z0-9_]*\}|@[A-Z][A-Z0-9_]*@", text))):
-        sys.exit(f"release stopped at zip: {ZIP_README} has {' '.join(left)}; only {{VERSION}} {{BASE}} {{PATCHED}} are filled")
+        sys.exit(f"release stopped at zip: {readme} has {' '.join(left)}; only {{VERSION}} {{BASE}} {{PATCHED}} are filled")
+    return text
+
+
+def make_zip(patches, zpath, version):
+    text = fill(ZIP_README, version, images())
     mode =zipfile.ZIP_STORED if patches[0].suffix == ".xdelta" else zipfile.ZIP_DEFLATED  # xdelta is compressed already
+    names = []
     with zipfile.ZipFile(zpath, "w", mode) as z:
         for patch in patches:
             z.write(patch, patch.name)
+            names.append(patch.name)
         z.writestr(Path(ZIP_README).name, text)
-    print(f"{zpath.relative_to(ROOT).as_posix()}: {' + '.join(p.name for p in patches)} + {Path(ZIP_README).name}")
+        names.append(Path(ZIP_README).name)
+        for x in EXTRAS:
+            z.write(ROOT / x["patch"], f"{x['folder']}/{Path(x['patch']).name}")
+            z.writestr(f"{x['folder']}/README.md", fill(x["readme"], version, [(x["orig"], x["built"])]))
+            names += [f"{x['folder']}/{Path(x['patch']).name}", f"{x['folder']}/README.md"]
+    print(f"{zpath.relative_to(ROOT).as_posix()}: {' + '.join(names)}")
 
 
 def main(argv=None):
@@ -217,6 +241,12 @@ def main(argv=None):
             if err:
                 sys.exit(f"release stopped at {name}: {err}")
         patches.append(patch)
+    for x in EXTRAS:  # built and checked by its own command; audited here like the main patch
+        print(f"== extra {x['patch']}", flush=True)
+        if subprocess.run(x["make"], cwd=ROOT).returncode:
+            sys.exit(f"release stopped at extra: {' '.join(x['make'][2:])} failed")
+        if err := audit(scripts, x["orig"], x["built"], ROOT / x["patch"]):
+            sys.exit(f"release stopped at extra audit: {err}")
     make_zip(patches, out_dir / f"{stem}.zip", a.version)
     if a.skip_tour:
         print("--skip-tour: the QA gate did not run, so this is not a release to ship")

@@ -29,6 +29,10 @@ OVL = os.path.join(ROOT, "work", "ovl")
 SRC = os.path.join(ROOT, "gfx", "out")  # gfx/out/<group>/<name>.png (docs/graphics-brief.md)
 EDIT = os.path.join(ROOT, "build", "edit")
 NAME = re.compile(r"(GKK|GAL)_(\d{3}_g\d\d_[0-9A-F]{2})_([0-9A-F]{6})(?:_p(\d+))?$")
+# TIMs the disc stores twice, byte for byte: a redraw of the first is written into each copy too.
+# GAL_063 opens with the art-gallery menu sheet (A1, names + アートギャラリー), and that copy is the one the
+# アートギャラリー menu loads (found in the v1.0 release tour: the menu was still Japanese).
+COPIES = {("GAL", "001_g01_00.bin", 0x0): [("GAL", "063_g01_3E.bin", 0x0)]}
 
 
 def locate(name):
@@ -128,6 +132,14 @@ def apply(src, edit):
             raise SystemExit(f"{name}: no TIM at {off:#x}")
         idx = to_indices(t, Image.open(p), pal, name)
         d[t["pix_off"]:t["end"]] = pack(t, idx)
+        for carc, cfn, coff in COPIES.get((arc, fn, off), []):
+            if (carc, cfn, coff) in seen:
+                raise SystemExit(f"{p}: copy {carc}/{cfn} {coff:#x} also has its own PNG ({seen[carc, cfn, coff]})")
+            c = files.setdefault((carc, cfn), read_file(carc, cfn, edit))
+            ct = tim.parse(c, coff)
+            if not ct or (ct["x"], ct["y"], ct["w"], ct["h"], ct["bpp"]) != (t["x"], t["y"], t["w"], t["h"], t["bpp"]):
+                raise SystemExit(f"{name}: {carc}/{cfn} {coff:#x} is not a copy of this TIM")
+            c[ct["pix_off"]:ct["end"]] = d[t["pix_off"]:t["end"]]
     for (arc, fn), d in files.items():
         os.makedirs(os.path.join(edit, arc), exist_ok=True)
         with open(os.path.join(edit, arc, fn), "wb") as f:

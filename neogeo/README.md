@@ -53,5 +53,8 @@ Japanese, Spanish and Portuguese stay as shipped. Only `234-p2.sp2` changes.
 
 ## Patch
 
-`python -X utf8 neogeo/ngtext.py patch` -> `release/neogeo/lastblad_en_p2.ips`, against MAME's `234-p2.sp2`
-(sha1 1ff31c0b...), checked by applying it. Not published: that is the owner's step.
+`python -X utf8 neogeo/ngtext.py patch` -> `release/neogeo/lastblad_234-p2_en.xdelta`, against MAME's
+`234-p2.sp2` (sha1 1ff31c0b...), checked by applying it. xdelta, not IPS: the build moves the Japanese, Spanish and
+Portuguese strings, which an IPS would carry; xdelta copies them from the player's file (patchaudit: no original
+data). `tools/release.py` makes it, audits it and ships it in the PS1 zip's `NeoGeo/` folder with
+`neogeo/patch-readme.md` (D36). Publishing is the owner's step.

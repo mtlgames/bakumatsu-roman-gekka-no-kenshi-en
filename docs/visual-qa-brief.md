@@ -49,9 +49,15 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - Fan-comic gallery and loading 4-koma: painted sound effects (ズバ, ゴゴゴ, バチッ..) stay as drawn, without gloss
   (D17); a few handwritten words are kept as gags or signatures (listed in gfx/comics_left.tsv). Any other
   Japanese word in a comic balloon or caption is an `issue`.
+- Loading-screen 4-koma (flow/loading_comic): the game shows the comic as a thumbnail at about 0.6x (nearest
+  neighbour), so small lettering loses strokes there, the original's Japanese just the same (tour_jp sheet). Judge
+  there only that no Japanese is left and nothing sits outside its balloon; legibility is judged at full size in
+  the 4-koma viewer (extras_comics_zoom), where Circle shows each panel 1:1. On the viewer page (extras_comics),
+  the title and author plates must show the whole strip ("...-san" not cut).
 - Fight sheets: fighters, sparks and stage art change from frame to frame; judge only text, HUD lettering and boxes.
 - The title logo and the biography-page logo are the official English *The Last Blade* logo (D29: moon, leaf, navy
-  shadow on the title, whose palettes have no purple); the style emblems are P / S (D18).
+  shadow on the title, whose palettes have no purple); the style emblems and badges read Power / Speed,
+  the arcade's own art (D34; were P / S, D18).
 - A strip of garbled glyphs at the top left, on black or on the white flash before Kagami's cutscene, for a frame
   or two while a cutscene loads after the two-line win screen: the original does the same (the old text box
   redrawn with the next scene's font; checked on story_04_kgm in both runs).

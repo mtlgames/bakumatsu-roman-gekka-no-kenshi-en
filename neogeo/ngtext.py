@@ -533,66 +533,39 @@ def cmd_fitapply(path):
 
 # --- patch ----------------------------------------------------------------------------------------------------------
 
-PATCH_DIR = os.path.join(ROOT, "release", "neogeo")
+PATCH = os.path.join(ROOT, "release", "neogeo", "lastblad_234-p2_en.xdelta")
+P2_ORIG = os.path.join(OUT, "234-p2.orig.sp2")  # MAME's file, unzipped: what the patch applies to (and the audit)
 
 
-def ips(old, new):
-    """IPS patch old -> new (same size, < 16 MB; records of at most 0xFFFF bytes)."""
-    out, i = bytearray(b"PATCH"), 0
-    while i < len(new):
-        if old[i] == new[i]:
-            i += 1
-            continue
-        if i == 0x454F46:  # "EOF" as an offset would end the patch early
-            i -= 1
-        j = i  # extend over differing bytes, bridging equal runs under 6 bytes (cheaper than a new record)
-        while j < len(new) and j - i < 0xFFFF:
-            if old[j] != new[j]:
-                j += 1
-                continue
-            k = j
-            while k < len(new) and k - j < 6 and old[k] == new[k]:
-                k += 1
-            if k - j < 6 and k < len(new) and k - i < 0xFFFF:
-                j = k
-            else:
-                break
-        out += struct.pack(">I", i)[1:] + struct.pack(">H", j - i) + new[i:j]
-        i = j
-    return bytes(out + b"EOF")
+def xdelta_exe():
+    exe = sorted(glob.glob(os.path.join(ROOT, "tools", "xdelta3", "xdelta3*.exe")))
+    if not exe:
+        raise SystemExit("patch: no tools/xdelta3/xdelta3*.exe (fetch_emu.py xdelta3)")
+    return exe[-1]
 
 
-def apply_ips(data, patch):
-    d, p = bytearray(data), 5
-    assert patch[:5] == b"PATCH"
-    while patch[p:p + 3] != b"EOF":
-        o = int.from_bytes(patch[p:p + 3], "big")
-        n = int.from_bytes(patch[p + 3:p + 5], "big")
-        p += 5
-        if n == 0:  # RLE
-            n, v = int.from_bytes(patch[p:p + 2], "big"), patch[p + 2]
-            d[o:o + n] = bytes([v]) * n
-            p += 3
-        else:
-            d[o:o + n] = patch[p:p + n]
-            p += n
-    return bytes(d)
-
-
-def cmd_patch():
-    """release/neogeo/lastblad_en_p2.ips (against MAME's 234-p2.sp2), checked by applying it."""
+def cmd_patch(out=PATCH):
+    """An xdelta patch for 234-p2.sp2, checked by applying it to the original. Not IPS: the build moves the
+    Japanese, Spanish and Portuguese strings, so an IPS would carry SNK's text; xdelta copies it from the player's
+    own file."""
+    import subprocess
+    import tempfile
     cmd_build()
-    old = zipfile.ZipFile(ZIP).read(P2)
-    new = open(os.path.join(OUT, P2), "rb").read()
-    patch = ips(old, new)
-    if apply_ips(old, patch) != new:
-        raise SystemExit("patch: the IPS does not reproduce the build")
-    os.makedirs(PATCH_DIR, exist_ok=True)
-    path = os.path.join(PATCH_DIR, "lastblad_en_p2.ips")
-    with open(path, "wb") as f:
-        f.write(patch)
-    print(f"patch: {os.path.relpath(path, ROOT)} ({len(patch)} bytes); applied to {P2} (sha1 {P2_SHA1}) it gives "
-          f"sha1 {hashlib.sha1(new).hexdigest()}")
+    built = os.path.join(OUT, P2)
+    with open(P2_ORIG, "wb") as f:
+        f.write(zipfile.ZipFile(ZIP).read(P2))
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    x = xdelta_exe()
+    subprocess.run([x, "-f", "-e", "-9", "-s", P2_ORIG, built, out], check=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        back = os.path.join(tmp, P2)
+        subprocess.run([x, "-f", "-d", "-s", P2_ORIG, out, back], check=True)
+        if open(back, "rb").read() != open(built, "rb").read():
+            raise SystemExit("patch: applying it to the original does not reproduce the build")
+    new = open(built, "rb").read()
+    print(f"patch: {os.path.relpath(out, ROOT)} ({os.path.getsize(out)} bytes); applied to {P2} (sha1 {P2_SHA1}) "
+          f"it gives sha1 {hashlib.sha1(new).hexdigest()}")
+    return out
 
 
 PREVIEW_SLOTS = range(652, 657)  # the How to Play screen after Start shows these five, every run
@@ -659,7 +632,8 @@ def main():
     if cmd == "preview":  # preview ID|TEXT:... (up to 5; "/" = new line in TEXT)
         return cmd_build(sys.argv[2:7]) or 0
     if cmd == "patch":
-        return cmd_patch() or 0
+        cmd_patch()  # returns the patch path (for callers), not an exit code
+        return 0
     if cmd in ("fitprep", "fitcheck", "fitapply"):
         return {"fitprep": cmd_fitprep, "fitcheck": cmd_fitcheck, "fitapply": cmd_fitapply}[cmd](*sys.argv[2:3]) or 0
     f = {"align": cmd_align, "extract": cmd_extract, "check": cmd_check, "build": cmd_build}.get(cmd)

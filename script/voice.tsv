@@ -396,7 +396,7 @@ V00C	23		Musashi		見事だ。	Splendid.
 V00C	24		Musashi		いかがした。	What is the matter?
 V00C	25		Musashi		その程度か。	Is that all?
 V00C	26		Musashi		たわいない。	Child's play.
-V00C	28		Musashi		さらば。	Farewell.
+# V00C 28 Musashi さらば。 no subtitle: spoken with MSD's printed "Farewell!!" after his defeat, so it is on screen already (D32); a subtitle doubled it and touched the picture (release tour, D36)
 V00C	38		Musashi		覚悟せよ！	Prepare yourself!
 V00D	16+17		Kagami		せめてこの手で、葬ってやろう。	At least I shall bury you\nwith my own hands.
 V00D	18+19		Kagami		邪悪なるものに、未来はない。	The wicked have no future.

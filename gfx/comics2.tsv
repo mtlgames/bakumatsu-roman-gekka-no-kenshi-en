@@ -49,7 +49,7 @@ GAL_027_g01_1A_000000	text	174,13,53,134	1	If it's\nEngrish,\nleave it\nto me!	c
 GAL_027_g01_1A_000000	text	0,224,200,16	0	Akari-Style Engrish	sans-b		4	-	lm		あかり流エングリッシュ (title strip)
 GAL_027_g01_1A_0078C0	text	180,15,44,54	1	Then what\nabout\nhim?	comic-b		15	-	cm		じゃああいつは?
 GAL_027_g01_1A_0078C0	text	118,14,52,70	1	He's a\nmacho man!	comic-b		15	-	cm		マッチョマンやな!
-GAL_027_g01_1A_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; first two kanji read 貝柱, unsure)
+GAL_027_g01_1A_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm	0.70	貝柱アキラさん (author strip; first two kanji read 貝柱, unsure)
 GAL_027_g01_1A_00F100	text	133,16,52,66	1	He's such\na narcissist~	comic-b		15	-	cm		ナルシストやな〜〜
 GAL_027_g01_1A_00F100	text	190,13,34,58	1	What\nabout\nhim?	comic-b		15	-	cm		あいつは?
 GAL_027_g01_1A_013C40	text	198,15,26,62	1	Then\nthat\none?	comic-b		15	-	cm		じゃあれ
@@ -58,21 +58,21 @@ GAL_028_g01_1B_000000	clear	76,13,56,15	1				-	-			星/シ (tops of the columns)
 GAL_028_g01_1B_000000	text	72,28,60,81	1	What is it\nthat's so\ntingly\nabout the\nturning of\nthe stars...?	comic-b		15	-	cm		星のめぐりのシビレるのって何だろうか… (thought bubble)
 GAL_028_g01_1B_000000	text	20,13,26,53	1	Bzzt\nBzzt	impact		15	-	cm		ビリビリ (sfx on plain white; the オう scribble below is left)
 GAL_028_g01_1B_000000	text	0,224,200,16	0	The Truth	sans-b		4	-	lm		真実 (title strip)
-GAL_028_g01_1B_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; kanji unsure) (tiny hand-lettered ヤッ! and camera sfx left)
+GAL_028_g01_1B_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm	0.70	貝柱アキラさん (author strip; kanji unsure) (tiny hand-lettered ヤッ! and camera sfx left)
 GAL_028_g01_1B_013C40	text	18,12,84,37	1	Zap!	impact		15	-	cm		バチィッ (sfx on plain white; the バチッ on the halftone in panel 3 is left)
 GAL_029_g01_1C_000000	text	181,14,46,98	1	Hey,\nbig bro!\nPower?\nTechnique?	comic-b		15	-	cm		おっ兄ちゃん力かい?技かい?
 GAL_029_g01_1C_000000	text	0,224,200,16	0	Power and Technique	sans-b		4	-	lm		力と技と (title strip)
 GAL_029_g01_1C_0078C0	clear	172,15,26,8	1				-	-			今 (top of the column)
 GAL_029_g01_1C_0078C0	text	152,22,50,40	1	Right now,\nit's about\npower.	comic-b		15	-	cm		今は力です
 GAL_029_g01_1C_0078C0	text	24,18,96,60	1	Oh, crud~\nThat won't do~	comic-b	12	15	-	cm		あちゃ〜そりゃいけねえなー
-GAL_029_g01_1C_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; kanji unsure)
+GAL_029_g01_1C_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm	0.70	貝柱アキラさん (author strip; kanji unsure)
 GAL_029_g01_1C_00F100	text	179,14,48,134	1	Brute force\nwon't do.\nA real man\nneeds\ntechnique!	comic-b		15	-	cm		力ずくってのはいかんなやっぱ男はテクニックよ
 GAL_030_g01_1D_000000	text	14,14,28,54	1	For\nreal~	comic-b		15	-	cm		ほんまー
 GAL_030_g01_1D_000000	text	52,15,66,62	1	That move is\nso cool,\nhuh~	comic-b		15	-	cm		あの技かっこええよなー (the painted 高成 lettering on the gradient is left)
 GAL_030_g01_1D_000000	text	0,224,200,16	0	One Character	sans-b		4	-	lm		一文字 (title strip)
 GAL_030_g01_1D_0078C0	text	34,22,46,43	1	Slash	impact		15	-	cm		斬 (one-character gag, rendered as one word)
 GAL_030_g01_1D_0078C0	text	156,22,48,43	1	Turtle	impact		15	-	cm		亀
-GAL_030_g01_1D_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; kanji unsure)
+GAL_030_g01_1D_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm	0.70	貝柱アキラさん (author strip; kanji unsure)
 GAL_030_g01_1D_00F100	text	34,22,50,44	1	Rabbit	impact		15	-	cm		兎
 GAL_030_g01_1D_00F100	text	160,22,48,44	1	Guard	impact		15	-	cm		守
 GAL_030_g01_1D_00F100	text	108,92,40,41	1	Fidget\nfidget	impact		15	-	cm		もぞもぞ (sfx on plain white)
@@ -80,7 +80,7 @@ GAL_030_g01_1D_013C40	text	165,22,44,36	1	Right	impact		15	-	cm		正
 GAL_031_g01_1E_000000	text	0,224,200,16	0	Boing (Dead Slang)	sans-b		4	-	lm		ボイン(死語) (title strip)
 GAL_031_g01_1E_0078C0	text	97,14,38,112	1	Where\nare you\nlooking!?	comic-b		15	-	cm		どこ見てんのよっ (shout)
 GAL_031_g01_1E_0078C0	text	153,13,74,57	1	I'm so jealous,\nyour boobs are\nso big...	comic-b		15	-	cm		いーなおっぱいでかくて…
-GAL_031_g01_1E_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; kanji unsure)
+GAL_031_g01_1E_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm	0.70	貝柱アキラさん (author strip; kanji unsure)
 GAL_031_g01_1E_00F100	text	158,14,68,48	1	I want\nboobs too!!	comic-b		15	-	cm		うちもおっぱいほしー
 GAL_031_g01_1E_00F100	text	106,16,40,44	1	Me too,\nI want\nsome!	comic-b		15	-	cm		おれもほしー
 GAL_031_g01_1E_013C40	text	56,16,96,66	1	Akari-chan,\nyou'll grow big\ntoo one day!!\nReally,\nreally!	comic-b		15	-	cm		あかりちゃんもそのうち大きくなるって!! ホントホント
@@ -90,7 +90,7 @@ GAL_032_g01_1F_000000	text	0,224,200,16	0	Untitled	sans-b		4	-	lm		無題 (title
 GAL_032_g01_1F_0078C0	clear	122,126,20,17	1				-	-			こ (last stroke of the sfx)
 GAL_032_g01_1F_0078C0	text	84,12,48,114	1	Crunch\ncrunch	impact		15	-	cm		しゃこしゃこ (sfx on plain white; read as eating sound)
 GAL_032_g01_1F_0078C0	clear	132,13,8,40	1				-	-			や (right strokes of the sfx)
-GAL_032_g01_1F_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm		貝柱アキラさん (author strip; kanji unsure)
+GAL_032_g01_1F_0078C0	text	0,224,150,16	0	Akira Kaibashira-san	sans-b		4	-	lm	0.70	貝柱アキラさん (author strip; kanji unsure)
 GAL_032_g01_1F_00F100	text	160,12,46,52	1	Go on,\ntry it~	comic-b		15	-	cm		たべてみなぁ〜
 GAL_032_g01_1F_00F100	text	60,13,44,50	1	Nom...	impact		15	-	cm		はま… (reading unsure)
 GAL_032_g01_1F_013C40	text	153,12,65,50	1	Man, you're\nso slow~!	comic-b		15	-	cm		ほんまとろいもー… (white 殺るか。 on the dark halftone and くま♡ left on the art)
@@ -157,7 +157,7 @@ GAL_039_g01_26_000000	text	186,16,40,64	1	Can't we\ndo\nsomething\nabout that\nu
 GAL_039_g01_26_000000	text	0,224,200,16	0	Too Much Aesthetic Sense	sans-b		4	-	lm		美意識過剰 (title strip)
 GAL_039_g01_26_0078C0	text	13,24,22,30	1	Hmm.	comic-b	8	15	-	cm		うむ。
 GAL_039_g01_26_0078C0	text	170,18,50,64	1	This goes\nagainst my\nsense of\nbeauty. Put\nthis on.	comic-b		15	-	cm		私の美学に反する。これをつけろ
-GAL_039_g01_26_0078C0	text	0,224,150,16	0	Takahiro Kamata-san	sans-b		4	-	lm		鎌田貴博さん (author strip)
+GAL_039_g01_26_0078C0	text	0,224,150,16	0	Takahiro Kamata-san	sans-b		4	-	lm	0.69	鎌田貴博さん (author strip)
 GAL_039_g01_26_013C40	text	15,18,20,42	1	Oh...	comic-b		15	-	cm		ほう… (hand-lettered ポリ left)
 GAL_039_g01_26_013C40	clear	196,14,30,10	1				-	-			満 (top of the column)
 GAL_039_g01_26_013C40	text	180,22,42,40	1	Satisfied?	comic-b		15	-	cm		満足か?
@@ -166,7 +166,7 @@ GAL_040_g01_27_000000	text	13,14,33,84	1	Washing\nall the\nfundoshi\nat once...	
 GAL_040_g01_27_000000	text	0,224,200,16	0	Who?	sans-b		4	-	lm		だれ? (title strip)
 GAL_040_g01_27_0078C0	text	18,30,26,32	1	Oh,\nhello...	comic-b		15	-	cm		あらこんに…
 GAL_040_g01_27_0078C0	text	178,16,46,76	1	Oh?!\nIsn't that\nYuki-chan?	comic-b		15	-	cm		おっ?! 雪ちゃんじゃないの?
-GAL_040_g01_27_0078C0	text	0,224,150,16	0	Takahiro Kamata-san	sans-b		4	-	lm		鎌田貴博さん (author strip)
+GAL_040_g01_27_0078C0	text	0,224,150,16	0	Takahiro Kamata-san	sans-b		4	-	lm	0.69	鎌田貴博さん (author strip)
 GAL_040_g01_27_00F100	text	17,14,30,84	0	Ah!?	impact		1	-	cm		あっ!? (white lettering on the black hair; hand-lettered ヒョォォ wind sfx left)
 GAL_040_g01_27_013C40	text	16,14,34,100	0	Who?	impact		1	-	cm		だれ? (white lettering on the black hair)
 GAL_040_g01_27_013C40	text	184,26,42,56	1	Yes...\nCatherine\ncan't\ncome.\nToo bad...	comic-b		15	-	cm		ソウ… キャサリンハ来レナイノ 残念… (hand-lettered ボッ left)

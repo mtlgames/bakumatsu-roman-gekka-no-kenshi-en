@@ -15,13 +15,16 @@ helps most.
 |---|---|
 | Story dialogue, Kagami cutscenes, endings, win quotes | Translated |
 | Menus, options, pause menu, system messages | Translated |
-| Title logo, menu words, battle HUD, VS screens, profiles, gallery | Translated (redrawn) |
+| Title logo, menu words, battle HUD, VS screens, profiles, gallery | Translated (redrawn; battle calls and Power / Speed badges are SNK's own English art from the arcade version) |
 | Command lists | Translated (move names romanized) |
 | Fan comics and credits | Translated (redrawn) |
-| Voiced lines | Left in Japanese |
+| Voiced lines | English subtitles (biography movies, battles, player select); the voices stay Japanese |
 | Combo counter 連, hand lettering inside the colour fan illustrations | Left in Japanese |
 
 Known issues: see [Issues](../../issues).
+
+**Extra: the Neo Geo version.** The release zip also holds a patch for the arcade version (MAME set `lastblad`)
+that replaces SNK's English text with this translation, cut to fit the arcade's boxes. Source: `neogeo/`.
 
 ## What's here
 
@@ -29,6 +32,7 @@ Known issues: see [Issues](../../issues).
 |---|---|
 | `script/` | Every text block: original Japanese and English. Translation fixes go here. |
 | `glossary.md` | Binding names, terms and style rules. |
+| `neogeo/` | The Neo Geo patch: its script (`script.tsv`), tool (`ngtext.py`) and MAME QA scripts. |
 | `tools/` | Python build chain: extract, insert, lint, release. |
 | `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |
 | `docs/re/` | Reverse-engineering notes. |

@@ -174,12 +174,15 @@ def build(group, only=None):
             continue
         idx, pal, bpp = load(name)
         jp = idx.copy()
-        rects = []
+        rects = []  # rects that replace Japanese: each must cover the strokes it cuts (rectcover)
+        inside = np.zeros(idx.shape, bool)  # every op's rect: no pixel may change outside them
         for r in ops:
             x, y, w, h = rect(r)
             if x < 0 or y < 0 or x + w > idx.shape[1] or y + h > idx.shape[0]:
                 raise SystemExit(f"line {r['line']}: rect past the {idx.shape[1]}x{idx.shape[0]} image")
-            rects.append(f"{x},{y},{w},{h}")
+            inside[y:y + h, x:x + w] = True
+            if r["op"] != "smear":  # a smear repaints a few pixels (a nub, a gradient) and may cut a stroke
+                rects.append(f"{x},{y},{w},{h}")
             if r["clear"] not in ("", "-"):
                 idx[y:y + h, x:x + w] = int(r["clear"])
             if r["op"] == "text":
@@ -229,10 +232,19 @@ def build(group, only=None):
         subprocess.run([sys.executable, "-X", "utf8", os.path.join(SKILL, "scripts", "sheet.py"), out, "--compare",
                         os.path.join(wk, name + ".jp.png"), "--zoom", "2", "--out", os.path.join(wk, name + ".cmp.png")],
                        capture_output=True)
-        rc = subprocess.run([sys.executable, "-X", "utf8", os.path.join(SKILL, "scripts", "rectcover.py"),
-                             os.path.join(wk, name + ".jp.png"), *rects, "--new", out], capture_output=True, text=True)
-        status = "ok" if rc.returncode == 0 else "RECTCOVER FAILED: " + (rc.stdout + rc.stderr).strip()[-400:]
-        bad += rc.returncode != 0
+        msg = ""
+        if rects:
+            rc = subprocess.run([sys.executable, "-X", "utf8", os.path.join(SKILL, "scripts", "rectcover.py"),
+                                 os.path.join(wk, name + ".jp.png"), *rects, "--new", out] if len(rects) == len(ops)
+                                else [sys.executable, "-X", "utf8", os.path.join(SKILL, "scripts", "rectcover.py"),
+                                      os.path.join(wk, name + ".jp.png"), *rects], capture_output=True, text=True)
+            if rc.returncode:
+                msg = "RECTCOVER FAILED: " + (rc.stdout + rc.stderr).strip()[-400:]
+        outside = int(((idx != jp) & ~inside).sum())
+        if outside:
+            msg += f" {outside} pixels changed outside the rects"
+        status = msg.strip() or "ok"
+        bad += bool(msg)
         print(f"{name}: {len(ops)} ops -> {os.path.relpath(out, ROOT)}  {status}")
     return 1 if bad else 0
 

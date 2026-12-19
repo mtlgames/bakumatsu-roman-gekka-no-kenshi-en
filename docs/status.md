@@ -2,10 +2,32 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release passed (session 11): `python -X utf8 tools/release.py --version 1.0 --force` exits 0, all
-  gates green, audit "no original data found"; `release/Gekka_no_Kenshi_EN_v1.0.zip` (xdelta 1.3 MB against the
-  Redump Track 1 .bin + README) is built and verified. Nothing is published: that is the owner's step. Phase 8
-  passed earlier this session (443 sheets ok, text coverage 1271/1273 with 2 waived, story pass 12/12).
+- **Phase:** 9. Release v1.0 re-cut with D31-D35 (D36), built and verified (session 15): the user's version stays 1.0 and the Neo Geo
+  patch rides in the same zip (`NeoGeo/` folder, its own README `neogeo/patch-readme.md`, an xdelta). Nothing is
+  published: replacing the GitHub v1.0 assets is the owner's step.
+- **Session 15 (2026-12-18), release re-cut:** `release.py` gained EXTRAS (each extra is built, audited and zipped).
+  The Neo Geo patch is now `release/neogeo/lastblad_234-p2_en.xdelta` (an IPS carried SNK's moved strings; the
+  xdelta audits clean). Full re-tour on the new build (443 sheets stale), 12 visual-qa agents, then fixes:
+  Musashi's "Farewell." subtitle dropped (the printed "Farewell!!" says it, and it touched the picture), B00_0.007
+  re-broken, warp settle for `comic` and `rival` raised (the comic and Kagami's plate are now on the sheets), comic
+  GAL_020's small lettering redrawn legibly, and Musashi's ending caption そして時代は流れ—— (art, G16) found and
+  redrawn "And so time flowed on" (user: "Fix it first"; `gfx/g16caption.tsv`, seen in game at ~f17040 of
+  `ending_57`, `work/qa/shots/g16_e0f_caption.png`). New debug aids `tools/lua/loadimage.lua` (LoadImage rects and
+  sources) and `tools/lua/writewatch.lua` (writes to a RAM range, with the caller's args), both need `--debugger`.
+  The loading-comic review then showed the loading 4-koma is a ~0.6x thumbnail (the original's too): brief rule
+  added, legibility judged in the 4-koma viewer. The viewer and the Art Gallery are locked on a fresh card and had
+  never been seen; poking the save block to 0xFF unlocks them (warp `extras_all`, `extras_comics[_zoom]`
+  (`--var COMIC=n`), `extras_gallery[_view]`, all in scenes.tsv and the tour). Found and fixed there: the viewer's
+  title/author plates cut every longer English strip (59 of 61; MOVI table, new build step `tools/comicplate.py`,
+  long author names narrowed to the 100-px plate), the Art Gallery menu was all Japanese (it loads GAL_063's copy
+  of the GAL_001 sheet: `gfx.COPIES`), and the 14 name banners kept the old glyphs' outline nubs on their trim
+  (smear rows in `gfx/profiles.tsv`; gfxtext no longer runs the stroke-cover check on smear rows). Shots
+  `work/qa/shots/a2_viewer_plates.png`, `a1_gallery_menu.png`. The real unlock byte is still unmapped.
+  Gate: 473 sheets ok; story chapter 01 re-reviewed after the B00_0.007 change (ok, `verdicts/..._r2.tsv`).
+  **`release.py --version 1.0 --force` exits 0**: `release/Gekka_no_Kenshi_EN_v1.0.zip` = PS1 xdelta (1.4 MB) +
+  patch-readme.md + `NeoGeo/lastblad_234-p2_en.xdelta` + `NeoGeo/README.md`; both audits "no original data found".
+  Not published: replacing the GitHub v1.0 assets is the owner's step. Polish notes left from the chapter-01
+  review (Minor): "our Master" vs "Master" (B00_0.003 / B01_0.002), Moriya's "Hinder me no more." (B02_1.004).
 - **Session 14 (2026-12-18):** the user pointed at the Neo Geo version (`rom/lastblad.zip`) for official English
   assets (D34). Its art is the PS1's pixel for pixel, and the PS1 battle overlay still holds the arcade's English
   draw offsets (graphics.md "Neo Geo English lettering"). Now in the build: battle calls Ready, Final, Slash,
@@ -18,7 +40,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   each where the arcade puts it. Kept ours where the arcade's English keeps kanji: Flash!, Clash!, Round 1-5,
   VS banners, and the "Choose Style" header (the arcade's "Ability Select" is a tile too wide). The player-select
   badges overlap so the dimmed back one's last letter peeks out: the arcade's own offsets do the same.
-  **In the build, not in release v1.0.** Before v1.1, re-tour the battle and player-select scenes on this build.
+  Re-toured on the release build (session 15).
   Then the user asked for a faithful English patch for the Neo Geo version itself (D35): `neogeo/` (README there).
   All 670 arcade messages with text have our English (4 are empty). 571 come as they are from the PS1 script (the
   arcade's Japanese is the PS1's). 99 are by hand: 15 arcade-only lines, plus 84 condensed by two translator
@@ -27,7 +49,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   A reviewer passed 95 of the 99 hand rows; the other 4 are fixed (165's colour code, 500, 507, 645). Seen in game:
   How to Play slots (`neogeo/preview.sh`, all box types), real win screens (`lua/winquote.lua`), a 30000-frame
   play-through of our build. The spill regions were never read with bank 2 mapped in 30000 frames of the original.
-  `neogeo/ngtext.py patch` -> `release/neogeo/lastblad_en_p2.ips` (verified by applying; not published).
+  `neogeo/ngtext.py patch` -> `release/neogeo/lastblad_234-p2_en.xdelta` (verified by applying; not published).
   Not covered in game yet: endings and story-battle dialogue on a real route (shown only in the preview slots).
   The attract narration is art, Japanese in SNK's release too: out of scope.
 - **Session 13 (2026-12-18):** the user asked for the voice lines in English with a subtitle engine (D31, D32). Done:

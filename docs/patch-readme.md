@@ -8,8 +8,17 @@ Project page, source and bug reports: https://github.com/mtlgames/bakumatsu-roma
 - All story text: story-mode dialogue, Kagami's cutscenes, every ending, win quotes and system messages.
 - Menus, option screens, the pause menu, the command lists, the character profiles and the gallery pages.
 - Graphics with text: the title logo, menu words, the battle HUD, VS screens, the credits and the fan comics.
-- Left in Japanese: the voice acting, the combo counter's 連 ("hits") and the hand-lettered names drawn inside
-  the colour fan illustrations.
+  The battle calls (Ready, Slash, Victory...) and the Power / Speed badges use SNK's official English art from
+  the arcade version.
+- Spoken lines are subtitled in English: the 14 character biography movies, the voice before the final boss,
+  and the voices of battles and the player select. The voices themselves stay Japanese.
+- Left in Japanese: the combo counter's 連 ("hits") and the hand-lettered names drawn inside the colour fan
+  illustrations.
+
+## Extra: the Neo Geo version
+
+The `NeoGeo` folder holds a second patch, for the arcade version (MAME set `lastblad`). It replaces SNK's own
+English text with this translation. See `NeoGeo/README.md`.
 
 ## Patching
 

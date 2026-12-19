@@ -27,6 +27,11 @@ rows = [
     ("extras_retsuden_page", MENU, 0x08, 5800),
     ("extras_illust", MENU, 0x08, 5000),
     ("extras_illust_view", MENU, 0x09, 5600),
+    ("extras_all", MENU, 0x0B, 4800),  # everything unlocked (save block poked); its menu byte reads 0x0B
+    ("extras_comics", 0x80071BCD, 0x0C, 5400),  # 4-koma viewer page (screen byte 10 extras / 12 page / 14 zoom)
+    ("extras_comics_zoom", 0x80071BCD, 0x0E, 5900),
+    ("extras_gallery", MENU, 0x08, 5400),  # アートギャラリー menu (unlocked as extras_all)
+    ("extras_gallery_view", MENU, 0x09, 5900),
     ("story_psel", MENU, 0x01, 4800),
     ("vs_psel", MENU, 0x02, 4800),
     ("sd_psel", MENU, 0x03, 4800),

@@ -11,6 +11,7 @@ ORIGINAL files and the repo's sources, independently of the writers:
              (repack never moves the last one), in the overlay and its copies; grid records: the record bytes
   titlelogo  212_g04_F5 set 0x3174, as gtile; the logo's plate and grid cell lists (titlelogo.list_spans)
   menurec    every gfx/menurec.tsv record: its u,v,w piece bytes
+  comicplate the 4-koma viewer's plate table in MOVI (tools/comicplate.py: 61 records x 8 bytes)
   mcmsg      the fragment table and the message descriptors of 210_g03_F3, and the pointer lists they point to
   cmdlist    every command list of a translated character (the list bytes) and the overlay word that points at it
   subs       the EXE header's entry point and size, and the hooked calls (tools/subs.py HOOKS)
@@ -31,6 +32,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(os.path.join(ROOT, "tools"))
 import cmdlist  # noqa: E402
+import comicplate  # noqa: E402
 import gcell  # noqa: E402
 import gfx  # noqa: E402
 import gfx_neogeo  # noqa: E402
@@ -106,6 +108,10 @@ def allowed():
         rel = arc + "/" + fn
         t = tim.parse(orig(rel), off)
         add(rel, t["pix_off"], t["end"], "gfx " + name)
+        for carc, cfn, coff in gfx.COPIES.get((arc, fn, off), []):
+            crel = carc + "/" + cfn
+            ct = tim.parse(orig(crel), coff)
+            add(crel, ct["pix_off"], ct["end"], "gfx copy of " + name)
     # gtile: sets and grid records
     sp = gtile.specs()
     for name, (lay, _, _) in sp.items():
@@ -135,6 +141,9 @@ def allowed():
         rel = fn if fn == EXE else "GKK/" + fn
         o = int(off, 0)
         add(rel, o + 2, o + 2 + 4 * len(pieces.split()), "menurec %s" % off)
+    # comicplate: the 4-koma viewer's plate table (61 records of 4 u16)
+    for rel, a, b in comicplate.ranges():
+        add(rel, a, b, "comicplate table")
     # mcmsg: fragment table, descriptors, their pointer lists
     rel = "GKK/" + mcmsg.FILE
     d = orig(rel)
