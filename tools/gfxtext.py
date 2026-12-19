@@ -14,6 +14,7 @@ gfx/GROUP.tsv, tab-separated, a header line, then one row per operation, applied
         `pix` (like text, but with the game's 8x16 pixel font tools/enfont.py: crisp at small sizes; size ignored),
         `checker` (fill the rect with a dither: text `a,b` = index a where x+y is even, b where odd),
         `textv` (like text, turned 90 degrees clockwise: reads top to bottom; rect is the upright box),
+        `tight` (like text, lines cut to their ink and stacked 2 px apart: a display face fills a kanji-sized box),
         `smear` (text = sx[:i,j]: each row of the rect takes its own pixel at column sx, to rebuild a gradient;
         a pixel of index i or j takes the row above's instead),
         `copyimg` (text = OTHER:sx,sy: the rect from image OTHER of the same group, built by an earlier row),
@@ -36,7 +37,7 @@ import subprocess
 import sys
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(os.path.join(ROOT, "tools"))
@@ -161,6 +162,58 @@ def draw_text(idx, r):
         sub[on & ~is_fill] = sidx
 
 
+def draw_tight(idx, r):
+    """`tight`: like text, but each line is cut to its own ink and the lines stack 2 px apart, so a display face with
+    tall line metrics (impact) can fill a small box the way kanji do. size = px (required); xscale squeezes; a line
+    still wider than the rect is squeezed to leave 1 px free at each side (cells of a name sheet abut, and the game
+    draws a column of its neighbour: GAL_248); stroke = a 1-px outline all round (8 neighbours)."""
+    x, y, w, h = rect(r)
+    sw, sidx = 0, None
+    if r["stroke"] not in ("", "-"):
+        a, b = r["stroke"].split(":")
+        sidx, sw = int(a), int(b)
+    if sw > 1:
+        raise SystemExit(f"line {r['line']}: tight draws a 1-px outline only")
+    if not r["size"]:
+        raise SystemExit(f"line {r['line']}: tight needs a size")
+    f = typeset.font(r["font"] or "sans-b", int(r["size"]))
+    lines = []
+    for t in r["text"].replace("\\n", "\n").split("\n"):
+        b = f.getbbox(t)
+        im = Image.new("L", (b[2] + 4, b[3] + 4))
+        ImageDraw.Draw(im).text((2, 2), t, font=f, fill=255)
+        a = np.array(im) >= 128
+        cols = np.nonzero(a.any(0))[0]
+        a = a[:, cols[0]:cols[-1] + 1]
+        nw = min(w - 2 * sw - 2, max(1, round(a.shape[1] * float(r["xscale"] or 1))))  # 1 px free each side
+        lines.append(np.array(Image.fromarray(a.astype(np.uint8) * 255).resize((nw, a.shape[0]), Image.NEAREST)) > 0)
+    tw = max(a.shape[1] for a in lines)
+    stack = []
+    for a in lines:
+        p = np.zeros((a.shape[0], tw), bool)
+        o = (tw - a.shape[1]) // 2
+        p[:, o:o + a.shape[1]] = a
+        rows_ = np.nonzero(p.any(1))[0]
+        stack += [p[rows_[0]:rows_[-1] + 1], np.zeros((2, tw), bool)]
+    g = np.vstack(stack[:-1])
+    g = np.pad(g, sw)
+    gh, gw = g.shape
+    if gw > w or gh > h:
+        raise SystemExit(f"line {r['line']}: {r['text']!r} needs {gw}x{gh} px at size {r['size']}, rect is {w}x{h}")
+    al = (r["align"] or "cm") + "m"
+    x0 = x + {"l": 0, "c": (w - gw) // 2, "r": w - gw}[al[0]]
+    y0 = y + {"t": 0, "m": (h - gh) // 2, "b": h - gh}[al[1]]
+    sub = idx[y0:y0 + gh, x0:x0 + gw]
+    if sidx is not None:
+        ring = np.zeros_like(g)
+        for dy in (-1, 0, 1):
+            for dx in (-1, 0, 1):
+                ring[max(0, dy):gh + min(0, dy), max(0, dx):gw + min(0, dx)] |= \
+                    g[max(0, -dy):gh - max(0, dy), max(0, -dx):gw - max(0, dx)]
+        sub[ring & ~g] = sidx
+    sub[g] = int(r["fill"])
+
+
 def draw_pix(idx, r):
     import enfont
     x, y, w, h = rect(r)
@@ -232,6 +285,8 @@ def build(group, only=None):
                 idx[y:y + h, x:x + w] = np.array(im)[sy:sy + h, sx:sx + w]
             elif r["op"] == "textv":
                 draw_textv(idx, r)
+            elif r["op"] == "tight":
+                draw_tight(idx, r)
             elif r["op"] == "smear":  # text = sx[:i,j..]: each row takes its pixel at column sx (skip i, j: row above)
                 sx, _, skip = r["text"].partition(":")
                 skip = {int(v) for v in skip.split(",") if v}

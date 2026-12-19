@@ -48,17 +48,17 @@ GAL_245_g01_F4_000000	text	44,3,59,17	15	Bonus	sans-b		1	3:1	cm		特典 [44,3,59
 GAL_245_g01_F4_000000	copy	44,2,59,1	-	44,1	sans-b			-	cm		outline spill of 特典 above the plate interior: row 1 copied [44,2,59,1]
 GAL_245_g01_F4_000000	clear	44,20,59,1	3		sans-b			-	cm		inner border row, text tails removed [44,20,59,1]
 GAL_245_g01_F4_000000	copy	44,21,59,1	-	44,22	sans-b			-	cm		outline spill below the plate interior: row 22 copied [44,21,59,1]
-GAL_248_g01_F7_000000	text	0,30,48,35	0	Kaede	sans-b	20	6	11:1	cm	0.72	楓 [0,30,48,35] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	51,30,45,36	0	Yuki	sans-b	20	6	11:1	cm	0.82	雪 [51,30,45,36] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	98,29,47,37	0	Okina	sans-b	20	6	11:1	cm	0.72	翁 [98,29,47,37] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	145,28,48,38	0	Lee	sans-b	20	6	11:1	cm	1.0	李 [145,28,48,38] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	193,0,47,95	0	A\nka\nri	sans-b	26	6	11:1	cm	1.0	あかり [193,0,47,95] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	1,83,49,71	0	Mori\nya	sans-b	20	6	11:1	cm	0.82	守矢 [1,83,49,71] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	50,85,48,63	0	Ju\nzoh	sans-b	20	6	11:1	cm	1.0	十三 [50,85,48,63] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	98,83,47,73	0	Washi\nzuka	sans-b	20	6	11:1	cm	0.72	鷲塚 [98,83,47,73] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	145,84,47,71	0	Shi\nkyoh	sans-b	20	6	11:1	cm	0.82	紫鏡 [145,84,47,71] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	1,176,49,67	0	Ama\nno	sans-b	20	6	11:1	cm	1.0	天野 [1,176,49,67] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	50,173,48,71	0	Zan\ntetsu	sans-b	20	6	11:1	cm	0.72	斬鉄 [50,173,48,71] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	98,175,47,68	0	Shi\ngen	sans-b	20	6	11:1	cm	1.0	示源 [98,175,47,68] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	145,175,47,68	0	Musa\nshi	sans-b	20	6	11:1	cm	0.82	武蔵 [145,175,47,68] recoloured + dithered by tools/gfx_galmenus.py
-GAL_248_g01_F7_000000	text	193,172,46,73	0	Kaga\nmi	sans-b	20	6	11:1	cm	0.82	嘉神 [193,172,46,73] recoloured + dithered by tools/gfx_galmenus.py
+GAL_248_g01_F7_000000	tight	0,30,48,35	0	Kaede	impact	30	6	11:1	cm	1.0	楓 [0,30,48,35] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	51,30,45,36	0	Yuki	impact	30	6	11:1	cm	1.0	雪 [51,30,45,36] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	98,29,47,37	0	Okina	impact	30	6	11:1	cm	1.0	翁 [98,29,47,37] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	145,28,48,38	0	Lee	impact	30	6	11:1	cm	1.0	李 [145,28,48,38] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	193,0,47,95	0	Akari	impact	30	6	11:1	cm	1.0	あかり [193,0,47,95] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	1,83,49,71	0	Mori\nya	impact	24	6	11:1	cm	1.0	守矢 [1,83,49,71] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	50,85,48,63	0	Ju\nzoh	impact	24	6	11:1	cm	1.0	十三 [50,85,48,63] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	98,83,47,73	0	Washi\nzuka	impact	24	6	11:1	cm	1.0	鷲塚 [98,83,47,73] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	145,84,47,71	0	Shi\nkyoh	impact	24	6	11:1	cm	1.0	紫鏡 [145,84,47,71] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	1,176,49,67	0	Ama\nno	impact	24	6	11:1	cm	1.0	天野 [1,176,49,67] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	50,173,48,71	0	Zan\ntetsu	impact	24	6	11:1	cm	1.0	斬鉄 [50,173,48,71] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	98,175,47,68	0	Shi\ngen	impact	24	6	11:1	cm	1.0	示源 [98,175,47,68] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	145,175,47,68	0	Musa\nshi	impact	24	6	11:1	cm	1.0	武蔵 [145,175,47,68] gradient + shade + dither by tools/gfx_galmenus.py (D39)
+GAL_248_g01_F7_000000	tight	193,172,46,73	0	Kaga\nmi	impact	24	6	11:1	cm	1.0	嘉神 [193,172,46,73] gradient + shade + dither by tools/gfx_galmenus.py (D39)

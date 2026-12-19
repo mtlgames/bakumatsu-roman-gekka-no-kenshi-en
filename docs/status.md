@@ -5,8 +5,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 9. Release v1.0 re-cut with D31-D35 (D36), built and verified (session 15): the user's version stays 1.0 and the Neo Geo
   patch rides in the same zip (`NeoGeo/` folder, its own README `neogeo/patch-readme.md`, an xdelta). Nothing is
   published: replacing the GitHub v1.0 assets is the owner's step. **The zip predates session 16's subtitle timing:
-  re-run `release.py --version 1.0 --force` before publishing.** Session 17's name lettering (D38) and the
-  profile banners below also postdate it.
+  re-run `release.py --version 1.0 --force` before publishing.** Session 17's name lettering (D38), the
+  profile banners and the biography plates (D39) below also postdate it.
+- **Session 18 (2026-12-19), biography select plates (D39):** the user found the names on Extras > Character
+  Biographies' wooden plate ugly (small Liberation Sans, two flat colours, 50% checker). Shown four mockups, they
+  chose Anton (gfxtext style `impact`) with the kanji's own 4-step gradient 6/5/4/3, each step's dark tone on the
+  strokes' lower-right edges, the black outline and the checker (`tools/gfx_galmenus.py`). New gfxtext op `tight`:
+  lines cut to their ink, stacked 2 px apart, 1 px free at each side (the game shows a column of the neighbour
+  cell: Washizuka's outline showed on Shikyoh's plate until then). Seen in game for the 13 reachable names
+  (`work/qa/shots/plates_ingame.png`, `plates_ingame2.png`); Musashi and Kagami only as built images
+  (work/gfx/galmenus/GAL_248_g01_F7_000000.cmp.png). check.py ok.
 - **Session 17 (2026-12-19), profile name banners:** the user saw "Kaede" in a black box on the 列伝 page's name
   plate. The 14 banner wipes (GAL_230-243 0x0) now clear to index 15 and `tools/gfx_profiles.py` (the group's
   builder now) rebuilds the plate under the letters from its own pattern; only the letters and their 1-px black

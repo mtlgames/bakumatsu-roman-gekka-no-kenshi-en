@@ -7,8 +7,9 @@
    rect gets the background back: the original pixel if it was not lettering, else the nearest background pixel in
    its row ('h', mottled plates) or column ('v', striped plate);
 3. GAL_248 000000 (name glyphs drawn as a green-to-white vertical gradient in a 50% checkerboard, with a black
-   outline): the English letters are recoloured (upper half green 6, lower half white 3) and dithered to the
-   same checkerboard parity ((x+y) even) as the original;
+   outline; Extras > Character Biographies plates): the English letters (Anton, D39) get the same 4-step gradient
+   6/5/4/3 over their height, each step's dark tone on the strokes' lower-right edges, and the same checkerboard
+   parity ((x+y) even) as the original;
 4. rewrites the compare sheets and re-runs rectcover.
 """
 import os
@@ -31,7 +32,9 @@ INPAINT = {
     "GAL_245_g01_F4_000000": ("v", [1, 3, 11, 12], []),
 }
 DITHER = "GAL_248_g01_F7_000000"
-GREEN, WHITE = 6, 3
+GREEN = 6  # the fill gfxtext draws; recoloured below
+BANDS = [6, 5, 4, 3]  # the kanji's gradient, top to bottom: green, light green, pale, white
+SHADE = {6: 10, 5: 9, 4: 8, 3: 7}  # each band's dark tone, on the strokes' lower-right edges
 
 
 def near(core, n):
@@ -79,15 +82,24 @@ def inpaint(jp, en, r, mode, core_ix, soft_ix):
 def gradient_dither(en, r):
     x, y, w, h = (int(v) for v in r.split(","))
     sub = en[y:y + h, x:x + w]
+    ink = sub == GREEN
+    rows = np.nonzero(ink.any(1))[0]
+    if not len(rows):
+        return
+    top, n = rows[0], rows[-1] - rows[0] + 1
+    # lower-right edge of a stroke (no letter pixel diagonally below right): the band's dark tone, as the kanji have
+    below_right = np.zeros_like(ink)
+    below_right[:-1, :-1] = ink[1:, 1:]
+    edge = ink & ~below_right
     for yy in range(h):
         for xx in range(w):
-            v = sub[yy, xx]
-            if v == 0:
+            if sub[yy, xx] == 0:
                 continue
             if (x + xx + y + yy) % 2:
                 sub[yy, xx] = 0
-            elif v == GREEN and yy * 2 >= h:
-                sub[yy, xx] = WHITE
+            elif ink[yy, xx]:
+                band = BANDS[min(len(BANDS) - 1, (yy - top) * len(BANDS) // n)]
+                sub[yy, xx] = SHADE[band] if edge[yy, xx] else band
 
 
 def main():
@@ -105,7 +117,7 @@ def main():
         for r in ops:
             if name in INPAINT and r["op"] == "text" and r["clear"] == str(SENT):
                 inpaint(jp, en, r["rect"], *INPAINT[name])
-            if name == DITHER and r["op"] == "text":
+            if name == DITHER and r["op"] == "tight":
                 gradient_dither(en, r["rect"])
         gfxtext.save(en, pal, out)
         subprocess.run([sys.executable, "-X", "utf8", os.path.join(SKILL, "scripts", "sheet.py"), out, "--compare",
