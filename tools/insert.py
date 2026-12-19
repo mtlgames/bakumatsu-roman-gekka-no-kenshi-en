@@ -39,18 +39,22 @@ BASES = {0x00: 0x800DAB18, 0x01: 0x8016BD54, 0x02: 0x800C10E8, 0x03: 0x800BC178,
 
 # Box layouts after the EXE patch (docs/re/text.md "Boxes"): header code -> (align, cells per line, lines per page)
 BOX = {0xFF01: ("center", 36, 2), 0xFF02: ("center", 36, 2), 0xFF03: ("center", 36, 2),
-       0xFF04: ("left", 20, 6), 0xFF09: ("left", 20, 2), 0xFF0D: ("left", 20, 2)}
+       0xFF04: ("left", 31, 3), 0xFF09: ("left", 20, 2), 0xFF0D: ("left", 20, 2)}
 
 # EXE patch: (address, original 32-bit word, new low 16 bits). Each is an immediate of the text layout code
 # (0x80037E84 interpreter, docs/re/text.md "Boxes"); the original word is checked before patching.
 EXE_PATCH = [
-    # FF04 (win quotes, TEMP): vertical 16x16 grid -> horizontal 20 cells x 12 rows, 6 lines of 16 px
-    (0x800380B4, 0x24021010, 0x140C),   # header: w 0x10 h 0x10 -> w 0x14 h 0x0C
+    # FF04 (win quotes, TEMP), the arcade's layout (D40): vertical 16x16 grid in the right panel -> a horizontal band
+    # along the bottom, 31 cells x 8 rows (3 lines 24 px apart, as SNK's FF03 English), left-aligned at x 32 px.
+    # 31 x 8 = 248 cells is the most the grid buffer holds (s6+0x14EE..0x16EC, 255 cells). The win screen shows
+    # ~300 frames and never pages, so a quote must fit 3 lines (encode_en re-wraps it).
+    (0x800380B4, 0x24021010, 0x1F08),   # header: w 0x10 h 0x10 -> w 0x1F h 0x08
     (0x800380C0, 0x24020001, 0x0000),   # vertical flag 1 -> 0
-    (0x800380C8, 0x24020005, 0x0006),   # lines per page 5 -> 6
-    (0x800380D0, 0x24021508, 0x1308),   # position x 21 -> 19 (right-hand quote; left-hand stays x 3)
+    (0x800380C8, 0x24020005, 0x0003),   # lines per page 5 -> 3
+    (0x800380D0, 0x24021508, 0x0414),   # position (8 px cells) x 21, y 8 -> x 4, y 20 (right-hand quote)
+    (0x800380E4, 0x24020308, 0x0414),   # left-hand quote x 3, y 8 -> the same band
     (0x800380EC, 0x26D01508, 0x14EE),   # first cell: top right -> top left of the grid
-    (0x800380F4, 0x2402FFFA, 0x0050),   # line step: -3 cells (next column) -> 2 rows of 20 cells
+    (0x800380F4, 0x2402FFFA, 0x00BA),   # line step: -3 cells (next column) -> 3 rows of 31 cells (bytes)
     # FF01/FF02/FF03 (endings, cutscenes, after-fight lines): 32 -> 36 cells, x 4 -> 2
     (0x8003803C, 0x24032005, 0x2405),   # FF01 header w 0x20 -> 0x24
     (0x80038044, 0x24020403, 0x0203),   # FF01 position
@@ -137,6 +141,9 @@ def marker(sid, jp):
     w = BOX[box][1]
     head = header(jp)
     body = jp[len(head):]
+    if box == 0xFF04:  # win quotes are re-wrapped (wq_layout): id + filler for all their lines, short of full
+        _, w, most = BOX[box]
+        return head + (sid + " " + FILLER * 3)[:(w - 6) * most].rstrip()
     out = []
     first = True
     pos = 0
@@ -228,14 +235,89 @@ class Table:
                     out[o] = (out[o] & ~(3 << sh) & 0xFF) | (int(bm[y, x]) << sh)
 
 
+def wrap_balanced(words, w):
+    """Words (token lists) -> the fewest lines of at most w cells, broken so the lines are even (no one-word
+    widow) and, where that costs little, after a sentence or clause ends."""
+    ws = [width(x) for x in words]
+    ends = [x[-1] if x[-1][0] == "ch" else ("ch", "") for x in words]
+    bonus = [120 if e[1] in ".!?" else 30 if e[1] in ",;" else 0 for e in ends]
+    m = len(words)
+    if not m:
+        return []
+    # fewest lines: greedy count
+    n, cur = 1, -1
+    for x in ws:
+        if cur + 1 + x > w and cur >= 0:
+            n, cur = n + 1, x
+        else:
+            cur += 1 + x
+    if n == 1:
+        return [sum(([("ch", " ")] + x for x in words[1:]), list(words[0]))]
+    target = (sum(ws) + m - n) / n
+    inf = float("inf")
+    # best[k][j]: cost of words[:j] in k lines
+    best = [[inf] * (m + 1) for _ in range(n + 1)]
+    back = [[0] * (m + 1) for _ in range(n + 1)]
+    best[0][0] = 0
+    for k in range(1, n + 1):
+        for j in range(1, m + 1):
+            ln = -1
+            for i in range(j - 1, -1, -1):
+                ln += 1 + ws[i]
+                if ln > w:
+                    break
+                if best[k - 1][i] == inf:
+                    continue
+                c = best[k - 1][i] + (target - ln) ** 2 - (bonus[j - 1] if j < m else 0)
+                if c < best[k][j]:
+                    best[k][j], back[k][j] = c, i
+    out, j = [], m
+    for k in range(n, 0, -1):
+        i = back[k][j]
+        out.append(sum(([("ch", " ")] + x for x in words[i + 1:j]), list(words[i])))
+        j = i
+    return out[::-1]
+
+
+def wq_layout(lines, w, most):
+    """A win quote (FF04) as the arcade lays it out (D40): the script's lines joined and re-wrapped to w cells.
+    The header codes lead; a quote of 1 or 2 lines starts one line down, on the arcade's two line positions
+    (y 170 / 194), and only a 3-line quote uses the line above. Returns the lines and the count of text lines."""
+    first = lines[0]
+    i = 0
+    while i < len(first) and first[i][0] == "code" and first[i][1] >> 8 == 0xFF:
+        i += 1
+    head = first[:i]
+    words, cur = [], []
+    for line in [first[i:]] + lines[1:]:
+        for t in line + [("ch", " ")]:
+            if t == ("ch", " "):
+                if cur:
+                    words.append(cur)
+                cur = []
+            else:
+                cur.append(t)
+    out = wrap_balanced(words, w)
+    n = len(out)
+    if n < most:
+        out.insert(0, [])
+    out = out or [[]]
+    out[0] = head + out[0]
+    return out, n
+
+
 def encode_en(tab, sid, jp, en, errors):
     """English text -> codes (no terminator)."""
     if not en.startswith("["):
         en = header(jp) + en
     box = box_of(en) or box_of(jp)
-    align, w, _ = BOX.get(box, ("left", 36, 2))
+    align, w, most = BOX.get(box, ("left", 36, 2))
     out = []
     lines = lines_of(tokens(en))
+    if box == 0xFF04:
+        lines, n = wq_layout(lines, w, most)
+        if n > most:
+            errors.append("%s: %d lines at %d cells, the win screen shows %d" % (sid, n, w, most))
     for k, line in enumerate(lines):
         if k:
             out.append(0xFF00)

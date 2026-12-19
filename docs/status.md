@@ -6,7 +6,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   patch rides in the same zip (`NeoGeo/` folder, its own README `neogeo/patch-readme.md`, an xdelta). Nothing is
   published: replacing the GitHub v1.0 assets is the owner's step. **The zip predates session 16's subtitle timing:
   re-run `release.py --version 1.0 --force` before publishing.** Session 17's name lettering (D38), the
-  profile banners and the biography plates (D39) below also postdate it.
+  profile banners, the biography plates (D39) and the win-quote layout (D40) below also postdate it.
+- **Session 18 (2026-12-19), win quotes in the arcade's layout (D40):** FF04 is now a 31x3 band along the bottom
+  (x 32 px, lines 24 px apart, both sides), and `insert.py wq_layout` re-wraps every quote (balanced; 1-2 lines on
+  the lower two positions) and fails the build past 3 lines; TEMP.076 reworded to fit. Seen in game for 1-3 line
+  quotes, colour codes and a 31x3 stress quote (`work/qa/shots/wq_arcade_before_after.png`, `boxes/ff04.png`),
+  right-hand side only: the left-hand position (side flag) is patched to the same band but not yet seen. The win
+  screen never pages (tested: FF03 with two pages drew page 1 only). A `<scene>_winquote` warp from the command
+  line needs `--var SCENE_FLAG=0x800DAB18 --var SCENE_VAL=0x4B`, or it never stops and runs into stage 4.
 - **Session 18 (2026-12-19), biography select plates (D39):** the user found the names on Extras > Character
   Biographies' wooden plate ugly (small Liberation Sans, two flat colours, 50% checker). Shown four mockups, they
   chose Anton (gfxtext style `impact`) with the kanji's own 4-step gradient 6/5/4/3, each step's dark tone on the

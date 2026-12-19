@@ -79,8 +79,9 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - A red line in the original ("I... live again...", "I... have risen...") is red in English too, and so is the red
   word "death" in "...is nothing less than... death!!" (both checked on full-size frames): they look pale at
   sheet scale. Only a zoomed crop that shows them white is an `issue`.
-- Win quotes: on some portraits (Kaede's sword, for one) lines 3-4 start over the weapon art at the panel's left
-  edge. The letters keep their dark outline and stay readable there: `ok` unless a letter is actually hidden.
+- Win quotes run along the bottom of the screen as in the arcade (D40): over the portrait, and the last line over
+  the beige border strip. The letters keep their dark outline and stay readable there: `ok` unless a letter is
+  actually hidden.
   A word in a colour (green "fans" in Amano's quote) copies the original's coloured word.
 - String-viewer sheets (view/...) that show only the Now Loading screen: the viewer missed the page, and the
   string is shown on a story-run page instead (text coverage counts it there). `ok`.

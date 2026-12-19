@@ -101,11 +101,16 @@ tilemap of **8-px cells** (rows 8 px; each cell draws an 8x16 tile) at the box p
 | FF01 | MSD | 36 x 5 (was 32) | 3 rows | 2 | 2,3 (was 4,3): top | centred by the encoder |
 | FF02 | E07, E08 | 36 x 5 | 3 rows | 2 | 2,15: middle | centred |
 | FF03 | endings, KGM, MSB, MSR | 36 x 5 | 3 rows | 2 | 2,23: bottom | centred |
-| FF04 | TEMP win quotes | 20 x 12 (was 16 x 16 vertical) | 2 rows | 6 (was 5 columns) | 19,8 or 3,8 by side flag `$s6+0x4492` | left |
+| FF04 | TEMP win quotes | 31 x 8 (was 16 x 16 vertical) | 3 rows | 3 (was 5 columns) | 4,20 on both sides (was 21,8 or 3,8 by side flag `$s6+0x4492`): bottom | left, re-wrapped |
 | FF09 / FF0D | B00-B0B story battles | 20 x 5 | 2 rows | 2 | 13,7 or 5,19 by side flag `$s6+0x42D3` (FF0D the other way round) | left |
 
 The original FF04 was the only vertical box (flag `$s7+0x16A`, column step -3 cells); the patch turns it into a
-horizontal grid in the same panel. Box widths are the width gate's budgets (`docs/boxes.tsv`).
+horizontal band along the bottom, laid out as SNK's English arcade win quotes (FF03 there, D40). The grid buffer
+runs s6+0x14EE..0x16EC (255 cells), so 31 x 8 is its limit at a 3-row line step. The win screen is up a fixed
+~300 frames from its first text and never pages, whatever the FF10-FF14 page times say (tested with FF03 and two
+pages: page 2 never drew), so `insert.py` re-wraps each quote (balanced, breaks after . ! ? preferred) and fails
+past 3 lines. Line step and grid width are in bytes / cells: 0xBA = 3 rows x 31 cells x 2 bytes. Box widths are
+the width gate's budgets (`docs/boxes.tsv`).
 
 ## Insertion (`tools/insert.py`, run by `tools/build.py`)
 

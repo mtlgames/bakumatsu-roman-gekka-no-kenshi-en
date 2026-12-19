@@ -5,7 +5,7 @@ Boxes whose real scene the debug tool does not reach yet (FF02, FF09, FF0D) are 
 box geometry comes only from the header code's EXE handler (docs/re/text.md "Boxes"), not from the scene.
 The torture case puts every font glyph and double spaces into the win-quote box.
 
-  python -X utf8 tools/measure_boxes.py [case ...]     # cases: ff02 ff09 ff0d torture (default: all)
+  python -X utf8 tools/measure_boxes.py [case ...]     # cases: ff02 ff09 ff0d torture torture2 (default: all)
 Ends with a marker build in build/ again.
 """
 import os
@@ -26,14 +26,17 @@ def full(label, n):
     return s + "." * (n - len(s) - 1) + ">"
 
 
-TORT = "\n".join(['!"#$%&\'()*+,-./0123', "456789:;<=>?@ABCDEFG", "HIJKLMNOPQRSTUVWXYZ[",
-                  "\\]^_`abcdefghijklmno", "pqrstuvwxyz{|}~…—♪ |", "a  b  c  d  e  f  gj"])
+# The win-quote box re-wraps at spaces into 3 lines of 31 cells (insert.wq_layout, D40): two torture strings
+TORT = "\n".join(['!"#$%&\'()*+,-./0123456789:;<=>', "?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]",
+                  "^_`abcdefghijklmnopqrstuvwxyz{|"])
+TORT2 = "}~…—♪ |  a  b  c  d  e  f  gj"
 CASES = {
     "ff02": ("story_00_kgm_v7", {"KGM.007": "[FF02][FF12]" + full("FF02 box 36 cells line 1", 36) + "\n"
                                  + full("line 2", 36)}),
     "ff09": ("story_00_kgm_v7", {"KGM.007": "[FF09][FF12]" + full("FF09 20 cells", 20) + "\n" + full("line 2", 20)}),
     "ff0d": ("story_00_kgm_v7", {"KGM.007": "[FF0D][FF12]" + full("FF0D 20 cells", 20) + "\n" + full("line 2", 20)}),
     "torture": ("story_00_winquote_v100", {"TEMP.100": "[FF04][FF14]" + TORT}),
+    "torture2": ("story_00_winquote_v100", {"TEMP.100": "[FF04][FF14]" + TORT2}),
 }
 
 

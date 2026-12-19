@@ -40,7 +40,7 @@ spelled-out sounds ("Nngh...", "Hmph"). Speaker tags inside ending/cutscene text
 Each English below passed `python -X utf8 tools/batches.py fit "..." --id <id>`. `\n` is a line break; `\n\n` keeps
 the JP's page break. Note where the JP's line breaks were re-broken (FF04) or kept (FF03/FF09).
 
-1. Kaede, win quote (FF04 20x6), TEMP.002
+1. Kaede, win quote (FF04, was 20x6; since D40 re-wrapped to 31x3 by the build), TEMP.002
    JP: 止めないで下さい / 僕には目的が / あるんです
    EN: `Don't stop me,\nplease. I have\nsomething I\nhave to do.`
 

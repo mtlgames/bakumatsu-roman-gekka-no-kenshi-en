@@ -31,8 +31,9 @@ The JP holds `\n` (two characters, a line break) and raw codes `[XXXX]`:
 Boxes and how to break lines (write every `\n` yourself; the game does not wrap):
 - `36x2 FF01/FF02/FF03` (after-fight lines, cutscene subtitles, endings): up to 36 characters per line, 2 lines per
   page; the game centres each line. Break where the JP breaks when you can; a line may be shorter.
-- `20x6 FF04` (win quotes): up to 20 characters per line, up to 6 lines, left-aligned. The JP is written vertically
-  in short columns; re-break the English into lines of at most 20, aiming for 2-5 lines.
+- `31x3 FF04` (win quotes): the build re-wraps them into at most 3 lines of 31 characters along the bottom of the
+  screen, as the arcade does (D40), so your line breaks don't show; keep a quote under about 85 characters. The
+  build fails on one that needs a 4th line: shorten it.
 - `20x2 FF09/FF0D` (story-battle exchanges): up to 20 characters per line, 2 lines per page.
 
 ## Output: `work/tl/<batch>.out.tsv`, written with your file-write tool (not a shell heredoc)
