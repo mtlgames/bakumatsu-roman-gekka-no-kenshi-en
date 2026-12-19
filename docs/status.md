@@ -5,7 +5,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 9. Release v1.0 re-cut with D31-D35 (D36), built and verified (session 15): the user's version stays 1.0 and the Neo Geo
   patch rides in the same zip (`NeoGeo/` folder, its own README `neogeo/patch-readme.md`, an xdelta). Nothing is
   published: replacing the GitHub v1.0 assets is the owner's step. **The zip predates session 16's subtitle timing:
-  re-run `release.py --version 1.0 --force` before publishing.**
+  re-run `release.py --version 1.0 --force` before publishing.** Session 17's name lettering (D38) also postdates it.
+- **Session 17 (2026-12-19), name lettering (D38):** player-select big names and VS name plates now use the
+  arcade's HUD name lettering (`fonts/hudname.txt`, `tools/hudfont.py check`, gfxtext font `hud`), vertical, 2x,
+  short names (Aka-Tanuki's plate: "Akari", as its HUD). Seen in game from a cold boot (`work/qa/shots/names_ingame.png`:
+  Kaede select, Kaede vs Juzoh); the other 15 characters were checked only as built images
+  (work/gfx/g12vs, g14names *.cmp.png), not in game.
 - **Session 16 (2026-12-19), subtitle timing (D37):** the user saw subtitles appear before the voice. Cause: the
   starts were Whisper segment starts, which run early (often the previous segment's end). Each movie/XA cue start was
   measured against the audio (silero VAD onset, checked by eye on spectrogram strips; method in docs/re/voice.md):

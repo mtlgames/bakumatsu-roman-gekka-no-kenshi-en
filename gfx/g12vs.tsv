@@ -1,53 +1,53 @@
 png	op	rect	clear	text	font	size	fill	stroke	align	xscale	jp / note
 TS_020_g00_14_CB8_vkaede	clear	0,10,9,92	0								楓: ink left of the banner
 TS_020_g00_14_CB8_vkaede	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vkaede	textv	3,12,24,88	-	Kaede	sans-b		1	3:1	cm	1.0	楓 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vkaede	textv	3,12,24,88	-	Kaede	hud	2	1	3:1	cm	1	楓 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vmoriya	clear	0,10,9,92	0								御名方守矢: ink left of the banner
 TS_020_g00_14_CB8_vmoriya	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vmoriya	textv	3,12,24,88	-	Moriya Minakata	sans-b		1	3:1	cm	1.0	御名方守矢 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vmoriya	textv	3,12,24,88	-	Moriya	hud	2	1	3:1	cm	1	御名方守矢 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vyuki	clear	0,10,9,92	0								雪: ink left of the banner
 TS_020_g00_14_CB8_vyuki	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vyuki	textv	3,12,24,88	-	Yuki	sans-b		1	3:1	cm	1.0	雪 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vyuki	textv	3,12,24,88	-	Yuki	hud	2	1	3:1	cm	1	雪 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vokina	clear	0,10,9,92	0								玄武の翁: ink left of the banner
 TS_020_g00_14_CB8_vokina	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vokina	textv	3,12,24,88	-	Genbu no Okina	sans-b		1	3:1	cm	1.0	玄武の翁 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vokina	textv	3,12,24,88	-	Okina	hud	2	1	3:1	cm	1	玄武の翁 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vakari	clear	0,10,9,92	0								一条あかり: ink left of the banner
 TS_020_g00_14_CB8_vakari	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vakari	textv	3,12,24,83	-	Akari Ichijo	sans-b		1	3:1	cm	1.0	一条あかり (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vakari	textv	3,12,24,83	-	Akari	hud	2	1	3:1	cm	1	一条あかり (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vjuzoh	clear	0,10,9,92	0								神崎十三: ink left of the banner
 TS_020_g00_14_CB8_vjuzoh	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vjuzoh	textv	3,12,24,88	-	Juzoh Kanzaki	sans-b		1	3:1	cm	1.0	神崎十三 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vjuzoh	textv	3,12,24,88	-	Juzoh	hud	2	1	3:1	cm	1	神崎十三 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vwashizuka	clear	0,10,9,92	0								鷲塚慶一郎: ink left of the banner
 TS_020_g00_14_CB8_vwashizuka	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vwashizuka	textv	3,12,24,88	-	Keiichiro Washizuka	sans-b		1	3:1	cm	1.0	鷲塚慶一郎 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vwashizuka	textv	3,12,24,88	-	Washizuka	hud	2	1	3:1	cm	1	鷲塚慶一郎 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vshikyoh	clear	0,10,9,92	0								紫鏡: ink left of the banner
 TS_020_g00_14_CB8_vshikyoh	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vshikyoh	textv	3,12,24,88	-	Shikyoh	sans-b		1	3:1	cm	1.0	紫鏡 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vshikyoh	textv	3,12,24,88	-	Shikyoh	hud	2	1	3:1	cm	1	紫鏡 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vamano	clear	0,10,9,92	0								天野漂: ink left of the banner
 TS_020_g00_14_CB8_vamano	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vamano	textv	3,12,24,88	-	Hyo Amano	sans-b		1	3:1	cm	1.0	天野漂 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vamano	textv	3,12,24,88	-	Amano	hud	2	1	3:1	cm	1	天野漂 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vlee	clear	0,10,9,92	0								李烈火: ink left of the banner
 TS_020_g00_14_CB8_vlee	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vlee	textv	3,12,24,88	-	Lee Rekka	sans-b		1	3:1	cm	1.0	李烈火 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vlee	textv	3,12,24,88	-	Lee	hud	2	1	3:1	cm	1	李烈火 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vzantetsu	clear	0,10,9,92	0								斬鉄: ink left of the banner
 TS_020_g00_14_CB8_vzantetsu	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vzantetsu	textv	3,12,24,88	-	Zantetsu	sans-b		1	3:1	cm	1.0	斬鉄 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vzantetsu	textv	3,12,24,88	-	Zantetsu	hud	2	1	3:1	cm	1	斬鉄 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vshigen	clear	0,10,9,92	0								直衛示源: ink left of the banner
 TS_020_g00_14_CB8_vshigen	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vshigen	textv	3,12,24,88	-	Shigen Naoe	sans-b		1	3:1	cm	1.0	直衛示源 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vshigen	textv	3,12,24,88	-	Shigen	hud	2	1	3:1	cm	1	直衛示源 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vmusashi	clear	0,10,9,92	0								暁武蔵: ink left of the banner
 TS_020_g00_14_CB8_vmusashi	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vmusashi	textv	3,12,24,88	-	Musashi Akatsuki	sans-b		1	3:1	cm	1.0	暁武蔵 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vmusashi	textv	3,12,24,88	-	Musashi	hud	2	1	3:1	cm	1	暁武蔵 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vkagami	clear	0,10,9,92	0								嘉神慎之介: ink left of the banner
 TS_020_g00_14_CB8_vkagami	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vkagami	textv	3,12,24,88	-	Shinnosuke Kagami	sans-b		1	3:1	cm	1.0	嘉神慎之介 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vkagami	textv	3,12,24,88	-	Kagami	hud	2	1	3:1	cm	1	嘉神慎之介 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vakatanuki	clear	0,10,9,92	0								一条あか狸: ink left of the banner
 TS_020_g00_14_CB8_vakatanuki	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vakatanuki	textv	3,12,24,83	-	Aka-Tanuki Ichijo	sans-b		1	3:1	cm	1.0	一条あか狸 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vakatanuki	textv	3,12,24,83	-	Akari	hud	2	1	3:1	cm	1	一条あか狸 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vakatanuki	copyimg	16,96,16,16	-	TS_020_g00_14_CB8_vakari:16,96							bottom-right cap = Akari's
 TS_020_g00_14_CB8_vkojiroh	clear	0,10,9,92	0								真田小次郎: ink left of the banner
 TS_020_g00_14_CB8_vkojiroh	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vkojiroh	textv	3,12,24,88	-	Kojiroh Sanada	sans-b		1	3:1	cm	1.0	真田小次郎 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vkojiroh	textv	3,12,24,88	-	Kojiroh	hud	2	1	3:1	cm	1	真田小次郎 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)
 TS_020_g00_14_CB8_vpuppet	clear	0,10,9,92	0								木偶の示源: ink left of the banner
 TS_020_g00_14_CB8_vpuppet	smear	9,10,19,92	-	28:0,1,2,3,4							banner body: each row's gradient colour
-TS_020_g00_14_CB8_vpuppet	textv	3,12,24,88	-	Puppet Shigen	sans-b		1	3:1	cm	1.0	木偶の示源 (white, dark outline, reads top to bottom)
+TS_020_g00_14_CB8_vpuppet	textv	3,12,24,88	-	Puppet	hud	2	1	3:1	cm	1	木偶の示源 (white, dark shadow, reads top to bottom; arcade name lettering at 2x, D38)

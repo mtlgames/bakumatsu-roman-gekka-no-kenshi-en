@@ -21,7 +21,8 @@ gfx/GROUP.tsv, tab-separated, a header line, then one row per operation, applied
 - png may also be a tile-set image `TS_<file>_<set>_<label>` (gfx/gtiles.tsv, tools/gtile.py; built by gtile.apply).
 - rect: x,y,w,h in TIM pixels.  clear: palette index to fill first, or `-` (draw over what is there).
 - text: `\\n` = line break.  font: a typeset.py style (sans, sans-b, serif, serif-b, comic, comic-b, impact) or a
-        fonts/ file.  size: px, empty = largest that fits.  fill: palette index of the letters.
+        fonts/ file, or `hud`: the arcade's name lettering (tools/hudfont.py, one line, size = pixel scale 1 or 2,
+        stroke = the shadow index).  size: px, empty = largest that fits.  fill: palette index of the letters.
 - stroke: `index:width` outline (`-` none).  align: two letters, horizontal l/c/r + vertical t/m/b (default cm).
 - xscale: horizontal squeeze (0.8 = condensed).  The last column is free text (the Japanese, notes).
 
@@ -96,8 +97,29 @@ def rect(r):
     return x, y, w, h
 
 
+def draw_hud(idx, r, vertical=False):
+    """font `hud`: the arcade's name lettering (tools/hudfont.py), size = pixel scale (1 or 2), fill = the letters,
+    stroke `index:...` = their shadow (falls right and below on screen, also when vertical)."""
+    import hudfont
+    x, y, w, h = rect(r)
+    text = r["text"]
+    img = hudfont.render(text, int(r["size"] or 1), vertical)
+    ih, iw = img.shape
+    if iw > w or ih > h:
+        raise SystemExit(f"line {r['line']}: {text!r} needs {iw}x{ih} px at scale {r['size'] or 1}, rect is {w}x{h}")
+    al = (r["align"] or "cm") + "m"
+    x0 = x + {"l": 0, "c": (w - iw) // 2, "r": w - iw}[al[0]]
+    y0 = y + {"t": 0, "m": (h - ih) // 2, "b": h - ih}[al[1]]
+    sub = idx[y0:y0 + ih, x0:x0 + iw]
+    sub[img == 3] = int(r["fill"])
+    if r["stroke"] not in ("", "-"):
+        sub[img == 1] = int(r["stroke"].split(":")[0])
+
+
 def draw_textv(idx, r):
     """`textv`: text turned 90 degrees clockwise (reads top to bottom), for vertical banners."""
+    if r["font"] == "hud":
+        return draw_hud(idx, r, vertical=True)
     x, y, w, h = rect(r)
     tmp = np.zeros((w, h), np.uint8)
     rr = dict(r, rect=f"0,0,{h},{w}")
@@ -108,6 +130,8 @@ def draw_textv(idx, r):
 
 
 def draw_text(idx, r):
+    if r["font"] == "hud":
+        return draw_hud(idx, r)
     x, y, w, h = rect(r)
     text = r["text"].replace("\\n", "\n")
     fill = int(r["fill"])
