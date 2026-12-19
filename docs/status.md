@@ -7,7 +7,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   patch SHA-1 72c7ff117b7a2b750f37d88d88c1ee146f9d8400; the Neo Geo patch rides in the zip (`NeoGeo/`). Release QA:
   full re-tour (flow, story, all 522 viewer ids), vqa 2 passes, controller verdicts `work/qa/verdicts/manual_r5.tsv`,
   chapter 08 story re-review ok. `docs/jp_kept.txt` gained 14 OPENING.STR video-data runs. Any later change needs a
-  new version (v1.1): v1.0 is now public.
+  new version (v1.1): v1.0 is now public. The repo was made public the same day (user: "Make repo public"), after
+  checks: no ROM/save/image in history, no secrets, README filled in.
 - **Session 18 (2026-12-19), win quotes in the arcade's layout (D40):** FF04 is now a 31x3 band along the bottom
   (x 32 px, lines 24 px apart, both sides), and `insert.py wq_layout` re-wraps every quote (balanced; 1-2 lines on
   the lower two positions) and fails the build past 3 lines; TEMP.076 reworded to fit. Seen in game for 1-3 line
