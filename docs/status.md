@@ -2,11 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release v1.0 re-cut with D31-D35 (D36), built and verified (session 15): the user's version stays 1.0 and the Neo Geo
-  patch rides in the same zip (`NeoGeo/` folder, its own README `neogeo/patch-readme.md`, an xdelta). Nothing is
-  published: replacing the GitHub v1.0 assets is the owner's step. **The zip predates session 16's subtitle timing:
-  re-run `release.py --version 1.0 --force` before publishing.** Session 17's name lettering (D38), the
-  profile banners, the biography plates (D39) and the win-quote layout (D40) below also postdate it.
+- **Phase:** 9, released. v1.0 re-cut with everything through D40 and published on 2026-12-19 (user: "publish as
+  v1.0"), replacing the earlier v1.0 asset (0 downloads). Patched Track 1 SHA-1 d83b12f22c731dfbde3ed2f080fa836395415a1f,
+  patch SHA-1 72c7ff117b7a2b750f37d88d88c1ee146f9d8400; the Neo Geo patch rides in the zip (`NeoGeo/`). Release QA:
+  full re-tour (flow, story, all 522 viewer ids), vqa 2 passes, controller verdicts `work/qa/verdicts/manual_r5.tsv`,
+  chapter 08 story re-review ok. `docs/jp_kept.txt` gained 14 OPENING.STR video-data runs. Any later change needs a
+  new version (v1.1): v1.0 is now public.
 - **Session 18 (2026-12-19), win quotes in the arcade's layout (D40):** FF04 is now a 31x3 band along the bottom
   (x 32 px, lines 24 px apart, both sides), and `insert.py wq_layout` re-wraps every quote (balanced; 1-2 lines on
   the lower two positions) and fails the build past 3 lines; TEMP.076 reworded to fit. Seen in game for 1-3 line
