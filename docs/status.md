@@ -4,7 +4,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release v1.0 re-cut with D31-D35 (D36), built and verified (session 15): the user's version stays 1.0 and the Neo Geo
   patch rides in the same zip (`NeoGeo/` folder, its own README `neogeo/patch-readme.md`, an xdelta). Nothing is
-  published: replacing the GitHub v1.0 assets is the owner's step.
+  published: replacing the GitHub v1.0 assets is the owner's step. **The zip predates session 16's subtitle timing:
+  re-run `release.py --version 1.0 --force` before publishing.**
+- **Session 16 (2026-12-19), subtitle timing (D37):** the user saw subtitles appear before the voice. Cause: the
+  starts were Whisper segment starts, which run early (often the previous segment's end). Each movie/XA cue start was
+  measured against the audio (silero VAD onset, checked by eye on spectrogram strips; method in docs/re/voice.md):
+  180 starts moved later, median +0.5 s, max +1.8 s (xa38 narration ~+0.85 s); ends kept, or moved by the same amount
+  where the next cue leaves room; 6 split lines re-split so both halves read at the same speed. Battle and select
+  voices are keyed to the sample itself and were already exact. In game (fresh `ret.sstate`; the old one held the
+  old MOVI scripts in RAM): Kaede's first cues now show at movie frames 104/154 = 6.9/10.2 s. `subs.py check`: 0
+  errors, 2 warnings (SHIGEN rows 168-169, 22.2 cps, at the limit). check.py ok.
 - **Session 15 (2026-12-18), release re-cut:** `release.py` gained EXTRAS (each extra is built, audited and zipped).
   The Neo Geo patch is now `release/neogeo/lastblad_234-p2_en.xdelta` (an IPS carried SNK's moved strings; the
   xdelta audits clean). Full re-tour on the new build (443 sheets stale), 12 visual-qa agents, then fixes:

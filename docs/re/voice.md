@@ -71,3 +71,17 @@ showed lines nobody spoke, and gave Okina Yuki's lines, because it trusted the f
 
 `tools/voice_xa.py` and `tools/voice_vab.py` export the audio, `tools/voice_whisper.py` transcribes it. Whisper answers
 music and noise with ご視聴ありがとうございました: that is never a line.
+
+**Cue starts (D37).** Do not take a start from Whisper: its segment starts run early, often at the previous
+segment's end (0.3-0.6 s, up to 1.8 s), so the subtitle showed before the voice. Its word timings were no better:
+on a crop around the cue they stuck to the crop's start. What worked (session 16, all 212 movie/XA starts): the
+silero VAD that ships with faster-whisper (`faster_whisper.vad.get_vad_model`, 32 ms frames) on the clip's wav, then
+the first frame over 0.5 after at least 80 ms under 0.5, from 0.3 s before the old start. It was right for nearly every
+cue that was quiet at its start. Where speech or loud music ran across the start, it was wrong about half the time;
+those cues were set by eye on spectrograms (-1..+3 s, 250-3500 Hz voice band, 0.1 s ticks). The music under Lee,
+Kagami and xa43 hides the VAD; voiced onsets still show as harmonic stacks. Clip -> wav: movie `<NAME>_c01_000_s000007`,
+xa31 `01_c02`, xa44 `01_c03`, xa38 `04_c03`, xa43 `05_c00` (in `work/voice/wav/`).
+Rows marked "continues the line above" start at a split inside continuous speech: there is no pause to find, so
+split where both halves read at the same speed. To see a timing change in the game, make `work/voice/ret.sstate`
+fresh from the new build (warp `extras_retsuden`, `--frames 5000 --state-out work/voice/ret.sstate`): a state saved
+on the biography select holds the old MOVI cue lists in RAM.
