@@ -33,3 +33,19 @@
 0x6C0EBE  binary data in Track 1, not text: 8B run decodes to nonsense kanji (獣双ォ宸); unchanged from the original
 0x6C337B  binary data in Track 1, not text: 8B run decodes to nonsense kanji (よ墟婿噺); unchanged from the original
 0x6DF5E3  binary data in Track 1, not text: 8B run decodes to nonsense kanji (災簔に哢); unchanged from the original
+# /STR/OPENING.STR video data (the same 8 bytes 82d793599597e163 in 14 frames), identical to the original at the
+# same offsets; reported since the movie subtitles (D37) changed sectors around them.
+0x1C809180  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C80F690  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C81A520  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C820100  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C826610  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C8314A0  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C837080  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C83D590  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C848420  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C84E000  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C854510  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C85F3A0  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C864F80  OPENING.STR video data, not text (べ添風當); unchanged from the original
+0x1C86B490  OPENING.STR video data, not text (べ添風當); unchanged from the original
