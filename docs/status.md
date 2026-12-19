@@ -5,7 +5,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 9. Release v1.0 re-cut with D31-D35 (D36), built and verified (session 15): the user's version stays 1.0 and the Neo Geo
   patch rides in the same zip (`NeoGeo/` folder, its own README `neogeo/patch-readme.md`, an xdelta). Nothing is
   published: replacing the GitHub v1.0 assets is the owner's step. **The zip predates session 16's subtitle timing:
-  re-run `release.py --version 1.0 --force` before publishing.** Session 17's name lettering (D38) also postdates it.
+  re-run `release.py --version 1.0 --force` before publishing.** Session 17's name lettering (D38) and the
+  profile banners below also postdate it.
+- **Session 17 (2026-12-19), profile name banners:** the user saw "Kaede" in a black box on the 列伝 page's name
+  plate. The 14 banner wipes (GAL_230-243 0x0) now clear to index 15 and `tools/gfx_profiles.py` (the group's
+  builder now) rebuilds the plate under the letters from its own pattern; only the letters and their 1-px black
+  outline sit on it, as the kanji did. Seen in game for Kaede (`work/qa/shots/banner/`, warp `extras_retsuden_page`);
+  the other 13 checked as built images (work/gfx/profiles/*.cmp.png).
 - **Session 17 (2026-12-19), name lettering (D38):** player-select big names and VS name plates now use the
   arcade's HUD name lettering (`fonts/hudname.txt`, `tools/hudfont.py check`, gfxtext font `hud`), vertical, 2x,
   short names (Aka-Tanuki's plate: "Akari", as its HUD). Seen in game from a cold boot (`work/qa/shots/names_ingame.png`:
@@ -201,8 +207,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      name pieces; 212's records re-pointed (`gfx/menurec.tsv`, build step `menurec.py apply`). Pipeline:
      `tools/gfxtext.py` (TSV -> TrueType lettering, OFL fonts in `fonts/`), `tools/gfxpieces.py` (pixel words),
      `docs/graphics-brief.md` (filled), groups `work/gfx/<group>.txt`. Gallery all done by graphics agents and
-     committed: A2 comics (`gfx/comics1-3.tsv`), A3 sketches, A4 credits, A5 profiles, A1/A6/G15 galmenus (built by
-     `tools/gfx_galmenus.py`, NOT plain `gfxtext.py build galmenus`, which drops its finishing). Painted sfx and
+     committed: A2 comics (`gfx/comics1-3.tsv`), A3 sketches, A4 credits, A5 profiles (built by `tools/gfx_profiles.py`),
+     A1/A6/G15 galmenus (built by `tools/gfx_galmenus.py`; plain `gfxtext.py build` of either drops its finishing). Painted sfx and
      handwriting inside comic art left Japanese on purpose (agents' reports; listed per comic in the TSV notes is
      not complete - a phase-8 `jp_left` look at the gallery will show them). Not yet seen in the emulator: any
      gallery redraw (warp to the extras menu, 列伝 pages, comic viewer). Check GAL_248's two-line name split
