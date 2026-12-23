@@ -15,6 +15,7 @@ gfx/GROUP.tsv, tab-separated, a header line, then one row per operation, applied
         `checker` (fill the rect with a dither: text `a,b` = index a where x+y is even, b where odd),
         `textv` (like text, turned 90 degrees clockwise: reads top to bottom; rect is the upright box),
         `tight` (like text, lines cut to their ink and stacked 2 px apart: a display face fills a kanji-sized box),
+        `tail` (like text, for a biography's last lines: the page's left half above its right half),
         `smear` (text = sx[:i,j]: each row of the rect takes its own pixel at column sx, to rebuild a gradient;
         a pixel of index i or j takes the row above's instead),
         `copyimg` (text = OTHER:sx,sy: the rect from image OTHER of the same group, built by an earlier row),
@@ -23,7 +24,8 @@ gfx/GROUP.tsv, tab-separated, a header line, then one row per operation, applied
 - rect: x,y,w,h in TIM pixels.  clear: palette index to fill first, or `-` (draw over what is there).
 - text: `\\n` = line break.  font: a typeset.py style (sans, sans-b, serif, serif-b, comic, comic-b, impact) or a
         fonts/ file, or `hud`: the arcade's name lettering (tools/hudfont.py, one line, size = pixel scale 1 or 2,
-        stroke = the shadow index).  size: px, empty = largest that fits.  fill: palette index of the letters.
+        stroke = the shadow index).  size: px, empty = largest that fits; `12/16` = 12 px with
+        lines 16 px apart.  fill: palette index of the letters.
 - stroke: `index:width` outline (`-` none).  align: two letters, horizontal l/c/r + vertical t/m/b (default cm).
 - xscale: horizontal squeeze (0.8 = condensed).  The last column is free text (the Japanese, notes).
 
@@ -141,15 +143,19 @@ def draw_text(idx, r):
         a, b = r["stroke"].split(":")
         sidx, sw = int(a), int(b)
     al = (r["align"] or "cm") + "m"
-    if r["size"]:
-        f = typeset.font(r["font"] or "sans-b", int(r["size"]))
-        ws, lh = typeset._measure(text.split("\n"), f, 0, 0)
+    size, _, pitch = r["size"].partition("/")
+    gap = 0
+    if size:
+        f = typeset.font(r["font"] or "sans-b", int(size))
+        if pitch:  # `12/16`: lines 16 px apart whatever the font's own line height
+            gap = int(pitch) - sum(f.getmetrics())
+        ws, lh = typeset._measure(text.split("\n"), f, gap, 0)
         tw, th = max(ws) * float(r["xscale"] or 1) + 2 * sw, lh * len(ws) + 2 * sw
         if tw > w or th > h:
             raise SystemExit(f"line {r['line']}: {text!r} needs {tw:.0f}x{th:.0f} px, rect is {w}x{h}"
                              " (smaller size, xscale, more lines, or leave size empty to fit)")
-    img = typeset.text_image(w, h, text, font_name=r["font"] or "sans-b", size=int(r["size"]) if r["size"] else None,
-                             fill=(255, 0, 0, 255), stroke=(sw, (0, 0, 255, 255)) if sw else None,
+    img = typeset.text_image(w, h, text, font_name=r["font"] or "sans-b", size=int(size) if size else None,
+                             spacing=gap, fill=(255, 0, 0, 255), stroke=(sw, (0, 0, 255, 255)) if sw else None,
                              xscale=float(r["xscale"] or 1), align=al[0], valign=al[1], pad=0)
     a = np.array(img)
     on = a[..., 3] >= 128
@@ -160,6 +166,17 @@ def draw_text(idx, r):
     sub[on & is_fill] = fill
     if sidx is not None:
         sub[on & ~is_fill] = sidx
+
+
+def draw_tail(idx, r):
+    """`tail`: text set on a page twice the rect's width and half its height; the page's left half goes in the rect's
+    top half, its right half in the bottom half (how a biography's lines past the 256-row sheet are stored)."""
+    x, y, w, h = rect(r)
+    page = np.zeros((h // 2, 2 * w), np.uint8)
+    draw_text(page, dict(r, rect=f"0,0,{2 * w},{h // 2}"))
+    halves = np.vstack([page[:, :w], page[:, w:]])
+    sub = idx[y:y + h, x:x + w]
+    sub[halves != 0] = halves[halves != 0]
 
 
 def draw_tight(idx, r):
@@ -287,6 +304,8 @@ def build(group, only=None):
                 draw_textv(idx, r)
             elif r["op"] == "tight":
                 draw_tight(idx, r)
+            elif r["op"] == "tail":
+                draw_tail(idx, r)
             elif r["op"] == "smear":  # text = sx[:i,j..]: each row takes its pixel at column sx (skip i, j: row above)
                 sx, _, skip = r["text"].partition(":")
                 skip = {int(v) for v in skip.split(",") if v}

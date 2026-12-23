@@ -10,6 +10,8 @@ ORIGINAL files and the repo's sources, independently of the writers:
   gtile      every TS_ image (gfx/gtiles.tsv): its tile set's entry table and payloads up to the last payload
              (repack never moves the last one), in the overlay and its copies; grid records: the record bytes
   titlelogo  212_g04_F5 set 0x3174, as gtile; the logo's plate and grid cell lists (titlelogo.list_spans)
+             and the TM mark's x, y immediates (titlelogo.tm_spans)
+  bioscroll  the biography pages' scroll limits in MOVI (tools/bioscroll.py: 2 tables of 14 u16)
   menurec    every gfx/menurec.tsv record: its u,v,w piece bytes
   comicplate the 4-koma viewer's plate table in MOVI (tools/comicplate.py: 61 records x 8 bytes)
   mcmsg      the fragment table and the message descriptors of 210_g03_F3, and the pointer lists they point to
@@ -31,6 +33,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(os.path.join(ROOT, "tools"))
+import bioscroll  # noqa: E402
 import cmdlist  # noqa: E402
 import comicplate  # noqa: E402
 import gcell  # noqa: E402
@@ -132,6 +135,8 @@ def allowed():
     add(rel, a, b, "titlelogo set")
     for off, n in titlelogo.list_spans():
         add(rel, off, off + n, "titlelogo cell list")
+    for off, n in titlelogo.tm_spans():
+        add(rel, off, off + n, "titlelogo TM position")
     # menurec: piece bytes
     tsv = os.path.join(ROOT, "gfx", "menurec.tsv")
     for ln, line in enumerate(open(tsv, encoding="utf-8").read().splitlines(), 1):
@@ -144,6 +149,9 @@ def allowed():
     # comicplate: the 4-koma viewer's plate table (61 records of 4 u16)
     for rel, a, b in comicplate.ranges():
         add(rel, a, b, "comicplate table")
+    # bioscroll: the biography pages' scroll limits (2 tables of 14 u16)
+    for rel, a, b in bioscroll.ranges():
+        add(rel, a, b, "bioscroll table")
     # mcmsg: fragment table, descriptors, their pointer lists
     rel = "GKK/" + mcmsg.FILE
     d = orig(rel)

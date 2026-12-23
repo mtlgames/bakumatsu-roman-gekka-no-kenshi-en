@@ -43,7 +43,7 @@ SLPM_861.18	0xB45F	0,0,71	Button Setup (pause menu; also Options > Button Setup)
 SLPM_861.18	0xB466	80,0,69	Command List (pause menu + command list title)
 SLPM_861.18	0xB46D	0,64,70	Back to Title
 SLPM_861.18	0xB474	216,64,26	Back
-SLPM_861.18	0xB47B	0,48,72 255,0,1 255,0,1 255,0,1	Really reset? (72: at 73 it showed Pause's first column)
+SLPM_861.18	0xB47B	152,48,48 0,48,66 255,0,1 255,0,1	Reset game? (48 blank px first: starts above Yes / No, x 96)
 SLPM_861.18	0xB48E	108,48,20 255,0,1	Yes
 SLPM_861.18	0xB499	132,48,14 255,0,1 255,0,1	No
 SLPM_861.18	0xB4A8	166,64,50	Opponent (training: dummy action)

@@ -175,6 +175,8 @@ def make_edit(edit, mode="en", qa=None):
     menurec.apply(str(edit))  # word-piece records re-pointed at the English pieces (gfx/menurec.tsv)
     import comicplate
     comicplate.apply(str(edit))  # 4-koma viewer: title / author plates sized to the English strips
+    import bioscroll
+    bioscroll.apply(str(edit))  # Character Biographies: scroll limits for the English line counts (gfx/profiles.tsv)
     import mcmsg
     mcmsg.apply(str(edit))  # memory-card messages re-pointed at the English fragments (gfx/mcmsgs.tsv)
     import cmdlist

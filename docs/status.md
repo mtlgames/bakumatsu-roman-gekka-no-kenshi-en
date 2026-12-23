@@ -9,6 +9,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   chapter 08 story re-review ok. `docs/jp_kept.txt` gained 14 OPENING.STR video-data runs. Any later change needs a
   new version (v1.1): v1.0 is now public. The repo was made public the same day (user: "Make repo public"), after
   checks: no ROM/save/image in history, no secrets, README filled in.
+- **Session 19 (2026-12-23), issue #1 (D41), on branch `fix/issue-1`, not pushed or released:** TM mark moved beside
+  the English logo; reset prompt "Reset game?" over Yes / No; Character Biographies text on the 16-px grid the page
+  scrolls by, in the regular face (at 13 / 14 px every scroll stop cut a line), with scroll limits from
+  `tools/bioscroll.py`; Extras menu plates without the 0.9 squeeze. Not faults: Akari's mock English, the turned
+  player-select names. Shots: `work/issue1/ba1.png` - `ba4.png` (v1.0 | fixed). Seen in game: Kaede, Moriya, Yuki,
+  Okina, Akari; the other nine biographies by `tests/test_bioscroll.py` only. Next: the owner's review, then v1.1
+  (release QA: re-tour what `qa_gate.py scope` names). Still squeezed (0.62-0.7, too narrow otherwise): the names in
+  the Demo Viewer list (GAL_249) and the same names on GAL_001.
 - **Session 18 (2026-12-19), win quotes in the arcade's layout (D40):** FF04 is now a 31x3 band along the bottom
   (x 32 px, lines 24 px apart, both sides), and `insert.py wq_layout` re-wraps every quote (balanced; 1-2 lines on
   the lower two positions) and fails the build past 3 lines; TEMP.076 reworded to fit. Seen in game for 1-3 line

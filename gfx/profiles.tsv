@@ -2,469 +2,473 @@ png	op	rect	clear	text	font	size	fill	stroke	align	xscale	note
 GAL_230_g01_E5_000000	clear	46,3,52,18	15								wipe楓 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_230_g01_E5_000000	text	18,3,108,18	-	Kaede	sans-b	14	1	3:1	cm		楓 (glossary)
 GAL_230_g01_E5_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_230_g01_E5_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	                   Koka 3 (1846), Sep 14	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n                   17	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n                   5 shaku 8 sun (176 cm)	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n                   16 kan (60 kg)	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n                   Katana "Hayatemaru"	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n                   Kasshin Itto-ryu	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Adoptive father: Gaisei (deceased)\n                   Adoptive brother: Moriya Minakata\n                   Adoptive sister: Yuki	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Avenge his adoptive father	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   His adoptive father's keepsake\n                   katana	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Gazing at the sea from the harbor	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Mizu-yokan	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   His other self	sans-b	11	3	-	lt		profile value
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Maple leaves	sans-b	11	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	                   Koka 3 (1846), Sep 14	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n                   17	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n                   5 shaku 8 sun (176 cm)	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n                   16 kan (60 kg)	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n                   Katana "Hayatemaru"	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n                   Kasshin Itto-ryu	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Adoptive father: Gaisei (deceased)\n                   Adoptive brother: Moriya Minakata\n                   Adoptive sister: Yuki	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Avenge his adoptive father	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   His adoptive father's keepsake\n                   katana	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Gazing at the sea from the harbor	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Mizu-yokan	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   His other self	sans	12/16	3	-	lt		profile value
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_230_g01_E5_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Maple leaves	sans	12/16	3	-	lt		profile value
 GAL_230_g01_E5_00F160	clear	0,0,256,256	0								wipe story page
-GAL_230_g01_E5_00F160	text	0,0,256,256	-	Taken in by a master swordsman, Kaede was\nraised like a brother alongside Moriya and\nYuki. Even then he had a strange power that\nsometimes startled them. They were family to\nhim, and Moriya, who taught him the sword,\nwas a man he trusted above all. But when\nKaede was 12, the incident happened.\nComing back from an errand with Yuki, what\nKaede saw in the dojo was his master's body\non the floor and Moriya gripping a\nbloodstained sword. Everything he had\nbelieved in crumbled before his eyes, and\nKaede slashed at Moriya in a frenzy. Moriya\nmade no move to dodge, took the blade in his\nleft shoulder, and left the dojo without a word.\nFive years on... Kaede sets out in pursuit of\nMoriya, to learn the truth of the incident and to\navenge his master.	sans	12	3	-	lt		story, 18 lines
-GAL_230_g01_E5_0171A0	clear	0,0,128,96	0								story fits the main page; tail blank
+GAL_230_g01_E5_00F160	text	0,0,256,256	-	Taken in by a master swordsman, Kaede was\nraised like a brother alongside Moriya and\nYuki. Even then he had a strange power that\nsometimes startled them. They were family to\nhim, and Moriya, who taught him the sword,\nwas a man he trusted above all. But when\nKaede was 12, the incident happened.\nComing back from an errand with Yuki, what\nKaede saw in the dojo was his master's body\non the floor and Moriya gripping a\nbloodstained sword. Everything he had\nbelieved in crumbled before his eyes, and\nKaede slashed at Moriya in a frenzy. Moriya\nmade no move to dodge, took the blade in his\nleft shoulder, and left the dojo without a word.\nFive years on... Kaede sets out in pursuit of	sans	12/16	3	-	lt		story, lines 1-16 of 18
+GAL_230_g01_E5_0171A0	clear	0,0,128,96	0								story tail
+GAL_230_g01_E5_0171A0	tail	0,0,128,96	-	Moriya, to learn the truth of the incident and to\navenge his master.	sans	12/16	3	-	lt		story, lines 17-18 (after the 256-row sheet; tools/bioscroll.py)
 GAL_231_g01_E6_000000	clear	16,2,114,20	15								wipe御名方守矢 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_231_g01_E6_000000	text	18,3,108,18	-	Moriya Minakata	sans-b	14	1	3:1	cm	0.93	御名方守矢 (glossary)
 GAL_231_g01_E6_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_231_g01_E6_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	                   Tenpo 12 (1841), Sep 23	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n                   22	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n                   5 shaku 9 sun (179 cm)	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n                   16 kan (60 kg)	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n                   Katana "Tsuki no Katsura"	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n                   Kassatsu Itto-ryu	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Adoptive father: Gaisei (deceased)\n                   Adoptive sister: Yuki\n                   Adoptive brother: Kaede	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Unknown	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   None	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   None	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   None	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   None	sans-b	11	3	-	lt		profile value
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Moonlight, ornaments	sans-b	11	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	                   Tenpo 12 (1841), Sep 23	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n                   22	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n                   5 shaku 9 sun (179 cm)	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n                   16 kan (60 kg)	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n                   Katana "Tsuki no Katsura"	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n                   Kassatsu Itto-ryu	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Adoptive father: Gaisei (deceased)\n                   Adoptive sister: Yuki\n                   Adoptive brother: Kaede	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Unknown	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   None	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   None	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   None	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   None	sans	12/16	3	-	lt		profile value
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_231_g01_E6_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Moonlight, ornaments	sans	12/16	3	-	lt		profile value
 GAL_231_g01_E6_00F160	clear	0,0,256,256	0								wipe story page
-GAL_231_g01_E6_00F160	text	0,0,256,256	-	Moriya, the last scion of a fallen samurai\nhouse, was recognized for his\nswordsmanship and taken in by the same\nmaster as Kaede and the others. Within a few\nyears he was a genius who surpassed even\nhis master, and Kaede and Yuki idolized him.\nMoriya, for his part, deeply respected the\nmaster who had taught him the sword and\ngiven him a family.\nBut one day, when he was 17, the incident\nhappened. It was over in a moment. Before he\nknew it, his master's body lay on the floor\nbefore him.\nMoriya left the dojo without a word.\nFive years on... Moriya has honed his sword\nstill further, and travels on to settle accounts\nwith his own past.	sans	12	3	-	lt		story, 17 lines
-GAL_231_g01_E6_0171A0	clear	0,0,128,96	0								story fits the main page; tail blank
+GAL_231_g01_E6_00F160	text	0,0,256,256	-	Moriya, the last scion of a fallen samurai\nhouse, was recognized for his\nswordsmanship and taken in by the same\nmaster as Kaede and the others. Within a few\nyears he was a genius who surpassed even\nhis master, and Kaede and Yuki idolized him.\nMoriya, for his part, deeply respected the\nmaster who had taught him the sword and\ngiven him a family.\nBut one day, when he was 17, the incident\nhappened. It was over in a moment. Before he\nknew it, his master's body lay on the floor\nbefore him.\nMoriya left the dojo without a word.\nFive years on... Moriya has honed his sword\nstill further, and travels on to settle accounts	sans	12/16	3	-	lt		story, lines 1-16 of 17
+GAL_231_g01_E6_0171A0	clear	0,0,128,96	0								story tail
+GAL_231_g01_E6_0171A0	tail	0,0,128,96	-	with his own past.	sans	12/16	3	-	lt		story, lines 17-17 (after the 256-row sheet; tools/bioscroll.py)
 GAL_232_g01_E7_000000	clear	53,3,39,18	15								wipe雪 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_232_g01_E7_000000	text	18,3,108,18	-	Yuki	sans-b	14	1	3:1	cm		雪 (glossary)
 GAL_232_g01_E7_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_232_g01_E7_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	                   Koka 2 (1845), Jan 23	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n                   18	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n                                                    Female	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n                   5 shaku 7 sun (173 cm)	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n                   13 kan (49 kg)	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n                   Long spear "Botan"	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n                   Kasshin long spear art	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Adoptive father: Gaisei (deceased)\n                   Adoptive brother: Moriya Minakata\n                   Adoptive brother: Kaede	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Stop the fight between Kaede\n                   and Moriya	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   The necklace she wore when\n                   taken in	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Playing the biwa	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Wasabi pickles	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Depravity	sans-b	11	3	-	lt		profile value
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Snow crystal	sans-b	11	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	                   Koka 2 (1845), Jan 23	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n                   18	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n                                                    Female	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n                   5 shaku 7 sun (173 cm)	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n                   13 kan (49 kg)	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n                   Long spear "Botan"	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n                   Kasshin long spear art	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Adoptive father: Gaisei (deceased)\n                   Adoptive brother: Moriya Minakata\n                   Adoptive brother: Kaede	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Stop Kaede and Moriya's fight	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   The necklace she wore when\n                   taken in	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Playing the biwa	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Wasabi pickles	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Depravity	sans	12/16	3	-	lt		profile value
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_232_g01_E7_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Snow crystal	sans	12/16	3	-	lt		profile value
 GAL_232_g01_E7_00F160	clear	0,0,256,256	0								wipe story page
-GAL_232_g01_E7_00F160	text	0,0,256,256	-	Orphaned young by a disaster, Yuki was\ntaken in by the same master as Kaede and\nMoriya, and the two welcomed her warmly.\nSelf-conscious about looking so different from\nthem, Yuki trusted and admired the pair, and\ntook up the sword. Weaker in the arm than\nKaede or Moriya, she learned the spear from\ntheir master, and made up for her lack of\nstrength with reach and centrifugal force. They\nhoned their skills together; at times she was\nthe big sister of the group, at others simply a\nyoung woman, and those days were pure\nhappiness to her. Then, when Yuki was 13,\nthe incident occurred and the three were torn\napart. Five years on... Yuki takes up her\nmaster's spear and sets out after the two, to\nstop Kaede, to save Moriya, whom she holds\ndear, and to learn the truth of that day.	sans	12	3	-	lt		story, 18 lines
-GAL_232_g01_E7_0171A0	clear	0,0,128,96	0								story fits the main page; tail blank
+GAL_232_g01_E7_00F160	text	0,0,256,256	-	Orphaned young by a disaster, Yuki was\ntaken in by the same master as Kaede and\nMoriya, and the two welcomed her warmly.\nSelf-conscious about looking so different from\nthem, Yuki trusted and admired the pair, and\ntook up the sword. Weaker in the arm than\nKaede or Moriya, she learned the spear from\ntheir master, and made up for her lack of\nstrength with reach and centrifugal force. They\nhoned their skills together; at times she was\nthe big sister of the group, at others simply a\nyoung woman, and those days were pure\nhappiness to her. Then, when Yuki was 13,\nthe incident occurred and the three were torn\napart. Five years on... Yuki takes up her\nmaster's spear and sets out after the two, to	sans	12/16	3	-	lt		story, lines 1-16 of 18
+GAL_232_g01_E7_0171A0	clear	0,0,128,96	0								story tail
+GAL_232_g01_E7_0171A0	tail	0,0,128,96	-	stop Kaede, to save Moriya, whom she holds\ndear, and to learn the truth of that day.	sans	12/16	3	-	lt		story, lines 17-18 (after the 256-row sheet; tools/bioscroll.py)
 GAL_233_g01_E8_000000	clear	16,2,113,19	15								wipe玄武の翁 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_233_g01_E8_000000	text	18,3,108,18	-	Genbu no Okina	sans-b	14	1	3:1	cm	0.93	玄武の翁 (glossary)
 GAL_233_g01_E8_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_233_g01_E8_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	                   Kyoho 20 (1735), Dec 3	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n                   128	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n                   3 shaku 6 sun (109 cm)	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n                   10 kan (38 kg)	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n                   Fishing rod "Kabon" and creel	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n                   Shinshin-ryu "Ichi no Tachi"	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Turtles (plenty in the lake)	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Show his disciple the right path	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   His beard	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Fishing	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   Salt-grilled sweetfish	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Nothing in particular	sans-b	11	3	-	lt		profile value
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Fishing rod and creel	sans-b	11	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	                   Kyoho 20 (1735), Dec 3	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n                   128	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n                   3 shaku 6 sun (109 cm)	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n                   10 kan (38 kg)	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n                   Fishing rod "Kabon" and creel	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n                   Shinshin-ryu "Ichi no Tachi"	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Turtles (plenty in the lake)	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Show his disciple the right path	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   His beard	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Fishing	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   Salt-grilled sweetfish	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Nothing in particular	sans	12/16	3	-	lt		profile value
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_233_g01_E8_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Fishing rod and creel	sans	12/16	3	-	lt		profile value
 GAL_233_g01_E8_00F160	clear	0,0,256,256	0								wipe story page
-GAL_233_g01_E8_00F160	text	0,0,256,256	-	Awakening to the ultimate secret, the\n"Buddha-Discarding Blade", he perfected\nShinshin-ryu. Admired for his heart and skill,\nhe became the guardian god Genbu and\ntrained the men who would take up that\nimportant post, all the while indulging his love\nof fishing. Five years ago a boy named Kaede\ncame running to him. Okina taught him all his\nswordsmanship and raised him. Kaede's\nprogress was astonishing; before long he\ncould land a point on his master. One day,\nKaede resolved on something and left Okina's\nside without a word. But the old man had\nnoticed. "Well, well. I'd best watch over the boy,\nlest he head the wrong way. And it's about\ntime I settled matters myself." Taking up his\ncreel and rod, Okina slowly followed after\nKaede.	sans	12	3	-	lt		story, 18 lines
-GAL_233_g01_E8_0171A0	clear	0,0,128,96	0								story fits the main page; tail blank
+GAL_233_g01_E8_00F160	text	0,0,256,256	-	Awakening to the ultimate secret, the\n"Buddha-Discarding Blade", he perfected\nShinshin-ryu. Admired for his heart and skill,\nhe became the guardian god Genbu and\ntrained the men who would take up that\nimportant post, all the while indulging his love\nof fishing. Five years ago a boy named Kaede\ncame running to him. Okina taught him all his\nswordsmanship and raised him. Kaede's\nprogress was astonishing; before long he\ncould land a point on his master. One day,\nKaede resolved on something and left Okina's\nside without a word. But the old man had\nnoticed. "Well, well. I'd best watch over the boy,\nlest he head the wrong way. And it's about\ntime I settled matters myself." Taking up his	sans	12/16	3	-	lt		story, lines 1-16 of 18
+GAL_233_g01_E8_0171A0	clear	0,0,128,96	0								story tail
+GAL_233_g01_E8_0171A0	tail	0,0,128,96	-	creel and rod, Okina slowly followed after\nKaede.	sans	12/16	3	-	lt		story, lines 17-18 (after the 256-row sheet; tools/bioscroll.py)
 GAL_234_g01_E9_000000	clear	22,2,99,19	15								wipe一条あかり (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_234_g01_E9_000000	text	18,3,108,18	-	Akari Ichijo	sans-b	14	1	3:1	cm		一条あかり (glossary)
 GAL_234_g01_E9_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_234_g01_E9_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	                   Kaei 3 (1850), Sep 26	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n                   13	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n                                                    Female	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n                   4 shaku 6 sun (139 cm)	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n                   Could not be measured	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n                   Gohei "Meian"	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n                   Ichijo-style onmyojutsu\n                   (apprentice)	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Grandfather: Dokyo   Father: Genbo\n                   Mother: Komyo   Sister: Hikari\n                   Brother: Doma\n                   Lodger: Juzoh Kanzaki	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Investigate Hell's Gate	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   English dictionary	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Collecting bells, napping	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Studying	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Manju, tea	sans-b	11	3	-	lt		profile value
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Ofuda and gohei, ribbon	sans-b	11	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	                   Kaei 3 (1850), Sep 26	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n                   13	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n                                                    Female	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n                   4 shaku 6 sun (139 cm)	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n                   Could not be measured	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n                   Gohei "Meian"	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n                   Ichijo onmyojutsu (apprentice)	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Grandfather: Dokyo   Father: Genbo\n                   Mother: Komyo   Sister: Hikari\n                   Brother: Doma\n                   Lodger: Juzoh Kanzaki	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   Investigate Hell's Gate	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   English dictionary	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Collecting bells, napping	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Studying	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Manju, tea	sans	12/16	3	-	lt		profile value
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_234_g01_E9_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Ofuda and gohei, ribbon	sans	12/16	3	-	lt		profile value
 GAL_234_g01_E9_00F160	clear	0,0,256,256	0								wipe story page
-GAL_234_g01_E9_00F160	text	0,0,256,256	-	The Ichijo family serves as observers\nto the guardians. One day, Akari's father\nsensed a disturbance at Hell's Gate. Called to\nhis room, Akari was ordered to investigate.\n"Really? All right, leave it to me!" Her father\nstressed that she was only to investigate, but\nAkari's mind had already leapt ahead to a\nplan for taking down the mastermind.	sans	12	3	-	lt		story, 8 lines
+GAL_234_g01_E9_00F160	text	0,0,256,256	-	The Ichijo family serves as observers\nto the guardians. One day, Akari's father\nsensed a disturbance at Hell's Gate. Called to\nhis room, Akari was ordered to investigate.\n"Really? All right, leave it to me!" Her father\nstressed that she was only to investigate, but\nAkari's mind had already leapt ahead to a\nplan for taking down the mastermind.	sans	12/16	3	-	lt		story, 8 lines
 GAL_235_g01_EA_000000	clear	18,3,109,18	15								wipe神崎十三 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_235_g01_EA_000000	text	18,3,108,18	-	Juzoh Kanzaki	sans-b	14	1	3:1	cm		神崎十三 (glossary)
 GAL_235_g01_EA_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_235_g01_EA_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	                   Tenpo 8 (1837), Jun 17	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n                   26	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n                   6 shaku 6 sun (200 cm)	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n                   30 kan (113 kg)	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n                   Iron club "Kongo Rakan"	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n                   Self-taught	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Unknown (the Ichijo household)	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Escort Akari	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Shamisen	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Eating his way around town,\n                   music	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Dango	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Studying	sans-b	11	3	-	lt		profile value
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Iron club and dango	sans-b	11	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	                   Tenpo 8 (1837), Jun 17	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n                   26	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n                   6 shaku 6 sun (200 cm)	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n                   30 kan (113 kg)	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n                   Iron club "Kongo Rakan"	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n                   Self-taught	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Unknown (the Ichijo household)	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Escort Akari	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Shamisen	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Eating his way around town,\n                   music	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Dango	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Studying	sans	12/16	3	-	lt		profile value
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_235_g01_EA_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Iron club and dango	sans	12/16	3	-	lt		profile value
 GAL_235_g01_EA_00F160	clear	0,0,256,256	0								wipe story page
-GAL_235_g01_EA_00F160	text	0,0,256,256	-	Juzoh had nothing to do in his room at the\nhouse where he lodged. Pitter-patter-patter...\nhe heard footsteps, and the next moment,\nWHACK! He was slapped on the back of the\nhead. "What the heck?" he said, turning\naround to find Akari standing there with her\narms crossed. "The Hell's Gate investigation!\nWe're traveling! Hurry up and get ready!\nDawdle and we'll leave ya behind!!" She\nrattled this off at him, and in a flash she was\ngone. A few seconds after her footsteps faded,\nJuzoh heaved himself up with a groan. "The\nHell's Gate investigation... huh. Sounds like\nanother exhausting trip." With Akari being\nsuch a handful, he was already dreading what\nlay ahead before they had even set out.	sans	12	3	-	lt		story, 16 lines
+GAL_235_g01_EA_00F160	text	0,0,256,256	-	Juzoh had nothing to do in his room at the\nhouse where he lodged. Pitter-patter-patter...\nhe heard footsteps, and the next moment,\nWHACK! He was slapped on the back of the\nhead. "What the heck?" he said, turning\naround to find Akari standing there with her\narms crossed. "The Hell's Gate investigation!\nWe're traveling! Hurry up and get ready!\nDawdle and we'll leave ya behind!!" She\nrattled this off at him, and in a flash she was\ngone. A few seconds after her footsteps faded,\nJuzoh heaved himself up with a groan. "The\nHell's Gate investigation... huh. Sounds like\nanother exhausting trip." With Akari being\nsuch a handful, he was already dreading what\nlay ahead before they had even set out.	sans	12/16	3	-	lt		story, 16 lines
 GAL_236_g01_EB_000000	clear	15,1,116,20	15								wipe鷲塚慶一郎 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_236_g01_EB_000000	text	18,3,108,18	-	Keiichiro Washizuka	sans-b	14	1	3:1	cm	0.75	鷲塚慶一郎 (glossary)
 GAL_236_g01_EB_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_236_g01_EB_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	                   Tenpo 8 (1837), May 20	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n                   26	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n                   5 shaku 8 sun (176 cm)	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n                   17 kan (64 kg)	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n                   Katana "Hayabusa"	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n                   Tennen Rishin-ryu "Hayabusa"	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Unknown	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Investigate Hell's Gate	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Shinsengumi Code	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Training	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   Bushido	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Conduct unbecoming of a\n                   samurai	sans-b	11	3	-	lt		profile value
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Shinsengumi happi coat,\n                   "Sincerity"	sans-b	11	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	                   Tenpo 8 (1837), May 20	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n                   26	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n                   5 shaku 8 sun (176 cm)	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n                   17 kan (64 kg)	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n                   Katana "Hayabusa"	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n                   Tennen Rishin-ryu "Hayabusa"	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Unknown	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Investigate Hell's Gate	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Shinsengumi Code	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Training	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   Bushido	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Conduct unbecoming of a\n                   samurai	sans	12/16	3	-	lt		profile value
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_236_g01_EB_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Shinsengumi happi coat,\n                   "Sincerity"	sans	12/16	3	-	lt		profile value
 GAL_236_g01_EB_00F160	clear	0,0,256,256	0								wipe story page
-GAL_236_g01_EB_00F160	text	0,0,256,256	-	Having finished a covert mission, Washizuka\nreturned safely to the Shinsengumi's Mibu\nquarters, where a new secret order awaited\nhim. It seemed that a place called "Hell's\nGate" was deeply connected to the confusion\nplaguing the shogunate. He was to find "Hell's\nGate" and investigate it. Washizuka began his\ninvestigation at once.	sans	12	3	-	lt		story, 8 lines
+GAL_236_g01_EB_00F160	text	0,0,256,256	-	Having finished a covert mission, Washizuka\nreturned safely to the Shinsengumi's Mibu\nquarters, where a new secret order awaited\nhim. It seemed that a place called "Hell's\nGate" was deeply connected to the confusion\nplaguing the shogunate. He was to find "Hell's\nGate" and investigate it. Washizuka began his\ninvestigation at once.	sans	12/16	3	-	lt		story, 8 lines
 GAL_237_g01_EC_000000	clear	40,2,65,19	15								wipe紫鏡 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_237_g01_EC_000000	text	18,3,108,18	-	Shikyoh	sans-b	14	1	3:1	cm		紫鏡 (glossary)
 GAL_237_g01_EC_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_237_g01_EC_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	                   Bunsei 12 (1829), Feb 24	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n                   34	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n                   6 shaku 5 sun (197 cm)	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n                   14 kan (53 kg)	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n                   Cursed blade "Hagewashi"	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n                   Meikyo Shisui "Chapter of\n                   Slaughter"	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Unknown	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Killing people	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   His collected blades	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   Killing people	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Meat	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Vegetables	sans-b	11	3	-	lt		profile value
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Darkness, rain,\n                   a huge weapon	sans-b	11	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	                   Bunsei 12 (1829), Feb 24	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n                   34	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n                   6 shaku 5 sun (197 cm)	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n                   14 kan (53 kg)	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n                   Cursed blade "Hagewashi"	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n                   Meikyo Shisui "Chapter of\n                   Slaughter"	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Unknown	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Killing people	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   His collected blades	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   Killing people	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Meat	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Vegetables	sans	12/16	3	-	lt		profile value
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_237_g01_EC_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Darkness, rain,\n                   a huge weapon	sans	12/16	3	-	lt		profile value
 GAL_237_g01_EC_00F160	clear	0,0,256,256	0								wipe story page
-GAL_237_g01_EC_00F160	text	0,0,256,256	-	The influence of "Hell's Gate" had plunged the\nage into chaos once more. The thrill of risking\none's life... Cutting down ordinary men could\ngive him only so much, but to Shikyoh this was\nthe perfect chance for a far greater thrill. "More\nof them... stronger ones... I want to cut them\ndown...!" Shikyoh's heart was screaming. Just\nthen, a mysterious man spoke to him.\n"Legendary slayer... I will let you cut down as\nmany as you please...." With that, the man\nvanished into the darkness. Shikyoh only\ngrinned.	sans	12	3	-	lt		story, 12 lines
+GAL_237_g01_EC_00F160	text	0,0,256,256	-	The influence of "Hell's Gate" had plunged the\nage into chaos once more. The thrill of risking\none's life... Cutting down ordinary men could\ngive him only so much, but to Shikyoh this was\nthe perfect chance for a far greater thrill. "More\nof them... stronger ones... I want to cut them\ndown...!" Shikyoh's heart was screaming. Just\nthen, a mysterious man spoke to him.\n"Legendary slayer... I will let you cut down as\nmany as you please...." With that, the man\nvanished into the darkness. Shikyoh only\ngrinned.	sans	12/16	3	-	lt		story, 12 lines
 GAL_238_g01_ED_000000	clear	28,3,88,18	15								wipe天野漂 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_238_g01_ED_000000	text	18,3,108,18	-	Hyo Amano	sans-b	14	1	3:1	cm		天野漂 (glossary)
 GAL_238_g01_ED_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_238_g01_ED_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	                   Tenpo 6 (1835), Apr 14	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n                   28	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n                   6 shaku (182 cm)	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n                   16 kan (60 kg)	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n                   Wooden sword "Otokomae"	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n                   Self-taught "Brawling Yagura"	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Unknown	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Teach the boors who scatter\n                   cherry blossoms a lesson	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Tobacco pouch with a gold\n                   tokin	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Shogi, gambling	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Sake, women and brawls	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Louts with no sense of style	sans-b	11	3	-	lt		profile value
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Cherry blossoms, a gold tokin	sans-b	11	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	                   Tenpo 6 (1835), Apr 14	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n                   28	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n                   6 shaku (182 cm)	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n                   16 kan (60 kg)	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n                   Wooden sword "Otokomae"	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n                   Self-taught "Brawling Yagura"	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Unknown	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Teach the boors who scatter\n                   cherry blossoms a lesson	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Tobacco pouch with a gold\n                   tokin	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Shogi, gambling	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Sake, women and brawls	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Louts with no sense of style	sans	12/16	3	-	lt		profile value
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_238_g01_ED_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Cherry blossoms, a gold tokin	sans	12/16	3	-	lt		profile value
 GAL_238_g01_ED_00F160	clear	0,0,256,256	0								wipe story page
-GAL_238_g01_ED_00F160	text	0,0,256,256	-	Amano stuck his head out the window of his\nregular haunt, the Yukimachi, and sighed,\nwhich was rare for him. "Honestly... what's\ngotten into you lately?" one of the courtesans\nasked, puzzled. Amano answered. "Take a\nlook. The Eternal Cherry Tree out in the\nsacred grounds is dropping its petals faster\nand faster. ......Some boorish lout with no feel\nfor style must be up to no good." With that,\nAmano stood up. The courtesan asked,\n"Where are you off to?" Amano answered... "A\nbrawl."	sans	12	3	-	lt		story, 12 lines
+GAL_238_g01_ED_00F160	text	0,0,256,256	-	Amano stuck his head out the window of his\nregular haunt, the Yukimachi, and sighed,\nwhich was rare for him. "Honestly... what's\ngotten into you lately?" one of the courtesans\nasked, puzzled. Amano answered. "Take a\nlook. The Eternal Cherry Tree out in the\nsacred grounds is dropping its petals faster\nand faster. ......Some boorish lout with no feel\nfor style must be up to no good." With that,\nAmano stood up. The courtesan asked,\n"Where are you off to?" Amano answered... "A\nbrawl."	sans	12/16	3	-	lt		story, 12 lines
 GAL_239_g01_EE_000000	clear	32,2,80,19	15								wipe李烈火 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_239_g01_EE_000000	text	18,3,108,18	-	Lee Rekka	sans-b	14	1	3:1	cm		李烈火 (glossary)
 GAL_239_g01_EE_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_239_g01_EE_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	                   Feb 16, 1843	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n                   20	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n                   5 shaku 7 sun (173 cm)	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n                   15 kan (56 kg)	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n                   Folding fan "Guren"	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n                   "Hiei-ken" (Flying Shadow Fist),\n                   based on Northern Shaolin	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Unknown	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Vanquish evil	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Certificate of full\n                   transmission (fan)	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Training	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Righteous deeds	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Green peppers	sans-b	11	3	-	lt		profile value
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Flames, the fan certifying\n                   full transmission	sans-b	11	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	                   Feb 16, 1843	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n                   20	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n                   5 shaku 7 sun (173 cm)	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n                   15 kan (56 kg)	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n                   Folding fan "Guren"	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n                   "Hiei-ken" (Flying Shadow Fist),\n                   based on Northern Shaolin	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Unknown	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Vanquish evil	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   Certificate of full\n                   transmission (fan)	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Training	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Righteous deeds	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Green peppers	sans	12/16	3	-	lt		profile value
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_239_g01_EE_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Flames, the fan certifying\n                   full transmission	sans	12/16	3	-	lt		profile value
 GAL_239_g01_EE_00F160	clear	0,0,256,256	0								wipe story page
-GAL_239_g01_EE_00F160	text	0,0,256,256	-	One night while training at the head temple,\nLee Rekka saw a blood-red ill-omened star\nfall in the east. He rushed to the High Priest to\nreport what had happened, and peering into\nthe High Priest's crystal, he was stricken with\ndread. The calamity born in the land of the\nrising sun would soon spread to the continent,\nand then to the whole world, luring it into\ndarkness. To keep the world from being dyed\nblack, Lee Rekka, the "Dragon Ascendant",\nset foot in the land of the samurai.	sans	12	3	-	lt		story, 11 lines
+GAL_239_g01_EE_00F160	text	0,0,256,256	-	One night while training at the head temple,\nLee Rekka saw a blood-red ill-omened star\nfall in the east. He rushed to the High Priest to\nreport what had happened, and peering into\nthe High Priest's crystal, he was stricken with\ndread. The calamity born in the land of the\nrising sun would soon spread to the continent,\nand then to the whole world, luring it into\ndarkness. To keep the world from being dyed\nblack, Lee Rekka, the "Dragon Ascendant",\nset foot in the land of the samurai.	sans	12/16	3	-	lt		story, 11 lines
 GAL_240_g01_EF_000000	clear	37,3,70,18	15								wipe斬鉄 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_240_g01_EF_000000	text	18,3,108,18	-	Zantetsu	sans-b	14	1	3:1	cm		斬鉄 (glossary)
 GAL_240_g01_EF_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_240_g01_EF_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	                   Bunka 8 (1811), Oct 19	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n                   52	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n                   5 shaku 7 sun (173 cm)	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n                   14 kan (53 kg)	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n                   Mantis Blade: Nagare (Flow)\n                   Mantis Blade: Kage (Shadow)	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Ninjutsu	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Daughter: Ayame   Grandson: Santa	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Defeat the Demon and prove he is\n                   the strongest	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   His grandson	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Traveling	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Fighting strong opponents	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   An age of peace	sans-b	11	3	-	lt		profile value
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Straw hat and cloak	sans-b	11	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	                   Bunka 8 (1811), Oct 19	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n                   52	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n                   5 shaku 7 sun (173 cm)	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n                   14 kan (53 kg)	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n                   Mantis Blade: Nagare (Flow)\n                   Mantis Blade: Kage (Shadow)	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Ninjutsu	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Daughter: Ayame   Grandson: Santa	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Defeat the Demon and prove he is\n                   the strongest	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   His grandson	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Traveling	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Fighting strong opponents	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   An age of peace	sans	12/16	3	-	lt		profile value
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_240_g01_EF_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Straw hat and cloak	sans	12/16	3	-	lt		profile value
 GAL_240_g01_EF_00F160	clear	0,0,256,256	0								wipe story page
-GAL_240_g01_EF_00F160	text	0,0,256,256	-	"There is no one in this world who surpasses\nme. There must not be." So murmured the\nshadow melting into the darkness. A man's\ncorpse lay at his feet. The fool who had called\nhimself the strongest swordsman was no\nmore than a babe before his art. Fresh blood\ndripped from his two short blades. "But... this\nproves nothing of my being the strongest..." A\nswordsman of this level could not even make\na fight of it. It was, in a word, "slaughter." "Is\nthere not some strong one somewhere...?"\nOne day, Zantetsu heard a rumor of a sighting\nof the "Demon", and he reasoned that only by\ndefeating that Demon could he be certain he\nwas the strongest.	sans	12	3	-	lt		story, 15 lines
+GAL_240_g01_EF_00F160	text	0,0,256,256	-	"There is no one in this world who surpasses\nme. There must not be." So murmured the\nshadow melting into the darkness. A man's\ncorpse lay at his feet. The fool who had called\nhimself the strongest swordsman was no\nmore than a babe before his art. Fresh blood\ndripped from his two short blades. "But... this\nproves nothing of my being the strongest..." A\nswordsman of this level could not even make\na fight of it. It was, in a word, "slaughter." "Is\nthere not some strong one somewhere...?"\nOne day, Zantetsu heard a rumor of a sighting\nof the "Demon", and he reasoned that only by\ndefeating that Demon could he be certain he\nwas the strongest.	sans	12/16	3	-	lt		story, 15 lines
 GAL_241_g01_F0_000000	clear	22,2,100,20	15								wipe直衛示源 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_241_g01_F0_000000	text	18,3,108,18	-	Shigen Naoe	sans-b	14	1	3:1	cm		直衛示源 (glossary)
 GAL_241_g01_F0_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_241_g01_F0_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	                   Bunsei 10 (1827), Oct 5	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n                   36	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n                   7 shaku 5 sun (227 cm)	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n                   53 kan (199 kg)	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n                   Right arm (Byakko's prayer\n                   beads)	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Arm-breaker: Claw of Byakko	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Adopted daughter: Kotetsu	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Revenge	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   None	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   Nothing in particular	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Fireflies	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Frogs	sans-b	11	3	-	lt		profile value
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Byakko's prayer beads	sans-b	11	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	                   Bunsei 10 (1827), Oct 5	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n                   36	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n                   7 shaku 5 sun (227 cm)	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n                   53 kan (199 kg)	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n                   Right arm (Byakko's prayer\n                   beads)	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Arm-breaker: Claw of Byakko	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Adopted daughter: Kotetsu	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Revenge	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   None	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   Nothing in particular	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Fireflies	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Frogs	sans	12/16	3	-	lt		profile value
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_241_g01_F0_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Byakko's prayer beads	sans	12/16	3	-	lt		profile value
 GAL_241_g01_F0_00F160	clear	0,0,256,256	0								wipe story page
-GAL_241_g01_F0_00F160	text	0,0,256,256	-	A violent tremor shook the surroundings. He\nfelt the seal that had bound him until now\nbeing undone. For ten years he had not\nmoved so much as a finger; now he stood up,\nquietly. His body had grown to twice its former\nsize, his muscles drawn taut to the limit, and\nonly madness dwelled in his face. In the midst\nof searing pain and rage, his reason was lost.\nAll that remained to him was vengeance. Only\nthe names of those he was to avenge echoed\nin his head. His every step made the ground\nrumble. Shigen Naoe, a man once called the\nguardian god of Byakko.	sans	12	3	-	lt		story, 13 lines
+GAL_241_g01_F0_00F160	text	0,0,256,256	-	A violent tremor shook the surroundings. He\nfelt the seal that had bound him until now\nbeing undone. For ten years he had not\nmoved so much as a finger; now he stood up,\nquietly. His body had grown to twice its former\nsize, his muscles drawn taut to the limit, and\nonly madness dwelled in his face. In the midst\nof searing pain and rage, his reason was lost.\nAll that remained to him was vengeance. Only\nthe names of those he was to avenge echoed\nin his head. His every step made the ground\nrumble. Shigen Naoe, a man once called the\nguardian god of Byakko.	sans	12/16	3	-	lt		story, 13 lines
 GAL_242_g01_F1_000000	clear	16,3,113,18	15								wipe暁武蔵 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_242_g01_F1_000000	text	18,3,108,18	-	Musashi Akatsuki	sans-b	14	1	3:1	cm	0.85	暁武蔵 (glossary)
 GAL_242_g01_F1_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_242_g01_F1_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	                   Tensho 12 (1584), date unknown	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n                   Looks 35	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n                   6 shaku 6 sun (200 cm)	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n                   34 kan (128 kg)	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n                   Long and short swords\n                   (unnamed)	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Niten Ichi-ryu	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Long dead	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Lay to rest all who approach\n                   Hell's Gate	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   None	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Carving Buddhist statues	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Military strategy	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Waste	sans-b	11	3	-	lt		profile value
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Sanskrit characters, two\n                   swords	sans-b	11	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	                   Tensho 12 (1584), date unknown	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n                   Looks 35	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n                   6 shaku 6 sun (200 cm)	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n                   34 kan (128 kg)	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n                   Long and short swords\n                   (unnamed)	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n                   Niten Ichi-ryu	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Long dead	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Lay to rest all who approach\n                   Hell's Gate	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   None	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   Carving Buddhist statues	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Military strategy	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Waste	sans	12/16	3	-	lt		profile value
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_242_g01_F1_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n\n                   Sanskrit characters, two\n                   swords	sans	12/16	3	-	lt		profile value
 GAL_242_g01_F1_00F160	clear	0,0,256,256	0								wipe story page
-GAL_242_g01_F1_00F160	text	0,0,256,256	-	Even after death, Musashi's soul wandered in\nthe darkness. "Were the world at war, none\ncould match my swordsmanship... What\na pity..." Then a voice rang out from the depths\nof the darkness. "That wish... I will grant it." At\nthat instant, Musashi was wrapped in a\ndazzling light. Little by little, light returned to\nhis eyes and strength to his body. "The living\nworld," Musashi muttered, and began to drag\nhis still-incomplete body forward.	sans	12	3	-	lt		story, 10 lines
+GAL_242_g01_F1_00F160	text	0,0,256,256	-	Even after death, Musashi's soul wandered in\nthe darkness. "Were the world at war, none\ncould match my swordsmanship... What\na pity..." Then a voice rang out from the depths\nof the darkness. "That wish... I will grant it." At\nthat instant, Musashi was wrapped in a\ndazzling light. Little by little, light returned to\nhis eyes and strength to his body. "The living\nworld," Musashi muttered, and began to drag\nhis still-incomplete body forward.	sans	12/16	3	-	lt		story, 10 lines
 GAL_243_g01_F2_000000	clear	15,2,114,19	15								wipe嘉神慎之介 (to index 15: tools/gfx_profiles.py rebuilds the plate under the letters)
 GAL_243_g01_F2_000000	text	18,3,108,18	-	Shinnosuke Kagami	sans-b	14	1	3:1	cm	0.76	嘉神慎之介 (glossary)
 GAL_243_g01_F2_007120	clear	0,0,256,256	0								wipe stat sheet
-GAL_243_g01_F2_007120	text	0,0,256,256	-	Born:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	                   Tenpo 4 (1833), Feb 22	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\nAge:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n                   30	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n                                         Sex:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n                                                    Male	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\nHeight:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n                   6 shaku (182 cm)	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\nWeight:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n                   16 kan (60 kg)	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n                   Treasured sword "Zuiho"	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n                   Scorching Blade:\n                   Flames of Suzaku	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Unknown	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Purification of the mortal world	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nTreasure:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   None	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nHobby:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   None	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nLikes:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   None	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Humans	sans-b	11	3	-	lt		profile value
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans-b	11	3	-	lt		profile label
-GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Western clothes,\n                   treasured sword "Zuiho"	sans-b	11	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	Born:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	                   Tenpo 4 (1833), Feb 22	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\nAge:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n                   30	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n                                         Sex:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n                                                    Male	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\nHeight:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n                   6 shaku (182 cm)	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\nWeight:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n                   16 kan (60 kg)	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\nWeapon:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n                   Treasured sword "Zuiho"	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\nSchool:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n                   Scorching Blade:\n                   Flames of Suzaku	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\nFamily:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n                   Unknown	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\nGoal:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n                   Purification of the mortal world	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\nTreasure:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n                   None	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\nHobby:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n                   None	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\nLikes:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n                   None	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\nDislikes:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n                   Humans	sans	12/16	3	-	lt		profile value
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\nSymbol:	sans	12/16	3	-	lt		profile label
+GAL_243_g01_F2_007120	text	0,0,256,256	-	\n\n\n\n\n\n\n\n\n\n\n\n\n                   Western clothes,\n                   treasured sword "Zuiho"	sans	12/16	3	-	lt		profile value
 GAL_243_g01_F2_00F160	clear	0,0,256,256	0								wipe story page
-GAL_243_g01_F2_00F160	text	0,0,256,256	-	The man looked up to the heavens and began\nto gather his energy. "...The age has finally\nbegun to move...." Space began to pulse, and\nknowledge beyond his limits, power enough\nto overflow, came flowing into him.... "...Soon\nthe curtain on the stage will rise...." Touching\nthe sword scar at his neck, Kagami grinned.	sans	12	3	-	lt		story, 7 lines
+GAL_243_g01_F2_00F160	text	0,0,256,256	-	The man looked up to the heavens and began\nto gather his energy. "...The age has finally\nbegun to move...." Space began to pulse, and\nknowledge beyond his limits, power enough\nto overflow, came flowing into him.... "...Soon\nthe curtain on the stage will rise...." Touching\nthe sword scar at his neck, Kagami grinned.	sans	12/16	3	-	lt		story, 7 lines
 # Name banners: the old glyphs' outline overhang (black, on the gold trim rows 1-2 / 21-22 over the plate's span) looked like stray nubs beside the English; each run takes the trim pixel 2 px left of the plate (smear). Found in the v1.0 release tour (gallery view).
 GAL_230_g01_E5_000000	smear	65,2,5,1	-	44							trim nub
 GAL_230_g01_E5_000000	smear	73,21,5,1	-	44							trim nub

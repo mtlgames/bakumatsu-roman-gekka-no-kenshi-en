@@ -20,6 +20,7 @@ almost nothing); the rest of the page (column 6 rows 3-15: the TM mark and other
 place (gfx/titlelogo_quads.tsv keeps the original quads and the 7 CLUTs).
 """
 import os
+import struct
 import sys
 from pathlib import Path
 
@@ -43,6 +44,10 @@ LOGO_TOP, LOGO_BOTTOM = 16, 112  # the title menu's first item starts at y 113
 PLATE = (0x1B1C, 8, 96, 16, 16, 32, 1)
 GRID = (0x2434, 83, 32, 42, 16, 16, 0)
 CLUT0 = 485  # CLUT byte a5 = row 485
+# The TM mark (a list of its own, 2 cells of page column 8 from 0x30B8) is drawn at a fixed screen position, two
+# `addiu v0,zero,imm`. The original's 269,117 is the corner of the wide Japanese logo; the English logo ends at x 228,
+# so the mark moves to the place it has beside the arcade's logo (just under the right end of "BLADE").
+TM_CODE = ((0xF880, 269, 209), (0xF888, 117, 77))  # (offset of the instruction, original, English): x, y
 
 
 def rgb(w):
@@ -240,9 +245,14 @@ def list_spans():
     return [(PLATE[0], 8 * PLATE[1] + 4), (GRID[0], 8 * GRID[1] + 4)]
 
 
+def tm_spans():
+    """(offset, length) of the TM mark's two position immediates, for romcheck."""
+    return [(o, 2) for o, _, _ in TM_CODE]
+
+
 def apply(edit):
     """Build step: tiles of gfx/out/titlelogo/LOGO_page768.png into 212_g04_F5's set 0x3174, repacked in place,
-    and the cells of gfx/titlelogo_cells.tsv into the plate and grid lists."""
+    the cells of gfx/titlelogo_cells.tsv into the plate and grid lists, and the TM mark's position."""
     if not PAGE.is_file():
         return 0
     buf = src_buf(edit)
@@ -267,7 +277,11 @@ def apply(edit):
             raise SystemExit(f"titlelogo: the original {name} list at {off:X} has {(end - off) // 8} cells, not {cap}")
         lb = list_bytes(cells, name)
         out[off:off + len(lb)] = lb
-    dst = Path(edit) / "GKK" / FILE
+    for off, old, new in TM_CODE:
+        if orig[off:off + 4] != struct.pack("<HH", old, 0x2402):  # addiu v0,zero,old
+            raise SystemExit(f"titlelogo: {off:X} is not the TM mark's `addiu v0,zero,{old}`")
+        struct.pack_into("<H", out, off, new)
+    dst= Path(edit) / "GKK" / FILE
     dst.parent.mkdir(parents=True, exist_ok=True)
     dst.write_bytes(bytes(out))
     return len(tiles)

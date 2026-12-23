@@ -10,7 +10,7 @@ GKK_096_g00_7F_008090	text	124,32,68,16	-	Strong Slash	2	3	l	強斬り (EXE rec 
 GKK_096_g00_7F_008090	text	192,32,28,16	-	Kick	2	3	l	蹴り (EXE rec 0xB525)
 GKK_096_g00_7F_008090	text	220,32,36,16	-	Repel	2	3	l	弾き (EXE rec 0xB530)
 GKK_096_g00_7F_008090	clear	0,48,207,16	0	-	2	3	l	row 3 ポズルに戻るコマンドリスト (records only); オショ at 208-255 stays
-GKK_096_g00_7F_008090	text	0,48,72,16	-	Really reset?	2	3	l	リセットしてよろしいですか？ (EXE rec 0xB47B)
+GKK_096_g00_7F_008090	text	0,48,72,16	-	Reset game?	2	3	l	リセットしてよろしいですか？ (EXE rec 0xB47B); 152-199 stays blank: its indent (gfx/menurec.tsv)
 GKK_096_g00_7F_008090	text	72,48,36,16	-	Pause	2	3	l	ポーズ (EXE rec 0xB450)
 GKK_096_g00_7F_008090	text	108,48,24,16	-	Yes	2	3	l	はい (EXE rec 0xB48E)
 GKK_096_g00_7F_008090	text	132,48,20,16	-	No	2	3	l	いいえ (EXE rec 0xB499)

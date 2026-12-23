@@ -35,6 +35,9 @@ class TestApply(unittest.TestCase):
         spans = titlelogo.list_spans()
         changed = [i for i in range(titlelogo.SET) if out[i] != orig[i]]
         self.assertTrue(all(any(o <= i < o + k for o, k in spans) for i in changed), "bytes outside the cell lists")
+        for off, old, new in titlelogo.TM_CODE:  # the TM mark's position: only the immediates change
+            self.assertEqual(int.from_bytes(orig[off:off + 2], "little"), old)
+            self.assertEqual(out[off:off + 4], new.to_bytes(2, "little") + orig[off + 2:off + 4])
         cells = titlelogo.load_cells()
         for name, (off, k) in zip(("plate", "grid"), spans):
             lb = titlelogo.list_bytes(cells, name)
