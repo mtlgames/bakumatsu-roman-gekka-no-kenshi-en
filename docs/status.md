@@ -2,21 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9, released. v1.0 re-cut with everything through D40 and published on 2026-12-19 (user: "publish as
+- **Phase:** 9, released. Current version: v1.1 (2026-12-23, owner approved; the issue #1 fixes, D41). Patched Track 1
+  SHA-1 3a6e3ff3cb48a642e1a83b9ddba2b0562c1e4d6f, patch SHA-1 4b4e33ea9a69ec98e39bcd2df574ddb18e006e1b. Release QA:
+  `release.py --version 1.1` exits 0; a disc diff against v1.0 shows only the edited art, the scroll tables and the
+  reset prompt changed, so the changed screens and 20 flow scenes that load those files were re-toured and the rest of
+  the v1.0 verdicts carried over with `qa_gate.py waive` (no full re-tour). Not tested on DuckStation or a console.
+  Any later change needs a new version (v1.2).
+- **v1.0:** re-cut with everything through D40 and published on 2026-12-19 (user: "publish as
   v1.0"), replacing the earlier v1.0 asset (0 downloads). Patched Track 1 SHA-1 d83b12f22c731dfbde3ed2f080fa836395415a1f,
   patch SHA-1 72c7ff117b7a2b750f37d88d88c1ee146f9d8400; the Neo Geo patch rides in the zip (`NeoGeo/`). Release QA:
   full re-tour (flow, story, all 522 viewer ids), vqa 2 passes, controller verdicts `work/qa/verdicts/manual_r5.tsv`,
-  chapter 08 story re-review ok. `docs/jp_kept.txt` gained 14 OPENING.STR video-data runs. Any later change needs a
-  new version (v1.1): v1.0 is now public. The repo was made public the same day (user: "Make repo public"), after
+  chapter 08 story re-review ok. `docs/jp_kept.txt` gained 14 OPENING.STR video-data runs. The repo was made public the same day (user: "Make repo public"), after
   checks: no ROM/save/image in history, no secrets, README filled in.
-- **Session 19 (2026-12-23), issue #1 (D41), on branch `fix/issue-1`, not pushed or released:** TM mark moved beside
+- **Session 19 (2026-12-23), issue #1 (D41), released as v1.1:** TM mark moved beside
   the English logo; reset prompt "Reset game?" over Yes / No; Character Biographies text on the 16-px grid the page
   scrolls by, in the regular face (at 13 / 14 px every scroll stop cut a line), with scroll limits from
   `tools/bioscroll.py`; Extras menu plates without the 0.9 squeeze. Not faults: Akari's mock English, the turned
   player-select names. Shots: `work/issue1/ba1.png` - `ba4.png` (v1.0 | fixed). Seen in game: Kaede, Moriya, Yuki,
-  Okina, Akari; the other nine biographies by `tests/test_bioscroll.py` only. Next: the owner's review, then v1.1
-  (release QA: re-tour what `qa_gate.py scope` names). Still squeezed (0.62-0.7, too narrow otherwise): the names in
-  the Demo Viewer list (GAL_249) and the same names on GAL_001.
+  Okina, Akari, then for v1.1 the other nine, story and profile, top and end of scroll. Still squeezed (0.62-0.7,
+  too narrow otherwise): the names in the Art Gallery list (GAL_249) and the same names on GAL_001. The Extras
+  labels "Demo Viewer" and "Back to Title" are leftover art the game never shows (`docs/re/state.md`).
 - **Session 18 (2026-12-19), win quotes in the arcade's layout (D40):** FF04 is now a 31x3 band along the bottom
   (x 32 px, lines 24 px apart, both sides), and `insert.py wq_layout` re-wraps every quote (balanced; 1-2 lines on
   the lower two positions) and fails the build past 3 lines; TEMP.076 reworded to fit. Seen in game for 1-3 line

@@ -96,9 +96,11 @@ menu (mode byte 0x80072B60 = 0x63): 6 extras, 7 キャラクター列伝, 8 its 
 Title menu items (cursor kept between visits): 0 story, 1 VS, 2 sudden death, 3 training, 4 options, 5 extras.
 Options: ゲーム設定, ボタン設定, サウンド設定, メモリーカード, タイトルに戻る. Game settings: 難易度, 対戦時間,
 ラウンド数, デモカット, マスクモード, 4コマモード, オプションに戻る. Extras shows only キャラクター列伝 and
-イラスト発表! on a fresh card (アートギャラリー, 4コマ漫画鑑賞, デモ鑑賞 are locked: unlock not found yet).
+イラスト発表! on a fresh card (アートギャラリー and 4コマ漫画鑑賞 are locked).
 Setting every byte of the save block (RAM 0x800718E8..+0x7E) to 0xFF at the title menu unlocks アートギャラリー and
-4コマ漫画鑑賞 (warp `extras_all`; which byte does it is not mapped). With that, the menu byte reads 0x0B on the
+4コマ漫画鑑賞 (warp `extras_all`): the menu tests the u16 at 0x80071906 & 0x3FFF for non-zero (MOVI 0x800DBB08). It
+has four entries whatever the save (draw loop 0x800DBB84 and cursor 0x800DB878, both `slti v0,v0,4`), so the label
+sheet's デモ鑑賞 and タイトルに戻る (GAL_247 rows 4, 5) are never shown. With that, the menu byte reads 0x0B on the
 extras menu, 0x08 / 0x09 in the art gallery menu / view; screen byte 0x80071BCD reads 10 extras, 12 the 4-koma
 viewer page, 14 a panel zoomed (Circle).
 Hidden characters (Musashi, Kagami, ...): L1+L2+R1+R2 at player select per SNK PERFECT DATABASE; not tried yet.
